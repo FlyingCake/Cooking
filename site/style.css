@@ -190,3 +190,4 @@ td.prot .picon{width:24px;height:24px;margin:-5px 3px -5px 0}
 .a-grid{align-items:start}
 .a-card.wide .a-bars{display:block;columns:2 300px;column-gap:40px}
 .a-card.wide .a-row{break-inside:avoid;margin-bottom:2px}
+table.dt td .flag{margin-right:6px}

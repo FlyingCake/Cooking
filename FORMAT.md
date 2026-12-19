@@ -23,7 +23,7 @@ alternative: Goat                 # optional: alternative protein
 cut: Lamb Shoulder                # optional: cut used
 highlight: false                  # true = favourite
 format: current                   # current = follows this guide; legacy = older recipe still to update
-status: draft                     # optional: draft (generated, not yet cooked) or to-review (needs checking)
+status: active                    # active (shown on the site, the default) or inactive (hidden: incomplete or not in use)
 variant: Mom's Classic            # optional: when the same dish has several versions (Cajun / Creole, Ttukbaegi / Pan)
 active_time: 45 min               # optional (suggested): hands-on time
 total_time: 2 h                   # optional (suggested): start to finish

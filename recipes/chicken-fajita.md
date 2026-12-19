@@ -14,7 +14,7 @@ meat: Chicken
 cut: Thigh / Breast
 highlight: false
 format: current
-status: draft
+status: inactive
 ---
 
 ## Ingredients

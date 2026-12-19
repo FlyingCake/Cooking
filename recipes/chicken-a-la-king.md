@@ -9,6 +9,7 @@ meat: Chicken
 cut: Any
 highlight: false
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

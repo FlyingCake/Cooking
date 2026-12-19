@@ -19,11 +19,11 @@ const FACETS = {
   type: r => r.type ? [r.type] : [],
   meat: r => r.proteins || [],  // from the red ingredient lines
 };
-const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: []}, highlight: false, legacy: false, terms: [] };
+const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: []}, highlight: false, terms: [] };
 try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; delete state.sel.methods; state.sel.country = state.sel.country.slice(-1); if (!Array.isArray(state.terms)) state.terms = []; } catch (e) {}
-const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format'];
+const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'highlight'];
 if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
-const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, terms: state.terms, sort: state.sort })); } catch (e) {} };
+const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, terms: state.terms, sort: state.sort })); } catch (e) {} };
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
   ['native', 'Original', r => r.native || ''],
@@ -34,7 +34,6 @@ const COLS = [
   ['influences', 'Influences', r => (r.influences || []).join(', ')],
   ['type', 'Type', r => r.type || ''],
   ['highlight', 'Highlight', r => r.highlight ? 'Yes' : 'No'],
-  ['format', 'Format', r => r.status === 'draft' ? 'Draft' : r.format === 'legacy' ? 'Old' : 'Current'],
 ];
 // The page is as wide as the table of ALL recipes, so neither the table nor the filters
 // change width while filtering. Measured once off-screen.
@@ -113,7 +112,6 @@ function matches(r, skip) {
     if (want.length && !FACETS[f](r).some(v => want.includes(v))) return false;
   }
   if (state.highlight && !r.highlight) return false;
-  if (state.legacy && r.format !== 'legacy') return false;
   for (const t of [state.q, ...state.terms]) {
     if (!t) continue;
     const q = t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -140,7 +138,6 @@ function renderChips() {
   $('f-terms').innerHTML = state.terms.map(t => `<button class="chip term" data-term="${esc(t)}" aria-label="Remove ${esc(t)}">${esc(t)}<span class="x" aria-hidden="true">×</span></button>`).join('');
   $('f-terms').closest('.frow').hidden = !state.terms.length;
   $('f-highlight').setAttribute('aria-pressed', state.highlight);
-  $('f-legacy').setAttribute('aria-pressed', state.legacy);
 }
 
 let shown = [];
@@ -194,9 +191,6 @@ function renderRecipe(r) {
       ${r.used_in?.length ? `<p class="usedin"><span>Used in ${r.used_in.length} recipe${r.used_in.length > 1 ? 's' : ''}</span>${r.used_in.map(s => bySlug[s]).filter(Boolean)
         .sort((a, b) => a.title.localeCompare(b.title)).map(x => `<a href="#${esc(x.slug)}">${esc(fullTitle(x))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}</p>` : ''}
     </header>
-    ${r.status === 'to-review' ? '<p class="notice">To be reviewed: this recipe still needs checking and updating.</p>' : ''}
-    ${r.status === 'draft' ? '<p class="notice">Draft: generated and not yet cooked or reviewed.</p>' : ''}
-    ${r.format === 'legacy' ? '<p class="notice">This recipe is still in the older format (no servings or method tags yet).</p>' : ''}
     <div class="cols"><div>${ing.map(sec).join('')}</div><div>${rest.map(sec).join('')}</div></div>`;
   document.title = fullTitle(r) + ' · Recipe Collection';
   scrollTo(0, 0);
@@ -232,8 +226,7 @@ document.addEventListener('click', e => {
   const th = e.target.closest('th[data-sort]');
   if (th) { const k = th.dataset.sort; state.sort = { col: k, dir: state.sort.col === k ? -state.sort.dir : 1 }; save(); renderList(); return; }
   if (e.target.id === 'f-highlight') { state.highlight = !state.highlight; save(); renderList(); return; }
-  if (e.target.id === 'f-legacy') { state.legacy = !state.legacy; save(); renderList(); return; }
-  if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.terms = []; state.highlight = state.legacy = false; $('q').value = state.q = ''; save(); renderList(); return; }
+  if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.terms = []; state.highlight = false; $('q').value = state.q = ''; save(); renderList(); return; }
   const li = e.target.closest('ul.ing li');
   if (li && !e.target.closest('a')) { li.classList.toggle('done'); return; }
   if (e.target.id === 'copy-list') {
@@ -288,7 +281,7 @@ function closeSugg() { $('sugg').hidden = true; $('q').setAttribute('aria-expand
 function pickSugg(s) {
   closeSugg();
   // start from a clean slate so the picked item is always shown
-  for (const f in state.sel) state.sel[f] = []; state.highlight = state.legacy = false; $('q').value = state.q = '';
+  for (const f in state.sel) state.sel[f] = []; state.highlight = false; $('q').value = state.q = '';
   if (s.act.slug) { save(); renderList(); location.hash = s.act.slug; return; }
   if (s.act.facet) {
     state.sel[s.act.facet] = [s.act.v];

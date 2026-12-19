@@ -55,14 +55,14 @@ window.renderAnalytics = function () {
   ingLists.forEach(l => new Set(l.map(i => ingName(i.t)).filter(Boolean)).forEach(n => { const k = keyOf(n); byKey[k] = (byKey[k] || 0) + 1; (spell[k] ??= {})[n] = (spell[k][n] || 0) + 1; }));
   const ingCount = {}; for (const k in byKey) ingCount[ranked(spell[k])[0][0]] = byKey[k];
   const avgIng = ingLists.reduce((a, l) => a + l.length, 0) / N;
-  const hl = R.filter(r => r.highlight).length, current = R.filter(r => r.format !== 'legacy').length;
+  const hl = R.filter(r => r.highlight).length;
   const withInfl = R.filter(r => (r.influences || []).length).length;
 
   // ---- KPI row
   let h = `<a class="back" href="#">← All recipes</a><h1>Analytics</h1>
   <div class="a-kpis">${stat('Recipes', fmt(N), `${fmt(dishes)} distinct dishes`)}${stat('Countries', fmt(Object.keys(byCountry).length), `${Object.keys(byRegion).length} regions`)}
     ${stat('Highlights', fmt(hl), `${pct(hl, N)} of recipes`)}${stat('Distinct ingredients', fmt(Object.keys(ingCount).length), `${avgIng.toFixed(1)} per recipe on average`)}
-    ${stat('Fusion recipes', fmt(withInfl), 'with influences from another country')}${stat('Current format', pct(current, N), `${fmt(N - current)} still in the old format`)}</div>
+    ${stat('Fusion recipes', fmt(withInfl), 'with influences from another country')}${stat('Proteins', fmt(new Set(R.flatMap(r => r.proteins || [])).size), `${R.filter(r => (r.proteins || []).length > 1).length} recipes use more than one`)}</div>
   <div class="a-grid">`;
 
   // ---- map by region

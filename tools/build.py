@@ -151,6 +151,8 @@ def main():
     os.makedirs(dist)
     recipes = [parse(p) for p in sorted(glob.glob(os.path.join(ROOT, 'recipes', '*.md')))]
     recipes.sort(key=lambda r: r['title'].lower())
+    everything = recipes
+    recipes = [r for r in recipes if r.get('status', 'active') != 'inactive']  # inactive recipes are not on the site
     link_bases(recipes)
     with open(os.path.join(dist, 'recipes.json'), 'w', encoding='utf-8') as fh:
         fh.write('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in recipes) + '\n]\n')
@@ -168,10 +170,11 @@ def main():
     with open(os.path.join(dist, 'pages.json'), 'w', encoding='utf-8') as fh:
         json.dump(pages, fh, ensure_ascii=False)
     # spreadsheet-style index (replaces the hand-kept Dish Summary)
-    cols = ['title', 'native', 'methods', 'proteins', 'meat', 'alternative', 'cut', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format', 'status']
+    cols = ['title', 'native', 'methods', 'proteins', 'meat', 'alternative', 'cut', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'status']
     with open(os.path.join(dist, 'dish-summary.csv'), 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(['slug'] + cols)
-        for r in sorted(recipes, key=lambda r: (r.get('region') or 'zz', r.get('country') or '', r['title'])):
+        for r in sorted(everything, key=lambda r: (r.get('region') or 'zz', r.get('country') or '', r['title'])):
+            r = {**r, 'status': r.get('status', 'active')}
             w.writerow([r['slug']] + [(', '.join(map(str, r[c])) if isinstance(r.get(c), list) else str(r.get(c) if r.get(c) is not None else '')) or '—' for c in cols])
     for f in glob.glob(os.path.join(ROOT, 'site', '*')):
         if os.path.isdir(f): shutil.copytree(f, os.path.join(dist, os.path.basename(f)))

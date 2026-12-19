@@ -11,7 +11,7 @@ type: Dish
 meat: Chicken
 highlight: false
 format: current
-status: draft
+status: active
 ---
 
 ## Ingredients

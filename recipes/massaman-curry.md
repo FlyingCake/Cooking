@@ -14,7 +14,6 @@ alternative: Chicken
 cut: Chuck
 highlight: false
 format: current
-status: draft
 active_time: 40 min
 total_time: 3 h
 spice: 1

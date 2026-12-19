@@ -11,7 +11,7 @@ description: Bring an older recipe (format legacy) up to the current house forma
    - Add `servings` (ask if it can't be inferred from quantities; dishes default to the amounts as written), `methods`.
    - Rewrite ingredient lines as `Name (Quantity)(Preparation)`, Capitalized, units spelled out. Inside each group order protein, carbs, produce, pantry.
    - Meat as `Animal (Cut)(Details)(lb / kg)(Preparation)`: `Chicken Thighs (2 lb / 900 g)` becomes `Chicken (Thigh)(2 lb / 900 g)`. Grams under 1 kg.
-   - Missing quantities: suggest them in your reply, do not silently invent them. Mark the file `status: draft` if you added any.
+   - Missing quantities: suggest them in your reply, do not silently invent them. List any you added in your reply.
    - Instruction amounts in lowercase; shorten wordy steps.
    - Sections in order: Ingredients, Instructions, Notes, Related Recipes, Sources, Pictures.
 4. Set `format: current` once `python tools/check.py <file>` shows no ERROR.

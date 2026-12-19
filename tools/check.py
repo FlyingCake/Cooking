@@ -1,7 +1,7 @@
 """Check recipes against FORMAT.md.
 
 Usage:
-  python tools/check.py                 # check recipes marked `format: current` (and drafts)
+  python tools/check.py                 # check recipes marked `format: current`
   python tools/check.py recipes/x.md    # check specific files
   python tools/check.py --all           # include legacy recipes too (a to-do list for updating them)
 Exit code 1 when a checked file has errors.
@@ -42,6 +42,8 @@ def check(path):
             if i not in COUNTRY_REGION: errs.append(f'metadata: influence `{i}` is not a country in tools/taxonomy.py')
     for old in ('ethnicity_group', 'ethnicity'):
         if old in meta: errs.append(f'metadata: `{old}` was replaced by region / country / style')
+    if meta.get('status', 'active') not in ('active', 'inactive'):
+        errs.append('metadata: `status` must be active or inactive')
     if not meta.get('methods'):
         warns.append('metadata: `methods` missing (Stovetop, Oven, No-Cook...)')
     if not meta.get('servings') and not meta.get('yield'):
@@ -113,7 +115,7 @@ def main():
     bad = 0
     for f in files:
         meta = yaml.safe_load(open(f, encoding='utf-8').read().split('---', 2)[1]) or {}
-        if not args and '--all' not in sys.argv and meta.get('format') != 'current' and meta.get('status') != 'draft':
+        if not args and '--all' not in sys.argv and meta.get('format') != 'current':
             continue
         errs, warns = check(f)
         if errs or warns:

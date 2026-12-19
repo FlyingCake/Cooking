@@ -18,7 +18,7 @@ region of origin, with its characteristic ingredients and technique. No modern s
      If the title is a foreign name (Pad Kra Pao), add `also_known_as: [English Name]` and make the first Notes line `- English Name: ...`.
    - Meat as `Animal (Cut)(Details)(lb / kg)(Preparation)`, e.g. `Chicken (Thigh)(Boneless)(3 lb / 1.4 kg)(Diced)`; grams under 1 kg.
    - `servings: 6-8` for dishes unless the dish is naturally single-serve; scale everything to it.
-   - `status: draft`, `format: current`, fill every metadata field you can (`meat`, `cut`, `methods`, `region` and `country` from `tools/taxonomy.py`, `style` when the dish belongs to a regional style, `influences` for hybrid dishes).
+   - `status: active`, `format: current`, fill every metadata field you can (`meat`, `cut`, `methods`, `region` and `country` from `tools/taxonomy.py`, `style` when the dish belongs to a regional style, `influences` for hybrid dishes).
    - Ingredients grouped (main, marinade, sauce, spices, garnish, served with...), each tagged `[protein]`, `[carb]`, `[produce]` or untagged pantry. Inside each group: protein first, then carbs, then produce, then pantry.
    - Instructions: numbered, short, no filler; heat level and time; every ingredient with its amount in lowercase.
    - Non-traditional items marked `(Not Traditional)`; optional items `(Optional)`.

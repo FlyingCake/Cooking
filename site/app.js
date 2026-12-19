@@ -313,8 +313,13 @@ function suggest() {
 function closeSugg() { $('sugg').hidden = true; $('q').setAttribute('aria-expanded', 'false'); $('q').removeAttribute('aria-activedescendant'); sugActive = -1; }
 function pickSugg(s) {
   closeSugg();
-  if (s.act.slug) { $('q').value = state.q = ''; renderList(); location.hash = s.act.slug; return; }
-  if (s.act.facet) { $('q').value = state.q = ''; const l = state.sel[s.act.facet]; if (s.act.facet === 'country') state.sel.country = [s.act.v]; else if (!l.includes(s.act.v)) l.push(s.act.v); }
+  // start from a clean slate so the picked item is always shown
+  for (const f in state.sel) state.sel[f] = []; state.highlight = state.legacy = false; $('q').value = state.q = '';
+  if (s.act.slug) { save(); renderList(); location.hash = s.act.slug; return; }
+  if (s.act.facet) {
+    state.sel[s.act.facet] = [s.act.v];
+    if (s.act.facet === 'style') { const r = recipes.find(r => r.style === s.act.v); if (r) state.sel.country = [r.country]; }
+  }
   if (s.act.q) $('q').value = state.q = s.act.q;
   save(); if (location.hash) location.hash = ''; renderList();
 }

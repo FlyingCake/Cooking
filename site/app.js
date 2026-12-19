@@ -115,6 +115,7 @@ function renderList() {
   const regionOf = {};
   shown.forEach(r => { const k = r.country || 'Other'; regionOf[k] = r.region || 'zz'; (groups[k] ??= []).push(r); });
   const keys = Object.keys(groups).sort((a, b) => regionOf[a].localeCompare(regionOf[b]) || a.localeCompare(b));
+  $('home').classList.toggle('wide', state.view === 'table');
   $('v-cards').setAttribute('aria-pressed', state.view === 'cards');
   $('v-table').setAttribute('aria-pressed', state.view === 'table');
   if (state.view === 'table') { $('list').innerHTML = shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>'; renderChips(); return; }

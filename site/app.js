@@ -17,7 +17,31 @@ const FACETS = {
 };
 const state = { q: '', sel: {ethnicity_group: [], type: [], meat: [], methods: []}, highlight: false, legacy: false };
 try { Object.assign(state, JSON.parse(localStorage.getItem('recipe-filters') || '{}'), { q: '' }); } catch (e) {}
-const save = () => { try { localStorage.setItem('recipe-filters', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy })); } catch (e) {} };
+state.view ??= 'cards'; state.sort ??= { col: 'ethnicity_group', dir: 1 };
+const save = () => { try { localStorage.setItem('recipe-filters', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, view: state.view, sort: state.sort })); } catch (e) {} };
+const COLS = [
+  ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
+  ['native', 'Original', r => r.native || ''],
+  ['methods', 'Cooking Method', r => (r.methods || []).join(', ')],
+  ['meat', 'Meat', r => r.meat || ''],
+  ['alternative', 'Alternative', r => r.alternative || ''],
+  ['cut', 'Cut', r => r.cut || ''],
+  ['ethnicity_group', 'Ethnicity Group', r => r.ethnicity_group || ''],
+  ['ethnicity', 'Ethnicity', r => r.ethnicity || ''],
+  ['type', 'Type', r => r.type || ''],
+  ['herbs', 'Herbs', r => (r.herbs || []).join(', ')],
+  ['highlight', 'Highlight', r => r.highlight ? 'Yes' : 'No'],
+  ['servings', 'Servings', r => r.servings || r.yield || ''],
+  ['format', 'Format', r => r.status === 'draft' ? 'Draft' : r.format === 'legacy' ? 'Old' : 'Current'],
+];
+function renderTable() {
+  const c = COLS.find(x => x[0] === state.sort.col) || COLS[6], d = state.sort.dir;
+  const rows = [...shown].sort((a, b) => { const x = c[2](a), y = c[2](b); if (!x !== !y) return x ? -1 : 1; return (x.localeCompare(y) || a.title.localeCompare(b.title)) * d; });
+  return `<div class="tablewrap"><table class="dt"><thead><tr>${COLS.map(([k, l]) =>
+    `<th data-sort="${k}" aria-sort="${k === c[0] ? (d > 0 ? 'ascending' : 'descending') : 'none'}" tabindex="0">${l}</th>`).join('')}</tr></thead><tbody>${
+    rows.map(r => `<tr>${COLS.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
+      : `<td${k === 'highlight' && r.highlight ? ' class="yes"' : ''}>${esc(f(r))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
 
 let recipes = [];
 let pages = {};
@@ -80,6 +104,9 @@ function renderList() {
   const groups = {};
   shown.forEach(r => (groups[r.ethnicity_group || 'Other'] ??= []).push(r));
   const keys = Object.keys(groups).sort((a, b) => a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b));
+  $('v-cards').setAttribute('aria-pressed', state.view === 'cards');
+  $('v-table').setAttribute('aria-pressed', state.view === 'table');
+  if (state.view === 'table') { $('list').innerHTML = shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>'; renderChips(); return; }
   $('list').innerHTML = keys.length ? keys.map(k => `<section class="group"><h2>${esc(k)} <small>${groups[k].length}</small></h2>
     <div class="grid">${groups[k].map(card).join('')}</div></section>`).join('')
     : '<p class="empty">No recipe matches these filters.</p>';
@@ -146,6 +173,9 @@ document.addEventListener('click', e => {
     i < 0 ? list.push(v) : list.splice(i, 1);
     save(); renderList(); return;
   }
+  if (e.target.id === 'v-cards' || e.target.id === 'v-table') { state.view = e.target.id.slice(2); save(); renderList(); return; }
+  const th = e.target.closest('th[data-sort]');
+  if (th) { const k = th.dataset.sort; state.sort = { col: k, dir: state.sort.col === k ? -state.sort.dir : 1 }; save(); renderList(); return; }
   if (e.target.id === 'f-highlight') { state.highlight = !state.highlight; save(); renderList(); return; }
   if (e.target.id === 'f-legacy') { state.legacy = !state.legacy; save(); renderList(); return; }
   if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.highlight = state.legacy = false; $('q').value = state.q = ''; save(); renderList(); return; }
@@ -162,6 +192,7 @@ document.addEventListener('click', e => {
 });
 $('q').addEventListener('input', e => { state.q = e.target.value.trim(); if (location.hash) location.hash = ''; renderList(); });
 addEventListener('hashchange', route);
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('th[data-sort]')) e.target.click(); });
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
   Dish: fullTitle(r), Description: r.description || '', Cuisine: r.ethnicity || '', Type: r.type || '', Protein: r.meat || '', Servings: r.servings || '' }))));
 

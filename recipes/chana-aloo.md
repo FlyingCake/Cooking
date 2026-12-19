@@ -24,7 +24,6 @@ format: legacy
 - Chicken Stock / Vegetable Stock (2 Cups)
 - Salt (1 Teaspoon)
 - Neutral Oil (2 Tablespoons)(Canola)
-- Canola Oil (3 Tablespoons)
 
 ### Spices
 

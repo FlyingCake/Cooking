@@ -110,6 +110,7 @@ translation: `- English Name: Thai Basil Stir-Fry`. Also put it in `also_known_a
 ### Instructions
 
 - Numbered, short, in cooking order. No filler, no explanations of basics.
+- Every listed ingredient is used in the instructions, and nothing is used that isn't listed.
 - Every ingredient mentioned carries its amount, in lowercase: `add the garlic (6 cloves) and ginger (1 tablespoon)`.
 - Give heat level and time where it matters: `over medium heat for 8–10 minutes (until deep golden)`.
 - Use `###` subheadings for separate components (`### Raita`, `### Rice`).

@@ -1,0 +1,56 @@
+---
+title: Kimchi Jjigae
+native: 김치찌개
+description: Spicy Kimchi Stew
+ethnicity_group: Korean
+ethnicity: Korean
+type: Dish
+meat: Pork
+alternative: Chicken
+cut: Pork Belly
+herbs:
+- Anchovy Stock
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Pork Belly / Lard
+- [produce] Onions (Sliced)
+- [produce] Green Onions (Garnish)
+- [produce] Garlic (2-3)
+- Tofu (Firm)(Few Slices)
+- Kimchi (1 Cup Ish)
+- Sugar (½ Teaspoon)
+- Gochujang (1 Tablespoon)
+- Gochugaru (1 Tablespoon)
+- Soy Sauce (1 Tablespoon)
+- Sesame Oil (1 Teaspoon)
+- Myeolchi Yuksu (Anchovy Stock)
+
+### Optional
+
+- [produce] Enoki Mushrooms
+- [produce] Green Chillies / Red Chillies (Garnish)
+- [produce] Zucchini
+- [produce] Carrots
+- [produce] Any Vegetables
+- Ssamujang (1 Tablespoon)
+- Doenjang (1 Tablespoon)
+
+## Instructions
+
+1. In oil, add the pork belly.
+2. Add the garlic and onion.
+3. Stir in the chopped kimchi.
+4. Add gochugaru, gochujang, soy sauce, sugar, and sesame oil.
+5. Pour in the anchovy-kelp stock or water.
+6. Bring to a boil, then reduce to a simmer.
+7. Let it cook uncovered for 20–25 minutes.
+8. Add the tofu slices and simmer for another 5 minutes.
+9. Top with chopped scallions before serving.
+
+## Notes
+
+- [Myeolchi Yuksu (멸치육수)](korean-dried-anchovy-broth.md)

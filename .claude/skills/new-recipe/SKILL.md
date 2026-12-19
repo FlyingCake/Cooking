@@ -1,0 +1,23 @@
+---
+name: new-recipe
+description: Draft a new recipe for the collection in the house format. Use when asked to add, write or generate a new recipe or dish.
+---
+
+# New recipe
+
+1. Read `FORMAT.md`. Look at 2 recent `format: current` recipes of the same cuisine in `recipes/` for tone and amounts.
+2. Check the dish is not already in `recipes/` (search titles, `native` and `also_known_as`). If it is, say so and stop.
+3. Research the most traditional version of the dish (regional origin, characteristic ingredients and technique).
+   Prefer sources from the cuisine itself. Keep the source links for `## Sources`.
+4. Write `recipes/<slug>.md` from `templates/recipe.md`:
+   - `title` in English (or the name it is known by) + `native` in the native script, no romanization.
+     If the title is a foreign name (Pad Kra Pao), add `also_known_as: [English Name]` and make the first Notes line `- English Name: ...`.
+   - Meat as `Animal (Cut)(Details)(lb / kg)(Preparation)`, e.g. `Chicken (Thigh)(Boneless)(3 lb / 1.4 kg)(Diced)`; grams under 1 kg.
+   - `servings: 6-8` for dishes unless the dish is naturally single-serve; scale everything to it.
+   - `status: draft`, `format: current`, fill every metadata field you can (`meat`, `cut`, `herbs`, `methods`, `ethnicity_group` matching existing groups).
+   - Ingredients grouped (main, marinade, sauce, spices, garnish, served with...), each tagged `[protein]`, `[carb]`, `[produce]` or untagged pantry.
+   - Instructions: numbered, short, no filler; heat level and time; every ingredient with its amount in lowercase.
+   - Non-traditional items marked `(Not Traditional)`; optional items `(Optional)`.
+   - `## Notes`: leave one `- ` bullet empty for the owner. You may add one line on traditional variations only if useful.
+5. Run `python tools/check.py recipes/<slug>.md` and fix every ERROR and warning that applies.
+6. Run `python tools/build.py`. Report the file path and anything you were unsure about (amounts, authenticity choices).

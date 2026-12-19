@@ -1,0 +1,68 @@
+---
+title: Carnitas
+description: Tender, Crispy Mexican Pulled Pork
+methods:
+- Slow Cooker
+ethnicity_group: Mexican
+ethnicity: Mexican
+type: Dish
+meat: Pork
+cut: Pork Picnic Shoulder
+herbs:
+- Cilantro
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Pork (3–4 lb / 1.5–2 kg)(Pork Picnic Shoulder)(Bone-In)
+- [carb] Corn Tortillas
+- [produce] White Onion (1)(Quartered)
+- [produce] Jalapeno (1)
+- [produce] Garlic (6–8)(Smashed)
+- [produce] Orange (1)(Cut In Half)(Juiced)(Keep Peel)
+- [produce] Lime (1)(Juiced)
+- Bay Leaves (3)
+- Mexican Oregano (1 Teaspoon)
+- Ground Cumin (1 Teaspoon)
+- Chili Powder / Paprika (1 Teaspoon)
+- Salt (1 Tablespoon)
+- Black Pepper (1 Teaspoon)
+- Water / Chicken Stock (1 Cup)
+- Cinnamon Stick (Optional)
+- Lard (Optional)
+
+### Toppings
+
+- [produce] Cilantro
+- [produce] Onions
+- [produce] Avocado
+- [produce] White Onion / Red Onion
+- Queso Fresco
+- [Salsa Verde](salsa-verde.md)
+- [Salsa Roja](salsa-roja.md)
+
+## Instructions
+
+1. Place the seasoned pork chunks into the slow cooker.
+2. Add garlic, onion, bay leaves, orange juice, rinds, lime juice, jalapeno.
+3. Pour in water or stock.
+4. Cook on low for 8–10 hours or high for 5–6 hours until pork is fall-apart tender.
+5. Remove pork from the liquid, discard bay leaves and orange rinds
+6. Shred with forks.
+7. Spread shredded pork on a baking sheet, drizzle with a bit of the cooking liquid and broil in the oven for 5–7 minutes until crispy edges form.
+8. Toss and broil another few minutes if you want more crisp.
+9. For the tortilla, throw on the cast iron skillet for 45 seconds per side.
+
+## Notes
+
+- Alternatively you might want to pan fry the pork with the cooking juices.
+- Some people add Coke?
+- Blend charred tomatilloes, onions, jalapenos, garlic, cilantro, lime and salt for a sauce.
+- Remove the skin.
+- Came out okay.
+
+## Sources
+
+- [The BEST Carnitas Tacos At Home](https://www.youtube.com/shorts/MNZ_mGAyDLY)

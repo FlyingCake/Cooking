@@ -1,0 +1,43 @@
+---
+title: Blackened Cajun Salmon
+description: Spicy and Flavorful Cajun-Spiced Salmon
+ethnicity_group: Creole / Cajun
+ethnicity: Cajun
+type: Dish
+meat: Salmon
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Salmon
+- [carb] Rice
+- [produce] Onions
+- [produce] Garlic
+- [produce] Bell Peppers
+- Olive Oil
+- Cornstarch
+- Chicken Broth (1 Cup)
+- Heavy Cream (½ Cup)
+- Fire Roasted Diced Tomatoes (½ Cup)
+- Lime Juice (1 Tablespoon)
+
+### Seasoning
+
+- Smoke Paprika (2 Teaspoons)
+- Garlic Powder (2 Teaspoons)
+- Onion Powder (2 Teaspoons)
+- Dried Oregano (1 Teaspoons)
+- Dried Thyme (1 Teaspoons)
+- Cayenne Pepper (½ Teaspoon)
+- Salt (1 Teaspoons)
+- Pepper (1 Teaspoons)
+
+## Sources
+
+- [CAJUN SALMON RECIPE](https://carlsbadcravings.com/blackened-salmon/)
+
+## Pictures
+
+![](images/blackened-cajun-salmon-1.jpg)

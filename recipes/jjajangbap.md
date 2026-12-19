@@ -1,0 +1,47 @@
+---
+title: Jjajangbap
+native: 짜장밥
+description: Korean Black Bean Sauce with Rice
+ethnicity_group: Korean
+ethnicity: Korean
+type: Dish
+meat: Pork
+cut: Pork Belly
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Pork (200 g)
+- [carb] Rice
+- [produce] Onions (1 Cup)
+- [produce] Zucchini (1 Cup)
+- [produce] Potatoes (1 Cup)
+- [produce] Cabbage (½ Cup)
+- [produce] Garlic (2-4)
+- [produce] Ginger
+- [produce] Cucumber (Garnish)
+- Chunjang (4-6 Tablespoons)(Korean Black Bean Paste)
+- Sugar (2 Tablespoons)
+- Water Or Chicken Stock (3 Cups)
+- Oil
+- Cornstarch (1 Tablespoon)
+
+### Optional
+
+- Oyster Sauce
+- Sesame Oil
+- MSG
+- Dashi
+- [produce] Green Onions
+
+## Instructions
+
+1. Fry the chunjang in 1 tablespoon of oil and sugar and then remove.
+2. Cook the pork.
+3. Add the garlic, onion, potato, zucchini and cabbage.
+4. Add the sauce.
+5. Add in the water or broth.
+6. Add the cornstarch.
+7. Cook the rice.

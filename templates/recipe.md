@@ -1,0 +1,39 @@
+---
+title: Dish Name
+native: Native Name
+description: Short Title Case Description Of The Dish
+servings: 6-8
+methods: [Stovetop]
+ethnicity_group: Group
+ethnicity: Region
+type: Dish
+meat: Chicken
+herbs: [Cilantro]
+highlight: false
+format: current
+status: draft
+---
+
+## Ingredients
+
+- [protein] Chicken (Thigh)(Boneless)(Skinless)(3 lb / 1.4 kg)(Bite-Sized Pieces)
+- [carb] Jasmine Rice (3 Cups)
+- [produce] Yellow Onion (2)(Sliced)
+- Vegetable Oil (2 Tablespoons)
+
+### Sauce
+
+- Fish Sauce (3 Tablespoons)
+
+## Instructions
+
+1. Heat the oil (2 tablespoons) over medium-high heat.
+
+## Notes
+
+- English Name: (only if the title is a foreign name)
+- 
+
+## Sources
+
+- 

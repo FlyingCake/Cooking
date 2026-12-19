@@ -1,0 +1,50 @@
+---
+title: Kebab
+native: كباب
+ethnicity_group: Middle Eastern
+ethnicity: Middle Eastern
+type: Dish
+meat: Beef
+cut: Ground Beef
+herbs:
+- Curly Parsley
+- Mint
+- Cilantro
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Ground Beef
+- [protein] Eggs (1 or 2)
+- [produce] Onions (Minced)
+- [produce] Curly Parsley (Minced)
+- Kibby
+- Allspice
+- Rice Spices
+- Cinnamon
+- Any Lebanese Spices Really
+
+### Kebab Platter
+
+- [produce] Lettuce
+- [produce] Mint
+- [produce] Cilantro
+- [produce] Green Onions
+- [produce] Tomatoes
+- [produce] Cucumbers
+- [Lebanese Thick Garlic Sauce (ثومية سميكة)](lebanese-thick-garlic-sauce.md)
+- [Yellow Rice](yellow-rice.md)
+- [Tabbouleh (تبولة)](tabbouleh.md)
+- [protein] Kebab Beef
+
+## Instructions
+
+1. Mix all the ingredients
+2. Midway through cooking, drain the fat from the pan.
+
+## Notes
+
+- To be reworked.
+- Probably better to have 2 versions (one for ground meat and another for the skewer).

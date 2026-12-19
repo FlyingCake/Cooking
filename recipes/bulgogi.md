@@ -1,0 +1,52 @@
+---
+title: Bulgogi
+native: 불고기
+description: Korean BBQ Beef (Marinated And Grilled)
+ethnicity_group: Korean
+ethnicity: Korean
+type: Dish
+meat: Beef
+cut: Any
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+### Marinade
+
+- [protein] Beef (2 Pounds)(907 g)
+- [produce] Garlic (5)
+- [produce] Asian Pear (0.5-1)
+- Soy Sauce (6 Tablespoons)
+- Sugar (3-4 Tablespoons)
+- Sesame Oil (2 Tablespoons)
+- Honey (1 Tablespoon)
+- Mirin (Dash)
+- Black Pepper
+
+## Ingredients
+
+- [produce] Onions (1-2)(Sliced)
+- [produce] Green Onions (3-7)
+- Sesame Seeds (Garnish)
+
+### Optional
+
+- [produce] Ginger (Grated)
+- [produce] Carrots (Grated)
+- Gochujang
+- Gochugaru
+- Ground Ginger
+
+## Instructions
+
+1. Marinade the beef.
+2. Cook at somewhat high heat until brown.
+
+## Notes
+
+- You can blend the marinade ingredients and add more full onions when cooking.
+- Good with oven broil vegetables (400°F).
+- Can be paired with ssamjang and lettuce wraps.
+- More sugar for more taste?

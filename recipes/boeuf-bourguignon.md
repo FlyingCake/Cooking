@@ -1,0 +1,52 @@
+---
+title: Boeuf Bourguignon
+description: Classic French Beef Stew Braised In Red Wine
+ethnicity_group: French
+ethnicity: French
+type: Dish
+meat: Beef
+cut: Beef Cubes
+herbs:
+- Thyme
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Beef Chuck (1 kg)(Cubes)
+- [protein] Bacon (150 g)
+- [produce] Carrots (2)
+- [produce] Yellow Onion (1)
+- [produce] Garlic Cloves (3)
+- [produce] Pearl Onions (200 g)
+- [produce] Fresh Thyme (3 Sprigs)
+- [produce] Button Mushrooms (250 g)
+- [produce] Fresh Parsley (Garnish)
+- Red Wine (Burgundy-style)(750 ml)(1 Bottle)
+- Beef Stock (2 Cups)
+- Tomato Paste (1 Tablespoon)
+- All-Purpose Flour (2 Tablespoons)
+- Olive Oil (2 Tablespoons)
+- Butter (2 Tablespoons)
+- Bay Leaves (2)
+- Salt
+- Black Pepper
+
+## Instructions
+
+1. In a large bowl, combine the beef cubes, red wine, chopped onion, carrots, garlic, bay leaves, and thyme. Cover and refrigerate for 12–24 hours. Drain and reserve the wine separately from the solids before cooking.
+2. In a large heavy pot or Dutch oven, cook the bacon over medium heat until crisp. Remove and set aside.
+3. Pat the beef dry, season with salt and pepper, then sear in batches in the bacon fat until browned on all sides. Remove and set aside.
+4. In the same pot, add onions and carrots. Cook until softened, about 5 minutes. Stir in tomato paste and cook for 1 minute. Sprinkle flour over and stir to coat.
+5. Pour in the reserved red wine and beef stock, scraping the bottom to release any browned bits. Return the beef and bacon to the pot. Add bay leaves and thyme.
+6. Bring to a simmer, cover, and transfer to a 160°C (325°F) oven. Braise for about 2½ to 3 hours, until the beef is tender.
+7. In a separate pan, melt butter with olive oil. Sauté pearl onions until golden, then add mushrooms and cook until browned. Season with salt and pepper.
+8. Once the beef is tender, remove from oven and discard bay leaves and thyme stems. Stir in the sautéed mushrooms and onions. Simmer uncovered on low heat for 10 minutes to blend flavors.
+9. Garnish with chopped parsley. Serve hot with boiled potatoes, buttered noodles, or crusty French bread.
+
+## Notes
+
+- I used 4 cups of beef broth as I only had 1 cup of wine.
+
+## Sources

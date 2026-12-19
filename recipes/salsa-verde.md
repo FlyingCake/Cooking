@@ -1,0 +1,32 @@
+---
+title: Salsa Verde
+description: Bright And Tangy Mexican Green Salsa
+ethnicity_group: Mexican
+ethnicity: Mexican
+type: Condiment
+herbs:
+- Cilantro
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [produce] Tomatillos (7)
+- [produce] Onion (½)
+- [produce] Jalapeno / Serrano (1)
+- [produce] Garlic (2-3)
+- [produce] Cilantro
+- [produce] Lime Juice (A Bit)
+- [produce] Salt (1-2 Teaspoon)
+- Chile Arbol (5)
+- Water (If Needed)
+
+## Instructions
+
+1. Broil all vegetables.
+2. Flip them then broil again.
+3. Boil the chiles a bit.
+4. Blend everything.
+
+## Notes

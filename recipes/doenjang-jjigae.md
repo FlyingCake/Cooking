@@ -1,0 +1,47 @@
+---
+title: Doenjang Jjigae
+native: 된장찌개
+description: Korean Fermented Soybean Paste Stew With Vegetables And Tofu
+ethnicity_group: Korean
+ethnicity: Korean
+type: Dish
+meat: Tofu
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [produce] Zucchini (1)
+- [produce] Onion (½)
+- [produce] Green Onions (2)
+- [produce] Potato (1)
+- [produce] Garlic (2-3)
+- [produce] Chili Pepper (1)(Green Or Red)
+- Tofu (Firm)(200 g)
+- Doenjang (3 Tablespoons)
+- Korean Dried Anchovy Broth (5 Cups)
+- [carb] Rice (Short Grain)
+
+### Optional
+
+- [produce] Korean Radish (100 g)
+- [produce] Enoki Mushrooms
+- Gochugaru (1 Teaspoon)
+- Fresh or Dried Mushrooms (50 g)
+- [protein] Pork
+- [protein] Shrimp
+- [protein] Beef
+
+## Instructions
+
+1. Heat the Korean anchovy broth .
+2. Mix in the doenjang.
+3. Add Korean radish, potato, and onion.
+4. Cook for 10 minutes.
+5. Add zucchini, tofu, mushrooms and garlic.
+6. Continue simmering for another 5–7 minutes.
+7. Add green onion, gochugaru and fresh chili pepper.
+8. Taste and adjust seasoning—add a little salt or more doenjang if needed.
+
+## Notes

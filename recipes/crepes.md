@@ -1,0 +1,29 @@
+---
+title: Crêpes
+description: Thin Delicate Pancakes
+ethnicity_group: French
+ethnicity: French
+type: Breakfast
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Egg (1)
+- Milk (1 ½ Cup)
+- Flour (1 ⅓ Cup)
+- Poudre a Pate (1 Tablespoon)
+- Salt (½ Teaspoon)
+- Vanilla (1 Teaspoon)
+- Oil (2 Tablespoon)(Pan)
+
+## Instructions
+
+1. Mix the wet stuff.
+2. Mix the solids.
+3. Mix everything together.
+4. Medium heat greased pan (oil or butter).
+5. Stir in batter and spread across.
+
+## Notes

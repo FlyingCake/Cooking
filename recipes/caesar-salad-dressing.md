@@ -1,0 +1,48 @@
+---
+title: Caesar Salad Dressing
+description: Creamy Garlic and Anchovy Dressing
+ethnicity_group: Italian
+ethnicity: Italian
+type: Dressing
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- Mayonnaise
+- Garlic Cloves
+- Lemon Juice
+- Dijon Mustard
+- Worcestershire Sauce
+- Parmesan
+- Salt
+- Pepper
+- Oil
+- Anchovy Paste
+
+### Recipe (GPT)
+
+- Anchovy Paste (1 Teaspoon)
+- Garlic (1 small clove, minced)
+- Mayonnaise (2 Tablespoons)
+- Dijon Mustard (1 Teaspoon)
+- Lemon Juice (2 Tablespoons)
+- Worcestershire Sauce (1 Teaspoon)
+- Parmesan Cheese (¼ Cup)(Grated)
+- Olive Oil (2–3 Tablespoons)
+- Salt (To Taste)
+- Black Pepper (To Taste)
+
+## Instructions
+
+1. Mash garlic and anchovies into a paste.
+2. Mix with mayo, mustard, lemon juice, and Worcestershire.
+3. Stir in Parmesan and whisk in oil until smooth.
+4. Season to taste and refrigerate.
+
+## Notes
+
+- GPT recipe is to be tried.
+
+## Pictures

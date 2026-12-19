@@ -1,0 +1,36 @@
+---
+title: Baked Lemon Parmesan Salmon
+ethnicity_group: Multiethnic
+ethnicity: Multiethnic
+type: Dish
+meat: Salmon
+cut: Salmon
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Salmon
+- [carb] Rice
+- [produce] Asparagus
+- [produce] Garlic (2-3)
+- Butter (½ Cup)
+- Grated Parmesan (½ Cup)
+- Lemon Juice (1)
+- Italian Seasoning (1 ½ Teaspoons)
+- Salt
+- Pepper
+
+## Instructions
+
+1. Preheat the oven to 400 and lightly grease the foil.
+2. Season with salt and pepper.
+3. Melt the butter and stir in garlic, lemon and seasoning.
+4. Pour over the salmon and asparagus.
+5. Sprinkle the parmesan.
+6. Cook for 10 minutes and then broil for 5-7 minutes.
+
+## Sources
+
+- [Baked Lemon Parmesan Salmon & Asparagus in Foil](https://www.lecremedelacrumb.com/baked-lemon-parmesan-salmon-asparagus-in-foil/?utm_source=chatgpt.com)

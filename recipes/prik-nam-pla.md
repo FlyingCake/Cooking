@@ -1,0 +1,34 @@
+---
+title: Prik Nam Pla
+native: พริกน้ำปลา
+description: Thai Chili Fish Sauce Condiment
+ethnicity_group: Thai
+ethnicity: Thai
+type: Condiment
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+### Prik Nam Pla
+
+- Fish Sauce (3 Tablespoons)
+- Palm Sugar (1-2 Teaspoons)(Or Any Sugar)
+- [produce] Thai Red Chilies (4-6)
+- [produce] Lime Juice (½ Lime)
+- [produce] Garlic (1-2)(Finely Chopped)(Optional)
+- [produce] Water (1 Tablespoon)(Optional)
+- [produce] Cilantro (Optional)
+
+## Instructions
+
+1. Mix all ingredients.
+
+## Notes
+
+- Used in Thai fried rice.
+
+## Pictures
+
+![](images/prik-nam-pla-1.jpg)

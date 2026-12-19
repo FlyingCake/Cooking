@@ -1,0 +1,82 @@
+---
+title: Taiwanese Beef Noodle Soup
+native: 台湾牛肉面
+description: Taiwanese Braised Beef Noodle Soup
+servings: 4-6
+methods:
+- Pressure Cooker
+ethnicity_group: Chinese
+ethnicity: Taiwanese
+type: Dish
+meat: Beef
+cut: Any
+herbs:
+- Cilantro
+highlight: true
+format: current
+---
+
+## Ingredients
+
+- [protein] Beef (Beef Shank)(Beef Cubes)(1-1.2 kg)
+- [carb] Shanghai Noodles (450 g X 1)(Fresh)
+- [produce] Bok Choy / Leafy Greens
+- [produce] Cilantro (Garnish)
+- Spicy Mustard Greens (Potherb Mustard)
+- Water (8 Cups)
+
+### Pan Mixture
+
+- [produce] Onion (1)
+- [produce] Green Onions (2-4)
+- [produce] Ginger (2 Pieces)
+- [produce] Garlic (6 Cloves)
+- Dried Red Chillies (3)
+- Oil (2 Tablespoons)(Neutral)(Canola)
+- Sugar (2 Tablespoons)(Rock Sugar)(Crushed)
+- Doubanjiang (3 Tablespoons)
+- Tomato Paste (1 Tablespoon)
+- Light Soy Sauce (3 Tablespoons)
+- Dark Soy Sauce (2 Tablespoons)
+- Shaoxing Rice Wine (¼ Cup)
+
+### Herbs
+
+- Star Anise (2)
+- Bay Leaves (2)
+- Cinnamon Stick (1)
+- Dried Orange / Tangerine Peel (1-2 Pieces)
+- Sichuan Peppercorns (Crushed)(Optional)
+
+### Alternatives
+
+- [produce] Tomatoes (Diced)
+- [produce] Five-spice Powder (Splash)
+- [produce] Beef Broth
+
+## Instructions
+
+1. Boil the beef for 10 minutes and remove the scum.
+2. In a pan, cook the onions, green onions, ginger, garlic and dried red chilies with neutral oil.
+3. Add sugar, tomatoes, doubanjiang, tomato paste, light soy sauce, dark sauce sauce and shaoxing rice wine.
+4. Add the beef, cooked mixture and herbs to the pressure cooker.
+5. Add 2L of water (8 cups).
+6. Cook the noodles then add the bok choy at the end in the boiling water pot.
+7. Serve with mustard greens.
+
+## Notes
+
+- 1 pack of noodles seems okay for 4-5 portions.
+
+## Instructions
+
+8. Could potentially use beef broth or the water that was used to boil the beef for the soup.
+
+## Sources
+
+- [Taiwanese Beef Noodle Soup](https://kwokspots.com/taiwanese-beef-noodle-soup/)
+- [Taiwanese Beef Noodle Soup: In an Instant Pot or On the Stove](https://thewoksoflife.com/taiwanese-beef-noodle-soup-instant-pot/)
+
+## Pictures
+
+![](images/taiwanese-beef-noodle-soup-1.jpg)

@@ -1,0 +1,47 @@
+---
+title: Salmon Saganaki (Tomato And Feta)
+description: Salmon Baked with Tomato, Feta and Herbs
+ethnicity_group: Greek
+ethnicity: Greek
+type: Dish
+meat: Salmon
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Salmon (1 Pound)
+- [carb] Rice
+- [produce] Onions (1)
+- [produce] Garlic (2)
+- [produce] Curly Parsley (¼ Cup)
+- [produce] Dill (2 Tablespoons)(Optional)
+- [produce] Lemon Wedge (Optional)
+- Olive Oil
+- Red Chili Pepper Flakes
+- Oregano
+- Diced Tomatoes (28 Ounce Can Or Diced Fresh Tomatoes)
+- Feta Cheese (½ Cup)
+- Fennel Seeds (½ Teaspoon)(Optional)
+- White Wine (½ Cup)(Optional)
+- Salt & Pepper
+
+## Instructions
+
+1. Cook the onions.
+2. Add the garlic, fennel seeds, oregano, and chili pepper flakes.
+3. Add the tomatoes
+4. Add the herbs.
+5. Season the salmon with salt and pepper.
+6. Add the sauce over it and cook in the oven at 400F for 10-15 minutes.
+
+## Notes
+
+- Recipe was okay.
+- Some sear the salmon before cooking it in the sauce.
+- Probably should try with the white wine.
+
+## Sources
+
+- [Salmon in a Tomato and Feta Sauce](https://www.closetcooking.com/salmon-in-tomato-and-feta-sauce-aka/)

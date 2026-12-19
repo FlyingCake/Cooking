@@ -1,0 +1,40 @@
+---
+title: Chicken Burrito Bowl
+methods:
+- Pressure Cooker
+ethnicity_group: Mexican
+ethnicity: Mexican
+type: Dish
+meat: Chicken
+cut: Any
+herbs:
+- Cilantro
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Chicken
+- [carb] Long Grain Rice (1 Cup)
+- [produce] Lettuce
+- [produce] Tomatoes
+- [produce] Avocadoes
+- [produce] Cilantro
+- Chicken Broth (1 Cup)
+- Frozen Corn Kernels (1 1/2 Cup)
+- Salsa (1 Cup)
+- Black Beans
+- Chili Powder (1 Tablespoon)
+- Cheese
+- Sour Cream
+
+## Instructions
+
+1. In the pressure cooker, combine the chicken, corn, broth, salsa, black beans and chili powder. Season with salt and pepper. Sprinkle in the rice without stirring.
+2. Cover and select the Poultry function. Set the machine to cook for 10 minutes.
+3. Let the pressure release and remove the lid. Mix well and let rest for 5 minutes. Adjust the seasoning.
+
+## Sources
+
+- [Pressure Cooker Chicken Burrito Bowl](https://www.ricardocuisine.com/en/recipes/8317-pressure-cooker-chicken-burrito-bowl)

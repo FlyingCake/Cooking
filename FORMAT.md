@@ -1,0 +1,109 @@
+# Recipe format
+
+Every recipe is one Markdown file in `recipes/`, named after the dish in lowercase with hyphens
+(`rogan-josh.md`). The file has two parts: a metadata block at the top (between `---` lines) and the
+recipe itself. The website, the index and the checker all read these files, so the format matters.
+
+## 1. Metadata (top of the file)
+
+```yaml
+---
+title: Rogan Josh                 # English / common name
+native: रोगन जोश                   # name in the dish's own language and script. No romanization.
+description: Kashmiri Lamb Curry With Aromatic Whole Spices   # Title Case, one line
+servings: 6-8                     # always present for dishes (use `yield:` instead for sauces, spice blends)
+methods: [Stovetop]               # Stovetop, Oven, Pressure Cooker, Slow Cooker, Tagine, Grill, Air Fryer, No-Cook
+ethnicity_group: Indian           # the big group used on the index (Indian, Thai, Mexican, North African...)
+ethnicity: Kashmiri               # the specific region or tradition
+type: Dish                        # Dish, Side, Salad, Sauce, Condiment, Dressing, Broth, Base, Spice Blend, Bread, Breakfast, Appetizer, Dessert, Dip
+meat: Lamb                        # main protein (Beef, Chicken, Pork, Lamb, Goat, Duck, Veal, Salmon, Trout, Tuna, Shrimp, Egg, Tofu, Multi) or leave out
+alternative: Goat                 # optional: alternative protein
+cut: Lamb Shoulder                # optional: cut used
+herbs: [Mint]                     # optional: fresh herbs needed
+highlight: false                  # true = favourite
+format: current                   # current = follows this guide; legacy = older recipe still to update
+status: draft                     # optional: draft until cooked and reviewed
+active_time: 45 min               # optional (suggested): hands-on time
+total_time: 2 h                   # optional (suggested): start to finish
+spice: 2                          # optional (suggested): 0-3
+keeps: 4 days fridge, freezes well   # optional (suggested): leftovers / batch-cooking info
+---
+```
+
+Title rule: the page shows `title (native)`, e.g. **Bibimbap (비빔밥)**, **Cuban Picadillo (Picadillo A La Cubana)**.
+Leave `native` out when the dish has no separate native name (Hamburger, Mie Goreng).
+When the title itself is a foreign name (Pad Kra Pao, Oi Muchim), the first line of `## Notes` gives the English
+translation: `- English Name: Thai Basil Stir-Fry`. Also put it in `also_known_as: [Thai Basil Stir-Fry]` so search finds it.
+
+## 2. Recipe body
+
+```markdown
+## Ingredients
+
+- [protein] Lamb (Shoulder)(2.5 lb / 1.1 kg)(Cut Into 1-Inch Cubes)
+- [carb] Basmati Rice (3 Cups)
+- [produce] Garlic (6–8 Cloves)(Minced)
+- Mustard Oil (⅓ Cup) / Vegetable Oil (⅓ Cup)
+
+### Whole Spices
+
+- Green Cardamom Pods (6)
+- Cinnamon Stick (1)
+
+## Instructions
+
+1. Pat the lamb dry and season with salt (2 teaspoons).
+2. Heat the oil (⅓ cup) over medium-high heat until it smokes, then lower to medium.
+
+## Notes
+
+- English Name: ... (only when the title is a foreign name)
+- Personal notes go here.
+
+## Sources
+
+- [Video or article title](https://...)
+```
+
+### Ingredient colours (shopping categories)
+
+| Tag | Colour | Use for |
+|---|---|---|
+| `[protein]` | red | meat, fish, seafood, eggs when they are the main protein, tofu |
+| `[carb]` | orange | rice, noodles, bread, tortillas, pasta, couscous, potatoes when they are the starch |
+| `[produce]` | green | fresh vegetables, fresh herbs, fresh fruit, fresh garlic/ginger/chili |
+| *(no tag)* | purple | pantry: spices, sauces, oils, stock, dairy, canned goods |
+
+### Ingredient lines
+
+- `Ingredient Name (Quantity)(Preparation)(More Details)`; each piece in its own parentheses.
+- Meat and fish: the animal first, then the cut and details in parentheses, then the weight:
+  `Lamb (Shoulder)(2.5 lb / 1.1 kg)(Cubed)`, `Chicken (Thigh)(Boneless)(Skinless)(3 lb / 1.4 kg)(Bite-Sized Pieces)`.
+- Everything is Capitalized (Title Case), including units.
+- Volumes and counts are spelled out in full: `(1 Cup)`, `(2 Tablespoons)`, `(½ Teaspoon)`, `(6 Cloves)`, `(1 Can / 400 ml)`.
+- Weights always give pounds then metric, abbreviated: `(3 lb / 1.4 kg)`. Under 1 kg use grams: `(1.5 lb / 680 g)`.
+- Use fractions characters: ½ ⅓ ⅔ ¼ ¾ ⅛. Ranges use an en dash: `(2–3 Cups)`.
+- Alternatives on the same line with ` / `: `Lamb Stock (2–3 Cups) / Water (2–3 Cups)`.
+- Mark optional or non-traditional items: `(Optional)`, `(Not Traditional)`.
+- Group with `###` subheadings when it helps: Marinade, Sauce, Spices, Garnish, Toppings, Served With...
+- No blank lines between ingredients inside a group.
+
+### Instructions
+
+- Numbered, short, in cooking order. No filler, no explanations of basics.
+- Every ingredient mentioned carries its amount, in lowercase: `add the garlic (6 cloves) and ginger (1 tablespoon)`.
+- Give heat level and time where it matters: `over medium heat for 8–10 minutes (until deep golden)`.
+- Use `###` subheadings for separate components (`### Raita`, `### Rice`).
+
+### Notes and Sources
+
+- Notes: personal tips, what to change next time, serving ideas. Bulleted.
+- Sources: links to the videos or articles the recipe came from.
+- Optional extra sections: `## Related Recipes` (other recipes in the collection to serve with it), `## Pictures`.
+- Link to another recipe in the collection with its file name: `[Oi Muchim (오이무침)](cucumber-salad.md)`.
+
+## 3. Defaults for new recipes
+
+- Batch size 6–8 servings for dishes (sauces/condiments use `yield:`).
+- The most traditional version of the dish; non-traditional additions are marked `(Not Traditional)` or left out.
+- Practical kitchen measurements; no unnecessary metric conversions outside meat and fish.

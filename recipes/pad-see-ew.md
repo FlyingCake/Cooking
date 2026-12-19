@@ -1,0 +1,69 @@
+---
+title: Pad See Ew
+native: ผัดซีอิ๊ว
+description: Thai Stir-Fried Wide Rice Noodles With Soy Sauce
+ethnicity_group: Thai
+ethnicity: Thai
+type: Dish
+meat: Beef
+cut: Any
+highlight: true
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Beef (1 lb / 453 g)(Thinly Sliced)
+- [protein] Eggs (2-3)
+- [carb] Wide Rice Noodles (⅔ of the 400 g package)
+- [produce] Garlic (4)
+- [produce] Chinese Broccoli (Gai Lan)(1 Packet)
+- Oil (Canola)
+
+### Sauce
+
+- Thai Dark Soy Sauce (1 Tablespoons)
+- Thai Thin Soy Sauce (2 Tablespoons)
+- Thai Sweet Soy Sauce (2 Tablespoons)
+- Thai Oyster Sauce (2 Tablespoons)
+- Fish Sauce (2 Teaspoons)
+- White Vinegar (1 Tablespoon)(Optional)
+- Water (1-2 Tablespoons)
+- Golden Mountain (Optional)(1 Tablespoon)(Replaces 1 Tablespoon Of Oyster Sauce)
+
+### Condiment
+
+- [Prik Nam Som (พริกน้ำส้ม)](prik-nam-som.md)
+
+### Alternative Sauce
+
+- Thai Dark Soy Sauce (4 Tablespoons)
+- ThaiLight Soy Sauce (2 Tablespoons)
+- Thai Oyster Sauce (2 Tablespoons)
+- Fish Sauce (2 Teaspoons)
+- Sugar (2 Teaspoons)
+- White Vinegar (1 Tablespoon)
+- Water (2 Tablespoons)
+
+## Instructions
+
+1. Dried noodles need to be soaked in warm water (25-45 minutes).
+2. Cook the eggs separately and set aside.
+3. Make the sauce.
+4. Cook the meat with garlic.
+5. Bigger broccoli stems can be added.
+6. Add the noodles and the sauce.
+7. Add the remaining chinese broccoli.
+
+## Notes
+
+- Sauce was doubled so there is a lot (good amount if generous on the ingredients).
+- Cook on high heat to brown the meat and noodles.
+
+## Sources
+
+- [Pad See Ew (Thai Stir Fried Noodles)](https://www.recipetineats.com/thai-stir-fried-noodles-pad-see-ew/)
+
+## Pictures
+
+![](images/pad-see-ew-1.jpg)

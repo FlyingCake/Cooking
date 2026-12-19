@@ -1,0 +1,21 @@
+---
+title: Big Mac Sauce
+description: Tangy Burger Sauce With Pickle And Mustard Notes
+ethnicity_group: American
+ethnicity: American
+type: Condiment
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- 1/2 cup mayonnaise
+- 2 Tablespoons sweet pickle relish
+- 1 Tablespoon grated yellow onion (with juices)
+- 2 teaspoons yellow mustard
+- 1/2 teaspoon paprika
+- 1/2 teaspoon onion powder
+- 1/4 teaspoon fine sea salt
+- 1/4 teaspoon garlic powder
+- 1/2 teaspoon white vinegar (optional)

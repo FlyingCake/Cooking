@@ -1,0 +1,25 @@
+---
+title: Soft-boiled Egg
+description: Tender Whites With Creamy, Jammy Yolks
+type: Side
+meat: Egg
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Egg (4-6)
+- Water
+- Ice
+- Salt (1 Teaspoon)
+
+## Instructions
+
+1. Bring a medium pot of water to a gentle boil. Optionally add (1 teaspoon) Salt to help prevent cracking.
+2. Once the water is boiling, gently lower the eggs in using a spoon or mesh strainer.
+3. Boil the eggs for 6 minutes 30 Seconds To 7 minutes.
+4. Immediately transfer the eggs to an ice bath and chill for At Least 5 Minutes to stop cooking and make peeling easier.
+5. Gently crack and peel the eggs under cool running water.
+
+## Notes

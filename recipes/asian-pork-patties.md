@@ -1,0 +1,40 @@
+---
+title: Asian Pork Patties
+ethnicity_group: Multiethnic
+ethnicity: Multiethnic
+type: Dish
+meat: Pork
+cut: Ground Pork
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Pork
+- [protein] Egg
+- [carb] Panko
+- [produce] Green Onions
+- [produce] Garlic
+- [produce] Ginger
+- Ground Ginger
+- Sesame Seeds
+
+### Hoisin Sauce
+
+- Hoisin Sauce (¼ Cup)
+- Rice Vinegar (2 Tablespoons)
+- Soy Sauce (1 Tablespoons)
+- Sesame Oil (½ Teaspoons)
+- Ground Ginger (½ Teaspoons)
+- [produce] Garlic (2 Cloves)
+
+### Optional
+
+- Sriracha
+
+## Sources
+
+- [HOISIN ASIAN MEATBALLS](https://damndelicious.net/2012/12/16/hoisin-asian-meatballs-sundaysupper/)
+
+## Pictures

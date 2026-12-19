@@ -1,0 +1,26 @@
+---
+title: Chipotle Mayo
+description: Smoky And Creamy Spicy Sauce
+ethnicity_group: Mexican
+ethnicity: Mexican-American
+type: Condiment
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [produce] Lime Juice (1 Tablespoon)
+- [produce] Garlic (1)(Minced)
+- Mayonnaise (½ Cup)
+- Chipotle Peppers In Adobo Sauce (2 Peppers)
+- Adobo Sauce (1–2 Tablespoons)(From The Can)
+- Honey (1 Teaspoon)
+- Salt (¼ Teaspoon)
+
+## Instructions
+
+1. Combine everything in a blender.
+2. Chill for 10–15 minutes before serving.
+
+## Sources

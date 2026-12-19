@@ -1,0 +1,53 @@
+---
+title: Teriyaki Salmon
+native: 照り焼きサーモン
+description: Japanese Glazed Salmon with Sweet Soy Sauce
+ethnicity_group: Japanese
+ethnicity: Japanese
+type: Dish
+meat: Salmon
+cut: Salmon
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Salmon
+- [carb] Rice
+- [produce] Green Onions
+- Sesame Seeds
+
+### Marinade #1
+
+- [produce] Garlic
+- Soy Sauce (3 Tablespoons)
+- Hoisin Sauce (3 Tablespoons)
+- Teriyaki Sauce (3 Tablespoons)
+- White Vinegar (1 Tablespoons)
+- Sesame Oil (1 Tablespoons)
+- Brown Sugar (⅓ Cup)(Should probably use less)
+- Ginger
+
+### Marinade #2 (To Be Tried)
+
+- [produce] Garlic (1-2 Clove)(Minced)
+- Soy Sauce (¼ Cup)
+- Mirin (¼ Cup)
+- Sugar (1–2 Tablespoons)
+- Sake (2 Tablespoons)
+- Fresh Ginger (1 Teaspoon)(Grated)
+- Sesame Oil (Optional)
+- Hoisin Sauce (Optional)
+
+## Instructions
+
+1. Bake for 15-20 minutes at 400 degrees F.
+
+## Notes
+
+- Aim for 125°F.
+
+## Sources
+
+- [Teriyaki Salmon Recipe](https://natashaskitchen.com/teriyaki-salmon-recipe/)

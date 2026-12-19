@@ -1,0 +1,42 @@
+---
+title: Breakfast Hash
+description: Hearty Skillet Potatoes With Veggies And Egg Topping
+ethnicity_group: English
+ethnicity: English
+type: Breakfast
+meat: Egg
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Egg
+- [produce] Potatoes
+- [produce] Bell Peppers
+- [produce] Celery
+- [produce] Onions
+- [produce] Garlic
+- Oil
+- Butter
+- Salt & Pepper
+- Smoked Paprika
+- Spices
+
+### Optional
+
+- [protein] Bacon
+- [protein] Ham
+- [protein] Sausage
+- [produce] Jalapeno
+- [produce] Spinach
+- [produce] Kale
+- [produce] Mushrooms
+- Cheese
+
+## Instructions
+
+1. Boil the potatoes.
+2. Cook in a pan.
+
+## Notes

@@ -1,0 +1,44 @@
+---
+title: Ants Climbing a Tree
+native: 蚂蚁上树
+description: Spicy Sichuan Glass Noodles with Ground Pork
+ethnicity_group: Chinese
+ethnicity: Sichuan
+type: Dish
+meat: Pork
+cut: Ground Pork
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Ground Pork (200 g)
+- [carb] Mung Bean Noodles
+- [produce] Garlic (3)
+- [produce] Ginger (1 Tablespoon)
+- [produce] Green Onions (2)
+- Doubanjiang (1 Tablespoon)
+- Light Soy Sauce (2 Tablespoons)
+- Dark Soy Sauce (1 Tablespoon)
+- Shaoxing Wine (1 Tablespoon)
+- Chicken Stock / Water (1 Cup)
+- Sugar (1 Teaspoon)
+- Sichuan Peppercorns (1/2 Teaspoon)(Optional)
+- Chili Oil (1 Tablespoon)(Optional)
+- Oil (2 Tablespoons)
+
+## Instructions
+
+1. Soak the glass noodles in warm water for 10–15 minutes until softened. Drain and set aside.
+2. Heat a wok or deep skillet over medium-high heat. Add the cooking oil and toast the Sichuan peppercorns until fragrant (about 30 seconds), then discard them or leave them in for stronger flavor.
+3. Add the minced garlic, ginger, and white parts of the scallions. Stir-fry until aromatic.
+4. Add the ground pork and stir-fry until it starts to brown. Break up the meat as it cooks.
+5. Stir in the doubanjiang and cook for 1 minute to release its aroma.
+6. Add the Shaoxing wine, light soy sauce, dark soy sauce, and sugar. Stir to coat the meat.
+7. Pour in the chicken stock or water and bring to a simmer.
+8. Add the softened noodles to the pan and simmer for 2–3 minutes, allowing the noodles to absorb the sauce.
+9. Toss everything together until the noodles are evenly coated and most of the liquid is absorbed.
+10. Drizzle with chili oil (if using), garnish with the green scallion tops, and serve hot.
+
+## Notes

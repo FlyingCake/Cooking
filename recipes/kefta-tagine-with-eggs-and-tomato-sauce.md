@@ -1,0 +1,65 @@
+---
+title: Kefta Tagine With Eggs And Tomato Sauce
+native: طاجين الكفتة بالبيض والصلصة
+description: Moroccan Spiced Beef Meatballs Cooked In Tomato Sauce With Eggs
+methods:
+- Tagine
+ethnicity_group: North African
+ethnicity: Moroccan
+type: Dish
+meat: Beef
+cut: Ground Beef
+herbs:
+- Parsley
+- Cilantro
+highlight: true
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Eggs (4-6)
+- Olive Oil (2 Tablespoons)
+- Crushed Tomatoes (1 Can)(14oz)
+- Tomato Paste (1 Tablespoon)(?)
+- Cumin (Optional)
+- Paprika (Optional)
+- Water (For Consistency)
+- [produce] Tomatoes (Grated)(Optional)
+- [produce] Olives (Sliced)(Optional)
+- [produce] Garlic (Optional)
+- [produce] Onions (Optional)
+- [produce] Peas (Optional)
+- [produce] Parsley (Garnish)
+- [produce] Green Bell Pepper (Finely Chopped)(Optional)
+
+### Marinade
+
+- [protein] Ground Beef (450 g)(1 lb)
+- [produce] Garlic (3)
+- [produce] Onion (1)(Finely Chopped)
+- [produce] Parsley (¼ Cup)
+- [produce] Cilantro (¼ Cup)
+- Cumin (1 Teaspoon)
+- Paprika (1 Teaspoon)
+- Ground Coriander (1 Teaspoon)
+- Cayenne / Chili Powder (¼ Teaspoon)(Optional)
+- Turmeric (Optional)
+- Cinnamon (Optional)
+- Salt & Pepper
+
+## Instructions
+
+1. In a bowl, mix ground meat with the ingredients from the Marinade / Meatball Mixture section until well combined.
+2. Form the mixture into small meatballs, about 1 inch in diameter.
+3. Heat olive oil in a large skillet or tagine pot over medium heat.
+4. Brown the meatballs lightly on all sides (they don’t need to be fully cooked). Remove and set aside.
+5. In the same pan, add crushed tomatoes, tomato paste, and water. Stir and simmer for 5 minutes.
+6. Gently return the meatballs to the sauce. Cover and cook on low heat for 15–20 minutes, until meatballs are cooked through and sauce thickens.
+7. Using a spoon, make small wells in the sauce and crack eggs into each well.
+8. Cover again and cook gently until eggs are just set (about 5–7 minutes), with whites firm but yolks still runny.
+9. Garnish with extra chopped parsley or cilantro.
+
+## Notes
+
+- You probably want to add more spices / onions / garlic to the sauce.

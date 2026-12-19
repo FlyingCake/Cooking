@@ -1,0 +1,54 @@
+---
+title: Creamy Tuscan Salmon
+description: Pan-Seared Salmon In A Garlic Cream Sauce With Spinach And Tomatoes
+ethnicity_group: Multiethnic
+ethnicity: Italian-American
+type: Dish
+meat: Salmon
+herbs:
+- Basil
+- Parsley
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Salmon
+- Salt & Pepper
+- Olive Oil (Pan)
+
+### Sauce
+
+- [produce] Onions (1-2)
+- [produce] Cheery Tomatoes (Bunch)
+- [produce] Garlic (2-6)
+- [produce] Baby Spinach (1 Cup)
+- [produce] Basil / Parsley (Garnish)
+- Paprika (1-2 Teaspoons)
+- Italian Seasoning (1-2 Teaspoons)
+- Heavy Cream (1 Cup)
+- Sun Dried Tomatoes In Oil (½ Cup)
+- Parmesan (½ Cup)
+- Red Pepper Flakes (Optional)
+
+## Instructions
+
+1. Pat the salmon dry with a paper towel.
+2. Season both sides with salt and pepper.
+3. In olive oil, sear the salmon 3-4 minutes on each side.
+4. Remove salmon.
+5. Add onions, sun-dried tomatoes, cherry tomatoes and garlic.
+6. Add the heavy cream, paprika, Italian seasoning and parmesan.
+7. Add the spinach.
+8. Add the salmon and cook for a few more minutes.
+
+## Notes
+
+- Maybe add liquid to make it less dense / heavy.
+- Chicken broth was suggested (½ cup).
+
+## Sources
+
+- [Creamy Tuscan Salmon](https://tonisrecipes.com/tuscan-salmon/)
+- [Creamy Garlic Butter Tuscan Salmon](https://cafedelites.com/creamy-garlic-butter-tuscan-salmon/)

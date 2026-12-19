@@ -1,0 +1,18 @@
+---
+title: Chili Garlic Tofu
+type: Dish
+meat: Tofu
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Tofu
+- Sambal Olek (2 Tablespoons)
+- Soy Sauce (1 Tablespoon)
+- Brown Sugar (1 Tablespoon)
+
+## Sources
+
+- [Chili Garlic Tofu Bowls](https://www.budgetbytes.com/chili-garlic-tofu-bowls/)

@@ -1,0 +1,35 @@
+---
+title: Braised Soy Eggs
+native: 滷蛋
+description: Taiwanese Soy-Braised Eggs with Aromatic Spices
+ethnicity_group: Chinese
+ethnicity: Taiwanese
+type: Side
+meat: Egg
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Eggs (6-8)
+- [produce] Garlic (4 )
+- [produce] Ginger (4 Slices)
+- Soy Sauce (⅓ Cup)
+- Dark Soy Sauce (1 Tablespoon)(Optional)
+- Rock Sugar (1 Tablespoons)
+- Shaoxing Wine (¼ Cup)
+- Water (2 Cups)
+- Star Anise (2 Whole)
+- Five-Spice Powder (½ Teaspoon)
+
+## Instructions
+
+1. Boil the eggs for 9 minutes.
+2. Transfer the eggs to an ice bath or cold water. Peel once cooled.
+3. In a medium pot, combine soy sauce, dark soy sauce (if using), sugar, rice wine, water, garlic, ginger, star anise, and five-spice powder. Bring to a simmer.
+4. Add the peeled eggs to the pot. Simmer gently for at least 30 minutes, turning occasionally to ensure even coloring.
+5. For deeper flavor and color, turn off the heat and let the eggs sit in the braising liquid for several hours or overnight in the fridge.
+6. Reheat gently before serving or serve chilled as a side.
+
+## Notes

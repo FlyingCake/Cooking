@@ -1,0 +1,35 @@
+---
+title: Salsa Roja
+description: Classic Mexican Red Salsa
+ethnicity_group: Mexican
+ethnicity: Mexican
+type: Condiment
+herbs:
+- Cilantro
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [produce] Roma Tomatoes (2-4)
+- [produce] Garlic (2)
+- [produce] Cilantro
+- [produce] Lime Juice (A Bit)
+- [produce] Salt (1-2 Teaspoon)
+- Chile Puya (2)
+- Chile Morita (1)
+- Chile Arbol (15)
+- Salt (2 Teaspoon)
+- White Distilled Vinegar (1 Tablespoon)
+- Water (¼ Cup)
+
+## Instructions
+
+1. Boil the tomatoes and the chiles.
+2. Add the tomatoes, chiles, salt, garlic, vinegar and water to the blender.
+
+## Notes
+
+- Only blend for a few seconds.
+- Go light on the salt.

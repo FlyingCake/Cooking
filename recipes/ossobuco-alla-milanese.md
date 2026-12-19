@@ -1,0 +1,58 @@
+---
+title: Ossobuco Alla Milanese
+description: Braised Veal Shanks With White Wine And Gremolata
+ethnicity_group: Italian
+ethnicity: Lombardy
+type: Dish
+meat: Veal
+cut: Veal Shank
+herbs:
+- Parsley
+highlight: true
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Veal Shank (4-6)
+- [produce] Onion (1 Large)
+- [produce] Carrot (2 Medium)
+- [produce] Celery stalk (2)
+- [produce] Garlic (3)
+- [produce] Fresh Thyme Sprigs (2)
+- [produce] Fresh Rosemary Sprigs (2)
+- Olive Oil (3 Tablespoons)
+- Tomato Paste (1 Tablespoons)(Optional)
+- Dry White Wine (1 Cup)
+- Beef Stock (3 Cups)
+- Bay Leaf (1)
+- Salt & Pepper
+- All-Purpose Flour (½ Cup)
+
+### Gremolata
+
+- [produce] Fresh Parsley (3 Tablespoons)
+- [produce] Lemon Zest
+- [produce] Garlic (1)
+
+### Served With
+
+- [Risotto Alla Milanese](risotto-alla-milanese.md)
+- Mashed Potatoes
+- Polenta
+
+## Instructions
+
+1. Season the pork shanks with salt and pepper.
+2. Cover them in flour.
+3. Heat olive oil and brown the shanks and remove.
+4. Add onion, carrot, celery and garlic.
+5. Stir in tomato paste (if using).
+6. Deglaze the pot with white wine and let it reduce by half.
+7. Return the pork shanks to the pot.
+8. Add stock, bay leaf, thyme and rosemary.
+9. Liquid should come about halfway up the meat.
+10. Simmer, cover and cook on low heat for 2 to 2.5 hours.
+11. Mix lemon zest, parsley and garlic together.
+
+## Notes

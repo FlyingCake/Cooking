@@ -1,0 +1,39 @@
+---
+title: Rosée Pasta Sauce
+description: Creamy Tomato and Parmesan Sauce for Ravioli, Tortellini, and Pasta
+ethnicity_group: Italian
+ethnicity: Italian
+type: Dish
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [carb] Ravioli / Tortellini
+- [produce] Onion (1)(Diced)
+- [produce] Garlic (2)
+- Tomato Sauce (Hunt’s Tomato Sauce - Originale)(398 ml)
+- Campbell's Tomato With Basil & Oregano (284 ml)
+- Table Creme (15% or 18%)(250 ml)(1 Cup)
+- Sugar (1 Teaspoon)
+- Parmesan (3 Tablespoons)
+- Olive Oil
+- Salt & Pepper
+- Water (Half A Can)
+
+## Instructions
+
+1. Cook the pasta as instructed.
+2. In a pot over medium-high heat, add olive oil and onions.
+3. Mince the garlic and add to the pot.
+4. Add Campbell's Tomato With Basil & Oregano.
+5. Add Hunt’s Tomato Sauce - Originale.
+6. Add half a can of water (small can).
+7. Add the parmesan (3 tablespoons)
+8. Add the sugar (1 teaspoon) once the cheese has melt.
+9. Add the table creme (1 cup).
+10. Add salt and pepper.
+11. Serve over the pasta.
+
+## Sources

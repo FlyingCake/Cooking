@@ -1,0 +1,54 @@
+---
+title: Korean Beef Bowl
+description: Savory-Sweet Korean Beef Over Steamed Rice
+servings: 4-6
+methods:
+- Stovetop
+ethnicity_group: Korean
+ethnicity: Korean
+type: Dish
+meat: Beef
+cut: Ground Beef
+highlight: false
+format: current
+---
+
+## Ingredients
+
+- [protein] Ground Beef (2 lb / 900 g)
+- [produce] Garlic (5-7)
+- [produce] Onion (1)(Medium)
+
+### Sauce
+
+- Soy Sauce (½ Cup)
+- Brown Sugar (¼ Cup)
+- Sesame Oil (2 Tablespoons)
+- Rice Vinegar (2 Tablespoons)
+- Gochugaru / Crushed Red-Pepper Flakes (½ Teaspoon)
+- Ground Ginger (¼ Teaspoon) / Fresh Ginger (1 Tablespoon)
+- Black Pepper (½ Teaspoon)
+- Gochujang (1 Tablespoon)(Optional)
+- Ssamjang (1 Tablespoon)(Optional)
+
+### Garnish
+
+- [produce] Green Onion (2)
+- Sesame Seeds (2 Tablespoons)
+- [protein] Fried Egg
+
+## Instructions
+
+1. In a small bowl, whisk together the sauce.
+2. Add the beef to the pan.
+3. Drain the excess fat.
+4. Add the garlic and onions.
+5. Stir in soy sauce mixture and green onions.
+
+## Notes
+
+- Can be served with broccoli, carrots, spinach, kimchi or bean sprouts.
+
+## Sources
+
+- [Korean Beef Bowl](https://damndelicious.net/2013/07/07/korean-beef-bowl/)

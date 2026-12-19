@@ -1,0 +1,32 @@
+---
+title: Tzatziki
+description: Greek Yogurt and Cucumber Garlic Dip
+ethnicity_group: Greek
+ethnicity: Greek
+type: Sauce
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- Greek Yogurt (2%)(2 Cups)
+- [produce] Cucumber (Peeled & Seeded)(½ Cup)
+- Olive Oil (1 Tablespoon)
+- Salt (½ Teaspoon)
+- [produce] Garlic Cloves (1-3)
+- Splash Of Lemon Juice
+
+### Optional
+
+- [produce] Mint
+- [produce] Parsley
+
+## Instructions
+
+1. Remove all the water from the cucumber.
+2. Mix everything in a bowl.
+
+## Notes
+
+- I didn’t have 2% greek yogurt so I added a bit of mayonnaise instead.

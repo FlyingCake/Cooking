@@ -1,0 +1,49 @@
+---
+title: "Poulet Divan (2)"
+main_recipe: poulet-divan
+---
+
+## Ingredients
+
+- [protein] Chicken (4 Breasts)
+- [produce] Broccoli (2 X 10oz)(6-8 Cups?)
+- Cheese (1 Cup)(Cheddar)
+- Breadcrumbs (¾ Cup)
+- Butter (Melted)(2 Tablespoons)
+
+### Sauce
+
+- Cream of Chicken (2 Can)
+- Mayonnaise (1 Cup)
+- Lemon Juice (2 Teaspoons)
+- Curry Powder (½ Teaspoon)(Add More!)
+- Milk (Splash)(Optional)
+
+### Chicken Spices (For 900g to 1.4kg)
+
+- Salt (1 Teaspoon)
+- Black Pepper (1/2 Teaspoon)
+- Garlic Powder (1 Teaspoon)
+- Onion Powder (1 Teaspoon)
+- Paprika (1/2 Teaspoon)
+- Poultry Seasoning (1/2 Teaspoon)(Optional)
+- Dried Thyme (1/2 Teaspoon)(Optional)
+
+## Instructions
+
+1. Cut the broccoli.
+2. Steam the broccoli (or cook in salted water) and cook the chicken.
+3. In a greased baking dish, put the cooked chicken at the bottom.
+4. Cover with broccoli.
+5. In a bowl, mix the sauce then pour over.
+6. Add the cheese.
+7. In a separate bowl, mix the breadcrumbs and the butter and lay over.
+8. Bake in the oven at 375°F for 20-30 minutes.
+
+## Notes
+
+- Chicken can be cooked either way but a pan browns it more.
+- Cream of broccoli can be mixed in (worked out good).
+- For 2 casseroles, you might need 3 cans and milk (2 big ones).
+- I did add extra milk.
+- It’s pretty forgiving on the cooking time.

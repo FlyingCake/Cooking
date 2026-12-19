@@ -1,0 +1,43 @@
+---
+title: Shakshuka
+native: شَكشُوكَة
+description: Poached Eggs In Spiced Tomato And Pepper Sauce
+ethnicity_group: Middle Eastern
+ethnicity: Middle Eastern
+type: Dish
+meat: Egg
+herbs:
+- Cilantro
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Eggs
+- [produce] Onions
+- [produce] Bell Peppers
+- [produce] Garlic
+- [produce] Tomatoes
+- [produce] Cilantro
+- Olive Oil
+- Paprika
+- Cumin
+- Chili Powder
+- Ground Coriander
+- Tomato Paste / Crushed Tomatoes
+- Water
+- Salt
+- Pepper
+
+### Optional
+
+- [produce] Mint
+- [produce] Parsley
+- Feta
+- Harissa Paste
+- [protein] Ground Beef
+
+## Notes
+
+- Cover to cook the top of the eggs.

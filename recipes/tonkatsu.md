@@ -1,0 +1,50 @@
+---
+title: Tonkatsu
+native: とんかつ
+description: Japanese Deep-Fried Breaded Pork Cutlet
+ethnicity_group: Japanese
+ethnicity: Japanese
+type: Dish
+meat: Pork
+cut: Loin
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Pork
+- [protein] Eggs
+- [carb] Rice
+- [produce] Cabbage
+- [produce] Carrots
+- Tonkatsu Sauce
+- Flour
+- Panko
+
+### Sauce 01
+
+- Ketchup (4 Tablespoons)
+- Worcestershire Sauce (2 1/2 Tablespoons)
+- Soy Sauce (1 Tablespoon)
+- Garlic Powder (⅛ Teaspoon)
+- Onion Powder (⅛ Teaspoon)
+- Sugar (1 1/2 Teaspoon)
+- Oyster Sauce (Alternative?)
+
+### Sauce 02
+
+- Ketchup (5 Tablespoons)
+- Worcestershire Sauce (4 1/2 Tablespoons)
+- Sugar (2 Tablespoons)
+- Oyster Sauce (2 Tablespoons)
+
+### Cabbage Coleslaw
+
+- Sesame Oil (2 Tablespoons)
+- Rice Wine Vinegar (2 Tablespoons)
+- Japanese Mayo (¼ Cup)
+
+### Sauce 02 Source
+
+- [Homemade Tonkatsu Sauce](https://www.justonecookbook.com/tonkatsu-sauce-recipe/)

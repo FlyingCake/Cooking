@@ -1,0 +1,32 @@
+---
+title: Honey Mustard Sauce
+description: Sweet, Tangy And Creamy Dipping Sauce
+ethnicity_group: American
+ethnicity: American
+type: Sauce
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- Honey (¼ Cup)
+- Dijon Mustard (¼ Cup)
+- Mayonnaise (¼ Cup)
+- Apple Cider Vinegar (1 Tablespoon)
+- Salt (¼ Teaspoon)
+- Black Pepper (¼ Teaspoon)
+
+## Instructions
+
+1. Mix the ingredients.
+
+### Pairings
+
+2. Breaded chicken strips.
+
+## Notes
+
+- You can lower the total amount of honey and Dijon mustard.
+
+## Sources

@@ -1,0 +1,64 @@
+---
+title: Chow Mein
+native: 炒面
+description: Stir-fried Noodles with Vegetables and Protein of Choice
+ethnicity_group: Chinese
+ethnicity: Chinese
+type: Dish
+meat: Multi
+cut: Chicken / Pork / Beef
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Pork / Chicken (200g-600 g)
+- [carb] Chow Mein Noodles (Egg Noodles)(400 g)
+- [produce] Carrots (2)(Matchsticks)
+- [produce] Bell Pepper (1)(Optional)
+- [produce] Onion (1)(Optional)
+- [produce] Garlic (4)
+- [produce] Green Onions (2-3)
+- [produce] Bean Sprouts (1-2 Cup)
+- [produce] Green Cabbage / Nappa
+- Vegetable Oil (2 Tablespoons)
+
+### Sauce
+
+- Light Soy Sauce (3 Tablespoons)
+- Oyster Sauce (2 Tablespoons)
+- Sesame Oil (1 Tablespoon)
+- Shaoxing Wine (1 Tablespoon)
+- Cornstarch (1 Tablespoon)
+- Sugar (1 Teaspoon)
+
+### Protein Marinade (Optional)
+
+- Soy Sauce (1 Tablespoon)
+- Cornstarch (1 Teaspoon)
+- Sesame Oil (1/2 Teaspoon)
+- Shaoxing Wine (1 Teaspoon)
+
+### Optional
+
+- [produce] Celery
+- M.S.G.
+- Chicken Broth (3 Tablespoons)
+
+## Instructions
+
+1. Cook chow mein noodles according to package instructions. Drain and set aside.
+2. Heat vegetable oil in a large pan or wok over medium-high heat.
+3. Add chicken (and shrimp, if using), and stir-fry until cooked through. Remove and set aside.
+4. In the same pan, add garlic, onion, bell pepper, and carrots. Stir-fry for 2–3 minutes.
+5. Add the cooked noodles, soy sauce, oyster sauce, hoisin sauce, and sesame oil. Stir well to coat.
+6. Return the chicken (and shrimp) to the pan, adding the bean sprouts and green onions. Toss everything together.
+7. Stir-fry for another 2–3 minutes, ensuring everything is evenly mixed and heated through.
+8. Season with salt and pepper to taste.
+9. Serve hot, garnished with extra green onions if desired.
+
+## Notes
+
+- Chow Mein is dry / Low Mein has a sauce.
+- Chow Mein noodles are thin, firm and crisp / Low Mein noodles are softer and thicker.

@@ -1,0 +1,39 @@
+---
+title: Neuro's Yellow Curry (Slow Cooker)
+description: Vegetable Coconut Curry
+methods:
+- Slow Cooker
+ethnicity_group: Indian
+ethnicity: Indian
+type: Dish
+meat: Chicken
+alternative: Beef
+cut: Any
+herbs:
+- Cilantro
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Chicken
+- [carb] Rice
+- [produce] Onions
+- [produce] Potatoes / Sweet Potatoes
+- [produce] Carrots
+- [produce] Green Onions
+- [produce] Bell Peppers
+- [produce] Garlic
+- [produce] Ginger
+- [produce] Mushrooms
+- [produce] Cilantro
+- [produce] Corn
+- Coconut Milk
+- Chickpeas / Black Beans
+- Oil
+- Curry Spices (Turmeric / Cumin)
+
+## Sources
+
+- [Neuro’s Yellow Curry](https://www.youtube.com/watch?v=0LFf9LjLEHs)

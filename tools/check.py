@@ -1,0 +1,104 @@
+"""Check recipes against FORMAT.md.
+
+Usage:
+  python tools/check.py                 # check recipes marked `format: current` (and drafts)
+  python tools/check.py recipes/x.md    # check specific files
+  python tools/check.py --all           # include legacy recipes too (a to-do list for updating them)
+Exit code 1 when a checked file has errors.
+"""
+import sys, os, re, glob
+import yaml
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+UNITS = r'cups?|tablespoons?|teaspoons?|cloves?|cans?|pinch(?:es)?|stalks?|sprigs?|slices?|bunch(?:es)?|pieces?|handfuls?'
+ABBREV = r'\b(tbsp|tsp|tbs|c\.|oz)\b'
+REQUIRED = ['title', 'description', 'ethnicity_group', 'ethnicity', 'type']
+SECTIONS_REQUIRED = ['Ingredients', 'Instructions']
+ORDER = ['Ingredients', 'Instructions', 'Notes', 'Related Recipes', 'Used In', 'Sources', 'Pictures']
+
+def check(path):
+    errs, warns = [], []
+    text = open(path, encoding='utf-8').read()
+    try:
+        _, fm, body = text.split('---', 2)
+        meta = yaml.safe_load(fm) or {}
+    except Exception as e:
+        return [f'metadata block unreadable: {e}'], []
+    for k in REQUIRED:
+        if not meta.get(k):
+            errs.append(f'metadata: `{k}` missing')
+    if not meta.get('methods'):
+        warns.append('metadata: `methods` missing (Stovetop, Oven, No-Cook...)')
+    if not meta.get('servings') and not meta.get('yield'):
+        errs.append('metadata: `servings` (or `yield` for sauces) missing')
+    nat = meta.get('native') or ''
+    if ',' in nat:
+        errs.append(f'native name looks like it still has a romanization: "{nat}"')
+    desc = meta.get('description') or ''
+    if desc and any(w[:1].islower() for w in desc.split() if w.isalpha() and w not in ('and', 'with', 'in', 'of', 'a', 'the', 'or', 'on', 'over', 'for', 'to', 'de', 'la', 'à', 'au', 'et')):
+        warns.append(f'description is not Title Case: "{desc}"')
+
+    secs = re.findall(r'^## (.+)$', body, re.M)
+    for s in SECTIONS_REQUIRED:
+        if s not in secs:
+            errs.append(f'section `## {s}` missing')
+    known = [s for s in secs if s in ORDER]
+    if known != sorted(known, key=ORDER.index):
+        warns.append(f'sections out of order: {secs}')
+
+    section = None
+    noqty = []
+    for n, line in enumerate(body.splitlines(), 1):
+        if line.startswith('## '):
+            section = line[3:].strip(); continue
+        if section == 'Ingredients' and line.startswith('- '):
+            item = re.sub(r'^- (\[\w+\] )?', '', line)
+            tag = re.match(r'^- \[(\w+)\]', line)
+            if tag and tag.group(1) not in ('protein', 'carb', 'produce'):
+                errs.append(f'ingredient tag `[{tag.group(1)}]` unknown (use protein, carb, produce or none): {item}')
+            if re.search(r'\b(' + UNITS + r')\b', item) and re.search(r'\((?:[^()]*\s)?(' + UNITS + r')\)', item):
+                warns.append(f'unit should be Capitalized in the ingredient list: {item}')
+            if re.search(ABBREV, item, re.I):
+                warns.append(f'abbreviated unit, spell it out: {item}')
+            if re.search(r'\d\s*(lbs|pounds?|kilograms?|grams?)\b|\d(lb|kg|g)\b|\b0\.\d+\s*kg', item, re.I):
+                warns.append(f'weight should read like (3 lb / 1.4 kg), grams under 1 kg: {item}')
+            if re.match(r'^[\d½¼¾⅓⅔]', item):
+                warns.append(f'quantity should come after the name, in parentheses: {item}')
+            name = item.split('(')[0].strip()
+            small = [w for w in name.split() if w[:1].islower() and w not in ('and', 'or', 'of', 'with', 'de', 'a', 'la')]
+            if small:
+                warns.append(f'ingredient name not Capitalized: {item}')
+            if not re.search(r'\(', item):
+                noqty.append(item)
+                if tag and tag.group(1) == 'protein':
+                    warns.append(f'protein without a weight: {item}')
+        if section == 'Instructions' and re.match(r'^\d+\. ', line):
+            step = line.split('. ', 1)[1]
+            for m in re.finditer(r'\((?:[\d½¼¾⅓⅔⅛.\-– ]+)\s*(Cups?|Tablespoons?|Teaspoons?|Cloves?)\b', step):
+                warns.append(f'unit should be lowercase in instructions: "{m.group(0)}" in step {line.split(".")[0]}')
+            if re.search(ABBREV, step, re.I):
+                warns.append(f'abbreviated unit in step {line.split(".")[0]}')
+    n_ing = len(re.findall(r'^- ', body.split('## Instructions')[0], re.M))
+    if n_ing and len(noqty) > 0.3 * n_ing:
+        warns.append(f'{len(noqty)} of {n_ing} ingredients have no quantity')
+    return errs, warns
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    files = args or sorted(glob.glob(os.path.join(ROOT, 'recipes', '*.md')))
+    bad = 0
+    for f in files:
+        meta = yaml.safe_load(open(f, encoding='utf-8').read().split('---', 2)[1]) or {}
+        if not args and '--all' not in sys.argv and meta.get('format') != 'current' and meta.get('status') != 'draft':
+            continue
+        errs, warns = check(f)
+        if errs or warns:
+            print(f'\n{os.path.relpath(f, ROOT)}')
+            for e in errs: print(f'  ERROR  {e}')
+            for w in warns: print(f'  warn   {w}')
+        bad += bool(errs)
+    print(f'\n{bad} file(s) with errors.' if bad else '\nAll checked files pass.')
+    sys.exit(1 if bad else 0)
+
+if __name__ == '__main__':
+    main()

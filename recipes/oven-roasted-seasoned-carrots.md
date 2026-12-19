@@ -1,0 +1,26 @@
+---
+title: Oven Roasted Seasoned Carrots
+description: Crispy Savory Caramelized Carrots
+ethnicity_group: Multiethnic
+ethnicity: Multiethnic
+type: Side
+highlight: true
+format: legacy
+---
+
+## Ingredients
+
+- [produce] Carrots (Thick Slices)
+- Olive Oil
+- Salt
+- Pepper
+- Vegetable Seasoning (Spice + Mix)
+- Garlic Powder
+- Onion Powder (Optional)
+- Paprika (Optional)
+
+## Instructions
+
+1. Cook in the oven at 425°F for around 40-50 minutes.
+
+## Sources

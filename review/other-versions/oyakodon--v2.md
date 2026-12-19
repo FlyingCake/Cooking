@@ -1,0 +1,42 @@
+---
+title: "Oyakodon (親子丼, oyakodon, oh-yah-koh-dohn)(2)"
+main_recipe: oyakodon
+---
+
+## Ingredients
+
+- [protein] Chicken (Thighs)(Chopped)(A Good Amount)(Probably between 600g and 1.2kg)
+- [protein] Eggs (9-12)
+- [carb] Rice (Short Grain)
+- [produce] Onions (4-5)
+- [produce] Green Onions (Green Parts)(Garnish)
+- [produce] Ginger (Optional)
+
+### Broth
+
+- Dashi (100 ml)(2 Cups)
+- Sugar (3-4 Tablespoon)
+- Soy Sauce (6-8 Tablespoons)
+- Mirin (9-12 Tablespoons)
+- Sake (Splash)(Optional)
+
+## Instructions
+
+1. Cook the onions in broth.
+2. Add the chicken.
+3. Add ¾ of the eggs once it boils.
+4. Add the rest of the eggs.
+
+## Related Recipes
+
+- [Dashi (出汁)](dashi.md)
+
+## Notes
+
+- It was suggested to leave the skin on the chicken.
+- 1 kg?
+- The liquid does evaporate quite a bit.
+
+## Sources
+
+- [OYAKODON/JAPANESE COOKING](https://www.youtube.com/watch?v=Ee0Kn-4GNWw)

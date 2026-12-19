@@ -1,0 +1,36 @@
+---
+title: Toum
+native: توم
+description: Lebanese Garlic Sauce
+ethnicity_group: Middle Eastern
+ethnicity: Lebanese
+type: Sauce
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [produce] Garlic (1 Cup)
+- Canola Oil (3 Cups)
+- Lemon Juice (1/4 Cup)
+- Ice Water (1/4 Cup)
+- Salt (1-2 Teaspoon)
+
+## Instructions
+
+1. Blend the garlic and sauce.
+2. Start with a bit of oil at a time.
+3. Alternate between lemon juice, water and oil.
+
+## Notes
+
+- To be reviewed as the sauce was pretty spicy.
+- Not too spicy this time around. I didn’t get it fluffy (maybe added oil to fast).
+- Probably better to try in the open mixer to pour slowly.
+- Start slow.
+
+## Sources
+
+- [How to Make Garlic Sauce with Only 4 Ingredients](https://www.youtube.com/watch?v=IrqEynAjkmI)
+- [How to make Shawarma Sauces Recipes | 03 types Garlic,Tahina,Hot Spicy Sauce|Best commercial recipes](https://www.youtube.com/watch?v=emKmITx9fOo)

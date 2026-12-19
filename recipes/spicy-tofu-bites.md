@@ -1,0 +1,40 @@
+---
+title: Spicy Tofu Bites
+description: Crispy Tofu Tossed In Chili Oil With Peanuts And Scallions
+ethnicity_group: Multiethnic
+ethnicity: Multiethnic
+type: Side
+meat: Tofu
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [produce] Scallions (2)
+- Tofu (Firm)
+- Roasted Peanuts (¼ Cup)
+- Cornstarch (3 Tablespoons)
+- Neutral Oil (3 Tablespoons)
+- Sesame Seeds (1 Teaspoon)
+
+### Sauce
+
+- Chili Oil (2 Tablespoons) / Nam Prik Pao (2 Tablespoons)
+- Soy Sauce (1 Tablespoon)
+- Lime Juice (Splash)
+
+## Instructions
+
+1. Press the tofu for 15–20 minutes to remove excess water, then cut into bite-sized cubes.
+2. Toss the tofu cubes in cornstarch until evenly coated.
+3. Heat neutral oil in a skillet over medium-high heat. Pan-fry the tofu until all sides are golden and crispy, about 6–8 minutes. Remove and drain on paper towel.
+4. In a clean pan or wok, add the chili oil and soy sauce. Toss in the crispy tofu until coated.
+5. Add peanuts, scallions, and sesame seeds. Stir quickly and remove from heat.
+6. Taste and adjust salt if needed. Serve warm as a snack or side.
+
+## Notes
+
+- I can never get the crispy. It just falls apart.
+- Maybe press for longer.
+- Baked them at 430 this time around before putting them in the pan. Seems better.

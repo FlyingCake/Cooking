@@ -1,0 +1,61 @@
+---
+title: Cassoulet
+description: Slow-cooked White Bean Casserole with Duck, Sausage and Pork
+ethnicity_group: French
+ethnicity: French
+type: Dish
+meat: Duck
+cut: Any
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+### Beans
+
+- [produce] Small Onion (Halved)
+- [produce] Garlic (2-3)(Smashed)
+- White Beans (400 g)(Dry)(Tarbais / Cannellini / Great Northern)
+- Bay Leaf (1)
+
+### Meats
+
+- [protein] Duck Leg Confit (2-3)
+- [protein] Pork Shoulder (300 g)(Chunks)
+- [protein] Toulouse Sausages (2)
+- [protein] Pancetta (150 g)
+
+### Dish
+
+- [produce] Onion (Diced)
+- [produce] Garlic (3-4)
+- Tomato Paste (1 Tablespoons)
+- Herbes De Provence (½ Teaspoon)(Thyme And Rosemary)
+- Dry White Wine (1 Cup)
+- Chicken Stock (2-3 Cups)
+- Salt
+- Pepper
+
+### Optional
+
+- [protein] Eggs
+- [produce] Any Vegetables
+
+## Instructions
+
+1. Soak the beans overnight.
+2. Drain, then simmer beans with halved onion, garlic, bay leaf, and water until tender but not falling apart (1 hr). Drain and set aside.
+3. In a large Dutch oven, sauté pork shoulder and pancetta in a bit of duck fat or oil until browned. Remove.
+4. Brown the sausages and set aside.
+5. If using raw duck legs, sear them as well (skip if already confit).
+6. In the same pot, cook onion and garlic until soft.
+7. Add tomato paste and cook for 1–2 min.
+8. Deglaze with white wine, scraping up any brown bits.
+9. Return beans and meats to the pot in layers (beans → meat → beans → sausage).
+10. Add herbs, season with salt and pepper, and pour in enough stock to barely cover.
+11. Simmer gently for 30 minutes on low heat.
+12. Preheat oven to 160°C / 325°F.
+13. Transfer pot to oven uncovered.
+14. Bake for 1.5 to 2 hours, occasionally pressing the crust down with a spoon.
+15. Optionally, sprinkle breadcrumbs and drizzle duck fat on top in the last 30 minutes for a golden crust.

@@ -1,0 +1,164 @@
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// minimal inline markdown: [text](https://url) and **bold**, everything else escaped
+const inline = s => esc(s)
+  .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`)
+  .replace(/\[([^\]]+)\]\(([a-z0-9-]+)\.md\)/g, (m, t, s) => `<a href="#${s}">${t}</a>`)
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+const fullTitle = r => r.title + (r.native ? ` (${r.native})` : '');
+const split = v => (v ? String(v).split(/\s*\/\s*/) : []);
+
+const FACETS = {
+  ethnicity_group: r => r.ethnicity_group ? [r.ethnicity_group] : ['Other'],
+  type: r => r.type ? [r.type] : [],
+  meat: r => split(r.meat).map(m => m === 'Multi' ? 'Multiple' : m),
+  methods: r => r.methods || [],
+};
+const state = { q: '', sel: {ethnicity_group: [], type: [], meat: [], methods: []}, highlight: false, legacy: false };
+try { Object.assign(state, JSON.parse(localStorage.getItem('recipe-filters') || '{}'), { q: '' }); } catch (e) {}
+const save = () => { try { localStorage.setItem('recipe-filters', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy })); } catch (e) {} };
+
+let recipes = [];
+const bySlug = {};
+
+const haystack = r => [r.title, r.native, ...(r.also_known_as || []), r.description, r.ethnicity, r.ethnicity_group, r.type, r.meat, r.cut,
+  ...(r.sections || []).filter(s => s.name === 'Ingredients').flatMap(s => s.groups.flatMap(g => g.items.map(i => i.t)))]
+  .filter(Boolean).join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+function matches(r, skip) {
+  for (const f in FACETS) {
+    if (f === skip) continue;
+    const want = state.sel[f];
+    if (want.length && !FACETS[f](r).some(v => want.includes(v))) return false;
+  }
+  if (state.highlight && !r.highlight) return false;
+  if (state.legacy && r.format !== 'legacy') return false;
+  if (state.q) {
+    const q = state.q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    if (!q.split(/\s+/).every(w => r._h.includes(w))) return false;
+  }
+  return true;
+}
+
+function renderChips() {
+  for (const f in FACETS) {
+    const counts = {};
+    recipes.filter(r => matches(r, f)).forEach(r => FACETS[f](r).forEach(v => counts[v] = (counts[v] || 0) + 1));
+    const all = [...new Set(recipes.flatMap(FACETS[f]))].sort((a, b) => a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b));
+    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
+  }
+  $('f-highlight').setAttribute('aria-pressed', state.highlight);
+  $('f-legacy').setAttribute('aria-pressed', state.legacy);
+}
+
+function card(r) {
+  const tags = [r.servings ? `${r.servings} servings` : r.yield, ...(r.methods || [])].filter(Boolean);
+  return `<a class="card" href="#${esc(r.slug)}">
+    <h3>${esc(r.title)}${r.variant ? ` <small>(${esc(r.variant)})</small>` : ''}</h3>
+    ${r.native ? `<p class="nat">${esc(r.native)}</p>` : ''}
+    ${r.description ? `<p class="d">${esc(r.description)}</p>` : ''}
+    <div class="meta">
+      ${r.highlight ? '<span class="hl">Highlight</span>' : ''}
+      ${r.ethnicity ? `<span>${esc(r.ethnicity)}</span>` : ''}
+      ${r.type ? `<span>${esc(r.type)}</span>` : ''}
+      ${r.meat ? `<span>${esc(r.meat)}</span>` : ''}
+      ${tags.map(t => `<span>${esc(t)}</span>`).join('')}
+      ${r.format === 'legacy' ? '<span class="old">Old format</span>' : ''}
+      ${r.status === 'draft' ? '<span class="old">Draft</span>' : ''}
+    </div></a>`;
+}
+
+let shown = [];
+function renderList() {
+  shown = recipes.filter(r => matches(r));
+  $('count').textContent = shown.length === recipes.length
+    ? `${recipes.length} recipes from ${new Set(recipes.map(r => r.ethnicity_group || 'Other')).size} cuisines, filtered by cuisine, type, protein and method.`
+    : `Showing ${shown.length} of ${recipes.length} recipes.`;
+  const groups = {};
+  shown.forEach(r => (groups[r.ethnicity_group || 'Other'] ??= []).push(r));
+  const keys = Object.keys(groups).sort((a, b) => a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b));
+  $('list').innerHTML = keys.length ? keys.map(k => `<section class="group"><h2>${esc(k)} <small>${groups[k].length}</small></h2>
+    <div class="grid">${groups[k].map(card).join('')}</div></section>`).join('')
+    : '<p class="empty">No recipe matches these filters.</p>';
+  renderChips();
+}
+
+function renderRecipe(r) {
+  const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
+  const facts = [r.ethnicity && r.ethnicity !== r.ethnicity_group ? `${r.ethnicity} (${r.ethnicity_group})` : r.ethnicity_group,
+    r.type, r.meat && (r.cut && r.cut !== 'Any' ? `${r.meat}, ${r.cut}` : r.meat),
+    r.alternative && `Alternative: ${r.alternative}`, r.herbs?.length && `Herbs: ${r.herbs.join(', ')}`,
+    r.active_time && `Active ${r.active_time}`, r.total_time && `Total ${r.total_time}`,
+    r.spice != null && `Spice ${r.spice}/3`, r.keeps && `Keeps: ${r.keeps}`].filter(Boolean);
+  const sec = s => {
+    const body = s.groups.map(g => {
+      const head = g.name ? `<h3>${inline(g.name)}</h3>` : '';
+      const lis = g.items.filter(i => i.k === 'li'), steps = g.items.filter(i => i.k === 'step');
+      const ps = g.items.filter(i => i.k === 'p'), imgs = g.items.filter(i => i.k === 'img');
+      let h = head;
+      if (s.name === 'Ingredients') h += `<ul class="ing">${lis.map(i => `<li class="c-${i.c || 'pantry'}">${inline(i.t)}</li>`).join('')}</ul>`;
+      else if (lis.length) h += `<ul class="plain">${lis.map(i => `<li>${inline(i.t)}</li>`).join('')}</ul>`;
+      if (steps.length) h += `<ol class="steps">${steps.map(i => `<li>${inline(i.t)}</li>`).join('')}</ol>`;
+      h += ps.map(p => `<p>${inline(p.t)}</p>`).join('');
+      if (imgs.length) h += `<div class="pics">${imgs.map(i => `<img loading="lazy" src="images/${esc(i.t)}" alt="${esc(r.title)}">`).join('')}</div>`;
+      return h;
+    }).join('');
+    const btn = s.name === 'Ingredients' ? '<button class="btn" id="copy-list">Copy shopping list</button>' : '';
+    return `<section class="sec"><h2>${esc(s.name || 'Recipe')}${btn}</h2>${body}</section>`;
+  };
+  const ing = r.sections.filter(s => s.name === 'Ingredients');
+  const rest = r.sections.filter(s => s.name !== 'Ingredients');
+  $('recipe').innerHTML = `<a class="back" href="#">← All recipes</a>
+    <header class="rhead">
+      <h1>${esc(r.title)}${r.native ? ` <span class="native">(${esc(r.native)})</span>` : ''}</h1>
+      ${r.description ? `<p class="desc">${esc(r.description)}</p>` : ''}
+      ${tags.length ? `<div class="tags">${tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
+      <p class="facts">${facts.map(esc).join(' · ')}</p>
+    </header>
+    ${r.status === 'draft' ? '<p class="notice">Draft: generated and not yet cooked or reviewed.</p>' : ''}
+    ${r.format === 'legacy' ? '<p class="notice">This recipe is still in the older format (no servings or method tags yet).</p>' : ''}
+    <div class="cols"><div>${ing.map(sec).join('')}</div><div>${rest.map(sec).join('')}</div></div>`;
+  document.title = fullTitle(r);
+  scrollTo(0, 0);
+}
+
+function route() {
+  const slug = decodeURIComponent(location.hash.slice(1));
+  const r = bySlug[slug];
+  $('home').hidden = !!r; $('recipe').hidden = !r;
+  if (r) renderRecipe(r); else { document.title = 'Recipe collection'; }
+}
+
+document.addEventListener('click', e => {
+  const chip = e.target.closest('[data-f]');
+  if (chip) {
+    const list = state.sel[chip.dataset.f], v = chip.dataset.v, i = list.indexOf(v);
+    i < 0 ? list.push(v) : list.splice(i, 1);
+    save(); renderList(); return;
+  }
+  if (e.target.id === 'f-highlight') { state.highlight = !state.highlight; save(); renderList(); return; }
+  if (e.target.id === 'f-legacy') { state.legacy = !state.legacy; save(); renderList(); return; }
+  if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.highlight = state.legacy = false; $('q').value = state.q = ''; save(); renderList(); return; }
+  const li = e.target.closest('ul.ing li');
+  if (li && !e.target.closest('a')) { li.classList.toggle('done'); return; }
+  if (e.target.id === 'copy-list') {
+    const r = bySlug[decodeURIComponent(location.hash.slice(1))];
+    const names = {protein: 'Protein', carb: 'Rice, bread & noodles', produce: 'Fresh produce', pantry: 'Pantry'};
+    const by = {};
+    r.sections.filter(s => s.name === 'Ingredients').forEach(s => s.groups.forEach(g => g.items.filter(i => i.k === 'li').forEach(i => (by[i.c || 'pantry'] ??= []).push(i.t))));
+    const text = fullTitle(r) + '\n' + Object.keys(names).filter(k => by[k]).map(k => `\n${names[k]}\n` + by[k].map(t => `- ${t}`).join('\n')).join('\n');
+    navigator.clipboard.writeText(text).then(() => e.target.textContent = 'Copied', () => e.target.textContent = 'Copy failed');
+  }
+});
+$('q').addEventListener('input', e => { state.q = e.target.value.trim(); if (location.hash) location.hash = ''; renderList(); });
+addEventListener('hashchange', route);
+addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
+  Dish: fullTitle(r), Description: r.description || '', Cuisine: r.ethnicity || '', Type: r.type || '', Protein: r.meat || '', Servings: r.servings || '' }))));
+
+fetch('recipes.json').then(res => res.json()).then(data => {
+  recipes = data;
+  recipes.forEach(r => { r._h = haystack(r); bySlug[r.slug] = r; });
+  renderList(); route();
+}).catch(() => { $('count').textContent = 'Could not load the recipes.'; });
+}

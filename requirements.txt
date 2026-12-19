@@ -1,0 +1,5 @@
+pyyaml
+# only for the one-time import from Google Docs exports:
+python-docx
+openpyxl
+pillow

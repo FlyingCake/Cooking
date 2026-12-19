@@ -1,0 +1,39 @@
+---
+title: Chicken Salad Croissant
+description: Creamy Chicken Salad With Crisp Celery In A Buttery Croissant
+ethnicity_group: American
+ethnicity: American
+type: Dish
+meat: Chicken
+cut: Any
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+- [protein] Chicken (Cooked)(Breast)(500 g)(Diced / Shredded)
+- [carb] Croissant
+- [produce] Celery (2 Stalks)(Finely Chopped)
+- [produce] Lettuce
+- Mayonnaise (6 Tablespoons)
+- Dijon Mustard (1 Teaspoon)
+- Lemon Juice (1 Tablespoon)
+- Salt (1 Teaspoon)
+- Black Pepper (½ Teaspoon)
+
+### Extra
+
+- [produce] Green Onions
+- [produce] Grapes
+- [produce] Parsley
+- Almonds
+
+## Instructions
+
+1. Combine the cooked chicken, chopped celery.
+2. Add the mayonnaise, Dijon mustard, lemon juice, salt and black pepper.
+3. Slice the croissants in half horizontally.
+4. Assemble the sandwich.
+
+## Sources

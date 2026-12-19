@@ -97,7 +97,9 @@ def link_bases(recipes):
                                 i.setdefault('link', b['slug'])
                                 if r['slug'] not in b.setdefault('used_in', []): b['used_in'].append(r['slug'])
                     for m in re.finditer(r'\]\(([a-z0-9-]+)\.md\)', i['t']):
-                        b = by_slug.get(m.group(1))  # an explicit link to any recipe counts as "used in"
+                        b = by_slug.get(m.group(1))
+                        # a link to a base recipe anywhere counts as "used in"; a link to any other recipe only from the ingredients
+                        if b and b.get('type') not in BASE_TYPES and s['name'] != 'Ingredients': b = None
                         if b and b is not r and r['slug'] not in b.setdefault('used_in', []): b['used_in'].append(r['slug'])
 
 def main():

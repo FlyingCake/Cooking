@@ -153,7 +153,7 @@ let shown = [];
 function renderList() {
   shown = recipes.filter(r => matches(r));
   $('count').textContent = shown.length === recipes.length
-    ? `${recipes.length} recipes from ${new Set(recipes.map(r => r.country)).size} countries, filtered by region, country, type, protein and method.`
+    ? `${recipes.length} recipes from ${new Set(recipes.map(r => r.country)).size} countries`
     : `Showing ${shown.length} of ${recipes.length} recipes.`;
   const groups = {};
   // cards are grouped by country, countries ordered by region

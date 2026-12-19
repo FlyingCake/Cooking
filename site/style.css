@@ -1,7 +1,7 @@
 :root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#16130f);--ink:light-dark(#1b1714,#f1ece6);--soft:light-dark(#6b625b,#b3aaa1);
-  --line:light-dark(#e8e2dc,#2f2924);--band:light-dark(#9b1c1c,#5e1414);--band-ink:#fff6ef;
-  --chip:light-dark(#f4f0ec,#24201b);--accent:light-dark(#9b1c1c,#ff8c7a);
+  --bg:light-dark(#ffffff,#0e1420);--ink:light-dark(#14202e,#e9eef6);--soft:light-dark(#5a6b80,#a6b4c8);
+  --line:light-dark(#bcd3ee,#2a4166);--band:light-dark(#1b4f8f,#122c52);--band-ink:#f2f7ff;
+  --chip:light-dark(#edf3fb,#172338);--accent:light-dark(#1b5bb0,#86b6ff);
   --protein:light-dark(#980000,#ff7a6e);--carb:light-dark(#b45f06,#f3a64a);
   --produce:light-dark(#38761d,#7fcf5c);--pantry:light-dark(#741b47,#e08ab6)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -130,3 +130,5 @@ ul.plain li{padding:2px 0}
 /* flag swatch on country tags */
 .flag{display:inline-block;width:1.45em;height:1em;border-radius:2px;margin-right:.4em;vertical-align:-.12em;box-shadow:0 0 0 1px rgb(0 0 0/.18);flex:none}
 .group h2 .flag{width:1.2em;height:.83em;vertical-align:-.05em}
+/* blue theme: dish names in the accent blue */
+.card h3,.rhead h1,table.dt td a{color:var(--accent)}

@@ -32,7 +32,7 @@ format: legacy
 - All Spice Powder (1 Teaspoon)
 - Nutmeg Powder (1 Teaspoon)
 - Smoked Paprika (1½ Teaspoons)
-- Dried Thyme (2 (Teaspoons)
+- Dried Thyme (2 Teaspoons)
 - Cumin Powder (1 Teaspoon)
 - Pepper (1 Teaspoon)
 - Cayenne Pepper (¾ Teaspoon)(Optional)

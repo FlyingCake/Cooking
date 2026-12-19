@@ -2,8 +2,8 @@
 title: Kimchi Fried Rice
 native: 김치볶음밥
 description: Spicy, Savory Korean Fried Rice With Fermented Kimchi
-ethnicity_group: Korean
-ethnicity: Korean
+region: East Asian
+country: Korea
 type: Dish
 highlight: false
 format: legacy

@@ -2,8 +2,8 @@
 title: Kebab
 native: كباب
 description: Spiced Ground Beef Skewers With Onion, Parsley And Fresh Herbs
-ethnicity_group: Middle Eastern
-ethnicity: Middle Eastern
+region: Middle Eastern
+country: Lebanon
 type: Dish
 meat: Beef
 cut: Ground Beef

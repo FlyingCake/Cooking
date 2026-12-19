@@ -1,10 +1,11 @@
 ---
 title: Carnitas
 description: Tender, Crispy Mexican Pulled Pork
+region: Latin American
+country: Mexico
+style: Michoacán
 methods:
 - Slow Cooker
-ethnicity_group: Mexican
-ethnicity: Mexican
 type: Dish
 meat: Pork
 cut: Pork Picnic Shoulder

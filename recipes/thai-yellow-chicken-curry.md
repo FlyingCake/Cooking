@@ -2,11 +2,11 @@
 title: Thai Yellow Chicken Curry
 native: แกงกะหรี่ไก่
 description: Mild, Rich Thai Yellow Curry With Chicken, Potatoes, Onion & Coconut Milk
+region: Southeast Asian
+country: Thailand
 servings: '4'
 methods:
 - Stovetop
-ethnicity_group: Thai
-ethnicity: Thai
 type: Dish
 meat: Chicken
 cut: Thigh

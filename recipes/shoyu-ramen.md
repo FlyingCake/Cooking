@@ -2,8 +2,10 @@
 title: Shoyu Ramen
 native: 醤油ラーメン
 description: Japanese Soy Sauce Chicken Ramen With Braised Pork Slices
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
+style: Tokyo
+influences: [China]
 type: Dish
 meat: Pork
 highlight: false

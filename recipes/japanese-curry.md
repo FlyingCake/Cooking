@@ -2,8 +2,9 @@
 title: Japanese Curry
 native: カレーライス
 description: Savory Japanese Stew with Meat, Potatoes, and Carrots over Rice
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
+influences: [UK, India]
 type: Dish
 meat: Beef
 alternative: Chicken

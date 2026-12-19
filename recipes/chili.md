@@ -1,8 +1,10 @@
 ---
 title: Chili
 description: Hearty Ground Beef And Bean Stew With Tomatoes And Chili Spices
-ethnicity_group: Mexican
-ethnicity: Mexican
+region: North American
+country: USA
+style: Tex-Mex
+influences: [Mexico]
 type: Dish
 meat: Beef
 cut: Ground Beef

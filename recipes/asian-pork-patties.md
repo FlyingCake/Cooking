@@ -1,8 +1,9 @@
 ---
 title: Asian Pork Patties
 description: Ginger Garlic Pork Patties With A Sticky Hoisin Glaze
-ethnicity_group: Multiethnic
-ethnicity: Multiethnic
+region: North American
+country: USA
+influences: [China]
 type: Dish
 meat: Pork
 cut: Ground Pork

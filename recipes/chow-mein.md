@@ -2,8 +2,8 @@
 title: Chow Mein
 native: 炒面
 description: Stir-fried Noodles with Vegetables and Protein of Choice
-ethnicity_group: Chinese
-ethnicity: Chinese
+region: East Asian
+country: China
 type: Dish
 meat: Multi
 cut: Chicken / Pork / Beef

@@ -2,11 +2,11 @@
 title: Puerto Rican Stewed Beans
 native: Habichuelas Guisadas
 description: Savory, Creamy Puerto Rican Stewed Beans With Sofrito, Potatoes & Olives
+region: Caribbean
+country: Puerto Rico
 servings: 4-6
 methods:
 - Stovetop
-ethnicity_group: Caribbean
-ethnicity: Puerto Rican
 type: Dish
 meat: Pork
 cut: Ham / Bacon

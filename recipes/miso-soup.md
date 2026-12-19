@@ -2,8 +2,8 @@
 title: Miso Soup
 native: 味噌汁
 description: Japanese Soup With Dashi, Miso, Tofu, Wakame And Green Onion
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
 type: Side
 highlight: false
 format: legacy

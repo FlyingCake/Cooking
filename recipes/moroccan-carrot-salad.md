@@ -1,8 +1,8 @@
 ---
 title: Moroccan Carrot Salad
 description: Tender Carrots With Cumin, Garlic And Lemon
-ethnicity_group: North African
-ethnicity: Moroccan
+region: North African
+country: Morocco
 type: Dish
 highlight: false
 format: legacy

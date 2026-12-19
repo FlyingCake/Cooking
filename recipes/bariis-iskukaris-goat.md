@@ -2,8 +2,8 @@
 title: Bariis Iskukaris
 variant: Goat
 description: Somali Spiced Rice With Meat
-ethnicity_group: Somali
-ethnicity: Somali
+region: Sub-Saharan African
+country: Somalia
 type: Dish
 meat: Goat
 cut: Any

@@ -2,8 +2,8 @@
 title: Japchae
 native: 잡채
 description: Korean Stir-Fried Glass Noodles
-ethnicity_group: Korean
-ethnicity: Korean
+region: East Asian
+country: Korea
 type: Dish
 highlight: false
 format: legacy

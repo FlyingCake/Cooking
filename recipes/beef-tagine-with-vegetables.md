@@ -2,10 +2,10 @@
 title: Beef Tagine With Vegetables
 native: طاجين اللحم بالخضر
 description: Moroccan Beef Tagine with Mixed Vegetables
+region: North African
+country: Morocco
 methods:
 - Tagine
-ethnicity_group: North African
-ethnicity: Moroccan
 type: Dish
 meat: Beef
 cut: Any

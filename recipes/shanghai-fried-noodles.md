@@ -2,8 +2,9 @@
 title: Shanghai Fried Noodles
 native: 粗炒面
 description: Savory Stir-Fry With Noodles, Pork And Vegetables In A Soy Based Sauce
-ethnicity_group: Chinese
-ethnicity: Chinese
+region: East Asian
+country: China
+style: Shanghainese
 type: Dish
 meat: Pork
 alternative: Beef

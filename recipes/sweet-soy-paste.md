@@ -2,8 +2,8 @@
 title: Sweet Soy Paste
 native: 甜醬油膏
 description: Thick, Sweet Taiwanese Soy-based Condiment
-ethnicity_group: Chinese
-ethnicity: Taiwanese
+region: East Asian
+country: Taiwan
 type: Condiment
 highlight: false
 format: legacy

@@ -4,8 +4,8 @@ native: ผัดกะเพรา
 also_known_as:
 - Thai Basil Stir-Fry
 description: Thai Basil Stir-Fry With Meat And Chilies
-ethnicity_group: Thai
-ethnicity: Thai
+region: Southeast Asian
+country: Thailand
 type: Dish
 meat: Beef
 alternative: Pork

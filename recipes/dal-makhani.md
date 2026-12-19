@@ -2,12 +2,13 @@
 title: Dal Makhani
 native: दाल मखनी
 description: Creamy North Indian Black Lentil And Kidney Bean Dal With Butter And Cream
+region: South Asian
+country: India
+style: Punjabi
 servings: 4-6
 methods:
 - Pressure Cooker
 - Stovetop
-ethnicity_group: Indian
-ethnicity: Punjabi
 type: Dish
 highlight: false
 format: current

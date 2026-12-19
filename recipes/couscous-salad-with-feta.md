@@ -1,8 +1,9 @@
 ---
 title: Couscous Salad With Feta
 description: Light Mediterranean-Style Salad With Vegetables and Lemon Dressing
-ethnicity_group: Mediterranean
-ethnicity: Mediterranean
+region: European
+country: Greece
+influences: [Morocco]
 type: Salad
 highlight: false
 format: legacy

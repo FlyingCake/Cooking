@@ -1,8 +1,10 @@
 ---
 title: Chaudrée De Poulet Maïs Et Chorizo
 description: A Creamy Soup With Tender Chicken, Smoky Chorizo, Sweet Corn And Potatoes
-ethnicity_group: Fusion
-ethnicity: Fusion
+region: North American
+country: Canada
+style: Québécois
+influences: [Mexico]
 type: Dish
 meat: Chicken
 alternative: Pork

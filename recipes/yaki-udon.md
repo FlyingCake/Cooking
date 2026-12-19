@@ -2,8 +2,8 @@
 title: Yaki Udon
 native: 焼きうどん
 description: Japanese Stir-Fried Udon Noodles
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
 type: Dish
 meat: Beef
 alternative: Chicken

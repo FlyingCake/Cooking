@@ -1,8 +1,9 @@
 ---
 title: Chicken Salad Croissant
 description: Creamy Chicken Salad With Crisp Celery In A Buttery Croissant
-ethnicity_group: American
-ethnicity: American
+region: North American
+country: USA
+influences: [France]
 type: Dish
 meat: Chicken
 cut: Any

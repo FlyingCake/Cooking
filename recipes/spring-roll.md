@@ -2,8 +2,9 @@
 title: Spring Roll
 native: ปอเปี๊ยะ
 description: Thai Shrimp Spring Rolls Filled with Herbs and Vegetables
-ethnicity_group: Thai
-ethnicity: Thai
+region: Southeast Asian
+country: Thailand
+influences: [Vietnam]
 type: Side
 meat: Shrimp
 cut: Shrimp

@@ -2,8 +2,9 @@
 title: Chana Aloo
 native: चना आलू
 description: Chickpeas and Potatoes In A Spiced Tomato Masala
-ethnicity_group: Indian
-ethnicity: Indian
+region: South Asian
+country: India
+style: Punjabi
 type: Side
 highlight: false
 format: legacy

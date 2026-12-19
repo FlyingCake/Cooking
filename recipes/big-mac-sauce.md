@@ -1,8 +1,8 @@
 ---
 title: Big Mac Sauce
 description: Tangy Burger Sauce With Pickle And Mustard Notes
-ethnicity_group: American
-ethnicity: American
+region: North American
+country: USA
 type: Condiment
 highlight: false
 format: legacy

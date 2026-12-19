@@ -1,8 +1,8 @@
 ---
 title: Bruschetta
 description: Toasted Bread With Tomatoes, Garlic And Basil
-ethnicity_group: Italian
-ethnicity: Italian
+region: European
+country: Italy
 type: Appetizer
 highlight: false
 format: legacy

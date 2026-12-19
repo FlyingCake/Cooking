@@ -2,11 +2,11 @@
 title: Cuban Picadillo
 native: Picadillo A La Cubana
 description: Savory Cuban Ground Beef Stew With Tomatoes, Olives & Raisins
+region: Caribbean
+country: Cuba
 servings: 4-6
 methods:
 - Stovetop
-ethnicity_group: Caribbean
-ethnicity: Cuban
 type: Dish
 meat: Beef
 cut: Ground Beef

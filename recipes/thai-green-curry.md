@@ -2,11 +2,11 @@
 title: Thai Green Curry
 native: แกงเขียวหวาน
 description: Thai Green Curry With Chicken, Coconut Milk, Basil And Green Curry Paste
+region: Southeast Asian
+country: Thailand
 servings: 6-8
 methods:
 - Stovetop
-ethnicity_group: Thai
-ethnicity: Thai
 type: Dish
 meat: Chicken
 cut: Any

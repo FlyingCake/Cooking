@@ -2,8 +2,8 @@
 title: Chorizo Lentils
 native: Lentejas Con Chorizo
 description: Spanish-Spiced Lentils With Chorizo Sausage
-ethnicity_group: Spanish
-ethnicity: Spanish
+region: European
+country: Spain
 type: Dish
 meat: Pork
 cut: Sausage

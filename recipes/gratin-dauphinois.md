@@ -1,8 +1,9 @@
 ---
 title: Gratin Dauphinois
 description: Classic French Potato Gratin With Cream And Garlic
-ethnicity_group: French
-ethnicity: Dauphinois
+region: European
+country: France
+style: Dauphiné
 type: Side
 highlight: false
 format: legacy

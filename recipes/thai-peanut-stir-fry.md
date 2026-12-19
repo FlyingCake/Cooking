@@ -1,8 +1,9 @@
 ---
 title: Thai Peanut Stir-Fry
 description: Rice Noodles And Shrimp Tossed In A Creamy Thai-Inspired Peanut Sauce
-ethnicity_group: Thai
-ethnicity: Thai
+region: North American
+country: USA
+influences: [Thailand]
 type: Dish
 meat: Multi
 highlight: false

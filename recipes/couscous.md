@@ -1,8 +1,8 @@
 ---
 title: Couscous
 description: Couscous With Sweet Apricots, Onions, Spices And Almonds
-ethnicity_group: North African
-ethnicity: Moroccan
+region: North African
+country: Morocco
 type: Side
 highlight: false
 format: legacy

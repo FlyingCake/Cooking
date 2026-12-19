@@ -2,10 +2,10 @@
 title: Pernil
 native: Pernil De Cerdo
 description: Tender, Garlic-Marinated Puerto Rican Roast Pork With Crispy Skin
+region: Caribbean
+country: Puerto Rico
 methods:
 - Oven Roasted
-ethnicity_group: Caribbean
-ethnicity: Puerto Rican
 type: Dish
 meat: Pork
 cut: Pork Picnic Shoulder (Bone-in)

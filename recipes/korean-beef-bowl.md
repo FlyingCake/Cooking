@@ -1,11 +1,12 @@
 ---
 title: Korean Beef Bowl
 description: Savory-Sweet Korean Beef Over Steamed Rice
+region: North American
+country: USA
+influences: [Korea]
 servings: 4-6
 methods:
 - Stovetop
-ethnicity_group: Korean
-ethnicity: Korean
 type: Dish
 meat: Beef
 cut: Ground Beef

@@ -2,11 +2,12 @@
 title: Mapo Tofu
 native: 麻婆豆腐
 description: Sichuanese Tofu With Pork, Fermented Chili Bean Paste, Sichuan Peppercorns
+region: East Asian
+country: China
+style: Sichuan
 servings: 4-6
 methods:
 - Stovetop
-ethnicity_group: Chinese
-ethnicity: Sichuan
 type: Dish
 meat: Pork / Tofu
 alternative: Beef

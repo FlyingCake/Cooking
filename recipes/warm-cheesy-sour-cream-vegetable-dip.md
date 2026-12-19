@@ -1,8 +1,8 @@
 ---
 title: Warm Cheesy Sour Cream Vegetable Dip
 description: Creamy Baked Sour Cream Dip With Melted Cheese
-ethnicity_group: Multiethnic
-ethnicity: Multiethnic
+region: North American
+country: USA
 type: Dip
 highlight: false
 format: legacy

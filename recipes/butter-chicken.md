@@ -2,11 +2,12 @@
 title: Butter Chicken
 native: बटर चिकन
 description: Creamy North Indian Chicken Curry With Tomato, Cream And aromatic Spices
+region: South Asian
+country: India
+style: Punjabi
 servings: 4-6
 methods:
 - Stovetop
-ethnicity_group: Indian
-ethnicity: North Indian
 type: Dish
 meat: Chicken
 cut: Thigh

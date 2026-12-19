@@ -1,8 +1,8 @@
 ---
 title: Polish Sausage, Potatoes & Onions
 description: Pan-Fried Garlic Sausage with Crispy Potatoes, Caramelized Onions And Mustard
-ethnicity_group: Polish
-ethnicity: Polish
+region: European
+country: Poland
 type: Dish
 meat: Pork
 cut: Sausage

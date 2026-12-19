@@ -2,11 +2,11 @@
 title: Taiwanese Beef Noodle Soup
 native: 台湾牛肉面
 description: Taiwanese Braised Beef Noodle Soup
+region: East Asian
+country: Taiwan
 servings: 4-6
 methods:
 - Pressure Cooker
-ethnicity_group: Chinese
-ethnicity: Taiwanese
 type: Dish
 meat: Beef
 cut: Any

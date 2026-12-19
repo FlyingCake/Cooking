@@ -2,11 +2,12 @@
 title: Chicken Mughlai
 native: मुर्ग़ मुग़लई
 description: Mughlai-Style Chicken Curry With Cream, Yogurt, Cashews And Almonds
+region: South Asian
+country: India
+style: Mughlai
 servings: 6-8
 methods:
 - Stovetop
-ethnicity_group: Indian
-ethnicity: North Indian
 type: Dish
 meat: Chicken
 highlight: false

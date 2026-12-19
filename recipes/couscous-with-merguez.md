@@ -2,8 +2,8 @@
 title: Couscous with Merguez
 native: كسكس بالمرقاز
 description: A Spiced Semolina Couscous Served With Lamb or Beef Merguez Sausages
-ethnicity_group: North African
-ethnicity: Moroccan
+region: North African
+country: Morocco
 type: Dish
 meat: Lamb
 alternative: Chicken

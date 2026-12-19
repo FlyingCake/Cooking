@@ -2,8 +2,8 @@
 title: Chicken Paprikash
 native: Csirkepaprikás
 description: Hungarian Braised Chicken In A Creamy Paprika Sauce
-ethnicity_group: Hungarian
-ethnicity: Hungarian
+region: European
+country: Hungary
 type: Dish
 meat: Chicken
 cut: Thigh

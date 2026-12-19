@@ -2,8 +2,8 @@
 title: Toum
 native: توم
 description: Lebanese Garlic Sauce
-ethnicity_group: Middle Eastern
-ethnicity: Lebanese
+region: Middle Eastern
+country: Lebanon
 type: Sauce
 highlight: false
 format: legacy

@@ -1,8 +1,9 @@
 ---
 title: Quiche
 description: French Savory Egg Custard Tart
-ethnicity_group: French
-ethnicity: Lorraine
+region: European
+country: France
+style: Lorraine
 type: Breakfast
 meat: Egg
 highlight: false

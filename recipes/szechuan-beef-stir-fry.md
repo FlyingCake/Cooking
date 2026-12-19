@@ -2,8 +2,9 @@
 title: Szechuan Beef Stir Fry
 native: 四川牛肉
 description: Spicy Stir-Fried Beef with Chilies and Szechuan Peppercorns
-ethnicity_group: Chinese
-ethnicity: Sichuan
+region: East Asian
+country: China
+style: Sichuan
 type: Dish
 meat: Beef
 cut: Round

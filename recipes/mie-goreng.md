@@ -1,8 +1,8 @@
 ---
 title: Mie Goreng
 description: Indonesian Stir-Fried Noodles With Sweet Soy Sauce
-ethnicity_group: Indonesian
-ethnicity: Indonesian
+region: Southeast Asian
+country: Indonesia
 type: Dish
 meat: Chicken
 cut: Any

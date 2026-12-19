@@ -1,11 +1,12 @@
 ---
 title: Creamy Dijon Chicken (Poulet à la Moutarde)
 description: Pan-Seared Chicken Thighs In A Rich French Dijon Mustard Cream Sauce
+region: European
+country: France
+style: Burgundy
 servings: 4-6
 methods:
 - Stovetop
-ethnicity_group: French
-ethnicity: French
 type: Dish
 meat: Chicken
 highlight: false

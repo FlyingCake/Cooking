@@ -1,8 +1,9 @@
 ---
 title: Hyderabadi Chicken Biryani
 description: Layered Dum Biryani With Saffron Rice, Crispy Fried Onions, Ghee And Fresh Mint
-ethnicity_group: Indian
-ethnicity: Indian
+region: South Asian
+country: India
+style: Hyderabadi
 type: Dish
 meat: Chicken
 cut: Any

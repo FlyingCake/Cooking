@@ -2,8 +2,9 @@
 title: Kung Pao Chicken
 native: 宫保鸡丁
 description: Sichuan Stir-Fried Chicken with Peanuts and Chili Peppers
-ethnicity_group: Chinese
-ethnicity: Sichuan
+region: East Asian
+country: China
+style: Sichuan
 type: Dish
 meat: Chicken
 cut: Any

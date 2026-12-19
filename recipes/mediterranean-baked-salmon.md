@@ -1,8 +1,9 @@
 ---
 title: Mediterranean Baked Salmon
 description: Baked Salmon With Feta, Sun-Dried Tomatoes And Mediterranean Herbs
-ethnicity_group: Multiethnic
-ethnicity: Multiethnic
+region: North American
+country: USA
+influences: [Greece]
 type: Dish
 meat: Salmon
 cut: Salmon

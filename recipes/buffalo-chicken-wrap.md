@@ -1,8 +1,8 @@
 ---
 title: Buffalo Chicken Wrap
 description: Spicy Buffalo Chicken With Lettuce And Creamy Dressing
-ethnicity_group: American
-ethnicity: American
+region: North American
+country: USA
 type: Dish
 meat: Chicken
 cut: Any

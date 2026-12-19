@@ -1,8 +1,10 @@
 ---
 title: Chicken Tikka Masala
 description: Creamy Tomato Spiced Chicken Curry
-ethnicity_group: British
-ethnicity: British-Indian
+region: European
+country: UK
+style: Scottish
+influences: [India]
 type: Dish
 meat: Chicken
 highlight: true

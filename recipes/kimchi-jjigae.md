@@ -2,8 +2,8 @@
 title: Kimchi Jjigae
 native: 김치찌개
 description: Spicy Kimchi Stew
-ethnicity_group: Korean
-ethnicity: Korean
+region: East Asian
+country: Korea
 type: Dish
 meat: Pork
 alternative: Chicken

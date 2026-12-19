@@ -2,8 +2,8 @@
 title: Lo Mein
 native: 捞面
 description: Soft Tossed Noodles with Vegetables and Savory Sauce
-ethnicity_group: Chinese
-ethnicity: Chinese
+region: East Asian
+country: China
 type: Dish
 meat: Pork
 cut: Any

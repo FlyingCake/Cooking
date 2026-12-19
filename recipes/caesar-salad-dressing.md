@@ -1,8 +1,9 @@
 ---
 title: Caesar Salad Dressing
 description: Creamy Garlic and Anchovy Dressing
-ethnicity_group: Italian
-ethnicity: Italian
+region: Latin American
+country: Mexico
+influences: [Italy, USA]
 type: Dressing
 highlight: false
 format: legacy

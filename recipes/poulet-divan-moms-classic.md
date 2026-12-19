@@ -2,8 +2,9 @@
 title: Poulet Divan
 variant: Mom's Classic
 description: Creamy Chicken And Broccoli Casserole With Breadcrumbs
-ethnicity_group: French
-ethnicity: French
+region: North American
+country: USA
+influences: [France]
 type: Dish
 meat: Chicken
 cut: Whole Cooked Chicken /Thigh / Breast

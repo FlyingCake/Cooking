@@ -4,8 +4,8 @@ native: Nước Chấm
 also_known_as:
 - Vietnamese Dipping Sauce
 description: Vietnamese Sweet, Tangy & Savory Dipping Sauce
-ethnicity_group: Vietnamese
-ethnicity: Vietnamese
+region: Southeast Asian
+country: Vietnam
 type: Condiment
 highlight: false
 format: legacy

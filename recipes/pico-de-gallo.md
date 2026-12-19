@@ -1,8 +1,8 @@
 ---
 title: Pico De Gallo
 description: Fresh Mexican Tomato Salsa
-ethnicity_group: Mexican
-ethnicity: Mexican
+region: Latin American
+country: Mexico
 type: Side
 highlight: false
 format: legacy

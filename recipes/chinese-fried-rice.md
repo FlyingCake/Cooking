@@ -2,8 +2,8 @@
 title: Chinese Fried Rice
 native: 炒饭
 description: Stir-Fried Rice with Vegetables, Egg, and Soy Sauce
-ethnicity_group: Chinese
-ethnicity: Chinese
+region: East Asian
+country: China
 type: Dish
 meat: Chicken
 cut: Any

@@ -5,6 +5,9 @@ Usage: python tools/build.py
 """
 import os, re, json, glob, shutil
 import yaml, csv, html
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from taxonomy import COUNTRY_REGION
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATS = {'protein', 'carb', 'produce'}
@@ -39,6 +42,10 @@ def parse(path):
             grp['items'].append({'k': 'step', 't': m.group(1).strip()}); continue
         grp['items'].append({'k': 'p', 't': line.strip()})
     meta.pop('google_doc', None)  # private link, not published
+    # every country and region the dish belongs to, influences included (used by the site filters)
+    cs = [c for c in [meta.get('country'), *(meta.get('influences') or [])] if c]
+    meta['countries'] = list(dict.fromkeys(cs))
+    meta['regions'] = list(dict.fromkeys(r for r in [meta.get('region'), *(COUNTRY_REGION.get(c) for c in cs)] if r))
     meta['slug'] = os.path.splitext(os.path.basename(path))[0]
     meta['sections'] = sections
     return meta
@@ -110,13 +117,15 @@ def main():
         pages['note-' + os.path.splitext(os.path.basename(f))[0]] = md_page(f)
     pages['kitchen-notes'] = {'title': 'Kitchen Notes', 'html': '<p>Notes that are not recipes: equipment, techniques, experiments.</p><ul class="plain">' +
         ''.join(f'<li><a href="#{k}">{html.escape(v["title"])}</a></li>' for k, v in pages.items() if k.startswith('note-')) + '</ul>'}
+    with open(os.path.join(dist, 'regions.json'), 'w', encoding='utf-8') as fh:
+        json.dump(COUNTRY_REGION, fh, ensure_ascii=False)
     with open(os.path.join(dist, 'pages.json'), 'w', encoding='utf-8') as fh:
         json.dump(pages, fh, ensure_ascii=False)
     # spreadsheet-style index (replaces the hand-kept Dish Summary)
-    cols = ['title', 'native', 'methods', 'meat', 'alternative', 'cut', 'ethnicity_group', 'ethnicity', 'type', 'highlight', 'format', 'status']
+    cols = ['title', 'native', 'methods', 'meat', 'alternative', 'cut', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format', 'status']
     with open(os.path.join(dist, 'dish-summary.csv'), 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(['slug'] + cols)
-        for r in sorted(recipes, key=lambda r: (r.get('ethnicity_group') or 'zz', r['title'])):
+        for r in sorted(recipes, key=lambda r: (r.get('region') or 'zz', r.get('country') or '', r['title'])):
             w.writerow([r['slug']] + [', '.join(map(str, r[c])) if isinstance(r.get(c), list) else r.get(c, '') for c in cols])
     for f in glob.glob(os.path.join(ROOT, 'site', '*')):
         shutil.copy(f, dist)

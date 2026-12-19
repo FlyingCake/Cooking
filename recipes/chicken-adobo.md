@@ -1,11 +1,11 @@
 ---
 title: Chicken Adobo
 description: Filipino Braised Chicken In Soy Sauce, Vinegar And Garlic
+region: Southeast Asian
+country: Philippines
 servings: 4-6
 methods:
 - Stovetop
-ethnicity_group: Filipino
-ethnicity: Filipino
 type: Dish
 meat: Chicken
 cut: Thigh

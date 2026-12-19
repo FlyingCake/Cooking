@@ -1,8 +1,9 @@
 ---
 title: Gumbo
 description: Louisiana Stew with Roux, Chicken and Andouille Sausage
-ethnicity_group: Creole / Cajun
-ethnicity: Cajun
+region: North American
+country: USA
+style: Cajun
 type: Dish
 meat: Multi
 cut: Sausage / Chicken

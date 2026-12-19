@@ -4,8 +4,8 @@ native: Bún Thịt Nướng
 also_known_as:
 - Grilled Pork Vermicelli Bowl
 description: Vietnamese Grilled Pork Over Vermicelli Noodles
-ethnicity_group: Vietnamese
-ethnicity: Vietnamese
+region: Southeast Asian
+country: Vietnam
 type: Dish
 meat: Pork
 cut: Tenderloin / Loin

@@ -2,8 +2,8 @@
 title: Shogayaki
 native: 生姜焼き
 description: Japanese Ginger Pork
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
 type: Dish
 meat: Pork
 cut: Pork Loin

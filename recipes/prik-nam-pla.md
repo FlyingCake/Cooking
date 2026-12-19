@@ -2,8 +2,8 @@
 title: Prik Nam Pla
 native: พริกน้ำปลา
 description: Thai Chili Fish Sauce Condiment
-ethnicity_group: Thai
-ethnicity: Thai
+region: Southeast Asian
+country: Thailand
 type: Condiment
 highlight: false
 format: legacy

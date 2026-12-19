@@ -2,8 +2,9 @@
 title: Chicken Shawarma
 native: شاورما دجاج
 description: Lemon Garlic Chicken With Cumin, Coriander And Smoked Paprika
-ethnicity_group: Middle Eastern
-ethnicity: Middle Eastern
+region: Middle Eastern
+country: Lebanon
+influences: [Turkey]
 type: Dish
 meat: Chicken
 cut: Thigh / Breast

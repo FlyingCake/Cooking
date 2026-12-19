@@ -2,8 +2,8 @@
 title: Pickled Red Onions
 native: Cebollas Rojas Encurtidas
 description: Puerto Rican-Style Pickled Red Onions
-ethnicity_group: Caribbean
-ethnicity: Puerto Rican
+region: Caribbean
+country: Puerto Rico
 type: Side
 highlight: false
 format: legacy

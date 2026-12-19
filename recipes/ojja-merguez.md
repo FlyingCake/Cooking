@@ -2,8 +2,8 @@
 title: Ojja Merguez
 native: عجة مرقاز
 description: Spicy Tunisian Tomato And Egg Skillet With Merguez Sausage
-ethnicity_group: North African
-ethnicity: Tunisian
+region: North African
+country: Tunisia
 type: Dish
 meat: Multi
 cut: Merguez Sausage

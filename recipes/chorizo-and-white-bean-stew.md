@@ -1,8 +1,8 @@
 ---
 title: Chorizo And White Bean Stew
 description: Smoky Spanish-style Bean Stew Finished With Tender Spinach
-ethnicity_group: Multiethnic
-ethnicity: Multiethnic
+region: European
+country: Spain
 type: Dish
 meat: Pork
 cut: Sausage

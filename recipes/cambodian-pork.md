@@ -1,8 +1,8 @@
 ---
 title: Cambodian Pork
 description: Meat with Leeks and Rice
-ethnicity_group: Cambodian
-ethnicity: Cambodian
+region: Southeast Asian
+country: Cambodia
 type: Dish
 meat: Pork
 alternative: Beef

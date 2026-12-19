@@ -1,8 +1,8 @@
 ---
 title: Ham And Cauliflower Casserole
 description: Creamy Cheesy Cauliflower And Ham Bake
-ethnicity_group: North American
-ethnicity: North American
+region: North American
+country: USA
 type: Dish
 meat: Pork
 cut: Ham

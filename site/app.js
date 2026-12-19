@@ -10,14 +10,16 @@ const fullTitle = r => r.title + (r.native ? ` (${r.native})` : '');
 const split = v => (v ? String(v).split(/\s*\/\s*/) : []);
 
 const FACETS = {
-  ethnicity_group: r => r.ethnicity_group ? [r.ethnicity_group] : ['Other'],
+  region: r => r.regions || [],
+  country: r => r.countries || [],
+  style: r => r.style ? [r.style] : [],
   type: r => r.type ? [r.type] : [],
   meat: r => split(r.meat).map(m => m === 'Multi' ? 'Multiple' : m),
   methods: r => r.methods || [],
 };
-const state = { q: '', sel: {ethnicity_group: [], type: [], meat: [], methods: []}, highlight: false, legacy: false };
-try { Object.assign(state, JSON.parse(localStorage.getItem('recipe-filters') || '{}'), { q: '' }); } catch (e) {}
-state.view ??= 'cards'; state.sort ??= { col: 'ethnicity_group', dir: 1 };
+const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: [], methods: []}, highlight: false, legacy: false };
+try { const saved = JSON.parse(localStorage.getItem('recipe-filters') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; } catch (e) {}
+state.view ??= 'cards'; if (!state.sort || state.sort.col.startsWith('ethnicity')) state.sort = { col: 'region', dir: 1 };
 const save = () => { try { localStorage.setItem('recipe-filters', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, view: state.view, sort: state.sort })); } catch (e) {} };
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
@@ -25,14 +27,16 @@ const COLS = [
   ['methods', 'Cooking Method', r => (r.methods || []).join(', ')],
   ['meat', 'Meat', r => r.meat || ''],
   ['cut', 'Cut', r => r.cut || ''],
-  ['ethnicity_group', 'Ethnicity Group', r => r.ethnicity_group || ''],
-  ['ethnicity', 'Ethnicity', r => r.ethnicity || ''],
+  ['region', 'Region', r => r.region || ''],
+  ['country', 'Country', r => r.country || ''],
+  ['style', 'Style', r => r.style || ''],
+  ['influences', 'Influences', r => (r.influences || []).join(', ')],
   ['type', 'Type', r => r.type || ''],
   ['highlight', 'Highlight', r => r.highlight ? 'Yes' : 'No'],
   ['format', 'Format', r => r.status === 'draft' ? 'Draft' : r.format === 'legacy' ? 'Old' : 'Current'],
 ];
 function renderTable() {
-  const c = COLS.find(x => x[0] === state.sort.col) || COLS[6], d = state.sort.dir;
+  const c = COLS.find(x => x[0] === state.sort.col) || COLS[5], d = state.sort.dir;
   const rows = [...shown].sort((a, b) => { const x = c[2](a), y = c[2](b); if (!x !== !y) return x ? -1 : 1; return (x.localeCompare(y) || a.title.localeCompare(b.title)) * d; });
   return `<div class="tablewrap"><table class="dt"><thead><tr>${COLS.map(([k, l]) =>
     `<th data-sort="${k}" aria-sort="${k === c[0] ? (d > 0 ? 'ascending' : 'descending') : 'none'}" tabindex="0">${l}</th>`).join('')}</tr></thead><tbody>${
@@ -42,9 +46,10 @@ function renderTable() {
 
 let recipes = [];
 let pages = {};
+let regionOfCountry = {};
 const bySlug = {};
 
-const haystack = r => [r.title, r.native, ...(r.also_known_as || []), r.description, r.ethnicity, r.ethnicity_group, r.type, r.meat, r.cut,
+const haystack = r => [r.title, r.native, ...(r.also_known_as || []), r.description, r.region, r.country, r.style, ...(r.influences || []), r.type, r.meat, r.cut,
   ...(r.sections || []).filter(s => s.name === 'Ingredients').flatMap(s => s.groups.flatMap(g => g.items.map(i => i.t)))]
   .filter(Boolean).join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
@@ -67,7 +72,14 @@ function renderChips() {
   for (const f in FACETS) {
     const counts = {};
     recipes.filter(r => matches(r, f)).forEach(r => FACETS[f](r).forEach(v => counts[v] = (counts[v] || 0) + 1));
-    const all = [...new Set(recipes.flatMap(FACETS[f]))].sort((a, b) => a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b));
+    let all = [...new Set(recipes.flatMap(FACETS[f]))].sort((a, b) => a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b));
+    // nested: countries only for the chosen regions, styles only for the chosen countries
+    if (f === 'country' && state.sel.region.length)
+      all = all.filter(v => state.sel.country.includes(v) || state.sel.region.includes(regionOfCountry[v]));
+    if (f === 'style') {
+      all = state.sel.country.length ? all.filter(v => state.sel.style.includes(v) || recipes.some(r => r.style === v && state.sel.country.includes(r.country))) : [];
+      $('f-style').closest('.frow').hidden = !all.length;
+    }
     $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
   }
   $('f-highlight').setAttribute('aria-pressed', state.highlight);
@@ -82,7 +94,7 @@ function card(r) {
     ${r.description ? `<p class="d">${esc(r.description)}</p>` : ''}
     <div class="meta">
       ${r.highlight ? '<span class="hl">Highlight</span>' : ''}
-      ${r.ethnicity ? `<span>${esc(r.ethnicity)}</span>` : ''}
+      ${r.country ? `<span>${esc(r.style ? `${r.style}, ${r.country}` : r.country)}</span>` : ''}
       ${r.type ? `<span>${esc(r.type)}</span>` : ''}
       ${r.meat ? `<span>${esc(r.meat)}</span>` : ''}
       ${tags.map(t => `<span>${esc(t)}</span>`).join('')}
@@ -96,15 +108,17 @@ let shown = [];
 function renderList() {
   shown = recipes.filter(r => matches(r));
   $('count').textContent = shown.length === recipes.length
-    ? `${recipes.length} recipes from ${new Set(recipes.map(r => r.ethnicity_group || 'Other')).size} cuisines, filtered by cuisine, type, protein and method.`
+    ? `${recipes.length} recipes from ${new Set(recipes.map(r => r.country)).size} countries, filtered by region, country, type, protein and method.`
     : `Showing ${shown.length} of ${recipes.length} recipes.`;
   const groups = {};
-  shown.forEach(r => (groups[r.ethnicity_group || 'Other'] ??= []).push(r));
-  const keys = Object.keys(groups).sort((a, b) => a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b));
+  // cards are grouped by country, countries ordered by region
+  const regionOf = {};
+  shown.forEach(r => { const k = r.country || 'Other'; regionOf[k] = r.region || 'zz'; (groups[k] ??= []).push(r); });
+  const keys = Object.keys(groups).sort((a, b) => regionOf[a].localeCompare(regionOf[b]) || a.localeCompare(b));
   $('v-cards').setAttribute('aria-pressed', state.view === 'cards');
   $('v-table').setAttribute('aria-pressed', state.view === 'table');
   if (state.view === 'table') { $('list').innerHTML = shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>'; renderChips(); return; }
-  $('list').innerHTML = keys.length ? keys.map(k => `<section class="group"><h2>${esc(k)} <small>${groups[k].length}</small></h2>
+  $('list').innerHTML = keys.length ? keys.map(k => `<section class="group"><h2>${esc(k)} <small>${esc(regionOf[k] === 'zz' ? '' : regionOf[k])} · ${groups[k].length}</small></h2>
     <div class="grid">${groups[k].map(card).join('')}</div></section>`).join('')
     : '<p class="empty">No recipe matches these filters.</p>';
   renderChips();
@@ -112,7 +126,8 @@ function renderList() {
 
 function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
-  const facts = [r.ethnicity && r.ethnicity !== r.ethnicity_group ? `${r.ethnicity} (${r.ethnicity_group})` : r.ethnicity_group,
+  const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
+    r.influences && r.influences.length && `Influences: ${r.influences.join(', ')}`,
     r.type, r.meat && (r.cut && r.cut !== 'Any' ? `${r.meat}, ${r.cut}` : r.meat), r.active_time && `Active ${r.active_time}`, r.total_time && `Total ${r.total_time}`,
     r.spice != null && `Spice ${r.spice}/3`, r.keeps && `Keeps: ${r.keeps}`].filter(Boolean);
   const sec = s => {
@@ -173,6 +188,10 @@ document.addEventListener('click', e => {
   if (chip) {
     const list = state.sel[chip.dataset.f], v = chip.dataset.v, i = list.indexOf(v);
     i < 0 ? list.push(v) : list.splice(i, 1);
+    // keep the nested filters consistent: drop countries outside the chosen regions, styles outside the chosen countries
+    const sel = state.sel;
+    if (sel.region.length) sel.country = sel.country.filter(c => sel.region.includes(regionOfCountry[c]));
+    sel.style = sel.country.length ? sel.style.filter(st => recipes.some(r => r.style === st && sel.country.includes(r.country))) : [];
     save(); renderList(); return;
   }
   if (e.target.id === 'v-cards' || e.target.id === 'v-table') { state.view = e.target.id.slice(2); save(); renderList(); return; }
@@ -196,8 +215,9 @@ $('q').addEventListener('input', e => { state.q = e.target.value.trim(); if (loc
 addEventListener('hashchange', route);
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('th[data-sort]')) e.target.click(); });
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
-  Dish: fullTitle(r), Description: r.description || '', Cuisine: r.ethnicity || '', Type: r.type || '', Protein: r.meat || '', Servings: r.servings || '' }))));
+  Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: r.meat || '', Servings: r.servings || '' }))));
 
+fetch('regions.json').then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
 fetch('pages.json').then(res => res.json()).then(p => { pages = p; route(); }).catch(() => {});
 fetch('recipes.json').then(res => res.json()).then(data => {
   recipes = data;

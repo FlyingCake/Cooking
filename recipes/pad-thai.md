@@ -2,8 +2,8 @@
 title: Pad Thai
 native: ผัดไทย
 description: Classic Thai Stir-Fried Noodles With Tamarind And Peanuts
-ethnicity_group: Thai
-ethnicity: Thai
+region: Southeast Asian
+country: Thailand
 type: Dish
 meat: Chicken
 alternative: Shrimp

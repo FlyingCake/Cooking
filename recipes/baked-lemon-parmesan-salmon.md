@@ -1,8 +1,8 @@
 ---
 title: Baked Lemon Parmesan Salmon
 description: Salmon And Asparagus Baked In Foil With Garlic Lemon Butter And Parmesan
-ethnicity_group: Multiethnic
-ethnicity: Multiethnic
+region: North American
+country: USA
 type: Dish
 meat: Salmon
 cut: Salmon

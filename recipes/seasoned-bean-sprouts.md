@@ -4,8 +4,8 @@ native: 콩나물무침
 also_known_as:
 - Seasoned Bean Sprouts
 description: Seasoned Soybean Sprouts
-ethnicity_group: Korean
-ethnicity: Korean
+region: East Asian
+country: Korea
 type: Side
 highlight: false
 format: legacy

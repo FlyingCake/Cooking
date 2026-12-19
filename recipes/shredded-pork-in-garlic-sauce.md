@@ -2,8 +2,9 @@
 title: Shredded Pork in Garlic Sauce
 native: 鱼香肉丝
 description: Tender Shredded Pork Cooked in a Rich Garlicky Sauce
-ethnicity_group: Chinese
-ethnicity: Sichuan
+region: East Asian
+country: China
+style: Sichuan
 type: Dish
 meat: Pork
 cut: Any

@@ -1,6 +1,9 @@
 ---
 title: Broccoli Cheese Gratin
 description: Creamy Baked Broccoli With A Cheese
+region: North American
+country: USA
+influences: [France]
 type: Side
 highlight: false
 format: legacy

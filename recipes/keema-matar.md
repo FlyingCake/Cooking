@@ -2,11 +2,11 @@
 title: Keema Matar
 native: कीमा मटर
 description: Indian Spiced Minced Meat And Green Peas Curry
+region: South Asian
+country: India
 servings: 4-6
 methods:
 - Stovetop
-ethnicity_group: Indian
-ethnicity: Indian
 type: Dish
 meat: Beef
 alternative: Lamb

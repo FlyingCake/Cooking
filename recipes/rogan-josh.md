@@ -2,11 +2,12 @@
 title: Rogan Josh
 native: रोगन जोश
 description: Kashmiri Lamb Curry With Aromatic Whole Spices
+region: South Asian
+country: India
+style: Kashmiri
 servings: 6-8
 methods:
 - Stovetop
-ethnicity_group: Indian
-ethnicity: Kashmiri
 type: Dish
 meat: Lamb
 cut: Lamb Shoulder

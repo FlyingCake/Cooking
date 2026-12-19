@@ -2,8 +2,8 @@
 title: Braised Soy Eggs
 native: 滷蛋
 description: Taiwanese Soy-Braised Eggs with Aromatic Spices
-ethnicity_group: Chinese
-ethnicity: Taiwanese
+region: East Asian
+country: Taiwan
 type: Side
 meat: Egg
 highlight: false

@@ -4,8 +4,9 @@ native: Native Name
 description: Short Title Case Description Of The Dish
 servings: 6-8
 methods: [Stovetop]
-ethnicity_group: Group
-ethnicity: Region
+region: Region
+country: Country
+style: Regional Style   # optional, remove if not needed
 type: Dish
 meat: Chicken
 highlight: false

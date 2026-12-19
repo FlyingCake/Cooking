@@ -2,8 +2,8 @@
 title: Puerto Rican Rice With Pigeon Peas
 native: Arroz Con Gandules
 description: Puerto Rican Rice Made With Pigeon Peas, Sofrito And Sazón
-ethnicity_group: Caribbean
-ethnicity: Puerto Rican
+region: Caribbean
+country: Puerto Rico
 type: Side
 meat: Pork
 cut: Bacon

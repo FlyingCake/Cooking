@@ -4,8 +4,8 @@ native: ข้าวผัด
 also_known_as:
 - Thai Fried Rice
 description: Thai-Style Stir-Fried Rice With Egg And Vegetables
-ethnicity_group: Thai
-ethnicity: Thai
+region: Southeast Asian
+country: Thailand
 type: Dish
 meat: Multi
 cut: Any

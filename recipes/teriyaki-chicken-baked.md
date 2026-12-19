@@ -3,8 +3,8 @@ title: Teriyaki Chicken
 native: 照り焼きチキン
 variant: Baked
 description: Sweet Savory Japanese Soy Glazed Chicken
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
 type: Dish
 meat: Chicken
 cut: Thigh

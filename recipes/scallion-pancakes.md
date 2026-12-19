@@ -2,8 +2,8 @@
 title: Scallion Pancakes
 native: 蔥油餅
 description: Flaky and Chewy Taiwanese Pan-Fried Scallion Flatbreads
-ethnicity_group: Chinese
-ethnicity: Chinese
+region: East Asian
+country: China
 type: Side
 highlight: false
 format: legacy

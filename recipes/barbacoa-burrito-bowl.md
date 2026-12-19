@@ -1,8 +1,9 @@
 ---
 title: Barbacoa Burrito Bowl
 description: Mexican Shredded Beef Rice Bowl
-ethnicity_group: Mexican
-ethnicity: Mexican-American
+region: North American
+country: USA
+influences: [Mexico]
 type: Dish
 meat: Beef
 highlight: false

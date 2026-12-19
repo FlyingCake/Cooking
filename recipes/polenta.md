@@ -1,8 +1,8 @@
 ---
 title: Polenta
 description: Traditional Italian Slow-cooked Cornmeal With Butter And Parmesan
-ethnicity_group: Italian
-ethnicity: Italian
+region: European
+country: Italy
 type: Side
 highlight: false
 format: legacy

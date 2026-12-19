@@ -1,6 +1,8 @@
 ---
 title: Crispy Baked Tofu
 description: Oven Crisped Tofu With A Creamy Peanut Dipping Sauce
+region: North American
+country: USA
 type: Side
 meat: Tofu
 highlight: false

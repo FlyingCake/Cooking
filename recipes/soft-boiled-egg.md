@@ -1,6 +1,8 @@
 ---
 title: Soft-boiled Egg
 description: Tender Whites With Creamy, Jammy Yolks
+region: North American
+country: USA
 type: Side
 meat: Egg
 highlight: false

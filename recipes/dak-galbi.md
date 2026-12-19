@@ -2,8 +2,9 @@
 title: Dak-galbi
 native: 닭갈비
 description: Spicy Korean Stir-Fried Chicken With Cabbage, Sweet Potato And Rice Cakes
-ethnicity_group: Korean
-ethnicity: Korean
+region: East Asian
+country: Korea
+style: Chuncheon
 type: Dish
 meat: Chicken
 cut: Thigh

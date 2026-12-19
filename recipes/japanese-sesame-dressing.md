@@ -2,8 +2,8 @@
 title: Japanese Sesame Dressing
 native: 胡麻ドレッシング
 description: Creamy Japanese Sesame Dressing
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
 type: Dressing
 highlight: true
 format: legacy

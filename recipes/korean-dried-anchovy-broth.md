@@ -4,8 +4,8 @@ native: 멸치육수
 also_known_as:
 - Korean Dried Anchovy Broth
 description: Korean Dried Anchovy Broth
-ethnicity_group: Korean
-ethnicity: Korean
+region: East Asian
+country: Korea
 type: Broth
 highlight: false
 format: legacy

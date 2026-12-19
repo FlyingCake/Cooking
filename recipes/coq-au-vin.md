@@ -1,8 +1,9 @@
 ---
 title: Coq au Vin
 description: Classic French Chicken Braised in Red Wine
-ethnicity_group: French
-ethnicity: French
+region: European
+country: France
+style: Burgundy
 type: Dish
 meat: Chicken
 cut: Any

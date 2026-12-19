@@ -2,8 +2,8 @@
 title: Bariis Iskukaris
 variant: Chicken
 description: Somali Spiced Rice With Meat
-ethnicity_group: Somali
-ethnicity: Somali
+region: Sub-Saharan African
+country: Somalia
 type: Dish
 meat: Chicken
 cut: Any

@@ -2,8 +2,8 @@
 title: Prik Nam Som
 native: พริกน้ำส้ม
 description: Thai Chili Vinegar Condiment
-ethnicity_group: Thai
-ethnicity: Thai
+region: Southeast Asian
+country: Thailand
 type: Condiment
 highlight: false
 format: legacy

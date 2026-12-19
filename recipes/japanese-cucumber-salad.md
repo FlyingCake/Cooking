@@ -2,8 +2,8 @@
 title: Japanese Cucumber Salad
 native: きゅうりの酢の物
 description: Refreshing Japanese Cucumber Salad With A Light Sweet And Tangy Dressing
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
 type: Side
 highlight: false
 format: legacy

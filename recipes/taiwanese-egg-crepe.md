@@ -4,8 +4,8 @@ native: 蛋餅
 also_known_as:
 - Taiwanese Egg Crepe
 description: Taiwanese Egg Crepe With Chewy Scallion Batter
-ethnicity_group: Chinese
-ethnicity: Taiwanese
+region: East Asian
+country: Taiwan
 type: Breakfast
 meat: Egg
 highlight: false

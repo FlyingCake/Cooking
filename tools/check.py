@@ -8,11 +8,13 @@ Exit code 1 when a checked file has errors.
 """
 import sys, os, re, glob
 import yaml
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from taxonomy import COUNTRY_REGION
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UNITS = r'cups?|tablespoons?|teaspoons?|cloves?|cans?|pinch(?:es)?|stalks?|sprigs?|slices?|bunch(?:es)?|pieces?|handfuls?'
 ABBREV = r'\b(tbsp|tsp|tbs|c\.|oz)\b'
-REQUIRED = ['title', 'description', 'ethnicity_group', 'ethnicity', 'type']
+REQUIRED = ['title', 'description', 'region', 'country', 'type']
 SECTIONS_REQUIRED = ['Ingredients', 'Instructions']
 ORDER = ['Ingredients', 'Instructions', 'Notes', 'Related Recipes', 'Used In', 'Sources', 'Pictures']
 
@@ -27,6 +29,19 @@ def check(path):
     for k in REQUIRED:
         if not meta.get(k):
             errs.append(f'metadata: `{k}` missing')
+    c = meta.get('country')
+    if c and c not in COUNTRY_REGION:
+        errs.append(f'metadata: country `{c}` is not in tools/taxonomy.py (add it under its region)')
+    elif c and meta.get('region') != COUNTRY_REGION[c]:
+        errs.append(f'metadata: region should be `{COUNTRY_REGION[c]}` for {c}')
+    infl = meta.get('influences') or []
+    if not isinstance(infl, list):
+        errs.append('metadata: `influences` must be a list, e.g. [India]')
+    else:
+        for i in infl:
+            if i not in COUNTRY_REGION: errs.append(f'metadata: influence `{i}` is not a country in tools/taxonomy.py')
+    for old in ('ethnicity_group', 'ethnicity'):
+        if old in meta: errs.append(f'metadata: `{old}` was replaced by region / country / style')
     if not meta.get('methods'):
         warns.append('metadata: `methods` missing (Stovetop, Oven, No-Cook...)')
     if not meta.get('servings') and not meta.get('yield'):

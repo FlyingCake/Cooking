@@ -2,8 +2,8 @@
 title: Khobz
 native: خبز
 description: Traditional Moroccan Round Bread
-ethnicity_group: North African
-ethnicity: Moroccan
+region: North African
+country: Morocco
 type: Bread
 highlight: false
 format: legacy

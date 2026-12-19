@@ -1,8 +1,9 @@
 ---
 title: Creole Shrimp
 description: Shrimp Cooked in a Rich Spiced Tomato-Based Sauce With Bell Peppers
-ethnicity_group: Creole / Cajun
-ethnicity: Creole
+region: North American
+country: USA
+style: Creole
 type: Dish
 meat: Shrimp
 cut: Shrimp

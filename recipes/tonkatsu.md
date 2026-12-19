@@ -2,8 +2,8 @@
 title: Tonkatsu
 native: とんかつ
 description: Japanese Deep-Fried Breaded Pork Cutlet
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
 type: Dish
 meat: Pork
 cut: Loin

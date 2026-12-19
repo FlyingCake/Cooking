@@ -1,8 +1,9 @@
 ---
 title: Creamy Tuscan Salmon
 description: Pan-Seared Salmon In A Garlic Cream Sauce With Spinach And Tomatoes
-ethnicity_group: Multiethnic
-ethnicity: Italian-American
+region: North American
+country: USA
+influences: [Italy]
 type: Dish
 meat: Salmon
 highlight: false

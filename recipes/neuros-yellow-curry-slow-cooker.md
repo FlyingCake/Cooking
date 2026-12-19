@@ -1,10 +1,10 @@
 ---
 title: Neuro's Yellow Curry (Slow Cooker)
 description: Vegetable Coconut Curry
+region: South Asian
+country: India
 methods:
 - Slow Cooker
-ethnicity_group: Indian
-ethnicity: Indian
 type: Dish
 meat: Chicken
 alternative: Beef

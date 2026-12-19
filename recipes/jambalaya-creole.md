@@ -2,8 +2,9 @@
 title: Jambalaya
 variant: Creole
 description: Spicy One-Pot Rice Dish with Chicken, Sausage, and Shrimp
-ethnicity_group: Creole / Cajun
-ethnicity: Creole
+region: North American
+country: USA
+style: Creole
 type: Dish
 meat: Multi
 cut: Sausage / Chicken / Shrimp

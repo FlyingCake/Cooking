@@ -2,8 +2,8 @@
 title: Niku Soba
 native: 肉蕎麦
 description: Hot Soba Noodles With Sweet Soy-Simmered Beef
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
 type: Dish
 meat: Beef
 cut: Any

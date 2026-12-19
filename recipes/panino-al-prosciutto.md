@@ -1,8 +1,8 @@
 ---
 title: Panino Al Prosciutto
 description: Classic Italian Sandwich With Prosciutto And Fresh Ingredients
-ethnicity_group: Italian
-ethnicity: Italian
+region: European
+country: Italy
 type: Dish
 meat: Pork
 cut: Prosciutto

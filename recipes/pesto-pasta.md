@@ -1,8 +1,9 @@
 ---
 title: Pesto Pasta
 description: Italian Pasta with Basil Pesto and Grilled Chicken
-ethnicity_group: Italian
-ethnicity: Italian
+region: European
+country: Italy
+style: Ligurian
 type: Dish
 meat: Chicken
 cut: Thigh / Breast

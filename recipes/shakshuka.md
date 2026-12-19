@@ -2,8 +2,8 @@
 title: Shakshuka
 native: شَكشُوكَة
 description: Poached Eggs In Spiced Tomato And Pepper Sauce
-ethnicity_group: Middle Eastern
-ethnicity: Middle Eastern
+region: North African
+country: Tunisia
 type: Dish
 meat: Egg
 highlight: false

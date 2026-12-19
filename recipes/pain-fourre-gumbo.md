@@ -1,8 +1,9 @@
 ---
 title: Pain Fourré Gumbo
 description: Québec-style Stuffed Bread Made With Canned Gumbo Soup
-ethnicity_group: Québécois
-ethnicity: Québécois
+region: North American
+country: Canada
+style: Québécois
 type: Dish
 meat: Beef
 cut: Ground Beef

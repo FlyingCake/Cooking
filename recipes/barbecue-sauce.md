@@ -1,8 +1,8 @@
 ---
 title: Barbecue Sauce
 description: Smoky & Slightly Sweet Sauce
-ethnicity_group: American
-ethnicity: American
+region: North American
+country: USA
 type: Sauce
 highlight: false
 format: legacy

@@ -1,8 +1,10 @@
 ---
 title: Blackened Shrimp Tacos With Mango Salsa
 description: Spicy Blackened Shrimp In Warm Tortillas With Fresh Mango Salsa
-ethnicity_group: Multiethnic
-ethnicity: Multiethnic
+region: North American
+country: USA
+style: Cajun
+influences: [Mexico]
 type: Dish
 meat: Shrimp
 alternative: Fish

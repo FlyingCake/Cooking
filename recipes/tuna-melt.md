@@ -1,8 +1,8 @@
 ---
 title: Tuna Melt
 description: Creamy Tuna And Melted Cheese
-ethnicity_group: American
-ethnicity: American
+region: North American
+country: USA
 type: Dish
 meat: Tuna
 highlight: false

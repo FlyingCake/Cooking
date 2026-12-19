@@ -2,8 +2,9 @@
 title: Dan Dan Noodles
 native: 担担面
 description: Sichuan Noodle Dish With a Spicy Savory Sauce
-ethnicity_group: Chinese
-ethnicity: Sichuan
+region: East Asian
+country: China
+style: Sichuan
 type: Dish
 meat: Pork
 cut: Ground Pork

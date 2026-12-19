@@ -2,8 +2,8 @@
 title: Dashi
 native: 出汁
 description: Japanese Umami-Rich Soup Stock
-ethnicity_group: Japanese
-ethnicity: Japanese
+region: East Asian
+country: Japan
 type: Broth
 highlight: false
 format: legacy

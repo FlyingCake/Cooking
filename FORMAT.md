@@ -13,8 +13,10 @@ native: रोगन जोश                   # name in the dish's own langua
 description: Kashmiri Lamb Curry With Aromatic Whole Spices   # Title Case, one line
 servings: 6-8                     # always present for dishes (use `yield:` instead for sauces, spice blends)
 methods: [Stovetop]               # Stovetop, Oven, Pressure Cooker, Slow Cooker, Tagine, Grill, Air Fryer, No-Cook
-ethnicity_group: Indian           # the big group used on the index (Indian, Thai, Mexican, North African...)
-ethnicity: Kashmiri               # the specific region or tradition
+region: South Asian               # broad region, set by the country (see tools/taxonomy.py)
+country: India                    # country most associated with the dish (where it was created)
+style: Kashmiri                   # optional: regional style, only where it matters (Sichuan, Cantonese, Punjabi, Cajun, Lombardy)
+# influences: [India]            # optional, hybrid dishes only: countries of the cuisines it draws on
 type: Dish                        # Dish, Side, Salad, Sauce, Condiment, Dressing, Broth, Base, Spice Blend, Bread, Breakfast, Appetizer, Dessert, Dip
 meat: Lamb                        # main protein (Beef, Chicken, Pork, Lamb, Goat, Duck, Veal, Salmon, Trout, Tuna, Shrimp, Egg, Tofu, Multi) or leave out
 alternative: Goat                 # optional: alternative protein
@@ -29,6 +31,12 @@ spice: 2                          # optional (suggested): 0-3
 keeps: 4 days fridge, freezes well   # optional (suggested): leftovers / batch-cooking info
 ---
 ```
+
+Classification rule: `region` > `country` > `style`. Every recipe gets a real country, never "Multiethnic" or "N/A".
+A hybrid dish takes the country where it was created and lists its source cuisines in `influences`
+(Chicken Tikka Masala: `country: UK`, `style: Scottish`, `influences: [India]`; Egg Roll Bowl: `country: USA`, `influences: [China]`).
+Influences make the dish show up under those countries too. Countries and their regions are listed in `tools/taxonomy.py`;
+add a new country there before using it. The checker reports a country that is missing or a region that doesn't match.
 
 Title rule: the page shows `title (native)`, e.g. **Bibimbap (비빔밥)**, **Cuban Picadillo (Picadillo A La Cubana)**.
 Leave `native` out when the dish has no separate native name (Hamburger, Mie Goreng).

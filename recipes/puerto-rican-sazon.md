@@ -2,9 +2,9 @@
 title: Puerto Rican Sazón
 native: Sazón Puertorriqueño
 description: Savory Spice Blend For Rice, Beans, Stews, Chicken And Pork
+region: Caribbean
+country: Puerto Rico
 yield: Makes About ½ Cup
-ethnicity_group: Caribbean
-ethnicity: Puerto Rican
 type: Spice Blend
 highlight: false
 format: current

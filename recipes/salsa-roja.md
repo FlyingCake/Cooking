@@ -1,8 +1,8 @@
 ---
 title: Salsa Roja
 description: Classic Mexican Red Salsa
-ethnicity_group: Mexican
-ethnicity: Mexican
+region: Latin American
+country: Mexico
 type: Condiment
 highlight: false
 format: legacy

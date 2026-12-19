@@ -4,8 +4,8 @@ native: بطاطا حرّة
 also_known_as:
 - Lebanese Spicy Potatoes
 description: Spicy Garlic Cilantro Potatoes
-ethnicity_group: Middle Eastern
-ethnicity: Lebanese
+region: Middle Eastern
+country: Lebanon
 type: Side
 highlight: false
 format: legacy

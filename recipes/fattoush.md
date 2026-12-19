@@ -2,8 +2,8 @@
 title: Fattoush
 native: فتوش
 description: Lebanese Toasted Pita Salad with Sumac and Lemon Dressing
-ethnicity_group: Middle Eastern
-ethnicity: Lebanese
+region: Middle Eastern
+country: Lebanon
 type: Salad
 highlight: false
 format: legacy

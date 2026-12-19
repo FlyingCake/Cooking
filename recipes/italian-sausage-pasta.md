@@ -1,8 +1,9 @@
 ---
 title: Italian Sausage Pasta
 description: Italian pasta with Savory Sausage in a Rich Tomato Sauce.
-ethnicity_group: Italian
-ethnicity: Italian
+region: North American
+country: USA
+influences: [Italy]
 type: Dish
 meat: Pork
 cut: Sausage

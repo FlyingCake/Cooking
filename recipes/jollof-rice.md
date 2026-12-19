@@ -1,8 +1,8 @@
 ---
 title: Jollof Rice
 description: Classic West African Tomato Rice With Warm Spices
-ethnicity_group: African
-ethnicity: West African
+region: Sub-Saharan African
+country: Nigeria
 type: Dish
 meat: Chicken
 cut: Any

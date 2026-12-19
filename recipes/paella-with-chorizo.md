@@ -2,8 +2,9 @@
 title: Paella With Chorizo
 native: Paella Con Chorizo
 description: Smoky Spanish Rice With Chicken, Chorizo And Saffron
-ethnicity_group: Spanish
-ethnicity: Spanish
+region: European
+country: Spain
+style: Valencian
 type: Dish
 meat: Pork
 alternative: Chicken

@@ -2,8 +2,9 @@
 title: Lamb Korma
 native: लैम्ब कोरमा
 description: North Indian Braised Lamb in Creamy Spiced Curry
-ethnicity_group: Indian
-ethnicity: Indian
+region: South Asian
+country: India
+style: Mughlai
 type: Dish
 meat: Lamb
 cut: Lamb Leg

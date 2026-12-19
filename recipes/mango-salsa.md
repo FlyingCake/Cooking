@@ -1,8 +1,9 @@
 ---
 title: Mango Salsa
 description: Bright, Sweet, Tangy Salsa With A Little Heat
-ethnicity_group: Mexican
-ethnicity: Mexican-Caribbean
+region: North American
+country: USA
+influences: [Mexico]
 type: Side
 highlight: false
 format: legacy

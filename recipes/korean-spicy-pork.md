@@ -4,8 +4,8 @@ native: 제육볶음
 also_known_as:
 - Korean Spicy Pork
 description: Spicy Stir-fried Pork
-ethnicity_group: Korean
-ethnicity: Korean
+region: East Asian
+country: Korea
 type: Dish
 meat: Pork
 cut: Any

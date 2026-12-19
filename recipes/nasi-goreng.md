@@ -1,8 +1,8 @@
 ---
 title: Nasi Goreng
 description: Classic Indonesian Fried Rice
-ethnicity_group: Indonesian
-ethnicity: Indonesian
+region: Southeast Asian
+country: Indonesia
 type: Dish
 meat: Chicken
 alternative: Shrimp

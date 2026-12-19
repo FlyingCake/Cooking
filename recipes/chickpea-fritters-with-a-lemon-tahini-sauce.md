@@ -2,8 +2,8 @@
 title: Chickpea Fritters With A Lemon Tahini Sauce
 native: Ρεβυθοκεφτέδες με σάλτσα ταχίνι
 description: Golden Chickpea Patties Served With Creamy Lemon Tahini Sauce
-ethnicity_group: Greek
-ethnicity: Greek
+region: European
+country: Greece
 type: Appetizer
 highlight: false
 format: legacy

@@ -2,10 +2,10 @@
 title: Beef Stroganoff
 native: Бефстроганов
 description: Tender Beef And Mushrooms In A Creamy Sour Cream Sauce Over Egg Noodles
+region: European
+country: Russia
 methods:
 - Pressure Cooker
-ethnicity_group: Russian
-ethnicity: Russian
 type: Dish
 meat: Beef
 cut: Cubes

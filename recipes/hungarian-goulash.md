@@ -1,10 +1,10 @@
 ---
 title: Hungarian Goulash
 description: Hungarian Stew with Paprika
+region: European
+country: Hungary
 methods:
 - Pressure Cooker
-ethnicity_group: Hungarian
-ethnicity: Hungarian
 type: Dish
 meat: Beef
 cut: Cubes

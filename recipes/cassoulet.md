@@ -1,8 +1,9 @@
 ---
 title: Cassoulet
 description: Slow-cooked White Bean Casserole with Duck, Sausage and Pork
-ethnicity_group: French
-ethnicity: French
+region: European
+country: France
+style: Languedoc
 type: Dish
 meat: Duck
 cut: Any

@@ -1,8 +1,9 @@
 ---
 title: Lemper Ayam
 description: Indonesian Chicken Sticky Rice
-ethnicity_group: Indonesian
-ethnicity: Indonesian
+region: Southeast Asian
+country: Indonesia
+style: Javanese
 type: Dish
 meat: Chicken
 cut: Any

@@ -2,11 +2,12 @@
 title: Czech Szegedin Goulash
 native: Segedínský Guláš
 description: Pork And Sauerkraut Goulash With Sweet Paprika, Caraway And Sour Cream
+region: European
+country: Czechia
+influences: [Hungary]
 servings: 6-8
 methods:
 - Stovetop
-ethnicity_group: Czech
-ethnicity: Czech
 type: Dish
 meat: Pork
 highlight: false

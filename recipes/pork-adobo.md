@@ -1,8 +1,8 @@
 ---
 title: Pork Adobo
 description: Filipino Braised Pork In Soy Sauce, Vinegar And Garlic
-ethnicity_group: Filipino
-ethnicity: Filipino
+region: Southeast Asian
+country: Philippines
 type: Dish
 meat: Pork
 highlight: true

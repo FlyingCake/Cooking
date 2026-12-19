@@ -2,8 +2,8 @@
 title: Chicken Tfaya Tagine
 native: طاجين الدجاج بالتفاية
 description: Moroccan Chicken Tagine with Sweet Caramelized Onion and Raisin Sauce
-ethnicity_group: North African
-ethnicity: Moroccan
+region: North African
+country: Morocco
 type: Dish
 meat: Chicken
 cut: Any

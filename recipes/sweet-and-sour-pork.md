@@ -2,8 +2,9 @@
 title: Sweet And Sour Pork
 native: 咕噜肉
 description: Cantonese Deep-Fried Pork with Pineapple and Tangy Sauce
-ethnicity_group: Chinese
-ethnicity: Cantonese
+region: East Asian
+country: China
+style: Cantonese
 type: Dish
 meat: Pork
 cut: Shoulder

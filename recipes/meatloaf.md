@@ -1,6 +1,8 @@
 ---
 title: Meatloaf
 description: Classic Baked Ground Meat Loaf
+region: North American
+country: USA
 type: Dish
 meat: Pork
 cut: Ground Pork

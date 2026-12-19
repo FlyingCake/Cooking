@@ -1,8 +1,8 @@
 ---
 title: Greek Lamb Roast
 description: Slow-Roasted Greek Lamb with Garlic, Lemon and Herbs
-ethnicity_group: Greek
-ethnicity: Greek
+region: European
+country: Greece
 type: Dish
 meat: Lamb
 cut: Lamb Leg

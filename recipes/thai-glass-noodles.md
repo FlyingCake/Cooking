@@ -4,8 +4,8 @@ native: ผัดวุ้นเส้น
 also_known_as:
 - Thai Glass Noodles
 description: Thai Stir-Fried Glass Noodles With Chicken and Vegetables
-ethnicity_group: Thai
-ethnicity: Thai
+region: Southeast Asian
+country: Thailand
 type: Dish
 meat: Chicken
 cut: Thigh

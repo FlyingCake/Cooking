@@ -4,8 +4,8 @@ native: 오이무침
 also_known_as:
 - Cucumber Salad
 description: Spicy Korean Cucumber Salad
-ethnicity_group: Korean
-ethnicity: Korean
+region: East Asian
+country: Korea
 type: Side
 highlight: false
 format: legacy

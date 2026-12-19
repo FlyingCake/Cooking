@@ -3,8 +3,9 @@ title: Peposo Alla Fornacina
 also_known_as:
 - Peposo
 description: Tuscan Black Pepper and Red Wine Braised Beef
-ethnicity_group: Italian
-ethnicity: Tuscany
+region: European
+country: Italy
+style: Tuscan
 type: Dish
 meat: Beef
 cut: Bottom Blade Roast

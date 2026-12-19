@@ -1,8 +1,8 @@
 ---
 title: Sausage And Sauerkraut
 description: Smoky Sausage Simmered With Tangy Sauerkraut And Onions
-ethnicity_group: German
-ethnicity: German
+region: European
+country: Germany
 type: Dish
 meat: Sausage
 highlight: false

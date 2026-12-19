@@ -1,6 +1,8 @@
 ---
 title: Chicken Stock
 description: Rich Homemade Chicken Cooking Stock
+region: European
+country: France
 type: Broth
 meat: Chicken
 highlight: false

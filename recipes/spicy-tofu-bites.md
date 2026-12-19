@@ -1,8 +1,9 @@
 ---
 title: Spicy Tofu Bites
 description: Crispy Tofu Tossed In Chili Oil With Peanuts And Scallions
-ethnicity_group: Multiethnic
-ethnicity: Multiethnic
+region: North American
+country: USA
+influences: [China]
 type: Side
 meat: Tofu
 highlight: false

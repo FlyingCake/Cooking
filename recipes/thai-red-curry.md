@@ -2,11 +2,11 @@
 title: Thai Red Curry
 native: แกงเผ็ด
 description: Spicy, Aromatic Thai Red Curry With Coconut Milk, Chicken & Vegetables
+region: Southeast Asian
+country: Thailand
 servings: '4'
 methods:
 - Stovetop
-ethnicity_group: Thai
-ethnicity: Thai
 type: Dish
 meat: Chicken
 cut: Thigh

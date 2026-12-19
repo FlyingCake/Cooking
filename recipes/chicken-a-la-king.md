@@ -1,8 +1,8 @@
 ---
 title: Chicken à la King
 description: Chicken In A Creamy Sauce With Mushrooms And Peppers
-ethnicity_group: Multiethnic
-ethnicity: Multiethnic
+region: North American
+country: USA
 type: Dish
 meat: Chicken
 cut: Any

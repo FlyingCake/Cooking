@@ -1,8 +1,9 @@
 ---
 title: Chipotle Chicken
 description: Smoky, Spicy Grilled Chicken In Chipotle Adobo Marinade
-ethnicity_group: Mexican
-ethnicity: Mexican
+region: North American
+country: USA
+influences: [Mexico]
 type: Dish
 meat: Chicken
 cut: Any

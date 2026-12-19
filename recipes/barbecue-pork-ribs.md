@@ -1,8 +1,8 @@
 ---
 title: Barbecue Pork Ribs
 description: Classic Sticky Sweet-Smoky Barbecue Ribs
-ethnicity_group: Multiethnic
-ethnicity: Multiethnic
+region: North American
+country: USA
 type: Dish
 meat: Pork
 cut: Baby Back Ribs / Spare Ribs

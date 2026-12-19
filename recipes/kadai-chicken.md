@@ -2,11 +2,12 @@
 title: Kadai Chicken
 native: कड़ाई चिकन
 description: North Indian-Style Chicken Curry With Tomatoes And Bell Peppers
+region: South Asian
+country: India
+style: Punjabi
 servings: 6-8
 methods:
 - Stovetop
-ethnicity_group: Indian
-ethnicity: Punjabi
 type: Dish
 meat: Chicken
 cut: Chicken

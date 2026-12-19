@@ -1,8 +1,9 @@
 ---
 title: Crêpes
 description: Thin Delicate Pancakes
-ethnicity_group: French
-ethnicity: French
+region: European
+country: France
+style: Breton
 type: Breakfast
 highlight: false
 format: legacy

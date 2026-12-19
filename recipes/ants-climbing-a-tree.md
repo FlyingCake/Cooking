@@ -2,8 +2,9 @@
 title: Ants Climbing a Tree
 native: 蚂蚁上树
 description: Spicy Sichuan Glass Noodles with Ground Pork
-ethnicity_group: Chinese
-ethnicity: Sichuan
+region: East Asian
+country: China
+style: Sichuan
 type: Dish
 meat: Pork
 cut: Ground Pork

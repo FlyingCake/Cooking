@@ -1,8 +1,10 @@
 ---
 title: Taco Bowl
 description: Seasoned Ground Beef With Rice, Beans And Fresh Toppings
-ethnicity_group: Mexican
-ethnicity: Mexican
+region: North American
+country: USA
+style: Tex-Mex
+influences: [Mexico]
 type: Dish
 meat: Beef
 cut: Ground Beef

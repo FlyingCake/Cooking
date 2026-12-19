@@ -2,11 +2,11 @@
 title: Spanish Potato Omelette
 native: Tortilla Española
 description: Classic Spanish Potato And Onion Omelette
+region: European
+country: Spain
 servings: 4-6
 methods:
 - Stovetop
-ethnicity_group: Spanish
-ethnicity: Spanish
 type: Dish
 meat: Egg
 highlight: false

@@ -1,6 +1,8 @@
 ---
 title: Creamy Salad Dressing
 description: Tangy Mustard And Mayo Vinaigrette With A Touch Of Honey
+region: North American
+country: USA
 type: Dressing
 highlight: false
 format: legacy

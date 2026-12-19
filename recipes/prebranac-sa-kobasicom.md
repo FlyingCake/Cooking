@@ -1,8 +1,8 @@
 ---
 title: Prebranac Sa Kobasicom
 description: Serbian Baked Beans With Sausage
-ethnicity_group: Serbian
-ethnicity: Serbian
+region: European
+country: Serbia
 type: Dish
 meat: Pork
 cut: Sausage

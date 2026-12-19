@@ -1,8 +1,9 @@
 ---
 title: Egg Roll Bowl
 description: Stir-Fried Ground Pork and Cabbage with Asian Seasoning
-ethnicity_group: Chinese-American
-ethnicity: Chinese-American
+region: North American
+country: USA
+influences: [China]
 type: Dish
 meat: Pork
 alternative: Beef

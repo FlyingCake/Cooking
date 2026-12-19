@@ -3,12 +3,13 @@ title: Oyakodon
 native: 親子丼
 variant: Ttukbaegi
 description: Japanese Chicken And Egg Rice Bowl
+region: East Asian
+country: Japan
+influences: [Korea]
 yield: Single Serving
 methods:
 - Stovetop
 - Ttukbaegi
-ethnicity_group: Japanese
-ethnicity: Japanese
 type: Dish
 meat: Chicken
 cut: Thigh / Breast

@@ -3,11 +3,11 @@ title: Oyakodon
 native: 親子丼
 variant: Pan
 description: Japanese Chicken And Egg Rice Bowl
+region: East Asian
+country: Japan
 methods:
 - Stovetop
 - Pan
-ethnicity_group: Japanese
-ethnicity: Japanese
 type: Dish
 meat: Chicken
 cut: Thigh / Breast

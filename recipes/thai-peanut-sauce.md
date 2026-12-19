@@ -2,8 +2,8 @@
 title: Thai Peanut Sauce
 native: น้ำจิ้มถั่วลิสง
 description: Creamy and Savory Sauce Made From Peanuts
-ethnicity_group: Thai
-ethnicity: Thai
+region: Southeast Asian
+country: Thailand
 type: Sauce
 highlight: false
 format: legacy

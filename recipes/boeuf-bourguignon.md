@@ -1,8 +1,9 @@
 ---
 title: Boeuf Bourguignon
 description: Classic French Beef Stew Braised In Red Wine
-ethnicity_group: French
-ethnicity: French
+region: European
+country: France
+style: Burgundy
 type: Dish
 meat: Beef
 cut: Beef Cubes

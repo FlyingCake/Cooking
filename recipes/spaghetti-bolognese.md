@@ -1,8 +1,9 @@
 ---
 title: Spaghetti Bolognese
 description: Italian Pasta with Rich Tomato and Ground Meat Sauce
-ethnicity_group: Italian
-ethnicity: Italian
+region: European
+country: Italy
+style: Emilian
 type: Dish
 meat: Beef
 cut: Ground Beef

@@ -1,8 +1,9 @@
 ---
 title: Risotto Alla Milanese
 description: Creamy Saffron Risotto From Milan
-ethnicity_group: Italian
-ethnicity: Lombardy
+region: European
+country: Italy
+style: Lombardy
 type: Side
 highlight: true
 format: legacy

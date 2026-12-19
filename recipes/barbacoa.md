@@ -1,10 +1,10 @@
 ---
 title: Barbacoa
 description: Slow-Cooked Mexican Shredded Beef
+region: Latin American
+country: Mexico
 methods:
 - Slow Cooker
-ethnicity_group: Mexican
-ethnicity: Mexican
 type: Dish
 meat: Beef
 highlight: false

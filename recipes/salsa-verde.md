@@ -1,8 +1,8 @@
 ---
 title: Salsa Verde
 description: Bright And Tangy Mexican Green Salsa
-ethnicity_group: Mexican
-ethnicity: Mexican
+region: Latin American
+country: Mexico
 type: Condiment
 highlight: false
 format: legacy

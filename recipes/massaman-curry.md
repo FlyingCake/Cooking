@@ -2,11 +2,12 @@
 title: Massaman Curry
 native: แกงมัสมั่น
 description: Rich Southern Thai Beef Curry With Potatoes, Peanuts And Warm Spices
+region: Southeast Asian
+country: Thailand
+style: Southern Thai
 servings: 6-8
 methods:
 - Stovetop
-ethnicity_group: Thai
-ethnicity: Southern Thai
 type: Dish
 meat: Beef
 alternative: Chicken

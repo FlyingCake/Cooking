@@ -4,8 +4,9 @@ native: ข้าวมันไก่
 also_known_as:
 - Thai Chicken Rice
 description: Thai-Style Poached Chicken with Fragrant Rice
-ethnicity_group: Thai
-ethnicity: Thai
+region: Southeast Asian
+country: Thailand
+influences: [China]
 type: Dish
 meat: Chicken
 cut: Any

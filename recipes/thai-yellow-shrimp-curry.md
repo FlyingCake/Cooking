@@ -2,11 +2,11 @@
 title: Thai Yellow Shrimp Curry
 native: แกงกะหรี่กุ้ง
 description: Mild, Rich Thai Yellow Curry With Shrimp, Potatoes, Onion & Coconut Milk
+region: Southeast Asian
+country: Thailand
 servings: '4'
 methods:
 - Stovetop
-ethnicity_group: Thai
-ethnicity: Thai
 type: Dish
 meat: Shrimp
 cut: Shrimp

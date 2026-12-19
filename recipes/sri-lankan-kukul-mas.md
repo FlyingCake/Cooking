@@ -2,11 +2,11 @@
 title: Sri Lankan Kukul Mas
 native: කුකුල් මස්
 description: Spicy Sri Lankan Chicken Curry With Roasted Spices, Coconut & Aromatics
+region: South Asian
+country: Sri Lanka
 servings: 4-6
 methods:
 - Stovetop
-ethnicity_group: Sri Lankan
-ethnicity: Sri Lankan
 type: Dish
 meat: Chicken
 cut: Thigh

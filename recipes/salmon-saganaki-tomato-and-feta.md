@@ -1,8 +1,8 @@
 ---
 title: Salmon Saganaki (Tomato And Feta)
 description: Salmon Baked with Tomato, Feta and Herbs
-ethnicity_group: Greek
-ethnicity: Greek
+region: European
+country: Greece
 type: Dish
 meat: Salmon
 highlight: false

@@ -1,8 +1,8 @@
 ---
 title: Tzatziki
 description: Greek Yogurt and Cucumber Garlic Dip
-ethnicity_group: Greek
-ethnicity: Greek
+region: European
+country: Greece
 type: Sauce
 highlight: false
 format: legacy

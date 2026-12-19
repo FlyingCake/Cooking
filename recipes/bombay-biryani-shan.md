@@ -1,8 +1,9 @@
 ---
 title: Bombay Biryani (Shan)
 description: Tangy Tomato And Potato Curry With Chicken, Beef Or Lamb, Layered With Basmati Rice
-ethnicity_group: Indian
-ethnicity: Indian
+region: South Asian
+country: India
+style: Bombay
 type: Dish
 meat: Multi
 cut: Any

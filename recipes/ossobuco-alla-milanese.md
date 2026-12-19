@@ -1,8 +1,9 @@
 ---
 title: Ossobuco Alla Milanese
 description: Braised Veal Shanks With White Wine And Gremolata
-ethnicity_group: Italian
-ethnicity: Lombardy
+region: European
+country: Italy
+style: Lombardy
 type: Dish
 meat: Veal
 cut: Veal Shank

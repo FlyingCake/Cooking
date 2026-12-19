@@ -2,10 +2,10 @@
 title: Couscous Bidaoui
 native: كسكس بيضاوي
 description: Classic Moroccan Couscous with Seven Vegetables
+region: North African
+country: Morocco
 methods:
 - Tagine
-ethnicity_group: North African
-ethnicity: Moroccan
 type: Dish
 meat: Chicken
 cut: Any

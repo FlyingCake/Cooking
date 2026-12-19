@@ -1,8 +1,8 @@
 ---
 title: Oven Roasted Seasoned Carrots
 description: Crispy Savory Caramelized Carrots
-ethnicity_group: Multiethnic
-ethnicity: Multiethnic
+region: North American
+country: USA
 type: Side
 highlight: true
 format: legacy

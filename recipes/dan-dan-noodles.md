@@ -17,7 +17,7 @@ format: legacy
 ### Pork
 
 - [protein] Ground Pork (1 lb)(453 g)
-- Doubanjiang (2 Tablespoons)
+- Doubanjiang (Chili Bean Paste)(2 Tablespoons)
 - Light Soy Sauce (2 Teaspoons)
 - Shaoxing Wine (2 Teaspoons)
 - Five-Spice Powder (1 Teaspoon)

@@ -36,7 +36,7 @@ format: current
 
 ### Toppings
 
-- [produce] Fresh Red Chili (1)(Thinly Sliced)
+- [produce] Red Chili (1)(Thinly Sliced)
 - [produce] Cilantro
 - [produce] Thai Basil (Optional)
 

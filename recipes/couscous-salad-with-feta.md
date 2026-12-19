@@ -35,7 +35,7 @@ format: legacy
 3. Combine olive oil, lemon juice, garlic, salt and black pepper.
 4. Pour the dressing over the couscous.
 5. Fold in the crumbled feta cheese.
-6. Chill for at least 30 minutes before serving for best flavor.
+6. Chill for at least 30 minutes before serving for best flavour.
 
 ## Notes
 

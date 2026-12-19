@@ -17,9 +17,9 @@ format: legacy
 - [carb] Tortilla / Hard Taco Shells
 - [produce] Lettuce
 - [produce] Tomatoes
-- [produce] Avocadoes
+- [produce] Avocados
 - [produce] Cilantro
-- [produce] Jalapeno
+- [produce] Jalapeño
 - [produce] Lime Wedges
 - Sour Cream
 - Salsa
@@ -31,7 +31,7 @@ format: legacy
 - Garlic Powder (1 Teaspoon)
 - Cumin (1 Teaspoon)
 - Paprika (½ Teaspoon)
-- Oregano (½ Teaspoon)
+- Dried Oregano (½ Teaspoon)
 - Onion Powder (½ Teaspoon)
 - Red Pepper Flakes (½ Teaspoon)
 - Salt

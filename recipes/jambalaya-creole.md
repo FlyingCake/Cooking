@@ -24,7 +24,7 @@ format: legacy
 - [produce] Green Onions
 - [produce] Garlic (2-5)
 - [produce] Tomatoes
-- [produce] Jalapeno (My Addition)
+- [produce] Jalapeño (My Addition)
 - Hot Sauce
 - Bay Leaves
 - Tomato Paste (Creole)
@@ -37,9 +37,9 @@ format: legacy
 ### Creole / Cajun Seasoning
 
 - Paprika
-- Thyme
+- Dried Thyme
 - Cayenne Pepper
-- Oregano
+- Dried Oregano
 - Onion Powder
 - Garlic Powder
 - Salt
@@ -60,7 +60,7 @@ format: legacy
 - Sear the meats,cook the vegetables, add the liquids.
 - Cook on the stove then in the oven.
 - Creole jambalaya will have tomatoes.
-- Last time I used frozen jalapeno and tomatoes instead of bell peppers.
+- Last time I used frozen jalapeño and tomatoes instead of bell peppers.
 - Chorizo sausage goes well with it.
 - Ended up using close to 2 cups of rice and 1 carton of chicken broth.
 - Not sure if I used tomato paste last time.

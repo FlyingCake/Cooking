@@ -13,7 +13,7 @@ format: legacy
 ## Ingredients
 
 - [protein] Serbian Smoked Sausage / Kobasica (300–400 g)(Sliced)
-- [carb] White Beans (500 g)(Dried) / White Beans (3 Cans)
+- [carb] Dried White Beans (500 g) / White Beans (3 Cans)
 - [produce] Yellow Onions (3 Large)(400 g)(Thinly Sliced)
 - [produce] Garlic (3-4)(Minced)
 - Sweet Paprika (2 Tablespoons)
@@ -49,7 +49,7 @@ format: legacy
 14. Add vegetable seasoning?
 15. Bake at 390°F.
 16. When it has a crust, add the sausages (browned in the separate pan)(whole or sliced).
-17. Bake until a nice color.
+17. Bake until a nice colour.
 
 ## Notes
 

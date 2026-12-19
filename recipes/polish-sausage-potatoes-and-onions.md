@@ -16,7 +16,7 @@ format: legacy
 - [produce] Potatoes (700 g)(Diced)
 - [produce] Onion (1 Large)(Sliced)
 - [produce] Garlic (2 Cloves)(Minced)
-- [produce] Fresh Parsley (2 Tablespoons)(Chopped)
+- [produce] Parsley (2 Tablespoons)(Chopped)
 - Dijon Mustard (1 Tablespoon)
 - Whole-Grain Mustard (1 Tablespoon)
 - Paprika (1 Teaspoon)

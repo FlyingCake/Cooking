@@ -22,7 +22,7 @@ format: legacy
 - Pinot Noir (3 Cups)
 - Beef Stock (3 Cups)
 - Tomato Paste (2 Tablespoons)
-- Thyme (1 Teaspoon)
+- Dried Thyme (1 Teaspoon)
 - Flour (7 Tablespoons)
 - Butter (4 Tablespoons)
 - Salt
@@ -57,7 +57,7 @@ format: legacy
 7. Sauté mushrooms in bacon fat until lightly golden. Remove and set aside.
 8. Sauté onions in remaining fat until golden patches form.
 9. Add butter, then garlic; cook for 1 minute until fragrant.
-10. Stir in tomato paste and cook for 2 minutes to mellow and concentrate flavor.
+10. Stir in tomato paste and cook for 2 minutes to mellow and concentrate flavour.
 11. Add flour and cook for another 2 minutes to eliminate raw flour taste.
 12. Gradually pour in beef stock while stirring to prevent lumps.
 13. Add the reduced wine, chicken, mushrooms, bacon, and reserved herbs to the pot.
@@ -65,7 +65,7 @@ format: legacy
 15. Cover the pot and transfer to a 180°C / 350°F (160°C fan) oven for 45 minutes.
 16. After cooking, check sauce thickness—if too thin, simmer uncovered on the stove until it reduces to a gravy-like consistency.
 17. Taste and adjust salt to your preference, depending on the saltiness of the bacon used.
-18. For best flavor, refrigerate overnight and reheat before serving.
+18. For best flavour, refrigerate overnight and reheat before serving.
 
 ## Sources
 

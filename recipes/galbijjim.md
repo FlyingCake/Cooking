@@ -63,7 +63,7 @@ format: legacy
 18. Keep the soaking liquid and strain it through a fine sieve or coffee filter to remove any grit.
 19. Remove the tough stems and leave the caps whole or cut them in half.
 20. Add the rehydrated mushrooms to the galbijjim with the potatoes and onion.
-21. You can replace some or all of the recipe's 120 ml water with the strained shiitake soaking liquid for extra flavor.
+21. You can replace some or all of the recipe's 120 ml water with the strained shiitake soaking liquid for extra flavour.
 
 ## Notes
 

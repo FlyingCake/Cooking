@@ -14,7 +14,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chicken (Tighs)(500 g)(Diced)
+- [protein] Chicken (Thighs)(500 g)(Diced)
 - [carb] Rice
 - [produce] Garlic (4)
 - [produce] Ginger

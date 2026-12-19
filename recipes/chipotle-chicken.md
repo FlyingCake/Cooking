@@ -20,7 +20,7 @@ format: legacy
 - [produce] Lime Juice (2 Tablespoons)
 - Chipotle Peppers (4-5)
 - Adobo Sauce (2-3 Tablespoons)
-- Olive oil (6 Tablespoons)
+- Olive Oil (6 Tablespoons)
 - Honey (2 Tablespoons)
 - Cumin (1/2 Teaspoon)
 - Salt (1/2 Teaspoon)
@@ -35,7 +35,7 @@ format: legacy
 - [produce] Avocado
 - [produce] Tomatoes
 - [produce] Lettuce
-- [produce] Jalapeno
+- [produce] Jalapeño
 - [produce] Lime Wedge
 - Corn
 - Black Bean

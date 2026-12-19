@@ -12,7 +12,7 @@ format: legacy
 
 - [produce] Tomatoes (4-8)
 - [produce] Onions (1)
-- [produce] Jalapeno (1)
+- [produce] Jalapeño (1)
 - [produce] Cilantro (½ Cup)
 - [produce] Lime Juice (¼ Cup)
 - [produce] Garlic (1-2)(Optional)

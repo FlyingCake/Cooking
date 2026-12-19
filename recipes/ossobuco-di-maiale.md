@@ -16,10 +16,10 @@ format: legacy
 - [protein] Pork Shank (6)
 - [produce] Onion (1 Large)
 - [produce] Carrot (2 Medium)
-- [produce] Celery stalk (2)
+- [produce] Celery Stalk (2)
 - [produce] Garlic (3)
-- [produce] Fresh Thyme Sprigs (2)
-- [produce] Fresh Rosemary Sprigs (2)
+- [produce] Thyme (2 Sprigs)
+- [produce] Rosemary (2 Sprigs)
 - Olive Oil (3 Tablespoons)
 - Tomato Paste (2 Tablespoons)
 - Red Wine (1 Cup)
@@ -31,7 +31,7 @@ format: legacy
 
 ### Gremolata
 
-- [produce] Fresh Parsley (3 Tablespoons)
+- [produce] Parsley (3 Tablespoons)
 - [produce] Lemon Zest
 - [produce] Garlic (1)
 

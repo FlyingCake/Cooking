@@ -29,7 +29,7 @@ format: legacy
 ### Tuscan Beans (Fagioli All’Olio)
 
 - [produce] Onion (1)(Minced)
-- [produce] Majoram
+- [produce] Marjoram
 - [produce] Rosemary
 - [produce] Thyme
 - [produce] Sage

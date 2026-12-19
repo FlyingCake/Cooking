@@ -43,7 +43,7 @@ format: current
 ### To Serve
 
 - [carb] Jasmine Rice
-- [produce] Fresh Thai Basil (Extra For Garnish)
+- [produce] Thai Basil (Extra For Garnish)
 - [produce] Cilantro
 - [produce] Red Chili Slices (For Garnish)(Optional)
 
@@ -65,7 +65,7 @@ format: current
 
 - Add peppers later so that they don’t become too soft.
 - It is recommended to saute the paste.
-- Lemongrass can be added whole for infusion or sautéed with the curry paste for more flavor.
+- Lemongrass can be added whole for infusion or sautéed with the curry paste for more flavour.
 - Use only coconut milk for thicker broth.
 - Add lime juice later on.
 - You may want to add fish sauce later to avoid clumping.

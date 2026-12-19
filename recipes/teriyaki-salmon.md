@@ -36,7 +36,7 @@ format: legacy
 - Mirin (¼ Cup)
 - Sugar (1–2 Tablespoons)
 - Sake (2 Tablespoons)
-- Fresh Ginger (1 Teaspoon)(Grated)
+- Ginger (1 Teaspoon)(Grated)
 - Sesame Oil (Optional)
 - Hoisin Sauce (Optional)
 

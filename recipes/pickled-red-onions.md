@@ -31,7 +31,7 @@ format: legacy
 3. Bring the mixture to a gentle simmer.
 4. Pour pickling liquid over the onions.
 5. Let cool to room temperature.
-6. Refrigerate for at least 1 hour, though 24 hours gives a better flavor.
+6. Refrigerate for at least 1 hour, though 24 hours gives a better flavour.
 7. Keep refrigerated and use within approximately 2-3 weeks.
 
 ## Sources

@@ -15,11 +15,11 @@ format: legacy
 
 - [produce] Green Onions (Thinly Sliced)
 - Gochugaru
-- Soy sauce
+- Soy Sauce
 - Rice Vinegar
 - Sugar
-- Sesame oil
-- Sesame seeds
+- Sesame Oil
+- Sesame Seeds
 
 ## Instructions
 

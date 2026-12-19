@@ -59,7 +59,7 @@ format: legacy
 
 ## Notes
 
-- Toasting the shrimp paste develops a richer, more authentic flavor.
+- Toasting the shrimp paste develops a richer, more authentic flavour.
 - Cook over very high heat to achieve the characteristic smoky "wok hei."
 - Eggs are both scrambled and used as a topping.
 - Garlic can be added at the very end.
@@ -72,22 +72,22 @@ format: legacy
 
 Origin: Indonesia
 Texture: Usually firm block or cake
-Flavor: Strong, fermented, concentrated
+Flavour: Strong, fermented, concentrated
 
 ### Belacan
 
 Origin: Malaysia/Singapore
 Texture: Usually firm block
-Flavor: Strong, fermented, slightly smokier
+Flavour: Strong, fermented, slightly smokier
 
 ### Kapi
 
 Origin: Thailand
 Texture: Firm paste or block
-Flavor: Strong, salty, fermented shrimp flavor
+Flavour: Strong, salty, fermented shrimp flavour
 
 ### Pantai Shrimp Paste With Soya Bean Oil
 
 Origin: Thailand
 Texture: Soft paste in a jar
-Flavor: Milder, smoother, ready to use
+Flavour: Milder, smoother, ready to use

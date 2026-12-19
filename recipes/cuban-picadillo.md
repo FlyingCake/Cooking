@@ -40,7 +40,7 @@ format: current
 ### Served With
 
 - [carb] White Rice (Long Grain)
-- [produce] Avocadoes (Optional)
+- [produce] Avocados (Optional)
 - [produce] Cilantro (Garnish)(Optional)
 - Cuban Black Beans (Frijoles Negros)
 - Cuban Fried Plantain (Plátanos Maduros)

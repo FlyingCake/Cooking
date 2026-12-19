@@ -18,7 +18,7 @@ format: legacy
 - [protein] Pork (3–4 lb / 1.5–2 kg)(Pork Picnic Shoulder)(Bone-In)
 - [carb] Corn Tortillas
 - [produce] White Onion (1)(Quartered)
-- [produce] Jalapeno (1)
+- [produce] Jalapeño (1)
 - [produce] Garlic (6–8)(Smashed)
 - [produce] Orange (1)(Cut In Half)(Juiced)(Keep Peel)
 - [produce] Lime (1)(Juiced)
@@ -45,7 +45,7 @@ format: legacy
 ## Instructions
 
 1. Place the seasoned pork chunks into the slow cooker.
-2. Add garlic, onion, bay leaves, orange juice, rinds, lime juice, jalapeno.
+2. Add garlic, onion, bay leaves, orange juice, rinds, lime juice, jalapeño.
 3. Pour in water or stock.
 4. Cook on low for 8–10 hours or high for 5–6 hours until pork is fall-apart tender.
 5. Remove pork from the liquid, discard bay leaves and orange rinds
@@ -58,7 +58,7 @@ format: legacy
 
 - Alternatively you might want to pan fry the pork with the cooking juices.
 - Some people add Coke?
-- Blend charred tomatilloes, onions, jalapenos, garlic, cilantro, lime and salt for a sauce.
+- Blend charred tomatilloes, onions, jalapeños, garlic, cilantro, lime and salt for a sauce.
 - Remove the skin.
 - Came out okay.
 

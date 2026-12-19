@@ -17,11 +17,11 @@ format: legacy
 - [protein] Bacon (150 g)
 - [produce] Carrots (2)
 - [produce] Yellow Onion (1)
-- [produce] Garlic Cloves (3)
+- [produce] Garlic (3 Cloves)
 - [produce] Pearl Onions (200 g)
-- [produce] Fresh Thyme (3 Sprigs)
+- [produce] Thyme (3 Sprigs)
 - [produce] Button Mushrooms (250 g)
-- [produce] Fresh Parsley (Garnish)
+- [produce] Parsley (Garnish)
 - Red Wine (Burgundy-style)(750 ml)(1 Bottle)
 - Beef Stock (2 Cups)
 - Tomato Paste (1 Tablespoon)
@@ -41,7 +41,7 @@ format: legacy
 5. Pour in the reserved red wine and beef stock, scraping the bottom to release any browned bits. Return the beef and bacon to the pot. Add bay leaves and thyme.
 6. Bring to a simmer, cover, and transfer to a 160°C (325°F) oven. Braise for about 2½ to 3 hours, until the beef is tender.
 7. In a separate pan, melt butter with olive oil. Sauté pearl onions until golden, then add mushrooms and cook until browned. Season with salt and pepper.
-8. Once the beef is tender, remove from oven and discard bay leaves and thyme stems. Stir in the sautéed mushrooms and onions. Simmer uncovered on low heat for 10 minutes to blend flavors.
+8. Once the beef is tender, remove from oven and discard bay leaves and thyme stems. Stir in the sautéed mushrooms and onions. Simmer uncovered on low heat for 10 minutes to blend flavours.
 9. Garnish with chopped parsley. Serve hot with boiled potatoes, buttered noodles, or crusty French bread.
 
 ## Notes

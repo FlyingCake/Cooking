@@ -72,7 +72,7 @@ format: legacy
 4. Pour the blended sauce over the beef.
 5. Cover and cook on low heat for 8–10 hours (or 3–4 hours on high) until the beef tender.
 6. Remove the beef and shred it using two forks, then return it to the sauce and mix well.
-7. Let it sit in the sauce for 10–15 minutes to absorb more flavor before serving.
+7. Let it sit in the sauce for 10–15 minutes to absorb more flavour before serving.
 8. After shredding, spread the beef on a pan and broil for 3–5 minutes to get crispy edges, then mix back with juices.
 
 ## Notes

@@ -14,7 +14,7 @@ format: legacy
 
 - [protein] Ham (2 Cups)(Cubed)
 - [produce] Cauliflower (4 Cups)(Blanched)
-- [produce] Jalapeno (1)
+- [produce] Jalapeño (1)
 - [produce] Garlic (6–8)(Smashed)
 - [produce] Orange (1)(Cut In Half)(Juiced)(Keep Peel)
 - [produce] Lime (1)(Juiced)

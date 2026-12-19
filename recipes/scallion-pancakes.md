@@ -39,7 +39,7 @@ format: legacy
 - [produce] Garlic (1)
 - [produce] Green Onion (1)
 - Soy Sauce (2 Tablespoons)
-- Doubanjiang (2 Teaspoons)
+- Doubanjiang (Chili Bean Paste)(2 Teaspoons)
 
 ### Dipping Sauce - Sweet (3)
 

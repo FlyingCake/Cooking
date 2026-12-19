@@ -24,7 +24,7 @@ format: legacy
 - Coconut Milk
 - Garlic
 - Crushed Red Pepper
-- Sambal Olek (Optional)
+- Sambal Oelek (Optional)
 - Sriracha (Optional)
 
 ## Sources

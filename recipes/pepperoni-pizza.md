@@ -79,7 +79,7 @@ format: legacy
 - [carb] Naan Bread
 - [produce] Red Onion
 - [produce] Cilantro (Uncooked)
-- [produce] Jalapeno
+- [produce] Jalapeño
 - Cheese (Monterey Jack / Sharp Cheddar)
 - BBQ Sauce
 - Pizza Sauce (Optional)

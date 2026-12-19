@@ -21,7 +21,7 @@ format: legacy
 - Ginger (1 Teaspoon)(Grated)
 - Sesame Oil (½ Teaspoon)
 
-### Shoyu Ramen Tare (Flavor Base)
+### Shoyu Ramen Tare (Flavour Base)
 
 - Soy Sauce (3 Tablespoons)
 - Mirin (1 Tablespoon)
@@ -51,7 +51,7 @@ format: legacy
 - [produce] Bean Sprouts (½ Cup)
 - [produce] Corn (¼ Cup)
 - [produce] Bamboo Shoots
-- [produce] Shitake Mushrooms (Seared)
+- [produce] Shiitake Mushrooms (Seared)
 - Nori Sheets (1)(Cut)
 
 ## Instructions

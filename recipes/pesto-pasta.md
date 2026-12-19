@@ -19,7 +19,7 @@ format: legacy
 - [produce] Onions
 - [produce] Garlic
 - [produce] Tomatoes
-- [produce] Fresh Basil
+- [produce] Basil
 - [produce] Tofu
 - [produce] Broccoli
 - [produce] Spinach

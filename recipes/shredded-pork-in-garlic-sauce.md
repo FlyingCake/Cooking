@@ -22,7 +22,7 @@ format: legacy
 - [produce] Garlic (6)
 - [produce] Ginger
 - [produce] Bamboo Shoots
-- Doubanjiang (2 Tablespoons)
+- Doubanjiang (Chili Bean Paste)(2 Tablespoons)
 - Fermented Black Beans (Optional)
 - Dried Chili Pepper (Optional)
 

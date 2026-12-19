@@ -35,7 +35,7 @@ format: legacy
 - Yogurt (4 Tablespoons)(Plain Full-Fat Yogurt)
 - Kashmiri Chili Powder (1 Teaspoon)
 - Garam Masala (1 Teaspoon)
-- Tumeric (1/2 Teaspoon)
+- Turmeric (1/2 Teaspoon)
 - Cumin Seeds (1 Teaspoon)
 - Green Cardamon Pods (6)(Lightly Crushed)
 - Cloves (4)

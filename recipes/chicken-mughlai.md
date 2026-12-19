@@ -51,7 +51,7 @@ format: current
 
 ### Finish
 
-- [produce] Fresh Cilantro (⅓ Cup)(Chopped)
+- [produce] Cilantro (⅓ Cup)(Chopped)
 - [produce] Lemon Juice (1 Tablespoon)(Optional)
 - Heavy Cream (¾ Cup)(If Needed)
 - Kasuri Methi (1-2 Teaspoons)(Crushed)

@@ -62,7 +62,7 @@ format: legacy
 - Pork - Pad Kra Pao Moo (ผัดกะเพราหมู, Phàt Kà-Prāo Mǔu)
 - Beef - Pad Kra Pao Neua (ผัดกะเพราเนื้อ, Phàt Kà-Prāo Núea)
 - Tofu - Pad Kra Pao Tofu (ผัดกะเพราเต้าหู้, Phàt Kà-Prāo Tâo-Hùu)
-- Seafeood - Pad Kra Pao Talay (ผัดกะเพราทะเล, Phàt Kà-Prāo Tá-Lay)
+- Seafood - Pad Kra Pao Talay (ผัดกะเพราทะเล, Phàt Kà-Prāo Tá-Lay)
 
 ## Pictures
 

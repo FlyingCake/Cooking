@@ -26,7 +26,7 @@ format: legacy
 - Tomato Paste
 - Pesto
 - Red Pepper Flakes
-- Oregano
+- Dried Oregano
 - Paprika
 - Dried Basil
 - Chicken Broth (Sauce)

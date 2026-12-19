@@ -40,7 +40,7 @@ format: legacy
 ### Secret Ingredient
 
 - Worcestershire Sauce
-- Thyme
+- Dried Thyme
 - Miso Paste
 - Bay Leaf
 - Soya Sauce

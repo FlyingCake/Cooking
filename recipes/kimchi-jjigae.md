@@ -34,7 +34,7 @@ format: legacy
 - [produce] Zucchini
 - [produce] Carrots
 - [produce] Any Vegetables
-- Ssamujang (1 Tablespoon)
+- Ssamjang (1 Tablespoon)
 - Doenjang (1 Tablespoon)
 
 ## Instructions

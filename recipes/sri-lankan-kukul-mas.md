@@ -21,7 +21,7 @@ format: current
 - [carb] Roti / Flatbread / Naan
 - [produce] Yellow Onion (1 Large)(Thinly Sliced)
 - [produce] Garlic (5–6 Cloves)(Minced)
-- [produce] Fresh Ginger (1 Tablespoon)(Grated)
+- [produce] Ginger (1 Tablespoon)(Grated)
 - [produce] Green Chilies (2–3)(Sliced)
 - [produce] Tomatoes (2 Medium)(Diced)
 - [produce] Curry Leaves (10–15)
@@ -53,7 +53,7 @@ format: current
 ### Toppings
 
 - [produce] Cilantro (Chopped)
-- [produce] Fresh Curry Leaves
+- [produce] Curry Leaves
 - [produce] Lime Wedges
 
 ## Instructions

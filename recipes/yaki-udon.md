@@ -17,7 +17,7 @@ format: legacy
 - [protein] Pork / Chicken / Beef (300 g)
 - [carb] Udon Noodles (600 g)
 - [produce] Onions (1)
-- [produce] Green Cabbage / Nappa
+- [produce] Green Cabbage / Napa Cabbage
 - [produce] Green Onions (2)
 - [produce] Carrots (1-2)
 - Sesame Seeds (Garnish)
@@ -48,7 +48,7 @@ format: legacy
 - Light Soy Sauce (3 Tablespoons)(Chinese)
 - Dark Soy Sauce (2 Tablespoons)(Chinese)
 - Oyster Sauce (2 Tablespoons)
-- Rice Winegar (1 Tablespoon)
+- Rice Vinegar (1 Tablespoon)
 - Sesame Oil (1 Tablespoon)
 - Sugar (1 Teaspoon)
 

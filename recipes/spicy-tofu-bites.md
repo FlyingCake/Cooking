@@ -12,7 +12,7 @@ format: legacy
 
 ## Ingredients
 
-- [produce] Scallions (2)
+- [produce] Green Onions (2)
 - Tofu (Firm)
 - Roasted Peanuts (¼ Cup)
 - Cornstarch (3 Tablespoons)

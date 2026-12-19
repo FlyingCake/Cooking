@@ -14,7 +14,7 @@ format: legacy
 ## Ingredients
 
 - [carb] Dried Buckwheat Soba Noodles (12 Oz)(340 g)
-- [produce] Green Onion (2)
+- [produce] Green Onions (2)
 - Soy Sauce (3 Tablespoons)
 - Mirin (2 Tablespoons)
 - Sugar (1 Tablespoons)

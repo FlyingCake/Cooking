@@ -35,7 +35,7 @@ format: current
 ### Garnish
 
 - [protein] Fried Egg
-- [produce] Green Onion (2)
+- [produce] Green Onions (2)
 - Sesame Seeds (2 Tablespoons)
 
 ## Instructions

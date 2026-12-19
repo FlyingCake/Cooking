@@ -14,7 +14,7 @@ format: legacy
 - [produce] Bell Pepper (1)
 - [produce] Cherry Tomatoes (Some)
 - [produce] Red Onion / Shallot (½ Cup)
-- [produce] Jalapeno (0.5 - 1)
+- [produce] Jalapeño (0.5 - 1)
 - [produce] Cilantro
 - [produce] Avocado
 - [produce] Lime Zest

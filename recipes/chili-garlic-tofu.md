@@ -13,7 +13,7 @@ format: legacy
 ## Ingredients
 
 - [protein] Tofu
-- Sambal Olek (2 Tablespoons)
+- Sambal Oelek (2 Tablespoons)
 - Soy Sauce (1 Tablespoon)
 - Brown Sugar (1 Tablespoon)
 

@@ -26,7 +26,7 @@ format: legacy
 - Tomato Paste (1 Tablespoon)
 - Beef Broth (4 Cups)
 - Bay Leaf (1)
-- Marjoram (1 Teaspoon)(Optional)
+- Dried Marjoram (1 Teaspoon)(Optional)
 - Salt
 - Pepper
 - Sour Cream

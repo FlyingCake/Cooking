@@ -15,7 +15,7 @@ format: legacy
 - [carb] Burger Buns
 - [produce] Lettuce
 - [produce] Tomato
-- [produce] Red onion
+- [produce] Red Onion
 - Cheese (Cheddar / American)
 - Pickles
 

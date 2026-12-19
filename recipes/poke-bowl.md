@@ -20,7 +20,7 @@ format: legacy
 - [produce] Carrots
 - [produce] Cilantro
 - [produce] Cucumbers
-- [produce] Avocadoes
+- [produce] Avocados
 - [produce] Mushrooms
 - [produce] Edamame
 - [produce] Radish

@@ -1,7 +1,8 @@
 ---
-title: Szechuan Beef Stir Fry
+title: Sichuan Beef Stir Fry
 native: 四川牛肉
-description: Spicy Stir-Fried Beef with Chilies and Szechuan Peppercorns
+also_known_as: [Szechuan Beef]
+description: Spicy Stir-Fried Beef with Chilies and Sichuan Peppercorns
 region: East Asian
 country: China
 style: Sichuan
@@ -19,9 +20,9 @@ format: legacy
 - [produce] Red Bell Pepper (1)
 - [produce] Ginger
 - [produce] Garlic
-- [produce] Green Onion
+- [produce] Green Onions
 - [produce] Onions
-- Szechuan Peppercorns (Toasted)(1 Tablespoon)(Crushed)
+- Sichuan Peppercorns (Toasted)(1 Tablespoon)(Crushed)
 - Sesame Seeds (Garnish)
 - Dried Red Chillies (Optional)(Halved)(Seeds Removed)(Or Not)
 
@@ -38,20 +39,20 @@ format: legacy
 - Light Soy Sauce (2 Tablespoons)
 - Chili Oil (½ Teaspoons)
 - Brown Sugar (1 Tablespoon)
-- Doubanjiang (1 Teaspoon)
+- Doubanjiang (Chili Bean Paste)(1 Teaspoon)
 - Chinkiang (Black Rice Vinegar)(1 Teaspoon)
 
 ## Instructions
 
 1. Stir fry the beef and remove.
 2. Add the bell peppers.
-3. Add ginger and garlic and szechuan peppercorns.
+3. Add ginger and garlic and sichuan peppercorns.
 4. Add the sauce
 
 ## Notes
 
 - Can probably double the recipe if there’s a lot of meat.
-- Use less Szechuan peppercorns (even if you added more meat).
+- Use less Sichuan peppercorns (even if you added more meat).
 - Use less cornstarch as it appears that this is why it became goopy while cooking.
 - Crush the peppercorn really well.
 

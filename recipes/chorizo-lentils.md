@@ -20,7 +20,7 @@ format: legacy
 - [produce] Carottes (2-3)(300 g)
 - [produce] Garlic (2 Cloves)
 - Butter
-- Olive oil
+- Olive Oil
 - Paprika Or Smoked Paprika (2 Teaspoon)
 - Dried Bay Leaf (2)
 - Tomato Paste (1 Can)(Concentrated Tomatoes)

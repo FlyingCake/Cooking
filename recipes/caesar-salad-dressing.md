@@ -12,7 +12,7 @@ format: legacy
 ## Ingredients
 
 - Mayonnaise
-- Garlic Cloves
+- Garlic
 - Lemon Juice
 - Dijon Mustard
 - Worcestershire Sauce

@@ -36,10 +36,10 @@ format: legacy
 
 ### Marinade
 
-- Light soy sauce (1 Tablespoon)
-- Shaoxing wine (1 Tablespoon)
+- Light Soy Sauce (1 Tablespoon)
+- Shaoxing Wine (1 Tablespoon)
 - Cornstarch (1 Teaspoon)
-- Sesame oil (1 Teaspoon)
+- Sesame Oil (1 Teaspoon)
 
 ## Instructions
 

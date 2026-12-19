@@ -20,7 +20,7 @@ format: legacy
 - [produce] Lemon Wedge (Optional)
 - Olive Oil
 - Red Chili Pepper Flakes
-- Oregano
+- Dried Oregano
 - Diced Tomatoes (28 Ounce Can Or Diced Fresh Tomatoes)
 - Feta Cheese (½ Cup)
 - Fennel Seeds (½ Teaspoon)(Optional)

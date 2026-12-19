@@ -15,7 +15,7 @@ format: legacy
 - [produce] Red Onion (½)(Finely Diced)
 - [produce] Red Bell Pepper (1)(Diced)
 - [produce] Jalapeño (1)(Finely Chopped)
-- [produce] Fresh Cilantro (¼ Cup)(Chopped)
+- [produce] Cilantro (¼ Cup)(Chopped)
 - [produce] Lime Juice (2 Tablespoons)
 - [produce] Olive Oil (1 Tablespoon)
 - [produce] Salt (½ Teaspoon)

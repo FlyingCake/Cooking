@@ -15,7 +15,7 @@ format: legacy
 
 - [carb] Rice (Short Grain)
 - [produce] Onion (Thinly Sliced)(1 Large)
-- [produce] Green Onion (Sliced)(2 Tablespoons)(Optional)
+- [produce] Green Onions (Sliced)(2 Tablespoons)(Optional)
 - Neutral Oil (1 Tablespoon)
 - Sesame Seeds (1 Tablespoon)(Optional)
 

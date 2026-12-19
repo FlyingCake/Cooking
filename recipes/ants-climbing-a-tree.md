@@ -19,7 +19,7 @@ format: legacy
 - [produce] Garlic (3)
 - [produce] Ginger (1 Tablespoon)
 - [produce] Green Onions (2)
-- Doubanjiang (1 Tablespoon)
+- Doubanjiang (Chili Bean Paste)(1 Tablespoon)
 - Light Soy Sauce (2 Tablespoons)
 - Dark Soy Sauce (1 Tablespoon)
 - Shaoxing Wine (1 Tablespoon)
@@ -32,7 +32,7 @@ format: legacy
 ## Instructions
 
 1. Soak the glass noodles in warm water for 10–15 minutes until softened. Drain and set aside.
-2. Heat a wok or deep skillet over medium-high heat. Add the cooking oil and toast the Sichuan peppercorns until fragrant (about 30 seconds), then discard them or leave them in for stronger flavor.
+2. Heat a wok or deep skillet over medium-high heat. Add the cooking oil and toast the Sichuan peppercorns until fragrant (about 30 seconds), then discard them or leave them in for stronger flavour.
 3. Add the minced garlic, ginger, and white parts of the scallions. Stir-fry until aromatic.
 4. Add the ground pork and stir-fry until it starts to brown. Break up the meat as it cooks.
 5. Stir in the doubanjiang and cook for 1 minute to release its aroma.

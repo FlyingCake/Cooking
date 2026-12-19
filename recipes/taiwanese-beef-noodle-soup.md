@@ -32,11 +32,11 @@ format: current
 - Dried Red Chillies (3)
 - Oil (2 Tablespoons)(Neutral)(Canola)
 - Sugar (2 Tablespoons)(Rock Sugar)(Crushed)
-- Doubanjiang (3 Tablespoons)
+- Doubanjiang (Chili Bean Paste)(3 Tablespoons)
 - Tomato Paste (1 Tablespoon)
 - Light Soy Sauce (3 Tablespoons)
 - Dark Soy Sauce (2 Tablespoons)
-- Shaoxing Rice Wine (¼ Cup)
+- Shaoxing Wine (¼ Cup)
 
 ### Herbs
 
@@ -49,14 +49,14 @@ format: current
 ### Alternatives
 
 - [produce] Tomatoes (Diced)
-- [produce] Five-spice Powder (Splash)
+- Five-Spice Powder (Splash)
 - [produce] Beef Broth
 
 ## Instructions
 
 1. Boil the beef for 10 minutes and remove the scum.
 2. In a pan, cook the onions, green onions, ginger, garlic and dried red chilies with neutral oil.
-3. Add sugar, tomatoes, doubanjiang, tomato paste, light soy sauce, dark sauce sauce and shaoxing rice wine.
+3. Add sugar, tomatoes, doubanjiang, tomato paste, light soy sauce, dark sauce sauce and Shaoxing wine.
 4. Add the beef, cooked mixture and herbs to the pressure cooker.
 5. Add 2L of water (8 cups).
 6. Cook the noodles then add the bok choy at the end in the boiling water pot.

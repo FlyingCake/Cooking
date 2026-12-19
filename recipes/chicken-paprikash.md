@@ -17,7 +17,7 @@ format: legacy
 - [carb] Egg Noodles
 - [produce] Onion (2)(Diced)(Finely)
 - [produce] Garlic (4 Cloves)(Minced)
-- [produce] Fresh Parsley (2 Tablespoons)(Chopped)
+- [produce] Parsley (2 Tablespoons)(Chopped)
 - [produce] Red Bell Pepper (1)(Diced)(Finely)
 - Tomato Paste (2 Tablespoons)
 - Sweet Hungarian Paprika (2-3 Tablespoons)

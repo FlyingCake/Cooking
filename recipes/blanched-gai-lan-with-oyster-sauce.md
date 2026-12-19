@@ -25,7 +25,7 @@ format: legacy
 
 1. Wash and trim the gai lan, cutting thick stems in half lengthwise if needed so they cook evenly.
 2. Bring a large pot of water to a boil. Add a pinch of salt and blanch the gai lan for about 1–2 minutes, until bright green and just tender.
-3. Immediately transfer the gai lan to a bowl of ice water or rinse under cold water to stop the cooking and keep the color. Drain well and arrange on a serving plate.
+3. Immediately transfer the gai lan to a bowl of ice water or rinse under cold water to stop the cooking and keep the colour. Drain well and arrange on a serving plate.
 4. In a small saucepan or skillet, heat the vegetable oil over medium heat. Add the minced garlic and sauté until lightly golden and fragrant.
 5. Add the oyster sauce, soy sauce, sugar, and water. Stir well to combine.
 6. If you want a thicker glaze, stir in the cornstarch slurry and cook until slightly thickened.

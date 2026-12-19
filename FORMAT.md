@@ -96,6 +96,16 @@ translation: `- English Name: Thai Basil Stir-Fry`. Also put it in `also_known_a
 - **Order inside every group: protein (red) first, then carbs (orange), then fresh produce (green), then pantry (purple).**
 - Group with `###` subheadings when it helps: Marinade, Sauce, Spices, Garnish, Toppings, Served With...
 - No blank lines between ingredients inside a group.
+- Fresh vs dried: the plain name means fresh (`Thyme (3 Sprigs)`, `Ginger (1 Tablespoon)(Grated)`); dried is always
+  written `Dried X` (`Dried Oregano (1 Teaspoon)`, `Dried White Beans (500 g)`).
+- Singular or plural follows the quantity: `Onion (1)`, `Onions (2)`, `Green Onions` when there is no count.
+
+### Standard names and spelling
+
+- Canadian spelling: colour, flavour.
+- Use: Sichuan (not Szechuan), Jalapeño, Gruyère, Napa Cabbage, Makrut Lime Leaves, Sambal Oelek, Avocados, Candlenuts,
+  Five-Spice Powder, Green Onions (not scallions), Shaoxing Wine, Doubanjiang (Chili Bean Paste), Garlic (6 Cloves).
+- Ingredients and products that need explaining go in `glossary.md`.
 
 ### Instructions
 

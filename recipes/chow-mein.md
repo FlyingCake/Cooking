@@ -21,7 +21,7 @@ format: legacy
 - [produce] Garlic (4)
 - [produce] Green Onions (2-3)
 - [produce] Bean Sprouts (1-2 Cup)
-- [produce] Green Cabbage / Nappa
+- [produce] Green Cabbage / Napa Cabbage
 - Vegetable Oil (2 Tablespoons)
 
 ### Sauce

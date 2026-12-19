@@ -18,10 +18,10 @@ format: legacy
 - [produce] Lettuce
 - [produce] Tomato
 - [produce] Basil (1 Cup)
-- Dijon mustard (1 Tablespoons)
+- Dijon Mustard (1 Tablespoons)
 - Worcestershire Sauce (2 Teaspoons)
-- Garlic Cloves (2)
-- Fresh Lemon Juice (2 Tablespoons + 2 Teaspoons)
+- Garlic (2 Cloves)
+- Lemon Juice (2 Tablespoons + 2 Teaspoons)
 - Ground Black Pepper
 - Olive Oil (⅓ Cup + 2 Teaspoons)
 - Mayonnaise (6 Tablespoons)

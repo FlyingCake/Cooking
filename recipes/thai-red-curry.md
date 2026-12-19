@@ -37,7 +37,7 @@ format: current
 ### Toppings
 
 - [produce] Thai Basil (Extra)
-- [produce] Fresh Red Chili (1)(Thinly Sliced)
+- [produce] Red Chili (1)(Thinly Sliced)
 - [produce] Makrut Lime Leaves (1–2)(Finely Sliced)
 
 ## Instructions

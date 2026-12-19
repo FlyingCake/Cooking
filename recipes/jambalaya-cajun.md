@@ -27,7 +27,7 @@ format: current
 - [produce] Green Bell Peppers (1)
 - [produce] Garlic (3-5)
 - [produce] Tomatoes (1-2)(Diced)(Creole Variation)
-- [produce] Jalapeno (My Addition)
+- [produce] Jalapeño (My Addition)
 - Bay Leaves (1-2)
 - Worcestershire Sauce (1-2 Teaspoons)(Optional)
 - Hot Sauce (1-2 Teaspoons)(Optional)
@@ -72,7 +72,7 @@ format: current
 - Sear the meats,cook the vegetables, add the liquids.
 - Cook on the stove then in the oven.
 - Creole jambalaya will have tomatoes.
-- Last time I used frozen jalapeno and tomatoes instead of bell peppers.
+- Last time I used frozen jalapeño and tomatoes instead of bell peppers.
 - Chorizo sausage goes well with it.
 - I ended up using close to 2 cups of rice and 1 carton of chicken broth.
 - Not sure if I used tomato paste last time.

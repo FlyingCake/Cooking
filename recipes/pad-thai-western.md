@@ -26,7 +26,7 @@ format: legacy
 - Fish Sauce
 - Soy Sauce
 - Peanuts
-- Sambal Olek
+- Sambal Oelek
 
 ### Sauce
 
@@ -47,7 +47,7 @@ format: legacy
 
 1. Cook the chicken and onions.
 2. Add a tiny bit of soy sauce and fish sauce to the cooking chicken.
-3. Add the sambal olek.
+3. Add the sambal oelek.
 4. Add part of the sauce.
 5. Add the cooked noodles.
 6. Add the bean sprouts and green onions.

@@ -28,8 +28,8 @@ format: legacy
 1. Boil the eggs for 9 minutes.
 2. Transfer the eggs to an ice bath or cold water. Peel once cooled.
 3. In a medium pot, combine soy sauce, dark soy sauce (if using), sugar, rice wine, water, garlic, ginger, star anise, and five-spice powder. Bring to a simmer.
-4. Add the peeled eggs to the pot. Simmer gently for at least 30 minutes, turning occasionally to ensure even coloring.
-5. For deeper flavor and color, turn off the heat and let the eggs sit in the braising liquid for several hours or overnight in the fridge.
+4. Add the peeled eggs to the pot. Simmer gently for at least 30 minutes, turning occasionally to ensure even colouring.
+5. For deeper flavour and colour, turn off the heat and let the eggs sit in the braising liquid for several hours or overnight in the fridge.
 6. Reheat gently before serving or serve chilled as a side.
 
 ## Notes

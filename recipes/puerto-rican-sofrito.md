@@ -21,8 +21,8 @@ format: current
 - [produce] Green Bell Pepper (1)
 - [produce] White Onion (1)
 - [produce] Yellow Onion (1)
-- [produce] Garlic Cloves (24)
-- [produce] Fresh Cilantro (1 Large Bunch / 60 g)
+- [produce] Garlic (24 Cloves)
+- [produce] Cilantro (1 Large Bunch / 60 g)
 - [produce] Recao / Culantro (1 Small Bunch / 60 g)
 - Oil (2 Tablespoons)(Optional)
 

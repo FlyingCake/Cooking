@@ -25,7 +25,7 @@ format: legacy
 ## Instructions
 
 1. Place the seasoned pork chunks into the slow cooker.
-2. Add garlic, onion, bay leaves, orange juice, rinds, lime juice, jalapeno.
+2. Add garlic, onion, bay leaves, orange juice, rinds, lime juice, jalapeño.
 3. Pour in water or stock.
 
 ## Sources

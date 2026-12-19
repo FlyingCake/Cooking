@@ -29,7 +29,7 @@ format: legacy
 - [protein] Bacon
 - [protein] Ham
 - [protein] Sausage
-- [produce] Jalapeno
+- [produce] Jalapeño
 - [produce] Spinach
 - [produce] Kale
 - [produce] Mushrooms

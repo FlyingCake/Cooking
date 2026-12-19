@@ -50,7 +50,7 @@ format: legacy
 
 ### Prunes (Same For Apricots & Raisins at 50/50)
 
-- Prunes (1 Cup)(Dried)
+- Prunes (1 Cup)
 - Sugar (1 Tablespoon)
 - Cinnamon (½ Teaspoon)
 - Water (Enough To Cover The Prunes)

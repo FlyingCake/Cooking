@@ -1,7 +1,7 @@
 ---
 title: Mapo Tofu
 native: 麻婆豆腐
-description: Sichuanese Tofu With Pork, Fermented Chili Bean Paste, Sichuan Peppercorns
+description: Sichuan Tofu With Pork, Fermented Chili Bean Paste, Sichuan Peppercorns
 region: East Asian
 country: China
 style: Sichuan
@@ -23,9 +23,9 @@ format: current
 - [produce] Green Onions
 - [produce] Sweet Bell Pepper (Optional)
 - Tofu
-- Chili Bean Sauce (Doubanjiang)
+- Doubanjiang (Chili Bean Paste)
 - Sichuan Peppercorns
-- Five Spice
+- Five-Spice Powder
 - Sugar
 - Chili Oil (Crisp)
 - Dried Chili Pepper
@@ -44,10 +44,10 @@ format: current
 
 ## Instructions
 
-1. Combine the pork, ginger, light soy sauce and shaoxing wine.
+1. Combine the pork, ginger, light soy sauce and Shaoxing wine.
 2. Saute the garlic in oil.
 3. Add the meat.
-4. Add the chili bean sauce (doubanjiang).
+4. Add the doubanjiang.
 5. Add sichuan peppercorns (crushed), five spice, sugar, chicken bouillon powder, chili oil and chicken stock.
 6. Add the cornstarch slurry.
 7. Add the tofu.

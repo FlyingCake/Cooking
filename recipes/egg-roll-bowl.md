@@ -28,7 +28,7 @@ format: legacy
 - [produce] Bean Sprouts
 - [produce] Bell Peppers
 - Soy Sauce
-- Sambal Olek
+- Sambal Oelek
 - Sriracha
 - Sesame Oil
 - Rice Vinegar (Optional)

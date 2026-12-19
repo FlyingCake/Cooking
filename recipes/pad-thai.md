@@ -16,7 +16,7 @@ format: legacy
 
 - [protein] Eggs (2-3)
 - [carb] Rice Noodles (225g)(8oz)
-- [produce] Garlic Cloves (4-6)
+- [produce] Garlic (4-6 Cloves)
 - [produce] Shallots (2) / Onions
 - [produce] Bean Sprouts (2 Cups)
 - [produce] Green Onions (1 Cup)(3-5 Stalks)

@@ -19,7 +19,7 @@ format: legacy
 - [carb] Long Grain Rice (1 Cup)
 - [produce] Lettuce
 - [produce] Tomatoes
-- [produce] Avocadoes
+- [produce] Avocados
 - [produce] Cilantro
 - Chicken Broth (1 Cup)
 - Frozen Corn Kernels (1 1/2 Cup)

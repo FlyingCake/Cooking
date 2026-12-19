@@ -18,9 +18,9 @@ format: legacy
 - [produce] Tomatoes
 - [produce] Corn
 - [produce] Black Beans
-- [produce] Avocadoes
+- [produce] Avocados
 - [produce] Cilantro
-- [produce] Jalapeno
+- [produce] Jalapeño
 - [produce] Red Onions
 - [produce] Lettuce
 - [produce] Red Cabbage

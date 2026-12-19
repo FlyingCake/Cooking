@@ -31,7 +31,7 @@ format: legacy
 - Turmeric (1 Teaspoon)
 - Saffron Threads (A Pinch)
 - Salt (1.5 Teaspoons)
-- Black pepper (1/2 Teaspoon)
+- Black Pepper (1/2 Teaspoon)
 - Olive Oil (Splash)
 
 ### Tfaya

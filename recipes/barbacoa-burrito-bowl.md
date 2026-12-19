@@ -17,7 +17,7 @@ format: legacy
 - [produce] Cilantro
 - [produce] Avocado
 - [produce] Lettuce
-- [produce] Jalapeno
+- [produce] Jalapeño
 - [produce] Lime Wedge
 - [produce] Radish
 - Black Beans

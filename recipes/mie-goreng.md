@@ -43,7 +43,7 @@ format: legacy
 - [produce] Green / Red Chillies
 - [produce] Cucumbers (Slices)
 - [produce] Tomatoes (Slices)
-- Candlenut
+- Candlenuts
 - Terasi (Trassi)(1 Teaspoon)(Indonesian Shrimp Paste)
 - Shrimp Paste With Soya Bean Oil (1–2 Teaspoons)(Pantai)(Thai Shrimp Paste)
 
@@ -61,7 +61,7 @@ format: legacy
 ## Notes
 
 - It will create a lot of liquid so try to minimize it.
-- Off brand sabal olek is pretty salty.
+- Off brand sambal oelek is pretty salty.
 - Shrimp is often added with the chicken.
 - Next time, try fully cooking the chicken, remove it then add back in at the end.
 - Carrots and chillies would add more colour.
@@ -81,22 +81,22 @@ format: legacy
 
 Origin: Indonesia
 Texture: Usually firm block or cake
-Flavor: Strong, fermented, concentrated
+Flavour: Strong, fermented, concentrated
 
 ### Belacan
 
 Origin: Malaysia/Singapore
 Texture: Usually firm block
-Flavor: Strong, fermented, slightly smokier
+Flavour: Strong, fermented, slightly smokier
 
 ### Kapi
 
 Origin: Thailand
 Texture: Firm paste or block
-Flavor: Strong, salty, fermented shrimp flavor
+Flavour: Strong, salty, fermented shrimp flavour
 
 ### Pantai Shrimp Paste With Soya Bean Oil
 
 Origin: Thailand
 Texture: Soft paste in a jar
-Flavor: Milder, smoother, ready to use
+Flavour: Milder, smoother, ready to use

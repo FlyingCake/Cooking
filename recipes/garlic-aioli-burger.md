@@ -18,7 +18,7 @@ format: legacy
 - [produce] Mushroom (Grilled)
 - [produce] Lettuce
 - [produce] Tomatoes (Optional)
-- Cheese (Swiss / Gruyere)
+- Cheese (Swiss / Gruyère)
 
 ### Garlic Aioli
 

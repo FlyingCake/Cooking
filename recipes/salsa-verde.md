@@ -12,7 +12,7 @@ format: legacy
 
 - [produce] Tomatillos (7)
 - [produce] Onion (½)
-- [produce] Jalapeno / Serrano (1)
+- [produce] Jalapeño / Serrano (1)
 - [produce] Garlic (2-3)
 - [produce] Cilantro
 - [produce] Lime Juice (A Bit)

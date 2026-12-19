@@ -38,7 +38,7 @@ format: legacy
 ### Alternative Sauce
 
 - Thai Dark Soy Sauce (4 Tablespoons)
-- ThaiLight Soy Sauce (2 Tablespoons)
+- Thai Light Soy Sauce (2 Tablespoons)
 - Thai Oyster Sauce (2 Tablespoons)
 - Fish Sauce (2 Teaspoons)
 - Sugar (2 Teaspoons)

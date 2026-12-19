@@ -19,7 +19,7 @@ format: legacy
 - [produce] Cilantro
 - Salt
 - Pepper
-- Oregano
+- Dried Oregano
 - Smoked Paprika
 - Olive Oil
 - Lemon Juice

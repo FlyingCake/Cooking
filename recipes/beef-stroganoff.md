@@ -22,7 +22,7 @@ format: legacy
 - Beef Broth (3 Cups)(Maybe use less next time)
 - Butter
 - Garlic
-- Thyme
+- Dried Thyme
 - Sour Cream
 - Cornstarch
 - Salt

@@ -47,14 +47,14 @@ format: legacy
 - Water (1–3 Tablespoons)(As Needed)
 - White Vinegar (¼ Cup)(Optional)(Maybe less)
 - Dates (2)(Optional)
-- Cuming (Pinch)(Optional)
+- Cumin (Pinch)(Optional)
 - Ground Coriander (Pinch)(Optional)
 
 ### Optional
 
 - [produce] Potato
 - [produce] Carrot
-- [produce] Sweet potatoes (Grated)
+- [produce] Sweet Potatoes (Grated)
 - [produce] Lime Slices (Garnish)
 - [produce] Cilantro (Garnish)
 - Raisins
@@ -79,7 +79,7 @@ format: legacy
 
 ## Notes
 
-- 6 cups seems alot, so I am trying with 4 cups of rice and 8 cups of water.
+- 6 cups seems a lot, so I am trying with 4 cups of rice and 8 cups of water.
 - Grating carrots in the mix and raisins
 - Removed the third cinnamon stick.
 - 4 cups was still too much and it overflowed the pot.

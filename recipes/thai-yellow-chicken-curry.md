@@ -7,6 +7,8 @@ country: Thailand
 servings: '4'
 methods:
 - Stovetop
+tags:
+- Curry
 type: Dish
 meat: Chicken
 cut: Thigh

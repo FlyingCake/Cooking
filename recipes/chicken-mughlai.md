@@ -8,6 +8,8 @@ style: Mughlai
 servings: 6-8
 methods:
 - Stovetop
+tags:
+- Curry
 type: Dish
 meat: Chicken
 highlight: false

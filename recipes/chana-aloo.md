@@ -8,6 +8,8 @@ country: India
 style: Punjabi
 methods:
 - Stovetop
+tags:
+- Curry
 type: Side
 highlight: false
 format: legacy

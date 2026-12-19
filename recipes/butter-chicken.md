@@ -8,6 +8,8 @@ style: Punjabi
 servings: 4-6
 methods:
 - Stovetop
+tags:
+- Curry
 type: Dish
 meat: Chicken
 cut: Thigh

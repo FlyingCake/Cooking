@@ -7,6 +7,8 @@ country: India
 servings: 4-6
 methods:
 - Stovetop
+tags:
+- Curry
 type: Dish
 meat: Beef
 alternative: Lamb

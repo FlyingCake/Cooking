@@ -8,6 +8,8 @@ style: Scottish
 influences: [India]
 methods:
 - Stovetop
+tags:
+- Curry
 type: Dish
 meat: Chicken
 highlight: true

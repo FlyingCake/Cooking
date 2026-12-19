@@ -9,7 +9,7 @@ const TOKEN_KEY = 'rc-admin-token';
 const TYPES = ['Dish', 'Side', 'Salad', 'Sauce', 'Condiment', 'Dressing', 'Broth', 'Base', 'Spice Blend', 'Bread', 'Breakfast', 'Appetizer', 'Dessert', 'Dip'];
 const COLOURS = [['protein', 'Protein (red)'], ['carb', 'Carb (orange)'], ['produce', 'Produce (green)'], ['', 'Pantry (purple)']];
 const KEY_ORDER = ['title', 'native', 'also_known_as', 'variant', 'description', 'servings', 'yield', 'methods', 'region', 'country', 'style',
-  'influences', 'type', 'meat', 'alternative', 'cut', 'highlight', 'format', 'status'];
+  'influences', 'tags', 'type', 'meat', 'alternative', 'cut', 'highlight', 'format', 'status'];
 const token = () => localStorage.getItem(TOKEN_KEY);
 
 // ---------- GitHub API ----------
@@ -205,7 +205,7 @@ function newRecipe() {
   renderEditor();
 }
 const pickMeta = r => ({ title: r.title || '', native: r.native || '', also_known_as: r.also_known_as || [], variant: r.variant || '', description: r.description || '',
-  servings: r.servings || '', yield: r.yield || '', methods: r.methods || [], country: r.country || '', style: r.style || '', influences: r.influences || [],
+  servings: r.servings || '', yield: r.yield || '', methods: r.methods || [], country: r.country || '', style: r.style || '', influences: r.influences || [], tags: r.tags || [],
   type: r.type || '', highlight: !!r.highlight, status: r.status || 'active' });
 
 function field(label, key, value, opts = {}) {
@@ -239,6 +239,7 @@ function renderEditor() {
   $('recipe').innerHTML = `<a class="back" href="${ed.isNew ? '#' : '#' + esc(ed.slug)}">← ${ed.isNew ? 'All recipes' : 'Back to the recipe'}</a>
   <div class="ed"><h1>${ed.isNew ? 'New recipe' : 'Edit: ' + esc(M.title)}</h1>
     <datalist id="ed-countries">${countries.map(c => `<option value="${esc(c)}">`).join('')}</datalist>
+    <datalist id="ed-tags">${[...new Set(RC.allRecipes.flatMap(r => r.tags || []))].sort().map(c => `<option value="${esc(c)}">`).join('')}</datalist>
     <datalist id="ed-methods">${methodsAll.map(c => `<option value="${esc(c)}">`).join('')}</datalist>
     <datalist id="ed-secnames">${['Ingredients', 'Instructions', 'Notes', 'Related Recipes', 'Sources', 'Pictures'].map(c => `<option value="${c}">`).join('')}</datalist>
     <h2>Details</h2>
@@ -256,6 +257,7 @@ function renderEditor() {
     <h2>Tags</h2>
     ${tagEditor('Cooking methods', 'methods', M.methods, 'ed-methods')}
     ${tagEditor('Influences (countries)', 'influences', M.influences, 'ed-countries')}
+    ${tagEditor('Tags', 'tags', M.tags, 'ed-tags')}
     ${secs}
     <p><button class="btn ghost" data-a="sadd">+ Section</button></p>
     <div class="ed-save"><button class="btn primary" data-a="save">${ed.isNew ? 'Create recipe' : 'Save changes'}</button>

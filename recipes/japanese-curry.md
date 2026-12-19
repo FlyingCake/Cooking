@@ -8,6 +8,8 @@ country: Japan
 influences: [United Kingdom, India]
 methods:
 - Stovetop
+tags:
+- Curry
 type: Dish
 meat: Beef
 alternative: Chicken

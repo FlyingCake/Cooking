@@ -8,6 +8,8 @@ style: Kashmiri
 servings: 6-8
 methods:
 - Stovetop
+tags:
+- Curry
 type: Dish
 meat: Lamb
 cut: Lamb Shoulder

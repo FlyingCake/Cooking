@@ -34,6 +34,8 @@ def check(path):
         errs.append(f'metadata: country `{c}` is not in tools/taxonomy.py (add it under its region)')
     elif c and meta.get('region') != COUNTRY_REGION[c]:
         errs.append(f'metadata: region should be `{COUNTRY_REGION[c]}` for {c}')
+    if not isinstance(meta.get('tags') or [], list):
+        errs.append('metadata: `tags` must be a list, e.g. [Curry]')
     infl = meta.get('influences') or []
     if not isinstance(infl, list):
         errs.append('metadata: `influences` must be a list, e.g. [India]')

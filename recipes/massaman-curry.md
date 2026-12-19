@@ -8,6 +8,8 @@ style: Southern Thai
 servings: 6-8
 methods:
 - Stovetop
+tags:
+- Curry
 type: Dish
 meat: Beef
 alternative: Chicken

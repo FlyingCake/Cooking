@@ -17,9 +17,10 @@ const FACETS = {
   country: r => r.countries || [],
   style: r => r.style ? [r.style] : [],
   type: r => r.type ? [r.type] : [],
+  tags: r => r.tags || [],
   meat: r => r.proteins || [],  // from the red ingredient lines
 };
-const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: []}, highlight: false, terms: [] };
+const state = { q: '', sel: {region: [], country: [], style: [], type: [], tags: [], meat: []}, highlight: false, terms: [] };
 try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; delete state.sel.methods; state.sel.country = state.sel.country.slice(-1); if (!Array.isArray(state.terms)) state.terms = []; } catch (e) {}
 const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'highlight'];
 if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
@@ -245,7 +246,7 @@ $('q').addEventListener('input', e => { state.q = e.target.value.trim(); if (loc
 // ---- search suggestions: recipes, filters (region, country, style, type, protein, method) and ingredients ----
 const norm = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 let sugIndex = [], sugItems = [], sugActive = -1;
-const FACET_LABEL = { region: 'Region', country: 'Country', style: 'Style', type: 'Type', meat: 'Protein' };
+const FACET_LABEL = { region: 'Region', country: 'Country', style: 'Style', type: 'Type', tags: 'Tag', meat: 'Protein' };
 function buildSuggestions() {
   const out = [], seen = new Set();
   const add = (text, kind, act, n = 1, alt = '') => { const key = kind + '|' + text; if (seen.has(key)) return; seen.add(key); out.push({ text, kind, act, n, alt, t: norm(text + ' ' + alt) }); };

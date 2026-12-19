@@ -9,6 +9,8 @@ servings: 4-6
 methods:
 - Pressure Cooker
 - Stovetop
+tags:
+- Curry
 type: Dish
 highlight: false
 format: current

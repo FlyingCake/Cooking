@@ -6,6 +6,8 @@ region: South Asian
 country: India
 methods:
 - Slow Cooker
+tags:
+- Curry
 type: Dish
 meat: Chicken
 alternative: Beef

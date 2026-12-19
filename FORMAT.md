@@ -17,6 +17,7 @@ region: South Asian               # broad region, set by the country (see tools/
 country: India                    # country most associated with the dish (where it was created)
 style: Kashmiri                   # optional: regional style, only where it matters (Sichuan, Cantonese, Punjabi, Cajun, Lombardy)
 # influences: [India]            # optional, hybrid dishes only: countries of the cuisines it draws on
+# tags: [Curry]                  # optional: dish families for the site's Tags filter (Curry)
 type: Dish                        # Dish, Side, Salad, Sauce, Condiment, Dressing, Broth, Base, Spice Blend, Bread, Breakfast, Appetizer, Dessert, Dip
 meat: Lamb                        # no longer shown: the site's Protein tags come from the red [protein] ingredient lines
 alternative: Goat                 # optional: alternative protein

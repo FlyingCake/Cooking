@@ -8,6 +8,8 @@ country: India
 style: Mughlai
 methods:
 - Stovetop
+tags:
+- Curry
 type: Dish
 meat: Lamb
 cut: Lamb Leg

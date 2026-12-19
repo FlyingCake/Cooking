@@ -48,10 +48,19 @@ def check(path):
 
     section = None
     noqty = []
+    order = {'protein': 0, 'carb': 1, 'produce': 2}
+    last = -1
     for n, line in enumerate(body.splitlines(), 1):
         if line.startswith('## '):
-            section = line[3:].strip(); continue
+            section = line[3:].strip(); last = -1; continue
+        if line.startswith('#'):
+            last = -1
         if section == 'Ingredients' and line.startswith('- '):
+            t_ = re.match(r'^- \[(\w+)\]', line)
+            rk = order.get(t_.group(1), 3) if t_ else 3
+            if rk < last:
+                warns.append(f'ingredient out of colour order (protein, carb, produce, pantry): {line[2:]}')
+            last = max(last, rk)
             item = re.sub(r'^- (\[\w+\] )?', '', line)
             tag = re.match(r'^- \[(\w+)\]', line)
             if tag and tag.group(1) not in ('protein', 'carb', 'produce'):

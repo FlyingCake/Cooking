@@ -12,6 +12,11 @@ format: legacy
 
 ## Ingredients
 
+- [carb] Large Flour Tortillas (4-6)
+- [produce] Iceberg Lettuce (2 Cups)(Shredded)
+- [produce] Tomato (2)(Diced)
+- Ranch
+
 ### Chicken
 
 - [protein] Chicken (600 g)
@@ -23,13 +28,6 @@ format: legacy
 
 - Buffalo Sauce (1/2 Cup)
 - Butter (2 Tablespoons)
-
-## Ingredients
-
-- [carb] Large Flour Tortillas (4-6)
-- [produce] Iceberg Lettuce (2 Cups)(Shredded)
-- [produce] Tomato (2)(Diced)
-- Ranch
 
 ## Instructions
 

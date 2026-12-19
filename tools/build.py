@@ -65,12 +65,40 @@ def md_page(path):
     if inlist: out.append('</ul>')
     return {'title': title or os.path.basename(path), 'html': '\n'.join(out)}
 
+BASE_TYPES = {'Broth', 'Base', 'Sauce', 'Condiment', 'Dressing', 'Spice Blend', 'Dip', 'Bread', 'Side'}
+
+def link_bases(recipes):
+    """Find which recipes use a base recipe (Dashi, Chicken Stock, Kimchi...) as an ingredient.
+    Adds `link` to matching ingredient lines and `used_in` (list of slugs) to the base recipe."""
+    bases = []
+    for b in recipes:
+        if b.get('type') in BASE_TYPES:
+            keys = {b['title'].lower()} | {a.lower() for a in b.get('also_known_as') or []}
+            if b.get('native'): keys.add(b['native'].lower())
+            bases.append((b, [re.compile(r'(?<![\w])' + re.escape(k) + r's?(?![\w])(?!\s+(powder|cube|bouillon|concentrate|paste|juice))') for k in keys]))
+    for r in recipes:
+        for s in r['sections']:
+            for g in s['groups']:
+                for i in g['items']:
+                    if i['k'] != 'li':
+                        continue
+                    if s['name'] == 'Ingredients':
+                        name = re.sub(r'\([^)]*\)', ' ', i['t']).lower()
+                        for b, pats in bases:
+                            if b is not r and any(p.search(name) for p in pats):
+                                i.setdefault('link', b['slug'])
+                                if r['slug'] not in b.setdefault('used_in', []): b['used_in'].append(r['slug'])
+                    for m in re.finditer(r'\]\(([a-z0-9-]+)\.md\)', i['t']):
+                        b = next((b for b, _ in bases if b['slug'] == m.group(1)), None)
+                        if b and b is not r and r['slug'] not in b.setdefault('used_in', []): b['used_in'].append(r['slug'])
+
 def main():
     dist = os.path.join(ROOT, 'dist')
     shutil.rmtree(dist, ignore_errors=True)
     os.makedirs(dist)
     recipes = [parse(p) for p in sorted(glob.glob(os.path.join(ROOT, 'recipes', '*.md')))]
     recipes.sort(key=lambda r: r['title'].lower())
+    link_bases(recipes)
     with open(os.path.join(dist, 'recipes.json'), 'w', encoding='utf-8') as fh:
         fh.write('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in recipes) + '\n]\n')
     pages = {}

@@ -14,16 +14,6 @@ format: legacy
 
 ## Ingredients
 
-### Taco Beef
-
-- [protein] Ground Beef
-- [produce] Onions (1-2)
-- [produce] Garlic (2-5)
-- Tomato Paste (1-4 Tablespoons)(Optional)
-- Water / Beef Broth (¼ Cup)(Optional)
-
-## Ingredients
-
 - [carb] Tortilla / Hard Taco Shells
 - [produce] Lettuce
 - [produce] Tomatoes
@@ -46,6 +36,14 @@ format: legacy
 - Red Pepper Flakes (½ Teaspoon)
 - Salt
 - Pepper
+
+### Taco Beef
+
+- [protein] Ground Beef
+- [produce] Onions (1-2)
+- [produce] Garlic (2-5)
+- Tomato Paste (1-4 Tablespoons)(Optional)
+- Water / Beef Broth (¼ Cup)(Optional)
 
 ## Instructions
 

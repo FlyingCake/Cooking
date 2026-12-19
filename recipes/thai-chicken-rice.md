@@ -28,36 +28,36 @@ format: legacy
 
 ### Rice
 
-- [carb] Jasmine Rice
 - [protein] Chicken Fat Oil
+- [carb] Jasmine Rice
 - [produce] Ginger (Slices)
 - [produce] Garlic (Fried In Fat Oil)
 - [produce] Pandan Leaves
 
 ### Dipping Sauce
 
+- [produce] Ginger (1 Tablespoon)
+- [produce] Garlic (2)
+- [produce] Thai Chilies (1-2)(Optional)
 - Tao Jiew (2 Tablespoons)
 - Light Soy Sauce (1 Tablespoon)
 - Dark Soy Sauce (1 Tablespoon)
 - Vinegar (1 Tablespoon)
 - Sugar (1 Tablespoon)
 - Chicken Broth (1-2 Tablespoons)(From The Pot)(To Thin The Sauce)
-- [produce] Ginger (1 Tablespoon)
-- [produce] Garlic (2)
-- [produce] Thai Chilies (1-2)(Optional)
 
 ### Garnish / Side
 
+- [protein] Egg (Fried)
 - [produce] Cucumbers (Sliced)
 - [produce] Cilantro
-- [protein] Egg (Fried)
 
 ### Chicken Broth Soup
 
-- Chicken Broth
-- Salt & Pepper
 - [produce] Green Onions
 - [produce] Cilantro
+- Chicken Broth
+- Salt & Pepper
 
 ## Instructions
 

@@ -86,6 +86,7 @@ translation: `- English Name: Thai Basil Stir-Fry`. Also put it in `also_known_a
 - Use fractions characters: ½ ⅓ ⅔ ¼ ¾ ⅛. Ranges use an en dash: `(2–3 Cups)`.
 - Alternatives on the same line with ` / `: `Lamb Stock (2–3 Cups) / Water (2–3 Cups)`.
 - Mark optional or non-traditional items: `(Optional)`, `(Not Traditional)`.
+- **Order inside every group: protein (red) first, then carbs (orange), then fresh produce (green), then pantry (purple).**
 - Group with `###` subheadings when it helps: Marinade, Sauce, Spices, Garnish, Toppings, Served With...
 - No blank lines between ingredients inside a group.
 

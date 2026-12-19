@@ -12,6 +12,7 @@ format: legacy
 
 ## Ingredients
 
+- [carb] Rice (Short Grain)
 - [produce] Zucchini (1)
 - [produce] Onion (½)
 - [produce] Green Onions (2)
@@ -21,17 +22,16 @@ format: legacy
 - Tofu (Firm)(200 g)
 - Doenjang (3 Tablespoons)
 - Korean Dried Anchovy Broth (5 Cups)
-- [carb] Rice (Short Grain)
 
 ### Optional
 
+- [protein] Pork
+- [protein] Shrimp
+- [protein] Beef
 - [produce] Korean Radish (100 g)
 - [produce] Enoki Mushrooms
 - Gochugaru (1 Teaspoon)
 - Fresh or Dried Mushrooms (50 g)
-- [protein] Pork
-- [protein] Shrimp
-- [protein] Beef
 
 ## Instructions
 

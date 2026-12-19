@@ -19,18 +19,6 @@ format: current
 
 ## Ingredients
 
-### Aromatic Base
-
-- Canola Oil (2 Tablespoons)
-- Ghee (2 Tablespoons)
-- Cardamon (4)
-- Cloves (5)
-- Cinnamon Stick (1)
-- Black Peppercorns (10)
-- Dried Red Chilies (4)
-
-## Ingredients
-
 - [protein] Ground Beef / Lamb (2 lb / 900 g)
 - [carb] Rice (Basmati)
 - [carb] Roti / Naan
@@ -54,6 +42,16 @@ format: current
 - [produce] Lemon Juice (1½ Tablespoons)(Finish)
 - Garam Masala (1½ Teaspoons)
 - Kasuri Methi (1 teaspoon)(Crushed)
+
+### Aromatic Base
+
+- Canola Oil (2 Tablespoons)
+- Ghee (2 Tablespoons)
+- Cardamon (4)
+- Cloves (5)
+- Cinnamon Stick (1)
+- Black Peppercorns (10)
+- Dried Red Chilies (4)
 
 ## Instructions
 

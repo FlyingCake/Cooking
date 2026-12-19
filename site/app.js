@@ -126,7 +126,7 @@ function renderRecipe(r) {
       const lis = g.items.filter(i => i.k === 'li'), steps = g.items.filter(i => i.k === 'step');
       const ps = g.items.filter(i => i.k === 'p'), imgs = g.items.filter(i => i.k === 'img');
       let h = head;
-      if (s.name === 'Ingredients') h += `<ul class="ing">${lis.map(i => `<li class="c-${i.c || 'pantry'}">${inline(i.t)}</li>`).join('')}</ul>`;
+      if (s.name === 'Ingredients') h += `<ul class="ing">${lis.map(i => `<li class="c-${i.c || 'pantry'}">${inline(i.t)}${i.link && bySlug[i.link] ? ` <a class="rlink" href="#${esc(i.link)}" title="Open the ${esc(bySlug[i.link].title)} recipe">recipe →</a>` : ''}</li>`).join('')}</ul>`;
       else if (lis.length) h += `<ul class="plain">${lis.map(i => `<li>${inline(i.t)}</li>`).join('')}</ul>`;
       if (steps.length) h += `<ol class="steps">${steps.map(i => `<li>${inline(i.t)}</li>`).join('')}</ol>`;
       h += ps.map(p => `<p>${inline(p.t)}</p>`).join('');
@@ -150,6 +150,8 @@ function renderRecipe(r) {
       ${r.description ? `<p class="desc">${esc(r.description)}</p>` : ''}
       ${tags.length ? `<div class="tags">${tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
       <p class="facts">${facts.map(esc).join(' · ')}</p>
+      ${r.used_in?.length ? `<p class="usedin"><span>Used in ${r.used_in.length} recipe${r.used_in.length > 1 ? 's' : ''}</span>${r.used_in.map(s => bySlug[s]).filter(Boolean)
+        .sort((a, b) => a.title.localeCompare(b.title)).map(x => `<a href="#${esc(x.slug)}">${esc(fullTitle(x))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}</p>` : ''}
     </header>
     ${r.status === 'to-review' ? '<p class="notice">To be reviewed: this recipe still needs checking and updating.</p>' : ''}
     ${r.status === 'draft' ? '<p class="notice">Draft: generated and not yet cooked or reviewed.</p>' : ''}

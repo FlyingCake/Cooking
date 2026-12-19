@@ -19,6 +19,18 @@ format: legacy
 
 ## Ingredients
 
+- [carb] Vermicelli
+- [produce] Carrots
+- [produce] Cucumbers
+- [produce] Bean Sprouts
+- [produce] Lettuce
+- [produce] Thai Basil / Basil
+- [produce] Cilantro
+- [produce] Mint
+- [produce] Lime Wedge
+- Peanuts (Crushed)
+- Nuoc Cham
+
 ### Pork Marinade
 
 - [protein] Pork (600 g)
@@ -31,20 +43,6 @@ format: legacy
 - Light Soy Sauce (1 Tablespoon)
 - Black Pepper (1 Teaspoon)
 - Vegetable Oil (2 Tablespoons)
-
-## Ingredients
-
-- [carb] Vermicelli
-- [produce] Carrots
-- [produce] Cucumbers
-- [produce] Bean Sprouts
-- [produce] Lettuce
-- [produce] Thai Basil / Basil
-- [produce] Cilantro
-- [produce] Mint
-- [produce] Lime Wedge
-- Peanuts (Crushed)
-- Nuoc Cham
 
 ## Instructions
 

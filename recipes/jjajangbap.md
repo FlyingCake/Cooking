@@ -30,11 +30,11 @@ format: legacy
 
 ### Optional
 
+- [produce] Green Onions
 - Oyster Sauce
 - Sesame Oil
 - MSG
 - Dashi
-- [produce] Green Onions
 
 ## Instructions
 

@@ -28,12 +28,12 @@ format: legacy
 
 ### Dressing
 
+- [produce] Garlic (1)
 - Olive Oil (⅓ Cup)
 - Lemon Juice (3 Tablespoons)
 - Red Wine Vinegar (1 Tablespoon)
 - Sumac (1-2 Teaspoons)
 - Salt & Pepper
-- [produce] Garlic (1)
 
 ### Optional
 

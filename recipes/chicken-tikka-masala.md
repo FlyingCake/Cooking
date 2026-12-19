@@ -44,9 +44,9 @@ format: legacy
 
 ### Sides / Garnish
 
-- [produce] Cilantro (Garnish)
 - [carb] Basmati Rice (With 3 Cardamom Pods)
 - [carb] Naan (Toasted)
+- [produce] Cilantro (Garnish)
 - Cucumber Raita
 
 ### Cucumber Raita (Mix All Ingredients)

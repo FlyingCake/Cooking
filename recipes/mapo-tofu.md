@@ -17,15 +17,6 @@ format: current
 
 ## Ingredients
 
-### Marinade
-
-- [protein] Ground Pork
-- [produce] Ginger
-- Light Soy Sauce
-- Shaoxing Wine
-
-## Ingredients
-
 - [carb] Rice
 - [produce] Garlic
 - [produce] Green Onions
@@ -42,6 +33,13 @@ format: current
 - Cornstarch
 - Sesame Oil
 - Canola Oil
+
+### Marinade
+
+- [protein] Ground Pork
+- [produce] Ginger
+- Light Soy Sauce
+- Shaoxing Wine
 
 ## Instructions
 

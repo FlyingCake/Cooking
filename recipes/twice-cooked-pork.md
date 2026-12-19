@@ -13,16 +13,6 @@ format: legacy
 
 ## Ingredients
 
-### Boiled Pork
-
-- [protein] Pork Belly / Tenderloin (1-2 lb)
-- [produce] Green Onion (1)
-- [produce] Ginger
-- Shaoxing Wine
-- Szechuan Peppercorns
-
-## Ingredients
-
 - [carb] Rice (Short Grain)
 - [produce] Green Onions (2)
 - [produce] Red Bell Pepper / Green Peppers
@@ -39,6 +29,14 @@ format: legacy
 - Shaoxing Wine (Splash)
 - Oil (Canola)
 - Chili Oil (Garnish)
+
+### Boiled Pork
+
+- [protein] Pork Belly / Tenderloin (1-2 lb)
+- [produce] Green Onion (1)
+- [produce] Ginger
+- Shaoxing Wine
+- Szechuan Peppercorns
 
 ## Instructions
 

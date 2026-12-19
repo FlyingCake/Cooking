@@ -28,6 +28,7 @@ format: legacy
 
 ### Kebab Platter
 
+- [protein] Kebab Beef
 - [produce] Lettuce
 - [produce] Mint
 - [produce] Cilantro
@@ -37,7 +38,6 @@ format: legacy
 - [Lebanese Thick Garlic Sauce (ثومية سميكة)](lebanese-thick-garlic-sauce.md)
 - [Yellow Rice](yellow-rice.md)
 - [Tabbouleh (تبولة)](tabbouleh.md)
-- [protein] Kebab Beef
 
 ## Instructions
 

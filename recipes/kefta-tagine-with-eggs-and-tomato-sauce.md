@@ -19,12 +19,6 @@ format: legacy
 ## Ingredients
 
 - [protein] Eggs (4-6)
-- Olive Oil (2 Tablespoons)
-- Crushed Tomatoes (1 Can)(14oz)
-- Tomato Paste (1 Tablespoon)(?)
-- Cumin (Optional)
-- Paprika (Optional)
-- Water (For Consistency)
 - [produce] Tomatoes (Grated)(Optional)
 - [produce] Olives (Sliced)(Optional)
 - [produce] Garlic (Optional)
@@ -32,6 +26,12 @@ format: legacy
 - [produce] Peas (Optional)
 - [produce] Parsley (Garnish)
 - [produce] Green Bell Pepper (Finely Chopped)(Optional)
+- Olive Oil (2 Tablespoons)
+- Crushed Tomatoes (1 Can)(14oz)
+- Tomato Paste (1 Tablespoon)(?)
+- Cumin (Optional)
+- Paprika (Optional)
+- Water (For Consistency)
 
 ### Marinade
 

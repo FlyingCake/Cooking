@@ -14,7 +14,6 @@ format: legacy
 
 ## Ingredients
 
-- [Ground Beef Tacos](ground-beef-tacos.md)
 - [carb] Rice
 - [produce] Tomatoes
 - [produce] Corn
@@ -26,6 +25,7 @@ format: legacy
 - [produce] Lettuce
 - [produce] Red Cabbage
 - [produce] Lime Wedges
+- [Ground Beef Tacos](ground-beef-tacos.md)
 - Cheese
 
 ### Condiments

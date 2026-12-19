@@ -32,11 +32,11 @@ format: legacy
 
 ### Optional
 
+- [protein] Ground Beef
 - [produce] Mint
 - [produce] Parsley
 - Feta
 - Harissa Paste
-- [protein] Ground Beef
 
 ## Notes
 

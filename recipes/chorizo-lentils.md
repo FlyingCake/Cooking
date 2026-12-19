@@ -17,6 +17,7 @@ format: legacy
 
 - [protein] Chorizo (2-3)(225 g)
 - [protein] Green Lentils (1 Cup)
+- [carb] Couscous
 - [produce] Onions (2)
 - [produce] Carottes (2-3)(300 g)
 - [produce] Garlic (2 Cloves)
@@ -26,16 +27,15 @@ format: legacy
 - Dried Bay Leaf (2)
 - Tomato Paste (1 Can)(Concentrated Tomatoes)
 - Beef Broth (1 Carton)(3 Cups And ½)
-- [carb] Couscous
 
 ### Optional
 
-- Sour Cream (Topping)
 - [produce] Any Vegetables
 - [produce] Mint
 - [produce] Parsley
 - [produce] Celery
 - [produce] Potatoes
+- Sour Cream (Topping)
 
 ## Instructions
 

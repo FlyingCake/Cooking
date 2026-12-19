@@ -11,9 +11,9 @@ format: legacy
 
 ## Ingredients
 
-- [carb] Rice (Short Grain)(Day Old)
 - [protein] Pork Belly (200 g) / Bacon
 - [protein] Eggs (Topping)(Fried)
+- [carb] Rice (Short Grain)(Day Old)
 - [produce] Onions (1)(Sliced)
 - [produce] Green Onions (3)(Garnish)
 - [produce] Garlic (4)

@@ -52,11 +52,11 @@ format: legacy
 
 ### Others
 
+- [produce] Carrots
+- [produce] Potatoes
 - Bay Leaf
 - Cayenne
 - Saffron (Pinch)
-- [produce] Carrots
-- [produce] Potatoes
 
 ## Instructions
 

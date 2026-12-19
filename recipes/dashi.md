@@ -19,8 +19,8 @@ format: legacy
 
 ### Optional
 
-- Dried Anchovies (20-30 g)
 - [produce] Shiitake Mushrooms
+- Dried Anchovies (20-30 g)
 
 ## Instructions
 

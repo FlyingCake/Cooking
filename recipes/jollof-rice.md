@@ -42,6 +42,7 @@ format: legacy
 
 ### Rice
 
+- [carb] Long-Grain Parboiled Rice (4 Cups)(Rinsed)
 - [produce] Red Onion (Half)
 - [produce] Garlic (4)
 - Canola Oil (⅓ Cup)
@@ -56,7 +57,6 @@ format: legacy
 - Chicken Stock (2 Cup)
 - Bay Leaf (2)
 - Butter
-- [carb] Long-Grain Parboiled Rice (4 Cups)(Rinsed)
 
 ### Side
 

@@ -20,6 +20,7 @@ format: legacy
 - [produce] Onions (1-2)
 - [produce] Garlic (4-5)
 - [produce] Banana
+- [produce] Ginger (Optional)
 - Tomato Paste (3 Tablespoons) / 3 Tomatoes (Pureed)
 - Ghee / Vegetable Oil (4 Tablespoons)(Possibly More)
 - Cardamom Pods (8) / Ground Cardamom (1 Teaspoon)
@@ -34,7 +35,6 @@ format: legacy
 - Cumin Seeds (Pinch)(Optional)
 - Cumin (Pinch)(Optional)
 - Ground Coriander (Pinch)(Optional)
-- [produce] Ginger (Optional)
 
 ### Basbaas (Blend)
 
@@ -42,13 +42,13 @@ format: legacy
 - [produce] Garlic (2 cloves)
 - [produce] Cilantro (1 Small Bunch)
 - [produce] Onion (A Bit)
+- [produce] Tomato (1)Optional)
 - Olive Oil (1 Tablespoon)
 - Salt (½ Teaspoon)
 - Lemon Juice (2 Tablespoons) / Pulp Of A Lemon
 - Water (1–3 Tablespoons)(As Needed)
 - White Vinegar (¼ Cup)(Optional)(Maybe less)
 - Dates (2)(Optional)
-- [produce] Tomato (1)Optional)
 - Cuming (Pinch)(Optional)
 - Ground Coriander (Pinch)(Optional)
 

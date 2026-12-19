@@ -14,13 +14,6 @@ format: legacy
 
 ## Ingredients
 
-### Roux
-
-- Oil (½ Cup)
-- Flour (½ Cup)
-
-## Ingredients
-
 - [protein] Andouille Sausage (3+)
 - [protein] Chicken (Thighs)(Bone In)
 - [carb] Rice (Long Grain Rice)
@@ -40,6 +33,11 @@ format: legacy
 - Filé Powder (2 Teaspoon)
 - Salt
 - Pepper
+
+### Roux
+
+- Oil (½ Cup)
+- Flour (½ Cup)
 
 ## Instructions
 

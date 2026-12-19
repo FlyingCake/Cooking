@@ -31,12 +31,12 @@ format: legacy
 ### Optional
 
 - [protein] Lard
+- [produce] Green Onions
 - Oyster Sauce
 - Sesame Oil
 - MSG
 - Dashi
 - Soy Sauce (Dash)
-- [produce] Green Onions
 
 ## Instructions
 

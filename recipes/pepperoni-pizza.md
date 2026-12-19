@@ -24,41 +24,41 @@ format: legacy
 ### Pizza Margherita
 
 - [carb] Naan Bread
+- [produce] Basil
+- [produce] Tomato Slices
 - Pizza Sauce
 - Mozzarella
 - Olive Oil (Drizzle)
-- [produce] Basil
-- [produce] Tomato Slices
 
 ### Prosciutto Pizza
 
 - [protein] Prosciutto
 - [carb] Naan Bread
+- [produce] Arugula (Uncooked)
+- [produce] Basil (Uncooked)
 - Pizza Sauce
 - Cheese (Mozzarella)
 - Cheese (Parmesan)
 - Olive Oil
 - Salt (Pinch)
-- [produce] Arugula (Uncooked)
-- [produce] Basil (Uncooked)
 
 ### All-Dressed
 
 - [protein] Pepperoni
 - [carb] Naan Bread
-- Pizza Sauce
-- Cheese
 - [produce] Green Bell Peppers
 - [produce] Mushrooms
 - [produce] Red Onions
+- Pizza Sauce
+- Cheese
 
 ### Buffalo Chicken Pizza
 
 - [protein] Cooked Chicken
 - [carb] Naan Bread
-- Cheese (Mozzarella)
 - [produce] Red Onion
 - [produce] Green Onions (Slightly Cooked?)
+- Cheese (Mozzarella)
 - Ranch (¼ Cup)
 - Buffalo Wing Sauce (½ Cup)
 - Pizza Sauce (Optional)
@@ -67,9 +67,9 @@ format: legacy
 
 - [protein] Cooked Chicken
 - [carb] Naan Bread
-- Cheese (Mozzarella)
 - [produce] Red Onion
 - [produce] Cilantro (Uncooked)
+- Cheese (Mozzarella)
 - BBQ Sauce
 - Buffalo Wing Sauce (½ Cup)
 - Pizza Sauce (Optional)
@@ -78,10 +78,10 @@ format: legacy
 
 - [protein] Pork (Cooked And Marinated in BBQ Sauce)
 - [carb] Naan Bread
-- Cheese (Monterey Jack / Sharp Cheddar)
 - [produce] Red Onion
 - [produce] Cilantro (Uncooked)
 - [produce] Jalapeno
+- Cheese (Monterey Jack / Sharp Cheddar)
 - BBQ Sauce
 - Pizza Sauce (Optional)
 

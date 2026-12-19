@@ -27,10 +27,10 @@ format: legacy
 ### Marinade
 
 - [protein] Beef
+- [produce] Garlic (1-2)
 - Soya Sauce (1 Tablespoon)
 - Sugar (½ Tablespoon)
 - Sesame Oil (½ Tablespoon)
-- [produce] Garlic (1-2)
 
 ### Noodles
 

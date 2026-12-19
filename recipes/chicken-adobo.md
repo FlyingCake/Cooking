@@ -29,8 +29,8 @@ format: current
 
 ### Cooking And Serving
 
-- [produce] Green Onions (Garnish)
 - [carb] Rice (Jasmine)
+- [produce] Green Onions (Garnish)
 - Water (½–1 Cup)(On The Lower Side)
 - Cooking Oil (1 Tablespoon)
 - Salt & Pepper

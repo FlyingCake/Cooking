@@ -13,17 +13,6 @@ format: legacy
 
 ## Ingredients
 
-### Meat
-
-- [protein] Beef (Thinly Sliced)(340 g)
-- [produce] Onions (1)
-- Soy Sauce (3 Tablespoons)
-- Mirin (2 Tablespoons)
-- Sake (2 Tablespoons)
-- Sugar (1 Tablespoons)
-
-## Ingredients
-
 - [carb] Dried Buckwheat Soba Noodles (12 Oz)(340 g)
 - [produce] Green Onion (2)
 - Soy Sauce (3 Tablespoons)
@@ -32,6 +21,15 @@ format: legacy
 - Dashi Stock (6 Cups)
 - Sesame Oil (1 Teaspoon)
 - Shichimi Togarashi (Optional)(Garnish)
+
+### Meat
+
+- [protein] Beef (Thinly Sliced)(340 g)
+- [produce] Onions (1)
+- Soy Sauce (3 Tablespoons)
+- Mirin (2 Tablespoons)
+- Sake (2 Tablespoons)
+- Sugar (1 Tablespoons)
 
 ## Instructions
 

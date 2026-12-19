@@ -26,8 +26,8 @@ format: legacy
 
 - [protein] Chicken
 - [protein] Bacon
-- Pesto
 - [produce] Spinach
+- Pesto
 
 ## Pictures
 

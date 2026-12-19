@@ -24,6 +24,7 @@ format: legacy
 
 ### Sauce
 
+- [produce] Garlic (2)
 - Chinese Sesame Paste (4 Tablespoons)
 - Soy Sauce (2 Tablespoons)
 - Chinkiang Black Vinegar (2 Tablespoons)
@@ -31,7 +32,6 @@ format: legacy
 - Sugar (2 Teaspoons)
 - Ground Sichuan Peppercorns (1 Teaspoon)
 - Hot Water (1 Cup)(As Desired)
-- [produce] Garlic (2)
 
 ### Noodles
 

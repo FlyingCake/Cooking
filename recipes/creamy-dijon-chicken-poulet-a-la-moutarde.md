@@ -16,15 +16,6 @@ format: current
 
 ## Ingredients
 
-### Chicken
-
-- [protein] Chicken Thighs (2 lb / 900 g)(Boneless)(Skinless)(Whole Or Cut)
-- Salt (1 Teaspoon)
-- Black Pepper (½ Teaspoon)
-- All-Purpose Flour (2 Tablespoons) / Cornstarch (2 Tablespoons)
-
-## Ingredients
-
 - [protein] Chicken Thighs (2 lb / 900 g)(Boneless)(Skinless)(Whole Or Cut)
 - [produce] Shallots (2)(Finely Chopped)
 - [produce] Garlic (3)(Minced)
@@ -39,6 +30,13 @@ format: current
 - Butter (2 Tablespoon)
 - Lemon Juice (1 Teaspoon)
 - Olive Oil (1 Tablespoon)
+
+### Chicken
+
+- [protein] Chicken Thighs (2 lb / 900 g)(Boneless)(Skinless)(Whole Or Cut)
+- Salt (1 Teaspoon)
+- Black Pepper (½ Teaspoon)
+- All-Purpose Flour (2 Tablespoons) / Cornstarch (2 Tablespoons)
 
 ## Instructions
 

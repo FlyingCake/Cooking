@@ -13,14 +13,14 @@ format: legacy
 
 ## Ingredients
 
+- [produce] Carrots (Thinly Sliced)
+- [produce] Garlic (1-2)
 - Hot Water (½ Cup)
 - Sugar (4 Tablespoons)
 - Fish Sauce (3 Tablespoons)
 - Lime Juice (2 Tablespoons)
 - Red Pepper Flakes (Dash)
 - Red Thai Chilies (1-2)(Optional)
-- [produce] Carrots (Thinly Sliced)
-- [produce] Garlic (1-2)
 
 ## Notes
 

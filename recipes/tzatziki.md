@@ -10,11 +10,11 @@ format: legacy
 
 ## Ingredients
 
-- Greek Yogurt (2%)(2 Cups)
 - [produce] Cucumber (Peeled & Seeded)(½ Cup)
+- [produce] Garlic Cloves (1-3)
+- Greek Yogurt (2%)(2 Cups)
 - Olive Oil (1 Tablespoon)
 - Salt (½ Teaspoon)
-- [produce] Garlic Cloves (1-3)
 - Splash Of Lemon Juice
 
 ### Optional

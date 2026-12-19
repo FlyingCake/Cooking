@@ -13,20 +13,6 @@ format: legacy
 
 ## Ingredients
 
-### Marinade
-
-- [protein] Beef (2 Pounds)(907 g)
-- [produce] Garlic (5)
-- [produce] Asian Pear (0.5-1)
-- Soy Sauce (6 Tablespoons)
-- Sugar (3-4 Tablespoons)
-- Sesame Oil (2 Tablespoons)
-- Honey (1 Tablespoon)
-- Mirin (Dash)
-- Black Pepper
-
-## Ingredients
-
 - [produce] Onions (1-2)(Sliced)
 - [produce] Green Onions (3-7)
 - Sesame Seeds (Garnish)
@@ -38,6 +24,18 @@ format: legacy
 - Gochujang
 - Gochugaru
 - Ground Ginger
+
+### Marinade
+
+- [protein] Beef (2 Pounds)(907 g)
+- [produce] Garlic (5)
+- [produce] Asian Pear (0.5-1)
+- Soy Sauce (6 Tablespoons)
+- Sugar (3-4 Tablespoons)
+- Sesame Oil (2 Tablespoons)
+- Honey (1 Tablespoon)
+- Mirin (Dash)
+- Black Pepper
 
 ## Instructions
 

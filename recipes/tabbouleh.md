@@ -1,6 +1,7 @@
 ---
 title: Tabbouleh
 native: تبولة
+description: Lebanese Parsley Salad With Bulgur, Tomatoes, Mint And Lemon
 ethnicity_group: Middle Eastern
 ethnicity: Lebanese
 type: Side

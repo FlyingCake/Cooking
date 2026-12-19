@@ -1,5 +1,6 @@
 ---
 title: Chili Garlic Tofu
+description: Tofu In A Sweet And Spicy Sambal Soy Glaze
 type: Dish
 meat: Tofu
 highlight: false

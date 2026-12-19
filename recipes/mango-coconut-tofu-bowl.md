@@ -1,5 +1,6 @@
 ---
 title: Mango Coconut Tofu Bowl
+description: Glazed Tofu Over Rice With Mango, Avocado And A Honey Lime Coconut Sauce
 type: Dish
 meat: Tofu
 highlight: false

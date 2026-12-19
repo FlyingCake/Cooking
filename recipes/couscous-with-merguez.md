@@ -5,7 +5,7 @@ description: A Spiced Semolina Couscous Served With Lamb or Beef Merguez Sausage
 ethnicity_group: North African
 ethnicity: Moroccan
 type: Dish
-meat: Pork
+meat: Lamb
 alternative: Chicken
 cut: Sausage
 highlight: true

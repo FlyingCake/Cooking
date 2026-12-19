@@ -1,5 +1,6 @@
 ---
 title: Dijon Vinaigrette
+description: Classic Olive Oil, White Wine Vinegar And Dijon Mustard Dressing
 ethnicity_group: Multiethnic
 ethnicity: Multiethnic
 type: Dressing

@@ -1,5 +1,6 @@
 ---
 title: Pepper Steak Stir Fry
+description: Sliced Steak And Bell Peppers In A Savory Ginger Soy Sauce Over Rice
 type: Dish
 meat: Beef
 cut: Steak

@@ -1,5 +1,6 @@
 ---
 title: Crunch Wrap Supreme
+description: Folded Tortilla With Seasoned Beef, Crunchy Tostada, Cheese And Fresh Toppings
 ethnicity_group: Mexican
 ethnicity: Mexican
 type: Dish

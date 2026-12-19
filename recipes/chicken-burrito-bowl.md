@@ -1,5 +1,6 @@
 ---
 title: Chicken Burrito Bowl
+description: Pressure Cooker Chicken And Rice With Black Beans, Corn And Fresh Toppings
 methods:
 - Pressure Cooker
 ethnicity_group: Mexican

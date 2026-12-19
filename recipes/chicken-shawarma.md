@@ -1,6 +1,7 @@
 ---
 title: Chicken Shawarma
 native: شاورما دجاج
+description: Lemon Garlic Chicken With Cumin, Coriander And Smoked Paprika
 ethnicity_group: Middle Eastern
 ethnicity: Middle Eastern
 type: Dish

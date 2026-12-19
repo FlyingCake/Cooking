@@ -1,5 +1,6 @@
 ---
 title: Chili
+description: Hearty Ground Beef And Bean Stew With Tomatoes And Chili Spices
 ethnicity_group: Mexican
 ethnicity: Mexican
 type: Dish

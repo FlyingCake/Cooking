@@ -1,5 +1,6 @@
 ---
 title: Chicken à la King
+description: Chicken In A Creamy Sauce With Mushrooms And Peppers
 ethnicity_group: Multiethnic
 ethnicity: Multiethnic
 type: Dish

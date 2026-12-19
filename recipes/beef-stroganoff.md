@@ -1,6 +1,7 @@
 ---
 title: Beef Stroganoff
 native: Бефстроганов
+description: Tender Beef And Mushrooms In A Creamy Sour Cream Sauce Over Egg Noodles
 methods:
 - Pressure Cooker
 ethnicity_group: Russian

@@ -1,5 +1,6 @@
 ---
 title: Feta Salad
+description: Fresh Greens, Tomatoes And Cucumbers With Feta And A Honey Dijon Dressing
 type: Side
 highlight: false
 format: legacy

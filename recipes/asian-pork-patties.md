@@ -1,5 +1,6 @@
 ---
 title: Asian Pork Patties
+description: Ginger Garlic Pork Patties With A Sticky Hoisin Glaze
 ethnicity_group: Multiethnic
 ethnicity: Multiethnic
 type: Dish

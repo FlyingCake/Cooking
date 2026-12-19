@@ -1,5 +1,6 @@
 ---
 title: Yellow Rice
+description: Turmeric Spiced Basmati Rice With Butter And Fresh Mint
 ethnicity_group: Multiethnic
 ethnicity: Multiethnic
 type: Side

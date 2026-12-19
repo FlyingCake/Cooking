@@ -1,5 +1,6 @@
 ---
 title: Spaghetti With Broccoli, Walnuts And Ricotta
+description: Spaghetti Tossed With Broccoli, Toasted Walnuts, Lemon And Creamy Ricotta
 type: Dish
 alternative: Chicken
 cut: Any

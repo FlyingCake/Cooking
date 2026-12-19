@@ -1,5 +1,6 @@
 ---
 title: Meatloaf
+description: Classic Baked Ground Meat Loaf
 type: Dish
 meat: Pork
 cut: Ground Pork

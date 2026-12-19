@@ -16,13 +16,13 @@ format: legacy
 ## Ingredients
 
 - [protein] Chicken
+- [protein] Tofu
 - [carb] Pasta
 - [produce] Pesto
 - [produce] Onions
 - [produce] Garlic
 - [produce] Tomatoes
 - [produce] Basil
-- [produce] Tofu
 - [produce] Broccoli
 - [produce] Spinach
 - [produce] Green Peas

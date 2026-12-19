@@ -13,8 +13,8 @@ format: legacy
 
 ## Ingredients
 
+- [protein] Tofu (Firm)
 - [produce] Green Onions (2)
-- Tofu (Firm)
 - Roasted Peanuts (¼ Cup)
 - Cornstarch (3 Tablespoons)
 - Neutral Oil (3 Tablespoons)

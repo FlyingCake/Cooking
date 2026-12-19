@@ -12,10 +12,10 @@ format: legacy
 
 ## Ingredients
 
+- [protein] Silken Tofu (300 g)(Small Cubes)
 - [produce] Green Onions (2–3)(Thinly Sliced)
 - Dashi (4 Cups)
 - Miso Paste (4 Tablespoons)
-- Silken Tofu (300 g)(Small Cubes)
 - Dried Wakame (1–2 Teaspoons)(Rehydrate And Chop?)(Small Amount)
 
 ### Optional

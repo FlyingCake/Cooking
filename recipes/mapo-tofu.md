@@ -18,11 +18,11 @@ format: current
 
 ## Ingredients
 
+- [protein] Tofu
 - [carb] Rice
 - [produce] Garlic
 - [produce] Green Onions
 - [produce] Sweet Bell Pepper (Optional)
-- Tofu
 - Doubanjiang (Chili Bean Paste)
 - Sichuan Peppercorns
 - Five-Spice Powder

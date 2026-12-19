@@ -16,10 +16,10 @@ format: legacy
 ## Ingredients
 
 - [protein] Pork Belly / Lard
+- [protein] Tofu (Firm)(Few Slices)
 - [produce] Onions (Sliced)
 - [produce] Green Onions (Garnish)
 - [produce] Garlic (2-3)
-- Tofu (Firm)(Few Slices)
 - Kimchi (1 Cup Ish)
 - Sugar (½ Teaspoon)
 - Gochujang (1 Tablespoon)

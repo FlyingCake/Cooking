@@ -17,12 +17,12 @@ format: legacy
 
 - [protein] Pork Belly
 - [protein] Egg
+- [protein] Soft Tofu / Silken Tofu
 - [produce] Onions (Sliced)
 - [produce] Green Onions
 - [produce] Garlic (2-3)
 - [produce] Enoki Mushrooms
 - [produce] Zucchini
-- Soft Tofu / Silken Tofu
 - Myeolchi Yuksu (2-3 Cup)
 - Gochugaru (1-2 Tablespoons)
 - Gochujang (1 Tablespoon)

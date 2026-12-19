@@ -17,7 +17,7 @@ const FACETS = {
   country: r => r.countries || [],
   style: r => r.style ? [r.style] : [],
   type: r => r.type ? [r.type] : [],
-  meat: r => split(r.meat).map(m => m === 'Multi' ? 'Multiple' : m),
+  meat: r => r.proteins || [],  // from the red ingredient lines
   methods: r => r.methods || [],
 };
 const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: [], methods: []}, highlight: false, legacy: false };
@@ -29,7 +29,7 @@ const hasVariants = r => recipes.some(o => o !== r && o.title === r.title && o.n
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : hasVariants(r) ? ' (Main)' : '')],
   ['native', 'Original', r => r.native || ''],
-  ['meat', 'Meat', r => r.meat || ''],
+  ['meat', 'Protein', r => (r.proteins || []).join(', ')],
   ['region', 'Region', r => r.region || ''],
   ['country', 'Country', r => r.country || ''],
   ['style', 'Style', r => r.style || ''],
@@ -92,7 +92,7 @@ let pages = {};
 let regionOfCountry = {};
 const bySlug = {};
 
-const haystack = r => [r.title, r.native, ...(r.also_known_as || []), r.description, r.region, r.country, r.style, ...(r.influences || []), r.type, r.meat, r.cut,
+const haystack = r => [r.title, r.native, ...(r.also_known_as || []), r.description, r.region, r.country, r.style, ...(r.influences || []), r.type, ...(r.proteins || []),
   ...(r.sections || []).filter(s => s.name === 'Ingredients').flatMap(s => s.groups.flatMap(g => g.items.map(i => i.t)))]
   .filter(Boolean).join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
@@ -140,7 +140,7 @@ function card(r) {
       ${r.highlight ? '<span class="hl">Highlight</span>' : ''}
       ${r.country ? `<span>${flag(r.country)}${esc(r.style ? `${r.style}, ${r.country}` : r.country)}</span>` : ''}
       ${r.type ? `<span>${esc(r.type)}</span>` : ''}
-      ${r.meat ? `<span>${esc(r.meat)}</span>` : ''}
+      ${(r.proteins || []).length ? `<span>${esc(r.proteins.join(', '))}</span>` : ''}
       ${tags.map(t => `<span>${esc(t)}</span>`).join('')}
       ${r.format === 'legacy' ? '<span class="old">Old format</span>' : ''}
       ${r.status === 'draft' ? '<span class="old">Draft</span>' : ''}
@@ -179,7 +179,7 @@ function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
     r.influences && r.influences.length && `Influences: ${r.influences.join(', ')}`,
-    r.type, r.meat && (r.cut && r.cut !== 'Any' ? `${r.meat}, ${r.cut}` : r.meat), r.active_time && `Active ${r.active_time}`, r.total_time && `Total ${r.total_time}`,
+    r.type, (r.proteins || []).join(', '), r.active_time && `Active ${r.active_time}`, r.total_time && `Total ${r.total_time}`,
     r.spice != null && `Spice ${r.spice}/3`, r.keeps && `Keeps: ${r.keeps}`].filter(Boolean);
   const sec = s => {
     const body = s.groups.map(g => {
@@ -326,7 +326,7 @@ $('q').addEventListener('focus', suggest);
 addEventListener('hashchange', route);
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('th[data-sort]')) e.target.click(); });
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
-  Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: r.meat || '', Servings: r.servings || '' }))));
+  Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: (r.proteins || []).join(', '), Servings: r.servings || '' }))));
 
 fetch('regions.json').then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
 fetch('pages.json').then(res => res.json()).then(p => { pages = p; route(); }).catch(() => {});

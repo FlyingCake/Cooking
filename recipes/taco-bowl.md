@@ -15,6 +15,7 @@ format: legacy
 
 ## Ingredients
 
+- [protein] [Ground Beef](ground-beef-tacos.md)
 - [carb] Rice
 - [produce] Tomatoes
 - [produce] Corn

@@ -46,6 +46,8 @@ def parse(path):
     cs = [c for c in [meta.get('country'), *(meta.get('influences') or [])] if c]
     meta['countries'] = list(dict.fromkeys(cs))
     meta['regions'] = list(dict.fromkeys(r for r in [meta.get('region'), *(COUNTRY_REGION.get(c) for c in cs)] if r))
+    meta['sections'] = sections
+    meta['proteins'] = proteins_of(meta)
     meta['slug'] = os.path.splitext(os.path.basename(path))[0]
     meta['sections'] = sections
     return meta
@@ -73,6 +75,47 @@ def md_page(path):
     return {'title': title or os.path.basename(path), 'html': '\n'.join(out)}
 
 BASE_TYPES = {'Broth', 'Base', 'Sauce', 'Condiment', 'Dressing', 'Spice Blend', 'Dip', 'Bread', 'Side'}
+
+
+# Protein tags come from the recipe itself: every red ([protein]) ingredient line, every " / " alternative on it.
+PROTEIN_WORDS = [
+    ('Tofu', r'tofu'), ('Shrimp', r'shrimp'), ('Salmon', r'salmon'), ('Trout', r'trout'), ('Tuna', r'tuna'),
+    ('Duck', r'duck'), ('Veal', r'veal'), ('Goat', r'goat'), ('Lamb', r'lamb|merguez'), ('Chicken', r'chicken'),
+    ('Beef', r'beef|brisket|chuck|short rib|bottom blade|steak|barbacoa'),
+    ('Pork', r'pork|bacon|ham\b|pancetta|prosciutto|lard|chorizo|andouille|kielbasa|kobasica|bratwurst|pepperoni|chashu|sausage'),
+    ('Egg', r'\beggs?\b'), ('Lentils', r'lentil'),
+]
+def top_split(t):
+    """Split 'A (x / y) / B' on the slashes outside parentheses."""
+    out, depth, cur = [], 0, ''
+    i = 0
+    while i < len(t):
+        c = t[i]
+        depth += (c == '(') - (c == ')')
+        if depth == 0 and t.startswith(' / ', i):
+            out.append(cur); cur = ''; i += 3; continue
+        cur += c; i += 1
+    return out + [cur]
+def proteins_of(r):
+    found = []
+    for s in r['sections']:
+        if s['name'] != 'Ingredients': continue
+        for g in s['groups']:
+            for i in g['items']:
+                if i['k'] != 'li' or i.get('c') != 'protein': continue
+                t = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', i['t'])
+                for part in top_split(t):
+                    name = part.split('(')[0].strip()
+                    if name.lower() == 'protein':  # "Protein (Chicken / Shrimp)"
+                        m = re.search(r'\(([^)]*)\)', part); names = m.group(1).split('/') if m else []
+                    else:
+                        names = [name]
+                    for n in names:
+                        for tag, pat in PROTEIN_WORDS:
+                            if re.search(pat, n.lower()):
+                                if tag not in found: found.append(tag)
+                                break
+    return found
 
 def link_bases(recipes):
     """Find which recipes use a base recipe (Dashi, Chicken Stock, Kimchi...) as an ingredient.
@@ -125,7 +168,7 @@ def main():
     with open(os.path.join(dist, 'pages.json'), 'w', encoding='utf-8') as fh:
         json.dump(pages, fh, ensure_ascii=False)
     # spreadsheet-style index (replaces the hand-kept Dish Summary)
-    cols = ['title', 'native', 'methods', 'meat', 'alternative', 'cut', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format', 'status']
+    cols = ['title', 'native', 'methods', 'proteins', 'meat', 'alternative', 'cut', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format', 'status']
     with open(os.path.join(dist, 'dish-summary.csv'), 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(['slug'] + cols)
         for r in sorted(recipes, key=lambda r: (r.get('region') or 'zz', r.get('country') or '', r['title'])):

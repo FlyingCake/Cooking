@@ -27,6 +27,7 @@ format: legacy
 
 ### Hot Pot
 
+- [protein] Tofu (½ Block)
 - [carb] Rice (Short Grain)
 - [carb] Glass Noodles (Sweet Potato)(Dangmyeon)(100 g)
 - [produce] Enoki Mushrooms
@@ -39,7 +40,6 @@ format: legacy
 - [produce] Garlic (2)
 - [produce] Red Pepper (Garnish)(Topping)
 - Beef Stock / Beef Broth (5 Cups)
-- Tofu (½ Block)
 - Soy Sauce (2 Tablespoons)
 - Sesame Oil (1 Tablespoon)
 - Salt & Pepper

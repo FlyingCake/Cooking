@@ -16,6 +16,7 @@ format: legacy
 ## Ingredients
 
 - [protein] Shrimps
+- [protein] Tofu
 - [carb] Rice Vermicelli
 - [produce] Cucumber
 - [produce] Lettuce
@@ -25,7 +26,6 @@ format: legacy
 - [produce] Thai Basil
 - [produce] Cilantro
 - [produce] Lime
-- Tofu
 
 ## Related Recipes
 

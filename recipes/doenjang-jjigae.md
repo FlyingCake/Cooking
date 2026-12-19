@@ -13,6 +13,7 @@ format: legacy
 
 ## Ingredients
 
+- [protein] Tofu (Firm)(200 g)
 - [carb] Rice (Short Grain)
 - [produce] Zucchini (1)
 - [produce] Onion (½)
@@ -20,7 +21,6 @@ format: legacy
 - [produce] Potato (1)
 - [produce] Garlic (2-3)
 - [produce] Chili Pepper (1)(Green Or Red)
-- Tofu (Firm)(200 g)
 - Doenjang (3 Tablespoons)
 - Korean Dried Anchovy Broth (5 Cups)
 

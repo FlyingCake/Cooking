@@ -18,7 +18,7 @@ country: India                    # country most associated with the dish (where
 style: Kashmiri                   # optional: regional style, only where it matters (Sichuan, Cantonese, Punjabi, Cajun, Lombardy)
 # influences: [India]            # optional, hybrid dishes only: countries of the cuisines it draws on
 type: Dish                        # Dish, Side, Salad, Sauce, Condiment, Dressing, Broth, Base, Spice Blend, Bread, Breakfast, Appetizer, Dessert, Dip
-meat: Lamb                        # main protein (Beef, Chicken, Pork, Lamb, Goat, Duck, Veal, Salmon, Trout, Tuna, Shrimp, Egg, Tofu, Multi) or leave out
+meat: Lamb                        # no longer shown: the site's Protein tags come from the red [protein] ingredient lines
 alternative: Goat                 # optional: alternative protein
 cut: Lamb Shoulder                # optional: cut used
 highlight: false                  # true = favourite
@@ -78,6 +78,9 @@ translation: `- English Name: Thai Basil Stir-Fry`. Also put it in `also_known_a
 | Tag | Colour | Use for |
 |---|---|---|
 | `[protein]` | red | meat, fish, seafood, eggs when they are the main protein, tofu |
+
+The Protein filter and column are built from the red lines: every alternative on a line counts
+(`Ground Beef (800 g) / Ground Pork (800 g)` gives both Beef and Pork). Tofu is always `[protein]`.
 | `[carb]` | orange | rice, noodles, bread, tortillas, pasta, couscous, potatoes when they are the starch |
 | `[produce]` | green | fresh vegetables, fresh herbs, fresh fruit, fresh garlic/ginger/chili |
 | *(no tag)* | purple | pantry: spices, sauces, oils, stock, dairy, canned goods |

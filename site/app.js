@@ -37,9 +37,18 @@ const COLS = [
   ['highlight', 'Highlight', r => r.highlight ? 'Yes' : 'No'],
   ['format', 'Format', r => r.status === 'draft' ? 'Draft' : r.format === 'legacy' ? 'Old' : 'Current'],
 ];
-function renderTable() {
+// The page in table view is as wide as the table of ALL recipes, so neither the table nor the filters
+// change width while filtering. Measured once off-screen.
+function measureTable() {
+  const box = document.createElement('div');
+  box.style.cssText = 'position:absolute;visibility:hidden;left:-99999px;top:0';
+  box.innerHTML = renderTable(recipes); document.body.appendChild(box);
+  const w = box.querySelector('table.dt').scrollWidth; box.remove();
+  $('home').style.setProperty('--tw', (w + 2 + 40) + 'px');
+}
+function renderTable(list = shown) {
   const c = COLS.find(x => x[0] === state.sort.col) || COLS[0], d = state.sort.dir;
-  const rows = [...shown].sort((a, b) => { const x = c[2](a), y = c[2](b); if (!x !== !y) return x ? -1 : 1; return (x.localeCompare(y) || a.title.localeCompare(b.title)) * d; });
+  const rows = [...list].sort((a, b) => { const x = c[2](a), y = c[2](b); if (!x !== !y) return x ? -1 : 1; return (x.localeCompare(y) || a.title.localeCompare(b.title)) * d; });
   return `<div class="tablewrap"><table class="dt"><thead><tr>${COLS.map(([k, l]) =>
     `<th data-sort="${k}" aria-sort="${k === c[0] ? (d > 0 ? 'ascending' : 'descending') : 'none'}" tabindex="0">${l}</th>`).join('')}</tr></thead><tbody>${
     rows.map(r => `<tr>${COLS.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
@@ -165,9 +174,6 @@ function renderList() {
   $('home').classList.toggle('wide', state.view === 'table');
   if (state.view === 'table') {
     $('list').innerHTML = shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>'; renderChips();
-    // the page (filters included) is as wide as the table, so their edges line up
-    const t = $('list').querySelector('table.dt');
-    $('home').style.setProperty('--tw', t ? (t.scrollWidth + 2 + 40) + 'px' : '');
     return;
   }
   $('list').innerHTML = keys.length ? keys.map(k => `<section class="group"><h2>${flag(k)}${esc(k)} <small>${esc(regionOf[k] === 'zz' ? '' : regionOf[k])} · ${groups[k].length}</small></h2>
@@ -336,6 +342,6 @@ fetch('recipes.json', { cache: 'no-cache' }).then(res => res.json()).then(data =
   recipes.forEach(r => { r._h = haystack(r); bySlug[r.slug] = r; });
   buildSuggestions();
   renderList(); route();
-  document.fonts?.ready.then(() => { if (state.view === 'table') renderList(); }); // re-measure the table once the web font is in
+  measureTable(); document.fonts?.ready.then(measureTable); // again once the web font is in
 }).catch(() => { $('count').textContent = 'Could not load the recipes.'; });
 }

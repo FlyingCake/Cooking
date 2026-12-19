@@ -64,7 +64,8 @@ table.dt td{padding:5px 8px;border-top:1px solid var(--line);vertical-align:top;
 table.dt tr:hover td{background:var(--chip)}
 /* table: as wide as its content (one line per recipe), centred, never wider than the window */
 #home.wide{max-width:max(1240px,min(var(--tw,1240px),100vw))}
-#home.wide .tablewrap{width:max-content;max-width:100%;margin-inline:auto}
+#home.wide .tablewrap{width:100%}
+#home.wide table.dt{width:100%}
 table.dt td a{font-weight:600;text-decoration:none;color:var(--accent)}
 table.dt .yes{font-weight:700;color:var(--accent)}
 .empty{padding:40px 0;color:var(--soft)}

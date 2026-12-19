@@ -22,8 +22,8 @@ const FACETS = {
 const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: []}, highlight: false, legacy: false };
 try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; delete state.sel.methods; state.sel.country = state.sel.country.slice(-1); } catch (e) {}
 const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format'];
-state.view ??= 'table'; if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
-const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, view: state.view, sort: state.sort })); } catch (e) {} };
+if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
+const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, sort: state.sort })); } catch (e) {} };
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
   ['native', 'Original', r => r.native || ''],
@@ -36,7 +36,7 @@ const COLS = [
   ['highlight', 'Highlight', r => r.highlight ? 'Yes' : 'No'],
   ['format', 'Format', r => r.status === 'draft' ? 'Draft' : r.format === 'legacy' ? 'Old' : 'Current'],
 ];
-// The page in table view is as wide as the table of ALL recipes, so neither the table nor the filters
+// The page is as wide as the table of ALL recipes, so neither the table nor the filters
 // change width while filtering. Measured once off-screen.
 function measureTable() {
   const box = document.createElement('div');
@@ -140,45 +140,14 @@ function renderChips() {
   $('f-legacy').setAttribute('aria-pressed', state.legacy);
 }
 
-function card(r) {
-  const tags = [r.servings ? `${r.servings} servings` : r.yield, ...(r.methods || [])].filter(Boolean);
-  return `<a class="card" href="#${esc(r.slug)}">
-    <h3>${esc(r.title)}${r.variant ? ` <small>(${esc(r.variant)})</small>` : ''}</h3>
-    ${nativeShown(r) ? `<p class="nat">${esc(nativeShown(r))}</p>` : ''}
-    ${r.description ? `<p class="d">${esc(r.description)}</p>` : ''}
-    <div class="meta">
-      ${r.highlight ? '<span class="hl">Highlight</span>' : ''}
-      ${r.country ? `<span>${flag(r.country)}${esc(r.style ? `${r.style}, ${r.country}` : r.country)}</span>` : ''}
-      ${r.type ? `<span>${esc(r.type)}</span>` : ''}
-      ${(r.proteins || []).map(p => `<span>${picon(p)}${esc(p)}</span>`).join('')}
-      ${tags.map(t => `<span>${esc(t)}</span>`).join('')}
-      ${r.format === 'legacy' ? '<span class="old">Old format</span>' : ''}
-      ${r.status === 'draft' ? '<span class="old">Draft</span>' : ''}
-      ${r.status === 'to-review' ? '<span class="old">To Be Reviewed</span>' : ''}
-    </div></a>`;
-}
-
 let shown = [];
 function renderList() {
   shown = recipes.filter(r => matches(r));
   $('count').textContent = shown.length === recipes.length
     ? `${recipes.length} recipes from ${new Set(recipes.map(r => r.country)).size} countries`
     : `Showing ${shown.length} of ${recipes.length} recipes.`;
-  const groups = {};
-  // cards are grouped by country, countries ordered by region
-  const regionOf = {};
-  shown.forEach(r => { const k = r.country || 'Other'; regionOf[k] = r.region || 'zz'; (groups[k] ??= []).push(r); });
-  const keys = Object.keys(groups).sort((a, b) => regionOf[a].localeCompare(regionOf[b]) || a.localeCompare(b));
-  $('v-cards').setAttribute('aria-pressed', state.view === 'cards');
-  $('v-table').setAttribute('aria-pressed', state.view === 'table');
-  $('home').classList.toggle('wide', state.view === 'table');
-  if (state.view === 'table') {
-    $('list').innerHTML = shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>'; renderChips();
-    return;
-  }
-  $('list').innerHTML = keys.length ? keys.map(k => `<section class="group"><h2>${flag(k)}${esc(k)} <small>${esc(regionOf[k] === 'zz' ? '' : regionOf[k])} · ${groups[k].length}</small></h2>
-    <div class="grid">${groups[k].map(card).join('')}</div></section>`).join('')
-    : '<p class="empty">No recipe matches these filters.</p>';
+  $('home').classList.add('wide');
+  $('list').innerHTML = shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>';
   renderChips();
 }
 
@@ -254,7 +223,6 @@ document.addEventListener('click', e => {
     sel.style = sel.country.length ? sel.style.filter(st => recipes.some(r => r.style === st && sel.country.includes(r.country))) : [];
     save(); renderList(); return;
   }
-  if (e.target.id === 'v-cards' || e.target.id === 'v-table') { state.view = e.target.id.slice(2); save(); renderList(); return; }
   const th = e.target.closest('th[data-sort]');
   if (th) { const k = th.dataset.sort; state.sort = { col: k, dir: state.sort.col === k ? -state.sort.dir : 1 }; save(); renderList(); return; }
   if (e.target.id === 'f-highlight') { state.highlight = !state.highlight; save(); renderList(); return; }

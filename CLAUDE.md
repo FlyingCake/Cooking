@@ -2,6 +2,7 @@
 
 Personal recipe collection. One Markdown file per recipe in `recipes/`; the website is built from them.
 
+- **New recipes are always the most traditional, authentic version of the dish** (regional ingredients and technique; non-traditional items marked `(Not Traditional)`).
 - **Format rules: read `FORMAT.md` before writing or editing any recipe.** It wins over anything else.
 - New recipe: follow `.claude/skills/new-recipe/SKILL.md`.
 - Update an old (`format: legacy`) recipe: follow `.claude/skills/update-recipe/SKILL.md`.

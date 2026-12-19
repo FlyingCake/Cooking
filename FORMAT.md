@@ -105,6 +105,8 @@ translation: `- English Name: Thai Basil Stir-Fry`. Also put it in `also_known_a
 
 ## 3. Defaults for new recipes
 
+**Most important: the most traditional and authentic version of the dish is always the main preference.**
+
 - Batch size 6–8 servings for dishes (sauces/condiments use `yield:`).
 - The most traditional version of the dish; non-traditional additions are marked `(Not Traditional)` or left out.
 - Practical kitchen measurements; no unnecessary metric conversions outside meat and fish.

@@ -5,6 +5,10 @@ description: Draft a new recipe for the collection in the house format. Use when
 
 # New recipe
 
+**Main rule: always the most traditional, authentic version of the dish** — the way it is cooked in its
+region of origin, with its characteristic ingredients and technique. No modern shortcuts, fusion twists or
+"easy" adaptations. Anything non-traditional is either left out or marked `(Not Traditional)`; variations go in Notes.
+
 1. Read `FORMAT.md`. Look at 2 recent `format: current` recipes of the same cuisine in `recipes/` for tone and amounts.
 2. Check the dish is not already in `recipes/` (search titles, `native` and `also_known_as`). If it is, say so and stop.
 3. Research the most traditional version of the dish (regional origin, characteristic ingredients and technique).

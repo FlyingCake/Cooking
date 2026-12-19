@@ -25,8 +25,11 @@ format: legacy
 
 ## Instructions
 
-1. Place the seasoned pork chunks into the slow cooker.
-2. Add garlic, onion, bay leaves, orange juice, rinds, lime juice, jalapeño.
-3. Pour in water or stock.
+1. Mix the tuna (2 cans), celery (½ cup), onion (¼ cup), mayonnaise (½ cup), lemon juice (1 teaspoon), salt (½ teaspoon) and black pepper (½ teaspoon).
+2. Butter one side of each bread slice (8 slices) with the butter (3–4 tablespoons).
+3. Place 4 slices butter side down, then add a cheese slice, the tuna mix and a second cheese slice (8 slices in total).
+4. Close with the remaining bread, butter side up.
+5. Cook in a pan over medium-low heat for 3–4 minutes per side, covered, until golden and the cheese melts.
+6. For tortillas: spread the filling on half of each tortilla, add the cheese, fold and cook the same way.
 
 ## Sources

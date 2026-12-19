@@ -14,10 +14,6 @@ alternative: Chicken
 cut: Chuck
 highlight: false
 format: current
-active_time: 40 min
-total_time: 3 h
-spice: 1
-keeps: 4 days fridge, freezes well
 ---
 
 ## Ingredients

@@ -9,10 +9,6 @@ type: Dip
 highlight: false
 format: current
 status: active
-active_time: 15 min
-total_time: 15 min
-spice: 1
-keeps: Best fresh; 1 day in the fridge with plastic wrap pressed on the surface
 ---
 
 ## Ingredients

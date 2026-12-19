@@ -1,6 +1,6 @@
 ---
 title: Blackened Shrimp Tacos With Mango Salsa
-description: Tender, Crispy Mexican Pulled Pork
+description: Spicy Blackened Shrimp In Warm Tortillas With Fresh Mango Salsa
 ethnicity_group: Multiethnic
 ethnicity: Multiethnic
 type: Dish

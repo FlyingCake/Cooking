@@ -114,8 +114,7 @@ function renderList() {
 function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [r.ethnicity && r.ethnicity !== r.ethnicity_group ? `${r.ethnicity} (${r.ethnicity_group})` : r.ethnicity_group,
-    r.type, r.meat && (r.cut && r.cut !== 'Any' ? `${r.meat}, ${r.cut}` : r.meat),
-    r.alternative && `Alternative: ${r.alternative}`, r.active_time && `Active ${r.active_time}`, r.total_time && `Total ${r.total_time}`,
+    r.type, r.meat && (r.cut && r.cut !== 'Any' ? `${r.meat}, ${r.cut}` : r.meat), r.active_time && `Active ${r.active_time}`, r.total_time && `Total ${r.total_time}`,
     r.spice != null && `Spice ${r.spice}/3`, r.keeps && `Keeps: ${r.keeps}`].filter(Boolean);
   const sec = s => {
     const body = s.groups.map(g => {

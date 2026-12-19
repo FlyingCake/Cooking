@@ -133,6 +133,10 @@ def link_bases(recipes):
                 for i in g['items']:
                     if i['k'] != 'li':
                         continue
+                    explicit = re.findall(r'\]\(([a-z0-9-]+)\.md\)', i['t'])
+                    if s['name'] == 'Ingredients' and explicit and explicit[0] in by_slug:
+                        # an ingredient written as a [link](slug.md) shows as plain text with the same "recipe →" link as auto-matched ones
+                        i['link'] = explicit[0]
                     if s['name'] == 'Ingredients':
                         name = re.sub(r'\([^)]*\)', ' ', i['t']).lower()
                         for b, pats in bases:
@@ -144,6 +148,8 @@ def link_bases(recipes):
                         # a link to a base recipe anywhere counts as "used in"; a link to any other recipe only from the ingredients
                         if b and b.get('type') not in BASE_TYPES and s['name'] != 'Ingredients': b = None
                         if b and b is not r and r['slug'] not in b.setdefault('used_in', []): b['used_in'].append(r['slug'])
+                    if s['name'] == 'Ingredients' and i.get('link'):
+                        i['t'] = re.sub(r'\[([^\]]+)\]\([a-z0-9-]+\.md\)', r'\1', i['t'])
 
 def main():
     dist = os.path.join(ROOT, 'dist')

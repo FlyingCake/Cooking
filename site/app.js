@@ -189,7 +189,8 @@ function renderRecipe(r) {
     return `<section class="sec"><h2>${esc(s.name || 'Recipe')}${btn}</h2>${body}</section>`;
   };
   const ing = r.sections.filter(s => s.name === 'Ingredients');
-  const rest = r.sections.filter(s => s.name !== 'Ingredients');
+  // skip sections with nothing in them (empty Notes, Sources, Pictures...)
+  const rest = r.sections.filter(s => s.name !== 'Ingredients' && s.groups.some(g => g.items.length));
   $('recipe').innerHTML = `<a class="back" href="#">← All recipes</a>
     <header class="rhead">
       <h1>${esc(r.title)}${r.native ? ` <span class="native">(${esc(r.native)})</span>` : ''}</h1>

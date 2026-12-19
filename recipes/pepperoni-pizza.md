@@ -6,8 +6,6 @@ ethnicity: Italian
 type: Dish
 meat: Pork
 cut: Pepperoni
-herbs:
-- Basil
 highlight: true
 format: legacy
 ---

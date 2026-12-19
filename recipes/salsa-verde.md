@@ -4,8 +4,6 @@ description: Bright And Tangy Mexican Green Salsa
 ethnicity_group: Mexican
 ethnicity: Mexican
 type: Condiment
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

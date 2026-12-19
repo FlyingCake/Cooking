@@ -6,8 +6,6 @@ ethnicity: Mexican
 type: Dish
 meat: Beef
 cut: Ground Beef
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

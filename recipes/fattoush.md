@@ -5,9 +5,6 @@ description: Lebanese Toasted Pita Salad with Sumac and Lemon Dressing
 ethnicity_group: Middle Eastern
 ethnicity: Lebanese
 type: Salad
-herbs:
-- Parsley
-- Mint
 highlight: false
 format: legacy
 ---

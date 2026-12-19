@@ -4,9 +4,6 @@ native: تبولة
 ethnicity_group: Middle Eastern
 ethnicity: Lebanese
 type: Side
-herbs:
-- Parsley
-- Mint
 highlight: false
 format: legacy
 ---

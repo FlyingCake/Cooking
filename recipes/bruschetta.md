@@ -4,8 +4,6 @@ description: Toasted Bread With Tomatoes, Garlic And Basil
 ethnicity_group: Italian
 ethnicity: Italian
 type: Appetizer
-herbs:
-- Basil
 highlight: false
 format: legacy
 ---

@@ -8,8 +8,6 @@ ethnicity_group: French
 ethnicity: French
 type: Dish
 meat: Chicken
-herbs:
-- Parsley
 highlight: false
 format: current
 ---

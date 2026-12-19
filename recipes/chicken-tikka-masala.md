@@ -5,8 +5,6 @@ ethnicity_group: British
 ethnicity: British-Indian
 type: Dish
 meat: Chicken
-herbs:
-- Cilantro
 highlight: true
 format: legacy
 ---

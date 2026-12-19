@@ -2,8 +2,6 @@
 title: Mango Coconut Tofu Bowl
 type: Dish
 meat: Tofu
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

@@ -5,9 +5,6 @@ ethnicity_group: Multiethnic
 ethnicity: Italian-American
 type: Dish
 meat: Salmon
-herbs:
-- Basil
-- Parsley
 highlight: false
 format: legacy
 ---

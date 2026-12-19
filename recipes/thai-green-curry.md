@@ -10,9 +10,6 @@ ethnicity: Thai
 type: Dish
 meat: Chicken
 cut: Any
-herbs:
-- Cilantro
-- Basil
 highlight: false
 format: current
 ---

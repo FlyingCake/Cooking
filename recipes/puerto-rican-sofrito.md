@@ -8,8 +8,6 @@ ethnicity: Puerto Rican
 type: Base
 meat: Pork
 cut: Bacon / Ham / Lard
-herbs:
-- Cilantro
 highlight: false
 format: current
 ---

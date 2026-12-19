@@ -9,10 +9,6 @@ ethnicity: Vietnamese
 type: Dish
 meat: Pork
 cut: Tenderloin / Loin
-herbs:
-- Mint
-- Thai Basil
-- Cilantro
 highlight: true
 format: legacy
 ---

@@ -6,10 +6,6 @@ ethnicity: Middle Eastern
 type: Dish
 meat: Beef
 cut: Ground Beef
-herbs:
-- Curly Parsley
-- Mint
-- Cilantro
 highlight: false
 format: legacy
 ---

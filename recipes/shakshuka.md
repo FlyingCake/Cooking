@@ -6,8 +6,6 @@ ethnicity_group: Middle Eastern
 ethnicity: Middle Eastern
 type: Dish
 meat: Egg
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

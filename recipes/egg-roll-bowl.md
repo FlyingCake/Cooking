@@ -7,8 +7,6 @@ type: Dish
 meat: Pork
 alternative: Beef
 cut: Ground Pork
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

@@ -6,8 +6,6 @@ ethnicity: Italian
 type: Dish
 meat: Pork
 cut: Sausage
-herbs:
-- Basil
 highlight: false
 format: legacy
 ---

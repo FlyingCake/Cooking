@@ -7,8 +7,6 @@ description: Spicy Garlic Cilantro Potatoes
 ethnicity_group: Middle Eastern
 ethnicity: Lebanese
 type: Side
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

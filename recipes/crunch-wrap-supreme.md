@@ -6,8 +6,6 @@ type: Dish
 meat: Beef
 alternative: Egg
 cut: Ground Beef
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

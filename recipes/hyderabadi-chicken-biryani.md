@@ -6,9 +6,6 @@ ethnicity: Indian
 type: Dish
 meat: Chicken
 cut: Any
-herbs:
-- Mint
-- Cilantro
 highlight: false
 format: legacy
 ---

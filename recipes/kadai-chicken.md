@@ -10,9 +10,6 @@ ethnicity: Punjabi
 type: Dish
 meat: Chicken
 cut: Chicken
-herbs:
-- Cilantro
-- Mint
 highlight: false
 format: current
 ---

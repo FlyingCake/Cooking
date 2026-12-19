@@ -6,8 +6,6 @@ ethnicity: Multiethnic
 type: Dish
 meat: Shrimp
 alternative: Fish
-herbs:
-- Cilantro
 highlight: true
 format: legacy
 ---

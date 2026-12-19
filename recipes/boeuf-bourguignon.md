@@ -6,8 +6,6 @@ ethnicity: French
 type: Dish
 meat: Beef
 cut: Beef Cubes
-herbs:
-- Thyme
 highlight: false
 format: legacy
 ---

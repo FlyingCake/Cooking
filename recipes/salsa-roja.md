@@ -4,8 +4,6 @@ description: Classic Mexican Red Salsa
 ethnicity_group: Mexican
 ethnicity: Mexican
 type: Condiment
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

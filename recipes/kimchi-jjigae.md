@@ -8,8 +8,6 @@ type: Dish
 meat: Pork
 alternative: Chicken
 cut: Pork Belly
-herbs:
-- Anchovy Stock
 highlight: false
 format: legacy
 ---

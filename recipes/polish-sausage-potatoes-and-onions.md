@@ -6,8 +6,6 @@ ethnicity: Polish
 type: Dish
 meat: Pork
 cut: Sausage
-herbs:
-- Parsley
 highlight: false
 format: legacy
 ---

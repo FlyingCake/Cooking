@@ -8,8 +8,6 @@ ethnicity: Tuscany
 type: Dish
 meat: Beef
 cut: Bottom Blade Roast
-herbs:
-- Rosemary
 highlight: true
 format: legacy
 ---

@@ -4,9 +4,6 @@ description: Tender Carrots With Cumin, Garlic And Lemon
 ethnicity_group: North African
 ethnicity: Moroccan
 type: Dish
-herbs:
-- Cilantro
-- Parsley
 highlight: false
 format: legacy
 ---

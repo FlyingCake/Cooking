@@ -5,8 +5,6 @@ description: Japanese Umami-Rich Soup Stock
 ethnicity_group: Japanese
 ethnicity: Japanese
 type: Broth
-herbs:
-- Anchovy Stock
 highlight: false
 format: legacy
 ---

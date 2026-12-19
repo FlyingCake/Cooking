@@ -9,8 +9,6 @@ methods:
 ethnicity_group: Indian
 ethnicity: Punjabi
 type: Dish
-herbs:
-- Cilantro
 highlight: false
 format: current
 ---

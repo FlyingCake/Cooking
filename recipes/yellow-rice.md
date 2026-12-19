@@ -3,8 +3,6 @@ title: Yellow Rice
 ethnicity_group: Multiethnic
 ethnicity: Multiethnic
 type: Side
-herbs:
-- Mint
 highlight: false
 format: legacy
 ---

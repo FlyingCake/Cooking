@@ -10,8 +10,6 @@ ethnicity: Puerto Rican
 type: Dish
 meat: Pork
 cut: Ham / Bacon
-herbs:
-- Cilantro
 highlight: true
 format: current
 ---

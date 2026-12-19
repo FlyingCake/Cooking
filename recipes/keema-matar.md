@@ -11,8 +11,6 @@ type: Dish
 meat: Beef
 alternative: Lamb
 cut: Ground Beef / Ground Lamb
-herbs:
-- Cilantro
 highlight: false
 format: current
 ---

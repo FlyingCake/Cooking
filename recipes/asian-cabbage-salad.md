@@ -4,8 +4,6 @@ description: Crunchy Asian Inspired Salad
 ethnicity_group: Multiethnic
 ethnicity: Multiethnic
 type: Salad
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

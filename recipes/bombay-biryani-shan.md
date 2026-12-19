@@ -6,8 +6,6 @@ ethnicity: Indian
 type: Dish
 meat: Multi
 cut: Any
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

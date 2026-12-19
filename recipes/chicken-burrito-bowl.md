@@ -7,8 +7,6 @@ ethnicity: Mexican
 type: Dish
 meat: Chicken
 cut: Any
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

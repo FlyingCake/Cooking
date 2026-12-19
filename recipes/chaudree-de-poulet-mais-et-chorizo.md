@@ -7,8 +7,6 @@ type: Dish
 meat: Chicken
 alternative: Pork
 cut: Any / Sausage
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

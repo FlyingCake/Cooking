@@ -7,8 +7,6 @@ ethnicity: Spanish
 type: Dish
 meat: Pork
 cut: Sausage
-herbs:
-- Mint
 highlight: true
 format: legacy
 ---

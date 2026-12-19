@@ -19,7 +19,6 @@ type: Dish                        # Dish, Side, Salad, Sauce, Condiment, Dressin
 meat: Lamb                        # main protein (Beef, Chicken, Pork, Lamb, Goat, Duck, Veal, Salmon, Trout, Tuna, Shrimp, Egg, Tofu, Multi) or leave out
 alternative: Goat                 # optional: alternative protein
 cut: Lamb Shoulder                # optional: cut used
-herbs: [Mint]                     # optional: fresh herbs needed
 highlight: false                  # true = favourite
 format: current                   # current = follows this guide; legacy = older recipe still to update
 status: draft                     # optional: draft (generated, not yet cooked) or to-review (needs checking)

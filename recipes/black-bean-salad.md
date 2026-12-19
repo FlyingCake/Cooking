@@ -4,8 +4,6 @@ description: Fresh Bean Salad With Lime, Cilantro And Crisp Vegetables
 ethnicity_group: Multiethnic
 ethnicity: Multiethnic
 type: Salad
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

@@ -29,9 +29,7 @@ const COLS = [
   ['ethnicity_group', 'Ethnicity Group', r => r.ethnicity_group || ''],
   ['ethnicity', 'Ethnicity', r => r.ethnicity || ''],
   ['type', 'Type', r => r.type || ''],
-  ['herbs', 'Herbs', r => (r.herbs || []).join(', ')],
   ['highlight', 'Highlight', r => r.highlight ? 'Yes' : 'No'],
-  ['servings', 'Servings', r => r.servings || r.yield || ''],
   ['format', 'Format', r => r.status === 'draft' ? 'Draft' : r.format === 'legacy' ? 'Old' : 'Current'],
 ];
 function renderTable() {
@@ -117,8 +115,7 @@ function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [r.ethnicity && r.ethnicity !== r.ethnicity_group ? `${r.ethnicity} (${r.ethnicity_group})` : r.ethnicity_group,
     r.type, r.meat && (r.cut && r.cut !== 'Any' ? `${r.meat}, ${r.cut}` : r.meat),
-    r.alternative && `Alternative: ${r.alternative}`, r.herbs?.length && `Herbs: ${r.herbs.join(', ')}`,
-    r.active_time && `Active ${r.active_time}`, r.total_time && `Total ${r.total_time}`,
+    r.alternative && `Alternative: ${r.alternative}`, r.active_time && `Active ${r.active_time}`, r.total_time && `Total ${r.total_time}`,
     r.spice != null && `Spice ${r.spice}/3`, r.keeps && `Keeps: ${r.keeps}`].filter(Boolean);
   const sec = s => {
     const body = s.groups.map(g => {

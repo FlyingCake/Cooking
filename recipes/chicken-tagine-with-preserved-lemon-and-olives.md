@@ -9,9 +9,6 @@ ethnicity: Moroccan
 type: Dish
 meat: Chicken
 cut: Any
-herbs:
-- Parsley
-- Cilantro
 highlight: true
 format: legacy
 ---

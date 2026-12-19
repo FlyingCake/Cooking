@@ -7,8 +7,6 @@ ethnicity: Indian
 type: Dish
 meat: Lamb
 cut: Lamb Leg
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

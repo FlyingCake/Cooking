@@ -6,8 +6,6 @@ ethnicity: Lombardy
 type: Dish
 meat: Veal
 cut: Veal Shank
-herbs:
-- Parsley
 highlight: true
 format: legacy
 ---

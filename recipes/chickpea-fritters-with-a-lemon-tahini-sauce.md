@@ -5,9 +5,6 @@ description: Golden Chickpea Patties Served With Creamy Lemon Tahini Sauce
 ethnicity_group: Greek
 ethnicity: Greek
 type: Appetizer
-herbs:
-- Parsley
-- Chives
 highlight: false
 format: legacy
 ---

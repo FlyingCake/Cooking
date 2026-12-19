@@ -9,8 +9,6 @@ ethnicity_group: Indian
 ethnicity: North Indian
 type: Dish
 meat: Chicken
-herbs:
-- Cilantro
 highlight: false
 format: current
 ---

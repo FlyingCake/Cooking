@@ -113,7 +113,7 @@ def main():
     with open(os.path.join(dist, 'pages.json'), 'w', encoding='utf-8') as fh:
         json.dump(pages, fh, ensure_ascii=False)
     # spreadsheet-style index (replaces the hand-kept Dish Summary)
-    cols = ['title', 'native', 'methods', 'meat', 'alternative', 'cut', 'ethnicity_group', 'ethnicity', 'type', 'herbs', 'highlight', 'servings', 'format', 'status']
+    cols = ['title', 'native', 'methods', 'meat', 'alternative', 'cut', 'ethnicity_group', 'ethnicity', 'type', 'highlight', 'format', 'status']
     with open(os.path.join(dist, 'dish-summary.csv'), 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(['slug'] + cols)
         for r in sorted(recipes, key=lambda r: (r.get('ethnicity_group') or 'zz', r['title'])):

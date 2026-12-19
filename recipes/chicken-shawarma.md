@@ -6,8 +6,6 @@ ethnicity: Middle Eastern
 type: Dish
 meat: Chicken
 cut: Thigh / Breast
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

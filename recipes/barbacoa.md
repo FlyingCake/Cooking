@@ -7,8 +7,6 @@ ethnicity_group: Mexican
 ethnicity: Mexican
 type: Dish
 meat: Beef
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

@@ -8,8 +8,6 @@ ethnicity: Russian
 type: Dish
 meat: Beef
 cut: Cubes
-herbs:
-- Thyme
 highlight: false
 format: legacy
 ---

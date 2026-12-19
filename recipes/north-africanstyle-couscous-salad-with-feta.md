@@ -4,9 +4,6 @@ description: Golden Couscous With Herbs, Vegetables And Warm Aromatics
 ethnicity_group: Mediterranean
 ethnicity: Mediterranean
 type: Salad
-herbs:
-- Parsley
-- Mint
 highlight: true
 format: legacy
 ---

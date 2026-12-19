@@ -6,8 +6,6 @@ ethnicity: Multiethnic
 type: Dish
 meat: Salmon
 cut: Salmon
-herbs:
-- Curly Parsley
 highlight: false
 format: legacy
 ---

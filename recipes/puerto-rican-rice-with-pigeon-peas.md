@@ -7,8 +7,6 @@ ethnicity: Puerto Rican
 type: Side
 meat: Pork
 cut: Bacon
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

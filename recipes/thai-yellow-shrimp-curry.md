@@ -10,9 +10,6 @@ ethnicity: Thai
 type: Dish
 meat: Shrimp
 cut: Shrimp
-herbs:
-- Thai Basil
-- Basil
 highlight: true
 format: current
 ---

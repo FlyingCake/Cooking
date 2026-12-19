@@ -4,9 +4,6 @@ description: Light Mediterranean-Style Salad With Vegetables and Lemon Dressing
 ethnicity_group: Mediterranean
 ethnicity: Mediterranean
 type: Salad
-herbs:
-- Parsley
-- Mint
 highlight: false
 format: legacy
 ---

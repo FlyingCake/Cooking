@@ -10,8 +10,6 @@ ethnicity: Sri Lankan
 type: Dish
 meat: Chicken
 cut: Thigh
-herbs:
-- Cilantro
 highlight: false
 format: current
 ---

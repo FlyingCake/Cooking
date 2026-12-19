@@ -10,8 +10,6 @@ ethnicity: Kashmiri
 type: Dish
 meat: Lamb
 cut: Lamb Shoulder
-herbs:
-- Mint
 highlight: false
 format: current
 ---

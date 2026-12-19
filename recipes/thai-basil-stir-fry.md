@@ -10,8 +10,6 @@ type: Dish
 meat: Beef
 alternative: Pork
 cut: Ground Beef
-herbs:
-- Thai Basil
 highlight: true
 format: legacy
 ---

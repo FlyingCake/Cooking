@@ -9,9 +9,6 @@ ethnicity: Moroccan
 type: Dish
 meat: Beef
 cut: Ground Beef
-herbs:
-- Parsley
-- Cilantro
 highlight: true
 format: legacy
 ---

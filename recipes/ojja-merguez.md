@@ -7,9 +7,6 @@ ethnicity: Tunisian
 type: Dish
 meat: Multi
 cut: Merguez Sausage
-herbs:
-- Cilantro
-- Parsley
 highlight: false
 format: legacy
 ---

@@ -5,8 +5,6 @@ ethnicity_group: Hawaiian
 ethnicity: Hawaiian
 type: Dish
 meat: Salmon
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

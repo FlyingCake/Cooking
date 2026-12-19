@@ -6,8 +6,6 @@ ethnicity: Cajun
 type: Dish
 meat: Multi
 cut: Sausage / Chicken
-herbs:
-- Parsley
 highlight: true
 format: legacy
 ---

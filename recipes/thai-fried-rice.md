@@ -9,8 +9,6 @@ ethnicity: Thai
 type: Dish
 meat: Multi
 cut: Any
-herbs:
-- Cilantro
 highlight: true
 format: legacy
 ---

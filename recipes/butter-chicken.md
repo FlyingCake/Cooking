@@ -10,8 +10,6 @@ ethnicity: North Indian
 type: Dish
 meat: Chicken
 cut: Thigh
-herbs:
-- Cilantro
 highlight: true
 format: current
 ---

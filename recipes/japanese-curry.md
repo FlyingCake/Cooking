@@ -8,8 +8,6 @@ type: Dish
 meat: Beef
 alternative: Chicken
 cut: Any
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

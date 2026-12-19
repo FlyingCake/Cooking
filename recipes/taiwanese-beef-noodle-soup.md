@@ -10,8 +10,6 @@ ethnicity: Taiwanese
 type: Dish
 meat: Beef
 cut: Any
-herbs:
-- Cilantro
 highlight: true
 format: current
 ---

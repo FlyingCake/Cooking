@@ -8,8 +8,6 @@ ethnicity: Mexican
 type: Dish
 meat: Pork
 cut: Pork Picnic Shoulder
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

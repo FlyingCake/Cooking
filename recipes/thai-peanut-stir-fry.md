@@ -5,8 +5,6 @@ ethnicity_group: Thai
 ethnicity: Thai
 type: Dish
 meat: Multi
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

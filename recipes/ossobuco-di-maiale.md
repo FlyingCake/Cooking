@@ -6,8 +6,6 @@ ethnicity: Lombardy
 type: Dish
 meat: Pork
 cut: Pork Shank
-herbs:
-- Parsley
 highlight: true
 format: legacy
 ---

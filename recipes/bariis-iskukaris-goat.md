@@ -7,8 +7,6 @@ ethnicity: Somali
 type: Dish
 meat: Goat
 cut: Any
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

@@ -4,8 +4,6 @@ description: Bright, Sweet, Tangy Salsa With A Little Heat
 ethnicity_group: Mexican
 ethnicity: Mexican-Caribbean
 type: Side
-herbs:
-- Cilantro
 highlight: false
 format: legacy
 ---

@@ -8,7 +8,6 @@ ethnicity_group: Group
 ethnicity: Region
 type: Dish
 meat: Chicken
-herbs: [Cilantro]
 highlight: false
 format: current
 status: draft

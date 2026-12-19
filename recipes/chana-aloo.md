@@ -5,8 +5,6 @@ description: Chickpeas and Potatoes In A Spiced Tomato Masala
 ethnicity_group: Indian
 ethnicity: Indian
 type: Side
-herbs:
-- Parsley
 highlight: false
 format: legacy
 ---

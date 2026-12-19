@@ -7,10 +7,6 @@ ethnicity: Thai
 type: Side
 meat: Shrimp
 cut: Shrimp
-herbs:
-- Cilantro
-- Mint
-- Thai Basil
 highlight: true
 format: legacy
 ---

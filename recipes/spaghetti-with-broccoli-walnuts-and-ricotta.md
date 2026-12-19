@@ -3,8 +3,6 @@ title: Spaghetti With Broccoli, Walnuts And Ricotta
 type: Dish
 alternative: Chicken
 cut: Any
-herbs:
-- Parsley
 highlight: false
 format: legacy
 ---

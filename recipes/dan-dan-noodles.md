@@ -8,6 +8,8 @@ country: China
 style: Sichuan
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Pork
 cut: Ground Pork

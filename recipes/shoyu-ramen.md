@@ -9,6 +9,8 @@ style: Tokyo
 influences: [China]
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Pork
 highlight: false

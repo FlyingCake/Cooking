@@ -8,6 +8,8 @@ country: South Korea
 influences: [China]
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Pork
 cut: Pork Belly

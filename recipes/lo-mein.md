@@ -7,6 +7,8 @@ region: East Asian
 country: China
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Pork
 cut: Any

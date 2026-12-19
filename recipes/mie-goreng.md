@@ -7,6 +7,8 @@ region: Southeast Asian
 country: Indonesia
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Chicken
 cut: Any

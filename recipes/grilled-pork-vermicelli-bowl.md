@@ -9,6 +9,8 @@ region: Southeast Asian
 country: Vietnam
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Pork
 cut: Tenderloin / Loin

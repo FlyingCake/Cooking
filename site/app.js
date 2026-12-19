@@ -94,7 +94,7 @@ const FLAGS = {
   'Haiti': H('#00209F', '#D21034'), 'Trinidad and Tobago': `linear-gradient(to bottom right,transparent 40%,#fff 40% 45%,#000 45% 55%,#fff 55% 60%,transparent 60%),#CE1126`,
   'Australia': canton('#012169', '#012169'), 'New Zealand': '#012169',
 };
-const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb', 'Salmon', 'Trout', 'Tuna', 'Duck', 'Goat', 'Veal', 'Lentils'];
+const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb', 'Salmon', 'Trout', 'Tuna', 'Duck', 'Goat', 'Veal', 'Lentils', 'Curry', 'Noodles'];
 const picon = p => PROTEIN_ICONS.includes(p) ? `<img class="picon" src="icons/${p.toLowerCase()}.svg" alt="" aria-hidden="true">` : '';
 const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" aria-hidden="true"></i>` : '';
 
@@ -135,7 +135,7 @@ function renderChips() {
     }
     all = all.filter(v => counts[v] || state.sel[f].includes(v)); // hide options with no matching recipe
     $('f-' + f).closest('.frow').hidden = !all.length; // and the whole row when nothing is left
-    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${f === 'country' ? flag(v) : f === 'meat' ? picon(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
+    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${f === 'country' ? flag(v) : f === 'meat' || f === 'tags' ? picon(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
   }
   $('f-terms').innerHTML = state.terms.map(t => `<button class="chip term" data-term="${esc(t)}" aria-label="Remove ${esc(t)}">${esc(t)}<span class="x" aria-hidden="true">×</span></button>`).join('');
   $('f-terms').closest('.frow').hidden = !state.terms.length;

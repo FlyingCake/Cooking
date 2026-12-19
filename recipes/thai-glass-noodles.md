@@ -9,6 +9,8 @@ region: Southeast Asian
 country: Thailand
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Chicken
 cut: Thigh

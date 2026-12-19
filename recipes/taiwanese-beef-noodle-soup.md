@@ -7,6 +7,8 @@ country: Taiwan
 servings: 4-6
 methods:
 - Pressure Cooker
+tags:
+- Noodles
 type: Dish
 meat: Beef
 cut: Any

@@ -7,6 +7,8 @@ region: Southeast Asian
 country: Thailand
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Beef
 cut: Any

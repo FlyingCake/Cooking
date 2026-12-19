@@ -7,6 +7,8 @@ country: United States
 influences: [Thailand]
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Multi
 highlight: false

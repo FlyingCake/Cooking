@@ -8,6 +8,8 @@ country: China
 style: Shanghainese
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Pork
 alternative: Beef

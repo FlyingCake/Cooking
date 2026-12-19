@@ -7,6 +7,8 @@ region: East Asian
 country: Japan
 methods:
 - Stovetop
+tags:
+- Noodles
 type: Dish
 meat: Beef
 alternative: Chicken

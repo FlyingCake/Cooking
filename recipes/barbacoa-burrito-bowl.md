@@ -13,7 +13,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Barbacoa
+- [protein] [Barbacoa](barbacoa.md)
 - [carb] Rice (Usually Long Grain)
 - [produce] Cilantro
 - [produce] Avocado

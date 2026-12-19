@@ -78,6 +78,7 @@ def link_bases(recipes):
     """Find which recipes use a base recipe (Dashi, Chicken Stock, Kimchi...) as an ingredient.
     Adds `link` to matching ingredient lines and `used_in` (list of slugs) to the base recipe."""
     bases = []
+    by_slug = {r['slug']: r for r in recipes}
     for b in recipes:
         if b.get('type') in BASE_TYPES:
             keys = {b['title'].lower()} | {a.lower() for a in b.get('also_known_as') or []}
@@ -96,7 +97,7 @@ def link_bases(recipes):
                                 i.setdefault('link', b['slug'])
                                 if r['slug'] not in b.setdefault('used_in', []): b['used_in'].append(r['slug'])
                     for m in re.finditer(r'\]\(([a-z0-9-]+)\.md\)', i['t']):
-                        b = next((b for b, _ in bases if b['slug'] == m.group(1)), None)
+                        b = by_slug.get(m.group(1))  # an explicit link to any recipe counts as "used in"
                         if b and b is not r and r['slug'] not in b.setdefault('used_in', []): b['used_in'].append(r['slug'])
 
 def main():

@@ -22,8 +22,9 @@ try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'
 const COLS_KEYS = ['title', 'native', 'methods', 'meat', 'cut', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format'];
 state.view ??= 'table'; if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
 const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, view: state.view, sort: state.sort })); } catch (e) {} };
+const hasVariants = r => recipes.some(o => o !== r && o.title === r.title && o.native === r.native);
 const COLS = [
-  ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
+  ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : hasVariants(r) ? ' (Main)' : '')],
   ['native', 'Original', r => r.native || ''],
   ['methods', 'Cooking Method', r => (r.methods || []).join(', ')],
   ['meat', 'Meat', r => r.meat || ''],

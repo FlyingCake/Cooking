@@ -18,10 +18,9 @@ const FACETS = {
   style: r => r.style ? [r.style] : [],
   type: r => r.type ? [r.type] : [],
   meat: r => r.proteins || [],  // from the red ingredient lines
-  methods: r => r.methods || [],
 };
-const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: [], methods: []}, highlight: false, legacy: false };
-try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; } catch (e) {}
+const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: []}, highlight: false, legacy: false };
+try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; delete state.sel.methods; state.sel.country = state.sel.country.slice(-1); } catch (e) {}
 const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format'];
 state.view ??= 'table'; if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
 const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, view: state.view, sort: state.sort })); } catch (e) {} };
@@ -247,7 +246,8 @@ document.addEventListener('click', e => {
   const chip = e.target.closest('[data-f]');
   if (chip) {
     const list = state.sel[chip.dataset.f], v = chip.dataset.v, i = list.indexOf(v);
-    i < 0 ? list.push(v) : list.splice(i, 1);
+    if (chip.dataset.f === 'country') state.sel.country = i < 0 ? [v] : [];  // one country at a time
+    else i < 0 ? list.push(v) : list.splice(i, 1);
     // keep the nested filters consistent: drop countries outside the chosen regions, styles outside the chosen countries
     const sel = state.sel;
     if (sel.region.length) sel.country = sel.country.filter(c => sel.region.includes(regionOfCountry[c]));
@@ -276,7 +276,7 @@ $('q').addEventListener('input', e => { state.q = e.target.value.trim(); if (loc
 // ---- search suggestions: recipes, filters (region, country, style, type, protein, method) and ingredients ----
 const norm = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 let sugIndex = [], sugItems = [], sugActive = -1;
-const FACET_LABEL = { region: 'Region', country: 'Country', style: 'Style', type: 'Type', meat: 'Protein', methods: 'Method' };
+const FACET_LABEL = { region: 'Region', country: 'Country', style: 'Style', type: 'Type', meat: 'Protein' };
 function buildSuggestions() {
   const out = [], seen = new Set();
   const add = (text, kind, act, n = 1, alt = '') => { const key = kind + '|' + text; if (seen.has(key)) return; seen.add(key); out.push({ text, kind, act, n, alt, t: norm(text + ' ' + alt) }); };
@@ -314,7 +314,7 @@ function closeSugg() { $('sugg').hidden = true; $('q').setAttribute('aria-expand
 function pickSugg(s) {
   closeSugg();
   if (s.act.slug) { $('q').value = state.q = ''; renderList(); location.hash = s.act.slug; return; }
-  if (s.act.facet) { $('q').value = state.q = ''; const l = state.sel[s.act.facet]; if (!l.includes(s.act.v)) l.push(s.act.v); }
+  if (s.act.facet) { $('q').value = state.q = ''; const l = state.sel[s.act.facet]; if (s.act.facet === 'country') state.sel.country = [s.act.v]; else if (!l.includes(s.act.v)) l.push(s.act.v); }
   if (s.act.q) $('q').value = state.q = s.act.q;
   save(); if (location.hash) location.hash = ''; renderList();
 }

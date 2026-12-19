@@ -220,7 +220,7 @@ function renderRecipe(r) {
     ${r.status === 'draft' ? '<p class="notice">Draft: generated and not yet cooked or reviewed.</p>' : ''}
     ${r.format === 'legacy' ? '<p class="notice">This recipe is still in the older format (no servings or method tags yet).</p>' : ''}
     <div class="cols"><div>${ing.map(sec).join('')}</div><div>${rest.map(sec).join('')}</div></div>`;
-  document.title = fullTitle(r);
+  document.title = fullTitle(r) + ' · Recipe Collection';
   scrollTo(0, 0);
 }
 
@@ -232,8 +232,8 @@ function route() {
   else if (pg) {
     // page HTML is generated at build time from our own Markdown files, with all text escaped
     $('page').innerHTML = `<a class="back" href="#">← All recipes</a><h1>${esc(pg.title)}</h1>${pg.html}`;
-    document.title = pg.title; scrollTo(0, 0);
-  } else { document.title = 'Recipe collection'; }
+    document.title = pg.title + ' · Recipe Collection'; scrollTo(0, 0);
+  } else { document.title = 'Recipe Collection'; }
 }
 
 document.addEventListener('click', e => {

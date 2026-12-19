@@ -25,9 +25,8 @@ try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'
 const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format'];
 state.view ??= 'table'; if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
 const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, view: state.view, sort: state.sort })); } catch (e) {} };
-const hasVariants = r => recipes.some(o => o !== r && o.title === r.title && o.native === r.native);
 const COLS = [
-  ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : hasVariants(r) ? ' (Main)' : '')],
+  ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
   ['native', 'Original', r => r.native || ''],
   ['meat', 'Protein', r => (r.proteins || []).join(', ')],
   ['region', 'Region', r => r.region || ''],
@@ -330,9 +329,9 @@ document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.ma
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
   Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: (r.proteins || []).join(', '), Servings: r.servings || '' }))));
 
-fetch('regions.json').then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
-fetch('pages.json').then(res => res.json()).then(p => { pages = p; route(); }).catch(() => {});
-fetch('recipes.json').then(res => res.json()).then(data => {
+fetch('regions.json', { cache: 'no-cache' }).then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
+fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { pages = p; route(); }).catch(() => {});
+fetch('recipes.json', { cache: 'no-cache' }).then(res => res.json()).then(data => {
   recipes = data;
   recipes.forEach(r => { r._h = haystack(r); bySlug[r.slug] = r; });
   buildSuggestions();

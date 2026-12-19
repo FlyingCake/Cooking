@@ -176,6 +176,13 @@ def main():
     for f in glob.glob(os.path.join(ROOT, 'site', '*')):
         if os.path.isdir(f): shutil.copytree(f, os.path.join(dist, os.path.basename(f)))
         else: shutil.copy(f, dist)
+    # cache-busting: browsers must fetch the new app.js / style.css after every deploy
+    import hashlib
+    idx = os.path.join(dist, 'index.html'); h = open(idx, encoding='utf-8').read()
+    for name in ('app.js', 'style.css'):
+        v = hashlib.sha1(open(os.path.join(dist, name), 'rb').read()).hexdigest()[:10]
+        h = h.replace(f'"{name}"', f'"{name}?v={v}"')
+    open(idx, 'w', encoding='utf-8').write(h)
     img = os.path.join(ROOT, 'recipes', 'images')
     if os.path.isdir(img):
         shutil.copytree(img, os.path.join(dist, 'images'))

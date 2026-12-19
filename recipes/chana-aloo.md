@@ -46,20 +46,16 @@ format: legacy
 
 ### Dish
 
-1. Heat the oil (2 tablespoons) in a large pan over medium heat.
-2. Add the cumin seeds and cook for 30–60 seconds.
-3. Add the onion (1 large) and cook for 5–7 minutes.
-4. Add the garlic (2 cloves), ginger and green chili.
-5. Add the coriander, cumin (1 teaspoon), turmeric, Kashmiri chili powder and salt (1 teaspoon).
-6. Add the tomatoes (1–2 cups) and cook for 5–8 minutes.
-7. Add the potatoes (1½ cups) and water.
-8. Stir, cover and simmer for 10–15 minutes.
-9. Add the chickpeas (2 cans) and water if needed.
-10. Cover and simmer for 8–10 minutes, until the potatoes are completely tender.
-11. Lightly mash a small amount of the chickpeas and potatoes against the side of the pan.
-12. Stir in the garam masala and lemon juice.
-13. Taste and adjust the salt and chili.
-14. Garnish with fresh cilantro and serve with basmati rice or naan.
+1. Heat the neutral oil (2 tablespoons) in a large pan over medium heat.
+2. Add the onion (1 large) and cook for 5–7 minutes, until soft and golden.
+3. Add the garlic (2 cloves) and cook for 1 minute.
+4. Add the curry powder (2 tablespoons), allspice (1 teaspoon), nutmeg (1 teaspoon), smoked paprika (1½ teaspoons), dried thyme (2 teaspoons), cumin (1 teaspoon), pepper (1 teaspoon) and cayenne (¾ teaspoon, optional). Stir for 1 minute.
+5. Add the crushed tomatoes (1–2 cups) and the diced tomatoes (optional). Cook for 3–5 minutes.
+6. Add the stock (2 cups), potatoes (1½ cups) and salt (1 teaspoon). Bring to a simmer.
+7. Cover and simmer for 10–15 minutes, until the potatoes are almost tender.
+8. Add the chickpeas (2 cans) and simmer uncovered for 8–10 minutes, until the potatoes are tender and the sauce thickens.
+9. Taste and adjust the salt.
+10. Garnish with the cilantro, green onions (2), parsley (2 tablespoons) and a spoon of yogurt.
 
 ## Sources
 

@@ -1,5 +1,6 @@
 ---
 title: Quiche
+native: Quiche
 description: French Savory Egg Custard Tart
 servings: 2-4
 region: European

@@ -6,7 +6,10 @@ const inline = s => esc(s)
   .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`)
   .replace(/\[([^\]]+)\]\(([a-z0-9-]+)\.md\)/g, (m, t, s) => `<a href="#${s}">${t}</a>`)
   .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-const fullTitle = r => r.title + (r.native ? ` (${r.native})` : '');
+// the original name is shown beside the title only when it adds something (not "Barbacoa (Barbacoa)")
+const simple = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/[^a-z0-9]+/g, ' ').trim();
+const nativeShown = r => r.native && simple(r.native) !== simple(r.title) ? r.native : '';
+const fullTitle = r => r.title + (nativeShown(r) ? ` (${nativeShown(r)})` : '');
 const split = v => (v ? String(v).split(/\s*\/\s*/) : []);
 
 const FACETS = {
@@ -133,7 +136,7 @@ function card(r) {
   const tags = [r.servings ? `${r.servings} servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   return `<a class="card" href="#${esc(r.slug)}">
     <h3>${esc(r.title)}${r.variant ? ` <small>(${esc(r.variant)})</small>` : ''}</h3>
-    ${r.native ? `<p class="nat">${esc(r.native)}</p>` : ''}
+    ${nativeShown(r) ? `<p class="nat">${esc(nativeShown(r))}</p>` : ''}
     ${r.description ? `<p class="d">${esc(r.description)}</p>` : ''}
     <div class="meta">
       ${r.highlight ? '<span class="hl">Highlight</span>' : ''}
@@ -194,7 +197,7 @@ function renderRecipe(r) {
   const rest = r.sections.filter(s => s.name !== 'Ingredients' && s.groups.some(g => g.items.length));
   $('recipe').innerHTML = `<a class="back" href="#">← All recipes</a>
     <header class="rhead">
-      <h1>${esc(r.title)}${r.native ? ` <span class="native">(${esc(r.native)})</span>` : ''}</h1>
+      <h1>${esc(r.title)}${nativeShown(r) ? ` <span class="native">(${esc(nativeShown(r))})</span>` : ''}</h1>
       ${(() => {
         const sib = recipes.filter(x => x.title === r.title && (x.native || '') === (r.native || ''));
         if (sib.length < 2) return r.variant ? `<p class="variant">Variation: ${esc(r.variant)}</p>` : '';

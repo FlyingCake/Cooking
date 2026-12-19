@@ -1,5 +1,6 @@
 ---
 title: Coq au Vin
+native: Coq au Vin
 description: Classic French Chicken Braised in Red Wine
 servings: 4-6
 region: European

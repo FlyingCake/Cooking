@@ -1,5 +1,6 @@
 ---
 title: Gratin Dauphinois
+native: Gratin Dauphinois
 description: Classic French Potato Gratin With Cream And Garlic
 servings: 4-6
 region: European

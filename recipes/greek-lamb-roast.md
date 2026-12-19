@@ -1,5 +1,6 @@
 ---
 title: Greek Lamb Roast
+native: Αρνί στο Φούρνο
 description: Slow-Roasted Greek Lamb with Garlic, Lemon and Herbs
 servings: 4-6
 region: European

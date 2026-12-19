@@ -1,5 +1,6 @@
 ---
 title: Chicken Fajita
+native: Fajitas de Pollo
 description: Sizzling Tex-Mex Chicken Strips With Peppers And Onions In Warm Tortillas
 region: North American
 country: United States

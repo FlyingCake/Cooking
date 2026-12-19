@@ -1,5 +1,6 @@
 ---
 title: Chicken Adobo
+native: Adobong Manok
 description: Filipino Braised Chicken In Soy Sauce, Vinegar And Garlic
 region: Southeast Asian
 country: Philippines

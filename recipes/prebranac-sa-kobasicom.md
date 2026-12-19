@@ -1,5 +1,6 @@
 ---
 title: Prebranac Sa Kobasicom
+native: Пребранац са кобасицом
 description: Serbian Baked Beans With Sausage
 servings: 2-4
 region: European

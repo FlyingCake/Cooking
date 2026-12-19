@@ -1,5 +1,6 @@
 ---
 title: Nasi Goreng
+native: Nasi Goreng
 description: Classic Indonesian Fried Rice
 servings: 2-4
 region: Southeast Asian

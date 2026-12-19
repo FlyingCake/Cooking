@@ -1,5 +1,6 @@
 ---
 title: Chorizo And White Bean Stew
+native: Alubias con Chorizo
 description: Smoky Spanish-style Bean Stew Finished With Tender Spinach
 servings: 4-6
 region: European

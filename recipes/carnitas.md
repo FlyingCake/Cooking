@@ -1,5 +1,6 @@
 ---
 title: Carnitas
+native: Carnitas
 description: Tender, Crispy Mexican Pulled Pork
 servings: 8-10
 region: Latin American

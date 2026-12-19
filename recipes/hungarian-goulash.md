@@ -1,5 +1,6 @@
 ---
 title: Hungarian Goulash
+native: Gulyás
 description: Hungarian Stew with Paprika
 servings: 2-4
 region: European

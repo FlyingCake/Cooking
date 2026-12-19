@@ -1,5 +1,6 @@
 ---
 title: Gumbo
+native: Gumbo
 description: Louisiana Stew with Roux, Chicken and Andouille Sausage
 servings: 4-6
 region: North American

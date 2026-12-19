@@ -1,5 +1,6 @@
 ---
 title: Cassoulet
+native: Cassoulet
 description: Slow-cooked White Bean Casserole with Duck, Sausage and Pork
 servings: 2-4
 region: European

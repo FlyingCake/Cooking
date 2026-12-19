@@ -1,5 +1,6 @@
 ---
 title: Bariis Iskukaris
+native: Bariis Iskukaris
 variant: Chicken
 description: Somali Spiced Rice With Meat
 servings: 4-6

@@ -1,5 +1,6 @@
 ---
 title: Pico De Gallo
+native: Pico de Gallo
 description: Fresh Mexican Tomato Salsa
 servings: 4-6
 region: Latin American

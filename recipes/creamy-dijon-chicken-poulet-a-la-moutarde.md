@@ -1,5 +1,6 @@
 ---
 title: Creamy Dijon Chicken (Poulet à la Moutarde)
+native: Poulet à la Moutarde
 description: Pan-Seared Chicken Thighs In A Rich French Dijon Mustard Cream Sauce
 region: European
 country: France

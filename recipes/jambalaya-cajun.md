@@ -1,5 +1,6 @@
 ---
 title: Jambalaya
+native: Jambalaya
 variant: Cajun
 description: Spicy One-Pot Rice Dish With Chicken, Sausage And Shrimp
 region: North American

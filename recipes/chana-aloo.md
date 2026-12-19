@@ -46,7 +46,20 @@ format: legacy
 
 ### Dish
 
-1. X
+1. Heat the oil (2 tablespoons) in a large pan over medium heat.
+2. Add the cumin seeds and cook for 30–60 seconds.
+3. Add the onion (1 large) and cook for 5–7 minutes.
+4. Add the garlic (2 cloves), ginger and green chili.
+5. Add the coriander, cumin (1 teaspoon), turmeric, Kashmiri chili powder and salt (1 teaspoon).
+6. Add the tomatoes (1–2 cups) and cook for 5–8 minutes.
+7. Add the potatoes (1½ cups) and water.
+8. Stir, cover and simmer for 10–15 minutes.
+9. Add the chickpeas (2 cans) and water if needed.
+10. Cover and simmer for 8–10 minutes, until the potatoes are completely tender.
+11. Lightly mash a small amount of the chickpeas and potatoes against the side of the pan.
+12. Stir in the garam masala and lemon juice.
+13. Taste and adjust the salt and chili.
+14. Garnish with fresh cilantro and serve with basmati rice or naan.
 
 ## Sources
 

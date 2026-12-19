@@ -1,0 +1,80 @@
+---
+title: Lemper Ayam
+description: Indonesian Chicken Sticky Rice
+ethnicity_group: Indonesian
+ethnicity: Indonesian
+type: Dish
+meat: Chicken
+cut: Any
+highlight: false
+format: legacy
+---
+
+## Ingredients
+
+### Chicken Filling
+
+- [protein] Chicken (500 g)(Breast Or Thighs)
+- [produce] White Onions (2) / Shallots (100 g)
+- [produce] Lemongrass Stalk (1)(Chopped)
+- [produce] Garlic (2-4)
+- [produce] Kaffir Lime Leaves (4)
+- Candle Nuts (4)(Kemiri Nuts)
+- Trassi (1 Teaspoon)(Indonesian Shrimp Paste)
+- Palm Sugar (1 Teaspoon)(Brown Sugar)
+- Dried Laos (1 Teaspoon)(Ground Galangal)
+- Coriander Powder (1 Teaspoon)
+- Cumin Powder (1 Teaspoon)
+- Coriander Seeds
+- Salt
+- Daun Salam (2)(Indonesian Bay Leaf)(Optional)
+- Tamarind (Wet)(1 Teaspoon + 3 Tablespoon Water)(Optional)
+- Coconut Milk (100 ml)(Optional)
+
+### Sticky Rice
+
+- [carb] Ketan Rice (500 g)(Soak Overnight)(1 to one rice to coconut milk ratio)
+- [produce] Pandan Leaves (2)
+- [produce] Kaffir Lime Leaves (6-8)
+- [produce] Lemongrass Stalk (1)(Bruised)
+- Santen (250 g) / Coconut Milk (225 ml to 550 ml)
+- Salt
+- Daun Salam (4)(Indonesian Bay Leaf)(Optional)
+
+## Instructions
+
+1. Wash the rice until the water runs clear and then soak it for a minimum of 2 hours, you can even soak it overnight.
+2. Steam the rice in a rice steamer, or if you don’t have one (like me), you can easily create your own by using a large pan and a vegetable steamer (or colander) which fits snuggly in the pan.
+3. Add a layer of water to large pan with a lid, the water should not touch the bottom of the steamer. Add the vegetable steamer on top and bring the water to a simmer. Drain the rice and add it into the steamer, close the lid and let steam for 40 minutes.
+4. In a separate pan add the santen, 1 liter water, pandan leaves, lime leaves and lemon grass and bring to a simmer, stirring until the santen has melted.
+5. Add the steamed rice and turn the heat down, keep stirring for 5 minutes until all the liquid has been absorbed.
+6. Once absorbed remove all the leaves and lemon grass stalk, your rice is now ready but let it cool slightly so easier to work with.
+7. Boil the chicken filets (kept whole) in enough water cover it. Amount of time needed depends on size of the chicken breast, ± 10 minutes.
+8. Remove the chicken, keep the water for later use. Finely chop the cooked chicken.
+9. In a food processor add the rest of the filling ingredients, EXCEPT THE LIME LEAVES, and blend into a smooth spice paste (bumbu).
+10. Heat 1 tbsp of vegetable or peanut oil in a pan and add the bumbu and the lime leaves. Sauté on medium heat while you keep stirring for ± 5 minutes. When fragrant and the oils start to separate add the chicken.
+11. Pour 50 ml of the held back chicken ‘stock’ to the mix, stir and heat through. f the chicken pieces are still too big you can pulse the mixture with a handheld blender to get your desired consistency. It should be wet but still hold together well. Add more of the stock if desired.
+12. Taste and season with salt or light soy sauce to taste (I added about 2 tsp of soy sauce). Remove the lime leaves.
+13. To start prepare ± 16 clingfilm pieces of A4 size cm. Get a bowl of water ready to wet your hands now and then, the rice can be very sticky.
+14. Take 1/3 cup of rice and place it in the middle of a cling film sheet. By folding the edges of the plastic wrap over and pressing down create rectangle shapes, just slightly smaller than a regular envelope. Fold the plastic sides open again.
+15. Place ± 1 tbsp chicken filling in the middle along the length of the rectangle, leaving the short sides empty so when you roll it up the chicken is inside the ‘sausage’.
+16. Now create your ‘sausage form: first roll one side over with the cling film, then the other side and tightly roll it all up into a nice sausage Tightly make a knot on 1 side and then by twisting the other side push all the ingredients tightly together.
+17. Repeat until all the filling and rice have been used.
+
+### JS
+
+18. For the rice (soaked overnight), put everything in a pot and bring to a boil then transfer it to the rice cooker (can fry the lemongrass and leaves in oil). Unsure if we need to add water after this.
+19. Boil the chicken and shred (can add leaves and lemongrass).
+20. Candlenuts need to be roasted with coriander seeds.
+21. In a food processor, blend the filling ingredients (except the leaves / some blend them).
+22. In oil, fry the paste with the leaves.
+23. Add the chicken and pour 50 ml of the chicken stock (some add diluted tamarind).
+24. Add some coconut milk (100 ml)(some do).
+25. Cook until moisture is gone.
+26. Assemble the rolls.
+
+## Notes
+
+- Could potentially do the rice all in one in the rice cooker. Will see.
+- A bit of water can be added in the food processor.
+- A video had quite a bit of sugar.

@@ -66,6 +66,7 @@ function card(r) {
       ${tags.map(t => `<span>${esc(t)}</span>`).join('')}
       ${r.format === 'legacy' ? '<span class="old">Old format</span>' : ''}
       ${r.status === 'draft' ? '<span class="old">Draft</span>' : ''}
+      ${r.status === 'to-review' ? '<span class="old">To Be Reviewed</span>' : ''}
     </div></a>`;
 }
 
@@ -112,10 +113,12 @@ function renderRecipe(r) {
   $('recipe').innerHTML = `<a class="back" href="#">← All recipes</a>
     <header class="rhead">
       <h1>${esc(r.title)}${r.native ? ` <span class="native">(${esc(r.native)})</span>` : ''}</h1>
+      ${r.variant ? `<p class="variant">Variation: ${esc(r.variant)}</p>` : ''}
       ${r.description ? `<p class="desc">${esc(r.description)}</p>` : ''}
       ${tags.length ? `<div class="tags">${tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
       <p class="facts">${facts.map(esc).join(' · ')}</p>
     </header>
+    ${r.status === 'to-review' ? '<p class="notice">To be reviewed: this recipe still needs checking and updating.</p>' : ''}
     ${r.status === 'draft' ? '<p class="notice">Draft: generated and not yet cooked or reviewed.</p>' : ''}
     ${r.format === 'legacy' ? '<p class="notice">This recipe is still in the older format (no servings or method tags yet).</p>' : ''}
     <div class="cols"><div>${ing.map(sec).join('')}</div><div>${rest.map(sec).join('')}</div></div>`;

@@ -1,32 +1,35 @@
 ---
 title: Oyakodon
 native: 親子丼
+variant: Pan
 description: Japanese Chicken And Egg Rice Bowl
-yield: Single Serving
+methods:
+- Stovetop
+- Pan
 ethnicity_group: Japanese
 ethnicity: Japanese
 type: Dish
 meat: Chicken
 cut: Thigh / Breast
 highlight: false
-format: current
+format: legacy
 ---
 
 ## Ingredients
 
-- [protein] Chicken (Thighs)(Chopped)(Handful)
-- [protein] Eggs (3)
+- [protein] Chicken (Thighs)(Chopped)(A Good Amount)(Probably between 600 g and 1.2 kg)
+- [protein] Eggs (9-12)
 - [carb] Rice (Short Grain)
-- [produce] Onions (1)
+- [produce] Onions (4-5)
 - [produce] Green Onions (Green Parts)(Garnish)
 - [produce] Ginger (Optional)
 
 ### Broth
 
-- Dashi (100 ml)(½ Cup Ish)
-- Sugar (1 Tablespoon)
-- Soy Sauce (2 Tablespoons)
-- Mirin (3 Tablespoons)
+- Dashi (100 ml)(2 Cups)
+- Sugar (3-4 Tablespoon)
+- Soy Sauce (6-8 Tablespoons)
+- Mirin (9-12 Tablespoons)
 - Sake (Splash)(Optional)
 
 ## Instructions
@@ -43,6 +46,8 @@ format: current
 ## Notes
 
 - It was suggested to leave the skin on the chicken.
+- 1 kg?
+- The liquid does evaporate quite a bit.
 
 ## Sources
 

@@ -1,12 +1,13 @@
 ---
 title: Jambalaya
+variant: Cajun
 description: Spicy One-Pot Rice Dish With Chicken, Sausage And Shrimp
 servings: 4-6
 methods:
 - Stovetop
 - Oven (Optional)
 ethnicity_group: Creole / Cajun
-ethnicity: Creole / Cajun
+ethnicity: Cajun
 type: Dish
 meat: Multi
 cut: Sausage / Chicken / Shrimp

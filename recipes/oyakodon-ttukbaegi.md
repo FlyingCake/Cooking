@@ -1,23 +1,36 @@
 ---
-title: "Oyakodon (親子丼, oyakodon, oh-yah-koh-dohn)(2)"
-main_recipe: oyakodon
+title: Oyakodon
+native: 親子丼
+variant: Ttukbaegi
+description: Japanese Chicken And Egg Rice Bowl
+yield: Single Serving
+methods:
+- Stovetop
+- Ttukbaegi
+ethnicity_group: Japanese
+ethnicity: Japanese
+type: Dish
+meat: Chicken
+cut: Thigh / Breast
+highlight: false
+format: current
 ---
 
 ## Ingredients
 
-- [protein] Chicken (Thighs)(Chopped)(A Good Amount)(Probably between 600g and 1.2kg)
-- [protein] Eggs (9-12)
+- [protein] Chicken (Thighs)(Chopped)(Handful)
+- [protein] Eggs (3)
 - [carb] Rice (Short Grain)
-- [produce] Onions (4-5)
+- [produce] Onions (1)
 - [produce] Green Onions (Green Parts)(Garnish)
 - [produce] Ginger (Optional)
 
 ### Broth
 
-- Dashi (100 ml)(2 Cups)
-- Sugar (3-4 Tablespoon)
-- Soy Sauce (6-8 Tablespoons)
-- Mirin (9-12 Tablespoons)
+- Dashi (100 ml)(½ Cup Ish)
+- Sugar (1 Tablespoon)
+- Soy Sauce (2 Tablespoons)
+- Mirin (3 Tablespoons)
 - Sake (Splash)(Optional)
 
 ## Instructions
@@ -34,8 +47,6 @@ main_recipe: oyakodon
 ## Notes
 
 - It was suggested to leave the skin on the chicken.
-- 1 kg?
-- The liquid does evaporate quite a bit.
 
 ## Sources
 

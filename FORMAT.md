@@ -22,7 +22,8 @@ cut: Lamb Shoulder                # optional: cut used
 herbs: [Mint]                     # optional: fresh herbs needed
 highlight: false                  # true = favourite
 format: current                   # current = follows this guide; legacy = older recipe still to update
-status: draft                     # optional: draft until cooked and reviewed
+status: draft                     # optional: draft (generated, not yet cooked) or to-review (needs checking)
+variant: Mom's Classic            # optional: when the same dish has several versions (Cajun / Creole, Ttukbaegi / Pan)
 active_time: 45 min               # optional (suggested): hands-on time
 total_time: 2 h                   # optional (suggested): start to finish
 spice: 2                          # optional (suggested): 0-3

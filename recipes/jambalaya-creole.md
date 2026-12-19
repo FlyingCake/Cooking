@@ -1,6 +1,14 @@
 ---
-title: "Jambalaya (Creole)"
-main_recipe: jambalaya
+title: Jambalaya
+variant: Creole
+description: Spicy One-Pot Rice Dish with Chicken, Sausage, and Shrimp
+ethnicity_group: Creole / Cajun
+ethnicity: Creole
+type: Dish
+meat: Multi
+cut: Sausage / Chicken / Shrimp
+highlight: true
+format: legacy
 ---
 
 ## Ingredients

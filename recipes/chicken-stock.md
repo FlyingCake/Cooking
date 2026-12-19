@@ -44,6 +44,6 @@ format: legacy
 - [Shoyu Ramen (醤油ラーメン)](shoyu-ramen.md)
 - [Sundubu Jjigae (순두부찌개)](sundubu-jjigae.md)
 - [Czech Szegedin Goulash (Segedínský Guláš)](czech-szegedin-goulash.md)
-- [Jambalaya](jambalaya.md)
+- [Jambalaya](jambalaya-cajun.md)
 
 ## Sources

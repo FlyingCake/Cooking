@@ -1,6 +1,14 @@
 ---
-title: "Poulet Divan (2)"
-main_recipe: poulet-divan
+title: Poulet Divan
+variant: Version 2
+description: Creamy Chicken And Broccoli Casserole With Breadcrumbs
+ethnicity_group: French
+ethnicity: French
+type: Dish
+meat: Chicken
+cut: Whole Cooked Chicken /Thigh / Breast
+highlight: false
+format: legacy
 ---
 
 ## Ingredients

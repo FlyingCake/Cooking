@@ -1,6 +1,13 @@
 ---
-title: "Garlic Aioli Burger"
-main_recipe: hamburger
+title: Garlic Aioli Burger
+description: Juicy Beef Burger With Creamy Lemon-Garlic Sauce
+ethnicity_group: American
+ethnicity: American
+type: Dish
+meat: Beef
+cut: Ground Beef
+highlight: false
+format: legacy
 ---
 
 ## Ingredients

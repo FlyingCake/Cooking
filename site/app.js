@@ -78,9 +78,9 @@ function renderChips() {
       all = all.filter(v => state.sel.country.includes(v) || state.sel.region.includes(regionOfCountry[v]));
     if (f === 'style') {
       all = state.sel.country.length ? all.filter(v => state.sel.style.includes(v) || recipes.some(r => r.style === v && state.sel.country.includes(r.country))) : [];
-      $('f-style').closest('.frow').hidden = !all.length;
     }
     all = all.filter(v => counts[v] || state.sel[f].includes(v)); // hide options with no matching recipe
+    $('f-' + f).closest('.frow').hidden = !all.length; // and the whole row when nothing is left
     $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
   }
   $('f-highlight').setAttribute('aria-pressed', state.highlight);
@@ -212,7 +212,66 @@ document.addEventListener('click', e => {
     navigator.clipboard.writeText(text).then(() => e.target.textContent = 'Copied', () => e.target.textContent = 'Copy failed');
   }
 });
-$('q').addEventListener('input', e => { state.q = e.target.value.trim(); if (location.hash) location.hash = ''; renderList(); });
+$('q').addEventListener('input', e => { state.q = e.target.value.trim(); if (location.hash) location.hash = ''; renderList(); suggest(); });
+
+// ---- search suggestions: recipes, filters (region, country, style, type, protein, method) and ingredients ----
+const norm = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+let sugIndex = [], sugItems = [], sugActive = -1;
+const FACET_LABEL = { region: 'Region', country: 'Country', style: 'Style', type: 'Type', meat: 'Protein', methods: 'Method' };
+function buildSuggestions() {
+  const out = [], seen = new Set();
+  const add = (text, kind, act, n = 1, alt = '') => { const key = kind + '|' + text; if (seen.has(key)) return; seen.add(key); out.push({ text, kind, act, n, alt, t: norm(text + ' ' + alt) }); };
+  for (const f in FACET_LABEL) {
+    const counts = {}; recipes.forEach(r => FACETS[f](r).forEach(v => counts[v] = (counts[v] || 0) + 1));
+    for (const v in counts) add(v, FACET_LABEL[f], { facet: f, v }, counts[v]);
+  }
+  recipes.forEach(r => add(r.title + (r.variant ? ` (${r.variant})` : ''), 'Recipe', { slug: r.slug }, 1, [r.native, ...(r.also_known_as || [])].filter(Boolean).join(' ')));
+  const ing = {};
+  recipes.forEach(r => (r.sections || []).filter(s => s.name === 'Ingredients').forEach(s => s.groups.forEach(g => g.items.filter(i => i.k === 'li').forEach(i => {
+    i.t.replace(/\(.*$/, '').split(/\s+\/\s+/).map(x => x.replace(/[*\[\]]/g, '').trim()).filter(x => x.length > 2 && x.length < 40 && /^[A-Z]/.test(x))
+      .forEach(x => ing[x] = (ing[x] || 0) + 1);
+  }))));
+  for (const x in ing) add(x, 'Ingredient', { q: x }, ing[x]);
+  sugIndex = out;
+}
+const KIND_RANK = { Region: 0, Country: 0, Style: 0, Type: 1, Protein: 1, Method: 1, Recipe: 2, Ingredient: 3 };
+function suggest() {
+  const q = norm($('q').value.trim()), box = $('sugg');
+  if (q.length < 2 || !sugIndex.length) return closeSugg();
+  const scored = [];
+  for (const s of sugIndex) {
+    const i = s.t.indexOf(q); if (i < 0) continue;
+    const score = i === 0 ? 0 : /\s|-|\(/.test(s.t[i - 1]) ? 1 : 2;
+    scored.push([score, KIND_RANK[s.kind], -s.n, s]);
+  }
+  scored.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2] || a[3].text.localeCompare(b[3].text));
+  sugItems = scored.slice(0, 8).map(x => x[3]); sugActive = -1;
+  if (!sugItems.length) return closeSugg();
+  const hl = t => { const i = norm(t).indexOf(q); return i < 0 ? esc(t) : esc(t.slice(0, i)) + '<b>' + esc(t.slice(i, i + q.length)) + '</b>' + esc(t.slice(i + q.length)); };
+  box.innerHTML = sugItems.map((s, i) => `<li role="option" id="sg${i}" data-i="${i}" aria-selected="false"><span>${hl(s.text)}</span><span class="k">${esc(s.kind)}${s.kind === 'Ingredient' ? ` · ${s.n} recipe${s.n > 1 ? 's' : ''}` : s.kind === 'Recipe' ? '' : ` · ${s.n}`}</span></li>`).join('');
+  box.hidden = false; $('q').setAttribute('aria-expanded', 'true');
+}
+function closeSugg() { $('sugg').hidden = true; $('q').setAttribute('aria-expanded', 'false'); $('q').removeAttribute('aria-activedescendant'); sugActive = -1; }
+function pickSugg(s) {
+  closeSugg();
+  if (s.act.slug) { $('q').value = state.q = ''; renderList(); location.hash = s.act.slug; return; }
+  if (s.act.facet) { $('q').value = state.q = ''; const l = state.sel[s.act.facet]; if (!l.includes(s.act.v)) l.push(s.act.v); }
+  if (s.act.q) $('q').value = state.q = s.act.q;
+  save(); if (location.hash) location.hash = ''; renderList();
+}
+$('q').addEventListener('keydown', e => {
+  if ($('sugg').hidden) return;
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+    e.preventDefault(); sugActive = (sugActive + (e.key === 'ArrowDown' ? 1 : -1) + sugItems.length + 1) % (sugItems.length + 1) - 0;
+    if (sugActive === sugItems.length) sugActive = -1;
+    [...$('sugg').children].forEach((li, i) => li.setAttribute('aria-selected', i === sugActive));
+    if (sugActive >= 0) { $('q').setAttribute('aria-activedescendant', 'sg' + sugActive); $('sugg').children[sugActive].scrollIntoView({ block: 'nearest' }); }
+  } else if (e.key === 'Enter' && sugActive >= 0) { e.preventDefault(); pickSugg(sugItems[sugActive]); }
+  else if (e.key === 'Escape') closeSugg();
+});
+$('sugg').addEventListener('mousedown', e => { const li = e.target.closest('li[data-i]'); if (li) { e.preventDefault(); pickSugg(sugItems[+li.dataset.i]); } });
+$('q').addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== $('q')) closeSugg(); }, 100));
+$('q').addEventListener('focus', suggest);
 addEventListener('hashchange', route);
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('th[data-sort]')) e.target.click(); });
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
@@ -223,6 +282,7 @@ fetch('pages.json').then(res => res.json()).then(p => { pages = p; route(); }).c
 fetch('recipes.json').then(res => res.json()).then(data => {
   recipes = data;
   recipes.forEach(r => { r._h = haystack(r); bySlug[r.slug] = r; });
+  buildSuggestions();
   renderList(); route();
 }).catch(() => { $('count').textContent = 'Could not load the recipes.'; });
 }

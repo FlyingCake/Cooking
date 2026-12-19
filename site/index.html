@@ -15,7 +15,9 @@
     <a href="#" class="brand">Recipes</a>
     <nav class="nav"><a href="#to-try">To Try</a><a href="#glossary">Glossary</a><a href="#kitchen-notes">Kitchen Notes</a></nav>
     <label class="search"><span class="sr">Search recipes</span>
-      <input id="q" type="search" placeholder="Search dishes, ingredients, cuisines" autocomplete="off">
+      <input id="q" type="search" placeholder="Search dishes, ingredients, cuisines" autocomplete="off"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
+      <ul id="sugg" class="sugg" role="listbox" hidden></ul>
     </label>
   </div>
 </header>

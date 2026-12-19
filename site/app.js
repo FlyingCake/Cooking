@@ -24,7 +24,6 @@ const COLS = [
   ['native', 'Original', r => r.native || ''],
   ['methods', 'Cooking Method', r => (r.methods || []).join(', ')],
   ['meat', 'Meat', r => r.meat || ''],
-  ['alternative', 'Alternative', r => r.alternative || ''],
   ['cut', 'Cut', r => r.cut || ''],
   ['ethnicity_group', 'Ethnicity Group', r => r.ethnicity_group || ''],
   ['ethnicity', 'Ethnicity', r => r.ethnicity || ''],

@@ -1,6 +1,7 @@
 ---
 title: Polenta
 description: Traditional Italian Slow-cooked Cornmeal With Butter And Parmesan
+servings: 4-6
 region: European
 country: Italy
 type: Side

@@ -2,6 +2,7 @@
 title: Couscous Bidaoui
 native: كسكس بيضاوي
 description: Classic Moroccan Couscous with Seven Vegetables
+servings: 4-6
 region: North African
 country: Morocco
 methods:

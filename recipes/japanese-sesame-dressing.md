@@ -2,6 +2,7 @@
 title: Japanese Sesame Dressing
 native: 胡麻ドレッシング
 description: Creamy Japanese Sesame Dressing
+yield: About ½ Cup
 region: East Asian
 country: Japan
 type: Dressing

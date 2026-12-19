@@ -2,6 +2,7 @@
 title: Blanched Gai Lan With Oyster Sauce
 native: 蠔油芥蘭
 description: Chinese Broccoli With Garlic And Savory Oyster Sauce
+servings: 4-6
 region: East Asian
 country: China
 style: Cantonese

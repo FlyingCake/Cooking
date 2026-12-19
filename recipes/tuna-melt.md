@@ -1,6 +1,7 @@
 ---
 title: Tuna Melt
 description: Creamy Tuna And Melted Cheese
+servings: 4-6
 region: North American
 country: United States
 type: Dish

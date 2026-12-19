@@ -2,6 +2,7 @@
 title: Japanese Curry
 native: カレーライス
 description: Savory Japanese Stew with Meat, Potatoes, and Carrots over Rice
+servings: 4-6
 region: East Asian
 country: Japan
 influences: [United Kingdom, India]

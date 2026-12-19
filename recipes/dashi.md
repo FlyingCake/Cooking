@@ -2,6 +2,7 @@
 title: Dashi
 native: 出汁
 description: Japanese Umami-Rich Soup Stock
+yield: About 3½ Cups
 region: East Asian
 country: Japan
 type: Broth

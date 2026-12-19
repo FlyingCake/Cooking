@@ -2,6 +2,7 @@
 title: Spring Roll
 native: ปอเปี๊ยะ
 description: Thai Shrimp Spring Rolls Filled with Herbs and Vegetables
+servings: 4-6
 region: Southeast Asian
 country: Thailand
 influences: [Vietnam]

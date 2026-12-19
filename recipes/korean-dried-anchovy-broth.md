@@ -4,6 +4,7 @@ native: 멸치육수
 also_known_as:
 - Korean Dried Anchovy Broth
 description: Korean Dried Anchovy Broth
+yield: About 5 Cups
 region: East Asian
 country: South Korea
 type: Broth

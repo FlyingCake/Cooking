@@ -1,6 +1,7 @@
 ---
 title: Rosée Pasta Sauce
 description: Creamy Tomato and Parmesan Sauce for Ravioli, Tortellini, and Pasta
+servings: 4-6
 region: North American
 country: Canada
 style: Québécois

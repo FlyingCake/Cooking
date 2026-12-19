@@ -3,6 +3,7 @@ title: Pad Thai
 native: ผัดไทย
 variant: Western
 description: Western Thai Stir-Fried Rice Noodles with Chicken and Peanuts
+servings: 4-6
 region: Southeast Asian
 country: Thailand
 type: Dish

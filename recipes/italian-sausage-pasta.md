@@ -1,6 +1,7 @@
 ---
 title: Italian Sausage Pasta
 description: Italian pasta with Savory Sausage in a Rich Tomato Sauce.
+servings: 4-6
 region: North American
 country: United States
 influences: [Italy]

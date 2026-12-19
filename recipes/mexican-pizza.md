@@ -1,6 +1,7 @@
 ---
 title: Mexican Pizza
 description: Crispy Naan Topped With Seasoned Beef, Salsa, Cheese And Peppers
+servings: 4-6
 region: North American
 country: United States
 style: Tex-Mex

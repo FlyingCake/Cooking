@@ -1,6 +1,7 @@
 ---
 title: Warm Cheesy Sour Cream Vegetable Dip
 description: Creamy Baked Sour Cream Dip With Melted Cheese
+yield: About 4½ Cups
 region: North American
 country: United States
 type: Dip

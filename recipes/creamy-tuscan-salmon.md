@@ -1,6 +1,7 @@
 ---
 title: Creamy Tuscan Salmon
 description: Pan-Seared Salmon In A Garlic Cream Sauce With Spinach And Tomatoes
+servings: 4-6
 region: North American
 country: United States
 influences: [Italy]

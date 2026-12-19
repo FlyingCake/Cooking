@@ -2,6 +2,7 @@
 title: Pad See Ew
 native: ผัดซีอิ๊ว
 description: Thai Stir-Fried Wide Rice Noodles With Soy Sauce
+servings: 2-4
 region: Southeast Asian
 country: Thailand
 type: Dish

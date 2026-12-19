@@ -1,6 +1,7 @@
 ---
 title: Salsa Roja
 description: Classic Mexican Red Salsa
+yield: About 6 Tablespoons
 region: Latin American
 country: Mexico
 type: Condiment

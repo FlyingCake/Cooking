@@ -1,6 +1,7 @@
 ---
 title: Ham And Cauliflower Casserole
 description: Creamy Cheesy Cauliflower And Ham Bake
+servings: 4-6
 region: North American
 country: United States
 type: Dish

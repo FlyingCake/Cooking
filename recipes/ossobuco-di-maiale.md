@@ -1,6 +1,7 @@
 ---
 title: Ossobuco Di Maiale
 description: Italian Pork Shank Braised With Vegetables And Red Wine
+servings: 4-6
 region: European
 country: Italy
 style: Lombardy

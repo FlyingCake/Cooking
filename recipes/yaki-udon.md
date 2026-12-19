@@ -2,6 +2,7 @@
 title: Yaki Udon
 native: 焼きうどん
 description: Japanese Stir-Fried Udon Noodles
+servings: 2-4
 region: East Asian
 country: Japan
 type: Dish

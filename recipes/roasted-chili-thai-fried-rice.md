@@ -4,6 +4,7 @@ native: ข้าวผัดน้ำพริกเผา
 also_known_as:
 - Roasted Chili Thai Fried Rice
 description: Thai Fried Rice with Roasted Chili Paste
+servings: 8-10
 region: Southeast Asian
 country: Thailand
 type: Dish

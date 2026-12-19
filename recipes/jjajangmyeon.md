@@ -2,6 +2,7 @@
 title: Jjajangmyeon
 native: 짜장면
 description: Korean Black Bean Sauce With Noodles
+servings: 4-6
 region: East Asian
 country: South Korea
 influences: [China]

@@ -1,6 +1,7 @@
 ---
 title: Spicy Tofu Bites
 description: Crispy Tofu Tossed In Chili Oil With Peanuts And Scallions
+servings: 4-6
 region: North American
 country: United States
 influences: [China]

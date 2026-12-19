@@ -2,6 +2,7 @@
 title: Twice-Cooked Pork
 native: 回锅肉
 description: Sichuan Stir-Fried Pork Belly With Chili Bean Paste
+servings: 2-4
 region: East Asian
 country: China
 style: Sichuan

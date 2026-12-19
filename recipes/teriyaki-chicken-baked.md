@@ -3,6 +3,7 @@ title: Teriyaki Chicken
 native: 照り焼きチキン
 variant: Baked
 description: Sweet Savory Japanese Soy Glazed Chicken
+servings: 4-6
 region: East Asian
 country: Japan
 type: Dish

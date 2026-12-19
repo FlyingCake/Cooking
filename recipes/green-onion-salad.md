@@ -4,6 +4,7 @@ native: 파절이
 also_known_as:
 - Green Onion Salad
 description: Spicy Seasoned Green Onion Salad
+servings: 4-6
 region: East Asian
 country: South Korea
 type: Side

@@ -1,6 +1,7 @@
 ---
 title: Risotto Alla Milanese
 description: Creamy Saffron Risotto From Milan
+servings: 4-6
 region: European
 country: Italy
 style: Lombardy

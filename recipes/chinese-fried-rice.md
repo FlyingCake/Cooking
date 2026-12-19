@@ -2,6 +2,7 @@
 title: Chinese Fried Rice
 native: 炒饭
 description: Stir-Fried Rice with Vegetables, Egg, and Soy Sauce
+servings: 8-10
 region: East Asian
 country: China
 type: Dish

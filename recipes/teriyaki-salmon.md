@@ -2,6 +2,7 @@
 title: Teriyaki Salmon
 native: 照り焼きサーモン
 description: Japanese Glazed Salmon with Sweet Soy Sauce
+servings: 4-6
 region: East Asian
 country: Japan
 type: Dish

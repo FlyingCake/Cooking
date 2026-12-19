@@ -2,6 +2,7 @@
 title: Kefta Tagine With Eggs And Tomato Sauce
 native: طاجين الكفتة بالبيض والصلصة
 description: Moroccan Spiced Beef Meatballs Cooked In Tomato Sauce With Eggs
+servings: 2-4
 region: North African
 country: Morocco
 methods:

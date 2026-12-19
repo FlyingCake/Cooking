@@ -1,6 +1,7 @@
 ---
 title: Maple-Glazed Steelhead Trout
 description: Canadian-style Sweet And Savory Glazed Trout With Crispy Edges
+servings: 4-6
 region: North American
 country: Canada
 type: Dish

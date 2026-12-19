@@ -1,6 +1,7 @@
 ---
 title: Couscous
 description: Couscous With Sweet Apricots, Onions, Spices And Almonds
+servings: 4-6
 region: North African
 country: Morocco
 type: Side

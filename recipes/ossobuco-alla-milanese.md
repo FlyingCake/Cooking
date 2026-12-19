@@ -1,6 +1,7 @@
 ---
 title: Ossobuco Alla Milanese
 description: Braised Veal Shanks With White Wine And Gremolata
+servings: 4-6
 region: European
 country: Italy
 style: Lombardy

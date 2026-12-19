@@ -1,6 +1,7 @@
 ---
 title: Barbecue Pork Ribs
 description: Classic Sticky Sweet-Smoky Barbecue Ribs
+servings: 4-6
 region: North American
 country: United States
 type: Dish

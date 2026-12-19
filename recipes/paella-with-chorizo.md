@@ -2,6 +2,7 @@
 title: Paella With Chorizo
 native: Paella Con Chorizo
 description: Smoky Spanish Rice With Chicken, Chorizo And Saffron
+servings: 4-6
 region: European
 country: Spain
 style: Valencian

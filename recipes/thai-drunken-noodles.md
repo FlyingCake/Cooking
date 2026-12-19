@@ -4,6 +4,7 @@ native: ผัดขี้เมา
 also_known_as:
 - Thai Drunken Noodles
 description: Spicy Thai Stir-Fried Rice Noodles With Basil And Vegetables
+servings: 4-6
 region: Southeast Asian
 country: Thailand
 type: Dish

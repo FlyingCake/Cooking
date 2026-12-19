@@ -1,6 +1,7 @@
 ---
 title: Soft-boiled Egg
 description: Tender Whites With Creamy, Jammy Yolks
+servings: 4-6
 region: North American
 country: United States
 type: Side

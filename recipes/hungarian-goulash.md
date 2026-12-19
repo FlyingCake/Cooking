@@ -1,6 +1,7 @@
 ---
 title: Hungarian Goulash
 description: Hungarian Stew with Paprika
+servings: 2-4
 region: European
 country: Hungary
 methods:

@@ -2,6 +2,7 @@
 title: Chana Aloo
 native: चना आलू
 description: Chickpeas and Potatoes In A Spiced Tomato Masala
+servings: 4-6
 region: South Asian
 country: India
 style: Punjabi

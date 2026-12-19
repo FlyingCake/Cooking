@@ -1,6 +1,7 @@
 ---
 title: Spaghetti Bolognese
 description: Italian Pasta with Rich Tomato and Ground Meat Sauce
+servings: 10-12
 region: European
 country: Italy
 style: Emilian

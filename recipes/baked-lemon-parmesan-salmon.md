@@ -1,6 +1,7 @@
 ---
 title: Baked Lemon Parmesan Salmon
 description: Salmon And Asparagus Baked In Foil With Garlic Lemon Butter And Parmesan
+servings: 4-6
 region: North American
 country: United States
 type: Dish

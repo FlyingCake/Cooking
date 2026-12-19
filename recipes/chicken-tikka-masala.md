@@ -1,6 +1,7 @@
 ---
 title: Chicken Tikka Masala
 description: Creamy Tomato Spiced Chicken Curry
+servings: 4-6
 region: European
 country: United Kingdom
 style: Scottish

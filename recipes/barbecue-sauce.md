@@ -1,6 +1,7 @@
 ---
 title: Barbecue Sauce
 description: Smoky & Slightly Sweet Sauce
+yield: About 1½ Cups
 region: North American
 country: United States
 type: Sauce

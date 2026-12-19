@@ -1,6 +1,7 @@
 ---
 title: Pico De Gallo
 description: Fresh Mexican Tomato Salsa
+servings: 4-6
 region: Latin American
 country: Mexico
 type: Side

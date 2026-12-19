@@ -1,6 +1,7 @@
 ---
 title: Panino Al Prosciutto
 description: Classic Italian Sandwich With Prosciutto And Fresh Ingredients
+servings: 4-6
 region: European
 country: Italy
 type: Dish

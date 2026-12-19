@@ -2,6 +2,7 @@
 title: Chicken Paprikash
 native: Csirkepaprikás
 description: Hungarian Braised Chicken In A Creamy Paprika Sauce
+servings: 4-6
 region: European
 country: Hungary
 type: Dish

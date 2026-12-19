@@ -1,6 +1,7 @@
 ---
 title: Chili Garlic Tofu
 description: Tofu In A Sweet And Spicy Sambal Soy Glaze
+servings: 4-6
 region: North American
 country: United States
 influences: [Indonesia]

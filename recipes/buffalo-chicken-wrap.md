@@ -1,6 +1,7 @@
 ---
 title: Buffalo Chicken Wrap
 description: Spicy Buffalo Chicken With Lettuce And Creamy Dressing
+servings: 2-4
 region: North American
 country: United States
 type: Dish

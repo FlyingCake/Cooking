@@ -1,6 +1,7 @@
 ---
 title: Asian Pork Patties
 description: Ginger Garlic Pork Patties With A Sticky Hoisin Glaze
+servings: 4-6
 region: North American
 country: United States
 influences: [China]

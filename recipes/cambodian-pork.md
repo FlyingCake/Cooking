@@ -1,6 +1,7 @@
 ---
 title: Cambodian Pork
 description: Meat with Leeks and Rice
+servings: 4-6
 region: Southeast Asian
 country: Cambodia
 type: Dish

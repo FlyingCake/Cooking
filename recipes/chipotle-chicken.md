@@ -1,6 +1,7 @@
 ---
 title: Chipotle Chicken
 description: Smoky, Spicy Grilled Chicken In Chipotle Adobo Marinade
+servings: 4-6
 region: North American
 country: United States
 influences: [Mexico]

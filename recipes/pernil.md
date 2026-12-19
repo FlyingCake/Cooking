@@ -2,6 +2,7 @@
 title: Pernil
 native: Pernil De Cerdo
 description: Tender, Garlic-Marinated Puerto Rican Roast Pork With Crispy Skin
+servings: 10-12
 region: Caribbean
 country: Puerto Rico
 methods:

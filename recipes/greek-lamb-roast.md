@@ -1,6 +1,7 @@
 ---
 title: Greek Lamb Roast
 description: Slow-Roasted Greek Lamb with Garlic, Lemon and Herbs
+servings: 4-6
 region: European
 country: Greece
 type: Dish

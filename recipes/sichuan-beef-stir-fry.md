@@ -3,6 +3,7 @@ title: Sichuan Beef Stir Fry
 native: 四川牛肉
 also_known_as: [Szechuan Beef]
 description: Spicy Stir-Fried Beef with Chilies and Sichuan Peppercorns
+servings: 4-6
 region: East Asian
 country: China
 style: Sichuan

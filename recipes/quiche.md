@@ -1,6 +1,7 @@
 ---
 title: Quiche
 description: French Savory Egg Custard Tart
+servings: 2-4
 region: European
 country: France
 style: Lorraine

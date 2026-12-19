@@ -2,6 +2,7 @@
 title: Jambalaya
 variant: Creole
 description: Spicy One-Pot Rice Dish with Chicken, Sausage, and Shrimp
+servings: 4-6
 region: North American
 country: United States
 style: Creole

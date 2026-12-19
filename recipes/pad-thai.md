@@ -2,6 +2,7 @@
 title: Pad Thai
 native: ผัดไทย
 description: Classic Thai Stir-Fried Noodles With Tamarind And Peanuts
+servings: 2-4
 region: Southeast Asian
 country: Thailand
 type: Dish

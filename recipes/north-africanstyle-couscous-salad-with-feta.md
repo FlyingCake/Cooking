@@ -1,6 +1,7 @@
 ---
 title: North African–Style Couscous Salad With Feta
 description: Golden Couscous With Herbs, Vegetables And Warm Aromatics
+servings: 4-6
 region: North African
 country: Morocco
 influences: [Greece]

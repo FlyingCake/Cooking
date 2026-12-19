@@ -2,6 +2,7 @@
 title: Lamb Tagine with Prunes and Almonds
 native: طاجين باللحم والبرقوق
 description: Lamb in a Sweet And Savory Sauce With Prunes, Almonds And Warm Spices
+servings: 4-6
 region: North African
 country: Morocco
 methods:

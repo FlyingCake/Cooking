@@ -2,6 +2,7 @@
 title: Red-Braised Chicken Leg
 native: 红烧鸡腿
 description: Slow Cooked Chicken Legs Braised In A Savory-Sweet Soy Sauce
+servings: 4-6
 region: East Asian
 country: China
 methods:

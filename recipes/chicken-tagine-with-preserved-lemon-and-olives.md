@@ -2,6 +2,7 @@
 title: Chicken Tagine With Preserved Lemon And Olives
 native: طاجين الدجاج بالليمون المصير والزيتون
 description: Classic Moroccan Braised chicken infused with Spices and Preserved Lemon
+servings: 4-6
 region: North African
 country: Morocco
 methods:

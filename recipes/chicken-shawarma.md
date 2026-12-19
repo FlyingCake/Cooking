@@ -2,6 +2,7 @@
 title: Chicken Shawarma
 native: شاورما دجاج
 description: Lemon Garlic Chicken With Cumin, Coriander And Smoked Paprika
+servings: 4-6
 region: Middle Eastern
 country: Lebanon
 influences: [Turkey]

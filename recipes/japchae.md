@@ -2,6 +2,7 @@
 title: Japchae
 native: 잡채
 description: Korean Stir-Fried Glass Noodles
+servings: 4-6
 region: East Asian
 country: South Korea
 type: Dish

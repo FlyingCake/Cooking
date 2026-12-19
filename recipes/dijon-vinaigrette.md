@@ -1,6 +1,7 @@
 ---
 title: Dijon Vinaigrette
 description: Classic Olive Oil, White Wine Vinegar And Dijon Mustard Dressing
+yield: About 1 Cup
 region: European
 country: France
 type: Dressing

@@ -1,6 +1,7 @@
 ---
 title: Mediterranean Baked Salmon
 description: Baked Salmon With Feta, Sun-Dried Tomatoes And Mediterranean Herbs
+servings: 6-8
 region: North American
 country: United States
 influences: [Greece]

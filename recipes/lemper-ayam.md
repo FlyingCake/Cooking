@@ -1,6 +1,7 @@
 ---
 title: Lemper Ayam
 description: Indonesian Chicken Sticky Rice
+servings: 2-4
 region: Southeast Asian
 country: Indonesia
 style: Javanese

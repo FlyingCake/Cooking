@@ -2,6 +2,7 @@
 title: Toum
 native: توم
 description: Lebanese Garlic Sauce
+yield: About 4½ Cups
 region: Middle Eastern
 country: Lebanon
 type: Sauce

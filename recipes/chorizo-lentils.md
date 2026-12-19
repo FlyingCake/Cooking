@@ -2,6 +2,7 @@
 title: Chorizo Lentils
 native: Lentejas Con Chorizo
 description: Spanish-Spiced Lentils With Chorizo Sausage
+servings: 4-6
 region: European
 country: Spain
 type: Dish

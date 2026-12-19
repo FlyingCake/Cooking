@@ -1,6 +1,7 @@
 ---
 title: Neuro's Yellow Curry (Slow Cooker)
 description: Vegetable Coconut Curry
+servings: 4-6
 region: South Asian
 country: India
 methods:

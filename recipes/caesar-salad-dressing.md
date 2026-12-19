@@ -1,6 +1,7 @@
 ---
 title: Caesar Salad Dressing
 description: Creamy Garlic and Anchovy Dressing
+yield: About ½ Cup
 region: Latin American
 country: Mexico
 influences: [Italy, United States]

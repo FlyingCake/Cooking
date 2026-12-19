@@ -2,6 +2,7 @@
 title: Bulgogi Jeongol
 native: 불고기 전골
 description: Korean Hot Pot with Marinated Beef and Sweet Potato Glass Noodles
+servings: 2-4
 region: East Asian
 country: South Korea
 type: Dish

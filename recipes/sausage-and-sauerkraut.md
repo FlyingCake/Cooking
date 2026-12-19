@@ -1,6 +1,7 @@
 ---
 title: Sausage And Sauerkraut
 description: Smoky Sausage Simmered With Tangy Sauerkraut And Onions
+servings: 4-6
 region: European
 country: Germany
 type: Dish

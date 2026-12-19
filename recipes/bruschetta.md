@@ -1,6 +1,7 @@
 ---
 title: Bruschetta
 description: Toasted Bread With Tomatoes, Garlic And Basil
+servings: 4-6
 region: European
 country: Italy
 type: Appetizer

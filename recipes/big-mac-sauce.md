@@ -1,6 +1,7 @@
 ---
 title: Big Mac Sauce
 description: Tangy Burger Sauce With Pickle And Mustard Notes
+yield: About 1 Cup
 region: North American
 country: United States
 type: Condiment

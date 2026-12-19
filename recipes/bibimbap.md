@@ -2,6 +2,7 @@
 title: Bibimbap
 native: 비빔밥
 description: Korean Mixed Rice With Vegetables And Meat
+servings: 4-6
 region: East Asian
 country: South Korea
 type: Dish

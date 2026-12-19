@@ -1,6 +1,7 @@
 ---
 title: Chipotle Mayo
 description: Smoky And Creamy Spicy Sauce
+yield: About ½ Cup
 region: North American
 country: United States
 influences: [Mexico]

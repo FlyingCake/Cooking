@@ -1,6 +1,7 @@
 ---
 title: Barbacoa Burrito Bowl
 description: Mexican Shredded Beef Rice Bowl
+servings: 4-6
 region: North American
 country: United States
 influences: [Mexico]

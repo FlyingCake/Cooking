@@ -1,6 +1,7 @@
 ---
 title: Hot Dog
 description: Classic Simple Hot Dog
+servings: 4-6
 region: North American
 country: United States
 type: Dish

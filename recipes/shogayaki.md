@@ -2,6 +2,7 @@
 title: Shogayaki
 native: 生姜焼き
 description: Japanese Ginger Pork
+servings: 4-6
 region: East Asian
 country: Japan
 type: Dish

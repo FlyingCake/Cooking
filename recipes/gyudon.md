@@ -2,6 +2,7 @@
 title: Gyudon
 native: 牛丼
 description: Japanese Beef And Onion Rice Bowl
+servings: 2-4
 region: East Asian
 country: Japan
 type: Dish

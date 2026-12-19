@@ -1,6 +1,7 @@
 ---
 title: Boeuf Bourguignon
 description: Classic French Beef Stew Braised In Red Wine
+servings: 4-6
 region: European
 country: France
 style: Burgundy

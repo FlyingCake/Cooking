@@ -1,6 +1,7 @@
 ---
 title: Chicken Stock
 description: Rich Homemade Chicken Cooking Stock
+yield: About 8 Cups
 region: European
 country: France
 type: Broth

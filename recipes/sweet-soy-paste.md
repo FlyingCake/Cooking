@@ -2,6 +2,7 @@
 title: Sweet Soy Paste
 native: 甜醬油膏
 description: Thick, Sweet Taiwanese Soy-based Condiment
+yield: About 1½ Cups
 region: East Asian
 country: Taiwan
 type: Condiment

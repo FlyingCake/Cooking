@@ -2,6 +2,7 @@
 title: Beef Stroganoff
 native: Бефстроганов
 description: Tender Beef And Mushrooms In A Creamy Sour Cream Sauce Over Egg Noodles
+servings: 4-6
 region: European
 country: Russia
 methods:

@@ -1,6 +1,7 @@
 ---
 title: Pain Fourré Gumbo
 description: Québec-style Stuffed Bread Made With Canned Gumbo Soup
+servings: 2-4
 region: North American
 country: Canada
 style: Québécois

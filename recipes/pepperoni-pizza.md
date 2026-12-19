@@ -1,6 +1,7 @@
 ---
 title: Pepperoni Pizza
 description: Classic Italian Pizza with Pepperoni and Mozzarella
+servings: 4-6
 region: North American
 country: United States
 influences: [Italy]

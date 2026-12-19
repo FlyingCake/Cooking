@@ -1,6 +1,7 @@
 ---
 title: Tzatziki
 description: Greek Yogurt and Cucumber Garlic Dip
+yield: About 2½ Cups
 region: European
 country: Greece
 type: Sauce

@@ -2,6 +2,7 @@
 title: Shoyu Ramen
 native: 醤油ラーメン
 description: Japanese Soy Sauce Chicken Ramen With Braised Pork Slices
+servings: 2-4
 region: East Asian
 country: Japan
 style: Tokyo

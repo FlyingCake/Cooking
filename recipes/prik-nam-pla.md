@@ -2,6 +2,7 @@
 title: Prik Nam Pla
 native: พริกน้ำปลา
 description: Thai Chili Fish Sauce Condiment
+yield: About 4 Tablespoons
 region: Southeast Asian
 country: Thailand
 type: Condiment

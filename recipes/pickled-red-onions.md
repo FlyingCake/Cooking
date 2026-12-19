@@ -2,6 +2,7 @@
 title: Pickled Red Onions
 native: Cebollas Rojas Encurtidas
 description: Puerto Rican-Style Pickled Red Onions
+servings: 4-6
 region: Caribbean
 country: Puerto Rico
 type: Side

@@ -3,6 +3,7 @@ title: Oyakodon
 native: 親子丼
 variant: Pan
 description: Japanese Chicken And Egg Rice Bowl
+servings: 4-6
 region: East Asian
 country: Japan
 methods:

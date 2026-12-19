@@ -2,6 +2,7 @@
 title: Lebanese Thick Garlic Sauce
 native: ثومية سميكة
 description: Simple Thick Garlic Sauce Without Emulsifying Oil
+yield: About 1 Cup
 region: Middle Eastern
 country: Lebanon
 type: Sauce

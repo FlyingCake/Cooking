@@ -2,6 +2,7 @@
 title: Kimchi Jjigae
 native: 김치찌개
 description: Spicy Kimchi Stew
+servings: 4-6
 region: East Asian
 country: South Korea
 type: Dish

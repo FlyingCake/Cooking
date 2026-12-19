@@ -2,6 +2,7 @@
 title: Three-Cup Chicken
 native: 三杯鸡
 description: Taiwanese Chicken Braised with Soy Sauce, Sesame Oil, and Rice Wine
+servings: 4-6
 region: East Asian
 country: Taiwan
 type: Dish

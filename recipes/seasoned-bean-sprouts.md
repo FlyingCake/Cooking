@@ -4,6 +4,7 @@ native: 콩나물무침
 also_known_as:
 - Seasoned Bean Sprouts
 description: Seasoned Soybean Sprouts
+servings: 4-6
 region: East Asian
 country: South Korea
 type: Side

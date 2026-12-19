@@ -1,6 +1,7 @@
 ---
 title: Honey Mustard Sauce
 description: Sweet, Tangy And Creamy Dipping Sauce
+yield: About 1 Cup
 region: North American
 country: United States
 type: Sauce

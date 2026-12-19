@@ -85,6 +85,8 @@ const FLAGS = {
   'Haiti': H('#00209F', '#D21034'), 'Trinidad and Tobago': `linear-gradient(to bottom right,transparent 40%,#fff 40% 45%,#000 45% 55%,#fff 55% 60%,transparent 60%),#CE1126`,
   'Australia': canton('#012169', '#012169'), 'New Zealand': '#012169',
 };
+const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb', 'Salmon', 'Trout', 'Tuna', 'Duck', 'Goat', 'Veal', 'Lentils'];
+const picon = p => PROTEIN_ICONS.includes(p) ? `<img class="picon" src="icons/${p.toLowerCase()}.svg" alt="" aria-hidden="true">` : '';
 const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" aria-hidden="true"></i>` : '';
 
 let recipes = [];
@@ -124,7 +126,7 @@ function renderChips() {
     }
     all = all.filter(v => counts[v] || state.sel[f].includes(v)); // hide options with no matching recipe
     $('f-' + f).closest('.frow').hidden = !all.length; // and the whole row when nothing is left
-    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${f === 'country' ? flag(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
+    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${f === 'country' ? flag(v) : f === 'meat' ? picon(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
   }
   $('f-highlight').setAttribute('aria-pressed', state.highlight);
   $('f-legacy').setAttribute('aria-pressed', state.legacy);
@@ -140,7 +142,7 @@ function card(r) {
       ${r.highlight ? '<span class="hl">Highlight</span>' : ''}
       ${r.country ? `<span>${flag(r.country)}${esc(r.style ? `${r.style}, ${r.country}` : r.country)}</span>` : ''}
       ${r.type ? `<span>${esc(r.type)}</span>` : ''}
-      ${(r.proteins || []).length ? `<span>${esc(r.proteins.join(', '))}</span>` : ''}
+      ${(r.proteins || []).map(p => `<span>${picon(p)}${esc(p)}</span>`).join('')}
       ${tags.map(t => `<span>${esc(t)}</span>`).join('')}
       ${r.format === 'legacy' ? '<span class="old">Old format</span>' : ''}
       ${r.status === 'draft' ? '<span class="old">Draft</span>' : ''}

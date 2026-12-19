@@ -174,7 +174,8 @@ def main():
         for r in sorted(recipes, key=lambda r: (r.get('region') or 'zz', r.get('country') or '', r['title'])):
             w.writerow([r['slug']] + [(', '.join(map(str, r[c])) if isinstance(r.get(c), list) else str(r.get(c) if r.get(c) is not None else '')) or '—' for c in cols])
     for f in glob.glob(os.path.join(ROOT, 'site', '*')):
-        shutil.copy(f, dist)
+        if os.path.isdir(f): shutil.copytree(f, os.path.join(dist, os.path.basename(f)))
+        else: shutil.copy(f, dist)
     img = os.path.join(ROOT, 'recipes', 'images')
     if os.path.isdir(img):
         shutil.copytree(img, os.path.join(dist, 'images'))

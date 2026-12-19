@@ -132,3 +132,4 @@ ul.plain li{padding:2px 0}
 .group h2 .flag{width:1.2em;height:.83em;vertical-align:-.05em}
 /* blue theme: dish names in the accent blue */
 .card h3,.rhead h1,table.dt td a{color:var(--accent)}
+.picon{width:1.25em;height:1.25em;margin-right:.3em;vertical-align:-.28em}

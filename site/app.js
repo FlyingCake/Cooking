@@ -18,9 +18,10 @@ const FACETS = {
   methods: r => r.methods || [],
 };
 const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: [], methods: []}, highlight: false, legacy: false };
-try { const saved = JSON.parse(localStorage.getItem('recipe-filters') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; } catch (e) {}
-state.view ??= 'cards'; if (!state.sort || state.sort.col.startsWith('ethnicity')) state.sort = { col: 'region', dir: 1 };
-const save = () => { try { localStorage.setItem('recipe-filters', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, view: state.view, sort: state.sort })); } catch (e) {} };
+try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; } catch (e) {}
+const COLS_KEYS = ['title', 'native', 'methods', 'meat', 'cut', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format'];
+state.view ??= 'table'; if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
+const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, view: state.view, sort: state.sort })); } catch (e) {} };
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
   ['native', 'Original', r => r.native || ''],
@@ -36,7 +37,7 @@ const COLS = [
   ['format', 'Format', r => r.status === 'draft' ? 'Draft' : r.format === 'legacy' ? 'Old' : 'Current'],
 ];
 function renderTable() {
-  const c = COLS.find(x => x[0] === state.sort.col) || COLS[5], d = state.sort.dir;
+  const c = COLS.find(x => x[0] === state.sort.col) || COLS[0], d = state.sort.dir;
   const rows = [...shown].sort((a, b) => { const x = c[2](a), y = c[2](b); if (!x !== !y) return x ? -1 : 1; return (x.localeCompare(y) || a.title.localeCompare(b.title)) * d; });
   return `<div class="tablewrap"><table class="dt"><thead><tr>${COLS.map(([k, l]) =>
     `<th data-sort="${k}" aria-sort="${k === c[0] ? (d > 0 ? 'ascending' : 'descending') : 'none'}" tabindex="0">${l}</th>`).join('')}</tr></thead><tbody>${

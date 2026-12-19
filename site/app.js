@@ -80,6 +80,7 @@ function renderChips() {
       all = state.sel.country.length ? all.filter(v => state.sel.style.includes(v) || recipes.some(r => r.style === v && state.sel.country.includes(r.country))) : [];
       $('f-style').closest('.frow').hidden = !all.length;
     }
+    all = all.filter(v => counts[v] || state.sel[f].includes(v)); // hide options with no matching recipe
     $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
   }
   $('f-highlight').setAttribute('aria-pressed', state.highlight);

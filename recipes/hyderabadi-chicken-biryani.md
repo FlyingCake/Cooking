@@ -1,6 +1,6 @@
 ---
 title: Hyderabadi Chicken Biryani
-native: हैदराबादी बिरयानी
+native: حیدرآبادی بریانی
 description: Layered Dum Biryani With Saffron Rice, Crispy Fried Onions, Ghee And Fresh Mint
 servings: 4-6
 region: South Asian

@@ -1,6 +1,5 @@
 ---
 title: Bombay Biryani (Shan)
-native: बॉम्बे बिरयानी
 description: Tangy Tomato And Potato Curry With Chicken, Beef Or Lamb, Layered With Basmati Rice
 servings: 4-6
 region: South Asian

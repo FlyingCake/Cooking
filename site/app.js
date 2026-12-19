@@ -22,7 +22,7 @@ const FACETS = {
 };
 const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: [], methods: []}, highlight: false, legacy: false };
 try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; } catch (e) {}
-const COLS_KEYS = ['title', 'native', 'methods', 'meat', 'cut', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format'];
+const COLS_KEYS = ['title', 'native', 'methods', 'meat', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format'];
 state.view ??= 'table'; if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
 const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, view: state.view, sort: state.sort })); } catch (e) {} };
 const hasVariants = r => recipes.some(o => o !== r && o.title === r.title && o.native === r.native);
@@ -31,7 +31,6 @@ const COLS = [
   ['native', 'Original', r => r.native || ''],
   ['methods', 'Cooking Method', r => (r.methods || []).join(', ')],
   ['meat', 'Meat', r => r.meat || ''],
-  ['cut', 'Cut', r => r.cut || ''],
   ['region', 'Region', r => r.region || ''],
   ['country', 'Country', r => r.country || ''],
   ['style', 'Style', r => r.style || ''],
@@ -163,7 +162,14 @@ function renderList() {
   const keys = Object.keys(groups).sort((a, b) => regionOf[a].localeCompare(regionOf[b]) || a.localeCompare(b));
   $('v-cards').setAttribute('aria-pressed', state.view === 'cards');
   $('v-table').setAttribute('aria-pressed', state.view === 'table');
-  if (state.view === 'table') { $('list').innerHTML = shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>'; renderChips(); return; }
+  $('home').classList.toggle('wide', state.view === 'table');
+  if (state.view === 'table') {
+    $('list').innerHTML = shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>'; renderChips();
+    // the page (filters included) is as wide as the table, so their edges line up
+    const t = $('list').querySelector('table.dt');
+    $('home').style.setProperty('--tw', t ? (t.scrollWidth + 2 + 40) + 'px' : '');
+    return;
+  }
   $('list').innerHTML = keys.length ? keys.map(k => `<section class="group"><h2>${flag(k)}${esc(k)} <small>${esc(regionOf[k] === 'zz' ? '' : regionOf[k])} · ${groups[k].length}</small></h2>
     <div class="grid">${groups[k].map(card).join('')}</div></section>`).join('')
     : '<p class="empty">No recipe matches these filters.</p>';
@@ -330,5 +336,6 @@ fetch('recipes.json').then(res => res.json()).then(data => {
   recipes.forEach(r => { r._h = haystack(r); bySlug[r.slug] = r; });
   buildSuggestions();
   renderList(); route();
+  document.fonts?.ready.then(() => { if (state.view === 'table') renderList(); }); // re-measure the table once the web font is in
 }).catch(() => { $('count').textContent = 'Could not load the recipes.'; });
 }

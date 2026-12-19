@@ -2,7 +2,7 @@
 title: Black Bean Salad
 description: Fresh Bean Salad With Lime, Cilantro And Crisp Vegetables
 region: North American
-country: USA
+country: United States
 influences: [Mexico]
 type: Salad
 highlight: false

@@ -3,7 +3,7 @@ title: Poulet Divan
 variant: Version 2
 description: Creamy Chicken And Broccoli Casserole With Breadcrumbs
 region: North American
-country: USA
+country: United States
 influences: [France]
 type: Dish
 meat: Chicken

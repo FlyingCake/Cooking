@@ -2,7 +2,7 @@
 title: Pepperoni Pizza
 description: Classic Italian Pizza with Pepperoni and Mozzarella
 region: North American
-country: USA
+country: United States
 influences: [Italy]
 type: Dish
 meat: Pork

@@ -2,7 +2,7 @@
 title: Asian Cabbage Salad
 description: Crunchy Asian Inspired Salad
 region: North American
-country: USA
+country: United States
 influences: [China]
 type: Salad
 highlight: false

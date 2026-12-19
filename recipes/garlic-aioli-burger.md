@@ -2,7 +2,7 @@
 title: Garlic Aioli Burger
 description: Juicy Beef Burger With Creamy Lemon-Garlic Sauce
 region: North American
-country: USA
+country: United States
 type: Dish
 meat: Beef
 cut: Ground Beef

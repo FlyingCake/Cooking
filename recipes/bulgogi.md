@@ -3,7 +3,7 @@ title: Bulgogi
 native: 불고기
 description: Korean BBQ Beef (Marinated And Grilled)
 region: East Asian
-country: Korea
+country: South Korea
 type: Dish
 meat: Beef
 cut: Any

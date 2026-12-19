@@ -3,7 +3,7 @@ title: Galbijjim
 native: 갈비찜
 description: Korean Braised Beef Short Ribs With Carrots And Potatoes
 region: East Asian
-country: Korea
+country: South Korea
 type: Dish
 meat: Beef
 cut: Beef Short Ribs (English-Style)

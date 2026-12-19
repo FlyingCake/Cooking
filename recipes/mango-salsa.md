@@ -2,7 +2,7 @@
 title: Mango Salsa
 description: Bright, Sweet, Tangy Salsa With A Little Heat
 region: North American
-country: USA
+country: United States
 influences: [Mexico]
 type: Side
 highlight: false

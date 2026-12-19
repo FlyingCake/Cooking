@@ -2,7 +2,7 @@
 title: Oven Roasted Seasoned Carrots
 description: Crispy Savory Caramelized Carrots
 region: North American
-country: USA
+country: United States
 type: Side
 highlight: true
 format: legacy

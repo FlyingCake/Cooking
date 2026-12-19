@@ -2,7 +2,7 @@
 title: Blackened Cajun Salmon
 description: Spicy and Flavourful Cajun-Spiced Salmon
 region: North American
-country: USA
+country: United States
 style: Cajun
 type: Dish
 meat: Salmon

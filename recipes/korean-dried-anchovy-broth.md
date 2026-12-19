@@ -5,7 +5,7 @@ also_known_as:
 - Korean Dried Anchovy Broth
 description: Korean Dried Anchovy Broth
 region: East Asian
-country: Korea
+country: South Korea
 type: Broth
 highlight: false
 format: legacy

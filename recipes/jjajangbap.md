@@ -3,7 +3,7 @@ title: Jjajangbap
 native: 짜장밥
 description: Korean Black Bean Sauce with Rice
 region: East Asian
-country: Korea
+country: South Korea
 influences: [China]
 type: Dish
 meat: Pork

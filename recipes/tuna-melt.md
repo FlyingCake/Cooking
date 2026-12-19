@@ -2,7 +2,7 @@
 title: Tuna Melt
 description: Creamy Tuna And Melted Cheese
 region: North American
-country: USA
+country: United States
 type: Dish
 meat: Tuna
 highlight: false

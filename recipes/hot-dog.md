@@ -2,7 +2,7 @@
 title: Hot Dog
 description: Classic Simple Hot Dog
 region: North American
-country: USA
+country: United States
 type: Dish
 meat: Pork
 cut: Sausage

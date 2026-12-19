@@ -3,7 +3,7 @@ title: Jambalaya
 variant: Cajun
 description: Spicy One-Pot Rice Dish With Chicken, Sausage And Shrimp
 region: North American
-country: USA
+country: United States
 style: Cajun
 servings: 4-6
 methods:

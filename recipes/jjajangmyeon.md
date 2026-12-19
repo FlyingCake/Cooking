@@ -3,7 +3,7 @@ title: Jjajangmyeon
 native: 짜장면
 description: Korean Black Bean Sauce With Noodles
 region: East Asian
-country: Korea
+country: South Korea
 influences: [China]
 type: Dish
 meat: Pork

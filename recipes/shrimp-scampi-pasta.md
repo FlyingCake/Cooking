@@ -2,7 +2,7 @@
 title: Shrimp Scampi Pasta
 description: Garlic Butter Lemon Shrimp Tossed With Pasta
 region: North American
-country: USA
+country: United States
 influences: [Italy]
 type: Dish
 meat: Shrimp

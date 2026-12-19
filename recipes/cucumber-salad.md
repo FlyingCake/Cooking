@@ -5,7 +5,7 @@ also_known_as:
 - Cucumber Salad
 description: Spicy Korean Cucumber Salad
 region: East Asian
-country: Korea
+country: South Korea
 type: Side
 highlight: false
 format: legacy

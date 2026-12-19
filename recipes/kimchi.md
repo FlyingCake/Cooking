@@ -3,7 +3,7 @@ title: Kimchi
 native: 김치
 description: Fermented Spicy Napa Cabbage
 region: East Asian
-country: Korea
+country: South Korea
 type: Side
 highlight: false
 format: legacy

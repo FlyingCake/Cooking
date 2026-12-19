@@ -4,7 +4,7 @@ native: カレーライス
 description: Savory Japanese Stew with Meat, Potatoes, and Carrots over Rice
 region: East Asian
 country: Japan
-influences: [UK, India]
+influences: [United Kingdom, India]
 type: Dish
 meat: Beef
 alternative: Chicken

@@ -2,7 +2,7 @@
 title: Chicken Burrito Bowl
 description: Pressure Cooker Chicken And Rice With Black Beans, Corn And Fresh Toppings
 region: North American
-country: USA
+country: United States
 influences: [Mexico]
 methods:
 - Pressure Cooker

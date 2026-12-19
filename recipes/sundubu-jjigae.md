@@ -3,7 +3,7 @@ title: Sundubu Jjigae
 native: 순두부찌개
 description: Spicy Soft Tofu Stew
 region: East Asian
-country: Korea
+country: South Korea
 type: Dish
 meat: Pork
 alternative: Tofu

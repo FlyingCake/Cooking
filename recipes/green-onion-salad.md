@@ -5,7 +5,7 @@ also_known_as:
 - Green Onion Salad
 description: Spicy Seasoned Green Onion Salad
 region: East Asian
-country: Korea
+country: South Korea
 type: Side
 highlight: false
 format: legacy

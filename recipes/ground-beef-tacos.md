@@ -2,7 +2,7 @@
 title: Ground Beef Tacos
 description: Seasoned Ground Beef In Crispy Or Soft Tortillas With Toppings
 region: North American
-country: USA
+country: United States
 style: Tex-Mex
 influences: [Mexico]
 type: Dish

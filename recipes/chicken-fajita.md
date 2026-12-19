@@ -2,7 +2,7 @@
 title: Chicken Fajita
 description: Sizzling Tex-Mex Chicken Strips With Peppers And Onions In Warm Tortillas
 region: North American
-country: USA
+country: United States
 style: Tex-Mex
 influences: [Mexico]
 servings: 6-8

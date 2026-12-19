@@ -2,8 +2,8 @@
 title: Korean Beef Bowl
 description: Savory-Sweet Korean Beef Over Steamed Rice
 region: North American
-country: USA
-influences: [Korea]
+country: United States
+influences: [South Korea]
 servings: 4-6
 methods:
 - Stovetop

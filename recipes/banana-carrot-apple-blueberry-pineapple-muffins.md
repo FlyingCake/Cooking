@@ -2,7 +2,7 @@
 title: Banana / Carrot / Apple / Blueberry / Pineapple Muffins
 description: Lightly Sweetened Muffins
 region: North American
-country: USA
+country: United States
 type: Dessert
 highlight: false
 format: legacy

@@ -5,7 +5,7 @@ also_known_as:
 - Korean Spicy Pork
 description: Spicy Stir-fried Pork
 region: East Asian
-country: Korea
+country: South Korea
 type: Dish
 meat: Pork
 cut: Any

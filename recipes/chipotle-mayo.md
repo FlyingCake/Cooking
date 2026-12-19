@@ -2,7 +2,7 @@
 title: Chipotle Mayo
 description: Smoky And Creamy Spicy Sauce
 region: North American
-country: USA
+country: United States
 influences: [Mexico]
 type: Condiment
 highlight: false

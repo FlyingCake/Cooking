@@ -3,7 +3,7 @@ title: Doenjang Jjigae
 native: 된장찌개
 description: Korean Fermented Soybean Paste Stew With Vegetables And Tofu
 region: East Asian
-country: Korea
+country: South Korea
 type: Dish
 meat: Tofu
 highlight: false

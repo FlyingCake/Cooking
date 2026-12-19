@@ -2,7 +2,7 @@
 title: Poke Bowl
 description: Hawaiian Marinated Salmon Bowl
 region: North American
-country: USA
+country: United States
 style: Hawaiian
 influences: [Japan]
 type: Dish

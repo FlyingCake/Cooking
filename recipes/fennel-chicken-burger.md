@@ -2,7 +2,7 @@
 title: Fennel Chicken Burger
 description: Chicken Burger Seasoned With Fennel
 region: North American
-country: USA
+country: United States
 type: Dish
 meat: Chicken
 cut: Thigh

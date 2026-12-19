@@ -2,7 +2,7 @@
 title: Honey Mustard Sauce
 description: Sweet, Tangy And Creamy Dipping Sauce
 region: North American
-country: USA
+country: United States
 type: Sauce
 highlight: false
 format: legacy

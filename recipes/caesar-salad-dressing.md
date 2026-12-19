@@ -3,7 +3,7 @@ title: Caesar Salad Dressing
 description: Creamy Garlic and Anchovy Dressing
 region: Latin American
 country: Mexico
-influences: [Italy, USA]
+influences: [Italy, United States]
 type: Dressing
 highlight: false
 format: legacy

@@ -5,7 +5,7 @@ also_known_as:
 - Seasoned Bean Sprouts
 description: Seasoned Soybean Sprouts
 region: East Asian
-country: Korea
+country: South Korea
 type: Side
 highlight: false
 format: legacy

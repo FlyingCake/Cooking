@@ -2,7 +2,7 @@
 title: Creole Shrimp
 description: Shrimp Cooked in a Rich Spiced Tomato-Based Sauce With Bell Peppers
 region: North American
-country: USA
+country: United States
 style: Creole
 type: Dish
 meat: Shrimp

@@ -34,8 +34,8 @@ keeps: 4 days fridge, freezes well   # optional (suggested): leftovers / batch-c
 
 Classification rule: `region` > `country` > `style`. Every recipe gets a real country, never "Multiethnic" or "N/A".
 A hybrid dish takes the country where it was created and lists its source cuisines in `influences`
-(Chicken Tikka Masala: `country: UK`, `style: Scottish`, `influences: [India]`; Egg Roll Bowl: `country: USA`, `influences: [China]`).
-Influences make the dish show up under those countries too. Countries and their regions are listed in `tools/taxonomy.py`;
+(Chicken Tikka Masala: `country: United Kingdom`, `style: Scottish`, `influences: [India]`; Egg Roll Bowl: `country: United States`, `influences: [China]`).
+Influences make the dish show up under those countries too. Country names are written out in full (United States, United Kingdom, South Korea). Countries and their regions are listed in `tools/taxonomy.py`;
 add a new country there before using it. The checker reports a country that is missing or a region that doesn't match.
 
 Title rule: the page shows `title (native)`, e.g. **Bibimbap (비빔밥)**, **Cuban Picadillo (Picadillo A La Cubana)**.

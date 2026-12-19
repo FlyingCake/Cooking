@@ -2,7 +2,7 @@
 title: Chili
 description: Hearty Ground Beef And Bean Stew With Tomatoes And Chili Spices
 region: North American
-country: USA
+country: United States
 style: Tex-Mex
 influences: [Mexico]
 type: Dish

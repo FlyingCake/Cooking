@@ -2,7 +2,7 @@
 title: Breakfast Hash
 description: Hearty Skillet Potatoes With Veggies And Egg Topping
 region: European
-country: UK
+country: United Kingdom
 style: English
 type: Breakfast
 meat: Egg

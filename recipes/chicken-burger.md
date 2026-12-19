@@ -2,7 +2,7 @@
 title: Chicken Burger
 description: Crispy Fried Chicken Burger With Creamy Pickle Burger Sauce
 region: North American
-country: USA
+country: United States
 type: Dish
 meat: Chicken
 highlight: false

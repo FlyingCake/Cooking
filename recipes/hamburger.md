@@ -2,7 +2,7 @@
 title: Hamburger
 description: Classic Grilled Beef Patty Sandwich
 region: North American
-country: USA
+country: United States
 type: Dish
 meat: Beef
 cut: Ground Beef

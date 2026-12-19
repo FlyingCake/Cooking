@@ -2,7 +2,7 @@
 title: Chicken à la King
 description: Chicken In A Creamy Sauce With Mushrooms And Peppers
 region: North American
-country: USA
+country: United States
 type: Dish
 meat: Chicken
 cut: Any

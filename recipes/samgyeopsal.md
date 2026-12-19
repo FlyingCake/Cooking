@@ -3,7 +3,7 @@ title: Samgyeopsal
 native: 삼겹살
 description: Fresh Korean Grilled Pork Belly
 region: East Asian
-country: Korea
+country: South Korea
 type: Dish
 meat: Pork
 cut: Pork Belly

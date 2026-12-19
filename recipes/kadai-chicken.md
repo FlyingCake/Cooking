@@ -76,7 +76,7 @@ format: current
 4. Add the onions (2 medium) and cook for 8-10 minutes.
 5. Add the garlic (5 cloves) and grated ginger (1 tablespoon) or the ginger garlic paste (1-2 Tablespoons). Cook for 1 minute.
 6. Add the chicken thighs (2.5 lb / 1.1 kg) and brown for 6-8 minutes.
-7. Add the turmeric (½ teaspoon), Kashmiri chili powder (2 teaspoons) and salt (2 teaspoons).
+7. Add the blended spices, turmeric (½ teaspoon), Kashmiri chili powder (2 teaspoons) and salt (2 teaspoons).
 8. Add the tomatoes (5 medium) and tomato paste (1 tablespoon).
 9. Cook uncovered for 12-15 minutes.
 10. Add water (½ cup) if needed. Cover and simmer for 15-20 minutes.

@@ -56,15 +56,14 @@ button,input{font:inherit;color:inherit}
 .meta .hl{background:var(--accent);color:var(--bg)}
 .meta .old{background:none;border:1px dashed var(--soft);color:var(--soft)}
 .tablewrap{overflow-x:auto;margin-top:20px;border:1px solid var(--line);border-radius:10px}
-table.dt{border-collapse:collapse;width:100%;font-size:13px}
+table.dt{border-collapse:collapse;font-size:13px}
 table.dt th{position:sticky;top:0;background:var(--chip);text-align:left;padding:8px 8px;white-space:nowrap;cursor:pointer;user-select:none;font-weight:700}
 table.dt th[aria-sort=ascending]::after{content:" ▲";font-size:10px}
 table.dt th[aria-sort=descending]::after{content:" ▼";font-size:10px}
 table.dt td{padding:5px 8px;border-top:1px solid var(--line);vertical-align:top;white-space:nowrap}
 table.dt tr:hover td{background:var(--chip)}
-/* table view uses the full window width, one line per recipe */
-#home.wide{max-width:none}
-table.dt{min-width:0}
+/* table: as wide as its content (one line per recipe), centred, never wider than the window */
+.tablewrap{width:max-content;max-width:calc(100vw - 40px);position:relative;left:50%;transform:translateX(-50%)}
 table.dt td a{font-weight:600;text-decoration:none;color:var(--accent)}
 table.dt .yes{font-weight:700;color:var(--accent)}
 .empty{padding:40px 0;color:var(--soft)}

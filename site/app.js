@@ -204,9 +204,10 @@ function renderRecipe(r) {
 
 function route() {
   const slug = decodeURIComponent(location.hash.slice(1));
-  const r = bySlug[slug], pg = pages[slug];
-  $('home').hidden = !!(r || pg); $('recipe').hidden = !r; $('page').hidden = !pg;
-  if (r) renderRecipe(r);
+  const r = bySlug[slug], pg = pages[slug], an = slug === 'analytics';
+  $('home').hidden = !!(r || pg || an); $('recipe').hidden = !r; $('page').hidden = !pg; $('analytics').hidden = !an;
+  if (an) { if (recipes.length && window.renderAnalytics) renderAnalytics(); }
+  else if (r) renderRecipe(r);
   else if (pg) {
     // page HTML is generated at build time from our own Markdown files, with all text escaped
     $('page').innerHTML = `<a class="back" href="#">← All recipes</a><h1>${esc(pg.title)}</h1>${pg.html}`;
@@ -314,6 +315,8 @@ document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.ma
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
   Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: (r.proteins || []).join(', '), Servings: r.servings || '' }))));
 
+// shared with analytics.js
+window.RC = { get recipes() { return recipes; }, esc, flag, picon, $ };
 fetch('regions.json', { cache: 'no-cache' }).then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
 fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { pages = p; route(); }).catch(() => {});
 fetch('recipes.json', { cache: 'no-cache' }).then(res => res.json()).then(data => {

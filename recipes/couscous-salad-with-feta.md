@@ -5,6 +5,8 @@ servings: 4-6
 region: European
 country: Greece
 influences: [Morocco]
+methods:
+- No-Cook
 type: Salad
 highlight: false
 format: legacy

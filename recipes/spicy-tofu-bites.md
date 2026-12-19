@@ -5,6 +5,8 @@ servings: 4-6
 region: North American
 country: United States
 influences: [China]
+methods:
+- Stovetop
 type: Side
 meat: Tofu
 highlight: false

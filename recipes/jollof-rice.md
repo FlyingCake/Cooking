@@ -4,6 +4,9 @@ description: Classic West African Tomato Rice With Warm Spices
 servings: 8-10
 region: Sub-Saharan African
 country: Nigeria
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Chicken
 cut: Any

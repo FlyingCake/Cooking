@@ -6,6 +6,8 @@ servings: 2-4
 region: European
 country: France
 style: Lorraine
+methods:
+- Oven
 type: Breakfast
 meat: Egg
 highlight: false

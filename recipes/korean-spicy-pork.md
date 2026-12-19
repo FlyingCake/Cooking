@@ -7,6 +7,8 @@ description: Spicy Stir-fried Pork
 servings: 4-6
 region: East Asian
 country: South Korea
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 cut: Any

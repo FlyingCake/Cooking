@@ -5,6 +5,9 @@ description: Bright And Tangy Mexican Green Salsa
 yield: About 2 Tablespoons
 region: Latin American
 country: Mexico
+methods:
+- Stovetop
+- Oven
 type: Condiment
 highlight: false
 format: legacy

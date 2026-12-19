@@ -5,6 +5,8 @@ servings: 2-4
 region: North American
 country: United States
 influences: [Italy]
+methods:
+- Stovetop
 type: Dish
 meat: Shrimp
 highlight: false

@@ -4,6 +4,8 @@ description: Spaghetti Tossed With Broccoli, Toasted Walnuts, Lemon And Creamy R
 servings: 4-6
 region: European
 country: Italy
+methods:
+- Stovetop
 type: Dish
 alternative: Chicken
 cut: Any

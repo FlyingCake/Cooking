@@ -6,6 +6,8 @@ servings: 4-6
 region: European
 country: Italy
 style: Ligurian
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 cut: Thigh / Breast

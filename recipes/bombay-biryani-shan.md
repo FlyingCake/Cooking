@@ -5,6 +5,9 @@ servings: 4-6
 region: South Asian
 country: India
 style: Bombay
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Multi
 cut: Any

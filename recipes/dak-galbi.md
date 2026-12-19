@@ -6,6 +6,8 @@ servings: 4-6
 region: East Asian
 country: South Korea
 style: Chuncheon
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 cut: Thigh

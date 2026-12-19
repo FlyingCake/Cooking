@@ -6,6 +6,8 @@ servings: 4-6
 region: East Asian
 country: Japan
 influences: [United Kingdom, India]
+methods:
+- Stovetop
 type: Dish
 meat: Beef
 alternative: Chicken

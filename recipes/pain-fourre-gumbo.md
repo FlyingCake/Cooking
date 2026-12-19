@@ -5,6 +5,9 @@ servings: 2-4
 region: North American
 country: Canada
 style: Québécois
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Beef
 cut: Ground Beef

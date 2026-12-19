@@ -7,6 +7,8 @@ description: Spicy Thai Stir-Fried Rice Noodles With Basil And Vegetables
 servings: 4-6
 region: Southeast Asian
 country: Thailand
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 cut: Any

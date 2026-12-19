@@ -5,6 +5,9 @@ servings: 4-6
 region: North American
 country: United States
 influences: [France]
+methods:
+- Stovetop
+- Oven
 type: Side
 highlight: false
 format: legacy

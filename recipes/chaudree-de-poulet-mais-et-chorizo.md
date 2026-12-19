@@ -6,6 +6,8 @@ region: North American
 country: Canada
 style: Québécois
 influences: [Mexico]
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 alternative: Pork

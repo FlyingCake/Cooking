@@ -5,6 +5,8 @@ description: Korean Braised Beef Short Ribs With Carrots And Potatoes
 servings: 6-8
 region: East Asian
 country: South Korea
+methods:
+- Stovetop
 type: Dish
 meat: Beef
 cut: Beef Short Ribs (English-Style)

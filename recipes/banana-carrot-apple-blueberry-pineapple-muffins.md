@@ -4,6 +4,8 @@ description: Lightly Sweetened Muffins
 servings: 12
 region: North American
 country: United States
+methods:
+- Oven
 type: Dessert
 highlight: false
 format: legacy

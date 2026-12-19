@@ -7,6 +7,8 @@ description: Vietnamese Sweet, Tangy & Savory Dipping Sauce
 yield: About 1 Cup
 region: Southeast Asian
 country: Vietnam
+methods:
+- No-Cook
 type: Condiment
 highlight: false
 format: legacy

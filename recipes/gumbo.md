@@ -6,6 +6,9 @@ servings: 4-6
 region: North American
 country: United States
 style: Cajun
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Multi
 cut: Sausage / Chicken

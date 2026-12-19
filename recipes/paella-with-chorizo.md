@@ -6,6 +6,8 @@ servings: 4-6
 region: European
 country: Spain
 style: Valencian
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 alternative: Chicken

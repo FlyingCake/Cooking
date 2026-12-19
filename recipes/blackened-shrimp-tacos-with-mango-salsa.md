@@ -6,6 +6,8 @@ region: North American
 country: United States
 style: Cajun
 influences: [Mexico]
+methods:
+- Stovetop
 type: Dish
 meat: Shrimp
 alternative: Fish

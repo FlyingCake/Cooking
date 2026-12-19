@@ -4,6 +4,8 @@ description: Salmon And Asparagus Baked In Foil With Garlic Lemon Butter And Par
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Oven
 type: Dish
 meat: Salmon
 cut: Salmon

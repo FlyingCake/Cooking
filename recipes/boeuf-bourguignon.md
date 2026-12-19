@@ -6,6 +6,9 @@ servings: 4-6
 region: European
 country: France
 style: Burgundy
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Beef
 cut: Beef Cubes

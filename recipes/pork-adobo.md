@@ -5,6 +5,8 @@ description: Filipino Braised Pork In Soy Sauce, Vinegar And Garlic
 servings: 4-6
 region: Southeast Asian
 country: Philippines
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 highlight: true

@@ -4,6 +4,9 @@ description: Juicy Beef Burger With Creamy Lemon-Garlic Sauce
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Stovetop
+- Grill
 type: Dish
 meat: Beef
 cut: Ground Beef

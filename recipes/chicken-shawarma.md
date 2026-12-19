@@ -6,6 +6,9 @@ servings: 4-6
 region: Middle Eastern
 country: Lebanon
 influences: [Turkey]
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Chicken
 cut: Thigh / Breast

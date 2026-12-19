@@ -5,6 +5,8 @@ description: Japanese Stir-Fried Udon Noodles
 servings: 2-4
 region: East Asian
 country: Japan
+methods:
+- Stovetop
 type: Dish
 meat: Beef
 alternative: Chicken

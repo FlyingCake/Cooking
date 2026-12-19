@@ -6,6 +6,8 @@ servings: 2-4
 region: East Asian
 country: China
 style: Sichuan
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 cut: Ground Pork

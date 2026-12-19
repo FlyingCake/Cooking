@@ -5,6 +5,8 @@ description: Creamy Japanese Sesame Dressing
 yield: About ½ Cup
 region: East Asian
 country: Japan
+methods:
+- Stovetop
 type: Dressing
 highlight: true
 format: legacy

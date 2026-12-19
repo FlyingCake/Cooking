@@ -4,6 +4,8 @@ description: Meat with Leeks and Rice
 servings: 4-6
 region: Southeast Asian
 country: Cambodia
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 alternative: Beef

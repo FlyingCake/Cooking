@@ -5,6 +5,8 @@ servings: 4-6
 region: North American
 country: United States
 influences: [Thailand]
+methods:
+- Stovetop
 type: Dish
 meat: Multi
 highlight: false

@@ -5,6 +5,9 @@ description: Spicy Kimchi Stew
 servings: 4-6
 region: East Asian
 country: South Korea
+methods:
+- Stovetop
+- Ttukbaegi
 type: Dish
 meat: Pork
 alternative: Chicken

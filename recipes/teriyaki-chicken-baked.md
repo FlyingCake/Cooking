@@ -6,6 +6,9 @@ description: Sweet Savory Japanese Soy Glazed Chicken
 servings: 4-6
 region: East Asian
 country: Japan
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Chicken
 cut: Thigh

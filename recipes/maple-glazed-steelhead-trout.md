@@ -4,6 +4,8 @@ description: Canadian-style Sweet And Savory Glazed Trout With Crispy Edges
 servings: 4-6
 region: North American
 country: Canada
+methods:
+- Stovetop
 type: Dish
 meat: Trout
 highlight: false

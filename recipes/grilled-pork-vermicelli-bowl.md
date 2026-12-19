@@ -7,6 +7,8 @@ description: Vietnamese Grilled Pork Over Vermicelli Noodles
 servings: 2-4
 region: Southeast Asian
 country: Vietnam
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 cut: Tenderloin / Loin

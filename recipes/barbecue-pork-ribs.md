@@ -4,6 +4,8 @@ description: Classic Sticky Sweet-Smoky Barbecue Ribs
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Oven
 type: Dish
 meat: Pork
 cut: Baby Back Ribs / Spare Ribs

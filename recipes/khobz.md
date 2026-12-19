@@ -5,6 +5,8 @@ description: Traditional Moroccan Round Bread
 servings: 8
 region: North African
 country: Morocco
+methods:
+- Oven
 type: Bread
 highlight: false
 format: legacy

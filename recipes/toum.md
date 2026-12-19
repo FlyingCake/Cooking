@@ -5,6 +5,8 @@ description: Lebanese Garlic Sauce
 yield: About 4½ Cups
 region: Middle Eastern
 country: Lebanon
+methods:
+- No-Cook
 type: Sauce
 highlight: false
 format: legacy

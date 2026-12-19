@@ -4,6 +4,8 @@ description: Crispy Savory Caramelized Carrots
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Oven
 type: Side
 highlight: true
 format: legacy

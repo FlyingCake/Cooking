@@ -4,6 +4,8 @@ description: Creamy Baked Sour Cream Dip With Melted Cheese
 yield: About 4½ Cups
 region: North American
 country: United States
+methods:
+- Oven
 type: Dip
 highlight: false
 format: legacy

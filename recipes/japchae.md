@@ -5,6 +5,8 @@ description: Korean Stir-Fried Glass Noodles
 servings: 4-6
 region: East Asian
 country: South Korea
+methods:
+- Stovetop
 type: Dish
 highlight: false
 format: legacy

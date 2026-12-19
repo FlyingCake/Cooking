@@ -5,6 +5,8 @@ description: Creamy and Savory Sauce Made From Peanuts
 yield: About 1 Cup
 region: Southeast Asian
 country: Thailand
+methods:
+- Stovetop
 type: Sauce
 highlight: false
 format: legacy

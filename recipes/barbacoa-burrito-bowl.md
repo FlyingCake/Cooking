@@ -5,6 +5,8 @@ servings: 4-6
 region: North American
 country: United States
 influences: [Mexico]
+methods:
+- No-Cook
 type: Dish
 meat: Beef
 highlight: false

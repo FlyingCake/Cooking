@@ -5,6 +5,8 @@ servings: 4-6
 region: North American
 country: United States
 influences: [Italy]
+methods:
+- Stovetop
 type: Dish
 meat: Salmon
 highlight: false

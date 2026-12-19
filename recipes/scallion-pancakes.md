@@ -5,6 +5,8 @@ description: Flaky and Chewy Taiwanese Pan-Fried Scallion Flatbreads
 servings: 4-6
 region: East Asian
 country: China
+methods:
+- Stovetop
 type: Side
 highlight: false
 format: legacy

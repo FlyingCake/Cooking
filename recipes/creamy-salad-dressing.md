@@ -4,6 +4,8 @@ description: Tangy Mustard And Mayo Vinaigrette With A Touch Of Honey
 yield: About 1 Cup
 region: North American
 country: United States
+methods:
+- No-Cook
 type: Dressing
 highlight: false
 format: legacy

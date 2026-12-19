@@ -6,6 +6,9 @@ region: North American
 country: United States
 style: Tex-Mex
 influences: [Mexico]
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Beef
 cut: Ground Beef

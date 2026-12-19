@@ -5,6 +5,8 @@ description: Simple Thick Garlic Sauce Without Emulsifying Oil
 yield: About 1 Cup
 region: Middle Eastern
 country: Lebanon
+methods:
+- No-Cook
 type: Sauce
 highlight: false
 format: legacy

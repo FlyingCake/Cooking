@@ -5,6 +5,8 @@ description: Hot Soba Noodles With Sweet Soy-Simmered Beef
 servings: 2-4
 region: East Asian
 country: Japan
+methods:
+- Stovetop
 type: Dish
 meat: Beef
 cut: Any

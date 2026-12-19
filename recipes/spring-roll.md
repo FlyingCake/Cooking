@@ -6,6 +6,8 @@ servings: 4-6
 region: Southeast Asian
 country: Thailand
 influences: [Vietnam]
+methods:
+- No-Cook
 type: Side
 meat: Shrimp
 cut: Shrimp

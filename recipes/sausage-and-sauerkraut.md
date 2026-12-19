@@ -4,6 +4,8 @@ description: Smoky Sausage Simmered With Tangy Sauerkraut And Onions
 servings: 4-6
 region: European
 country: Germany
+methods:
+- Stovetop
 type: Dish
 meat: Sausage
 highlight: false

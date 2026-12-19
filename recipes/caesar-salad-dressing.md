@@ -5,6 +5,8 @@ yield: About ½ Cup
 region: Latin American
 country: Mexico
 influences: [Italy, United States]
+methods:
+- No-Cook
 type: Dressing
 highlight: false
 format: legacy

@@ -5,6 +5,8 @@ description: A Spiced Semolina Couscous Served With Lamb or Beef Merguez Sausage
 servings: 4-6
 region: North African
 country: Morocco
+methods:
+- Stovetop
 type: Dish
 meat: Lamb
 alternative: Chicken

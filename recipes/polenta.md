@@ -5,6 +5,8 @@ description: Traditional Italian Slow-cooked Cornmeal With Butter And Parmesan
 servings: 4-6
 region: European
 country: Italy
+methods:
+- Stovetop
 type: Side
 highlight: false
 format: legacy

@@ -5,6 +5,9 @@ servings: 4-6
 region: North African
 country: Morocco
 influences: [Greece]
+methods:
+- No-Cook
+- Microwave
 type: Salad
 highlight: true
 format: legacy

@@ -4,6 +4,8 @@ description: Tender Whites With Creamy, Jammy Yolks
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Stovetop
 type: Side
 meat: Egg
 highlight: false

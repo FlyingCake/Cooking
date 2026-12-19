@@ -6,6 +6,8 @@ description: Western Thai Stir-Fried Rice Noodles with Chicken and Peanuts
 servings: 4-6
 region: Southeast Asian
 country: Thailand
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 alternative: Shrimp

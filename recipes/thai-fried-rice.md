@@ -7,6 +7,8 @@ description: Thai-Style Stir-Fried Rice With Egg And Vegetables
 servings: 4-6
 region: Southeast Asian
 country: Thailand
+methods:
+- Stovetop
 type: Dish
 meat: Multi
 cut: Any

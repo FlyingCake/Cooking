@@ -6,6 +6,8 @@ servings: 4-6
 region: East Asian
 country: China
 style: Cantonese
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 cut: Shoulder

@@ -7,6 +7,8 @@ description: Korean Dried Anchovy Broth
 yield: About 5 Cups
 region: East Asian
 country: South Korea
+methods:
+- Stovetop
 type: Broth
 highlight: false
 format: legacy

@@ -4,6 +4,9 @@ description: Creamy Cheesy Cauliflower And Ham Bake
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Pork
 cut: Ham

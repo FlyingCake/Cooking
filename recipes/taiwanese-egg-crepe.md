@@ -7,6 +7,8 @@ description: Taiwanese Egg Crepe With Chewy Scallion Batter
 servings: 2-4
 region: East Asian
 country: Taiwan
+methods:
+- Stovetop
 type: Breakfast
 meat: Egg
 highlight: false

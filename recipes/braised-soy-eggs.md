@@ -5,6 +5,8 @@ description: Taiwanese Soy-Braised Eggs with Aromatic Spices
 servings: 4-6
 region: East Asian
 country: Taiwan
+methods:
+- Stovetop
 type: Side
 meat: Egg
 highlight: false

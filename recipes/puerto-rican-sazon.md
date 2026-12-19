@@ -5,6 +5,8 @@ description: Savory Spice Blend For Rice, Beans, Stews, Chicken And Pork
 region: Caribbean
 country: Puerto Rico
 yield: Makes About ½ Cup
+methods:
+- No-Cook
 type: Spice Blend
 highlight: false
 format: current

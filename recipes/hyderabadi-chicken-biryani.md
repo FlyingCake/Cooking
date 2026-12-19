@@ -6,6 +6,9 @@ servings: 4-6
 region: South Asian
 country: India
 style: Hyderabadi
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Chicken
 cut: Any

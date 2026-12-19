@@ -5,6 +5,8 @@ description: Poached Eggs In Spiced Tomato And Pepper Sauce
 servings: 4-6
 region: North African
 country: Tunisia
+methods:
+- Stovetop
 type: Dish
 meat: Egg
 highlight: false

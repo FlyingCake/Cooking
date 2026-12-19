@@ -6,6 +6,8 @@ servings: 4-6
 region: East Asian
 country: South Korea
 influences: [China]
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 cut: Pork Belly

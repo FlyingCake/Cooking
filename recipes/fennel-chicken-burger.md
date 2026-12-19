@@ -4,6 +4,9 @@ description: Chicken Burger Seasoned With Fennel
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Stovetop
+- Grill
 type: Dish
 meat: Chicken
 cut: Thigh

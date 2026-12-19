@@ -4,6 +4,8 @@ description: Creamy Tuna And Melted Cheese
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Stovetop
 type: Dish
 meat: Tuna
 highlight: false

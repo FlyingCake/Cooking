@@ -8,6 +8,9 @@ servings: 6-8
 region: European
 country: Italy
 style: Tuscan
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Beef
 cut: Bottom Blade Roast

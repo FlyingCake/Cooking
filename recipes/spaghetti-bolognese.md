@@ -6,6 +6,8 @@ servings: 10-12
 region: European
 country: Italy
 style: Emilian
+methods:
+- Stovetop
 type: Dish
 meat: Beef
 cut: Ground Beef

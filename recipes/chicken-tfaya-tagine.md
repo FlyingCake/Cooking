@@ -5,6 +5,9 @@ description: Moroccan Chicken Tagine with Sweet Caramelized Onion and Raisin Sau
 servings: 4-6
 region: North African
 country: Morocco
+methods:
+- Tagine
+- Stovetop
 type: Dish
 meat: Chicken
 cut: Any

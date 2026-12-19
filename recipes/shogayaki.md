@@ -5,6 +5,8 @@ description: Japanese Ginger Pork
 servings: 4-6
 region: East Asian
 country: Japan
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 cut: Pork Loin

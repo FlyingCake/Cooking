@@ -5,6 +5,9 @@ description: Korean Mixed Rice With Vegetables And Meat
 servings: 4-6
 region: East Asian
 country: South Korea
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Beef
 cut: Any

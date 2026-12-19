@@ -4,6 +4,8 @@ description: Classic Baked Ground Meat Loaf
 servings: 2-4
 region: North American
 country: United States
+methods:
+- Pressure Cooker
 type: Dish
 meat: Pork
 cut: Ground Pork

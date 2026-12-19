@@ -5,6 +5,9 @@ servings: 4-6
 region: North American
 country: United States
 influences: [Italy]
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Pork
 cut: Pepperoni

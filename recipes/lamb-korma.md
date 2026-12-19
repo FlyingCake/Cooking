@@ -6,6 +6,8 @@ servings: 4-6
 region: South Asian
 country: India
 style: Mughlai
+methods:
+- Stovetop
 type: Dish
 meat: Lamb
 cut: Lamb Leg

@@ -6,6 +6,8 @@ servings: 2-4
 region: European
 country: France
 style: Breton
+methods:
+- Stovetop
 type: Breakfast
 highlight: false
 format: legacy

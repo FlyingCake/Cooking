@@ -5,6 +5,8 @@ servings: 4-6
 region: North American
 country: United States
 influences: [Mexico]
+methods:
+- Oven
 type: Dish
 meat: Chicken
 cut: Any

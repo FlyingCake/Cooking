@@ -8,6 +8,8 @@ servings: 4-6
 region: Southeast Asian
 country: Thailand
 influences: [China]
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 cut: Any

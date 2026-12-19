@@ -4,6 +4,8 @@ description: Smoky & Slightly Sweet Sauce
 yield: About 1½ Cups
 region: North American
 country: United States
+methods:
+- No-Cook
 type: Sauce
 highlight: false
 format: legacy

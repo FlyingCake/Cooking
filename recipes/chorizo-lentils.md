@@ -5,6 +5,9 @@ description: Spanish-Spiced Lentils With Chorizo Sausage
 servings: 4-6
 region: European
 country: Spain
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Pork
 cut: Sausage

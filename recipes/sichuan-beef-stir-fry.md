@@ -7,6 +7,8 @@ servings: 4-6
 region: East Asian
 country: China
 style: Sichuan
+methods:
+- Stovetop
 type: Dish
 meat: Beef
 cut: Round

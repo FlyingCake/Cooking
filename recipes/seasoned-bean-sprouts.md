@@ -7,6 +7,8 @@ description: Seasoned Soybean Sprouts
 servings: 4-6
 region: East Asian
 country: South Korea
+methods:
+- Stovetop
 type: Side
 highlight: false
 format: legacy

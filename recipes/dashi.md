@@ -5,6 +5,8 @@ description: Japanese Umami-Rich Soup Stock
 yield: About 3½ Cups
 region: East Asian
 country: Japan
+methods:
+- Stovetop
 type: Broth
 highlight: false
 format: legacy

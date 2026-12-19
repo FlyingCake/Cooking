@@ -7,6 +7,8 @@ region: North American
 country: United States
 style: Hawaiian
 influences: [Japan]
+methods:
+- Stovetop
 type: Dish
 meat: Salmon
 highlight: false

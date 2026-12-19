@@ -5,6 +5,8 @@ servings: 6-8
 region: North American
 country: United States
 influences: [Greece]
+methods:
+- Oven
 type: Dish
 meat: Salmon
 cut: Salmon

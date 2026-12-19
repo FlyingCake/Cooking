@@ -5,6 +5,8 @@ description: Greek Yogurt and Cucumber Garlic Dip
 yield: About 2½ Cups
 region: European
 country: Greece
+methods:
+- No-Cook
 type: Sauce
 highlight: false
 format: legacy

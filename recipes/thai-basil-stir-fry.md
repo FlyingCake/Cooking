@@ -7,6 +7,8 @@ description: Thai Basil Stir-Fry With Meat And Chilies
 servings: 2-4
 region: Southeast Asian
 country: Thailand
+methods:
+- Stovetop
 type: Dish
 meat: Beef
 alternative: Pork

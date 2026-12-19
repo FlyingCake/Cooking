@@ -5,6 +5,8 @@ description: Thai Chili Fish Sauce Condiment
 yield: About 4 Tablespoons
 region: Southeast Asian
 country: Thailand
+methods:
+- No-Cook
 type: Condiment
 highlight: false
 format: legacy

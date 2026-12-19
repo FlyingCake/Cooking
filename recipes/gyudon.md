@@ -5,6 +5,8 @@ description: Japanese Beef And Onion Rice Bowl
 servings: 2-4
 region: East Asian
 country: Japan
+methods:
+- Stovetop
 type: Dish
 meat: Beef
 highlight: false

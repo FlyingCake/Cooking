@@ -4,6 +4,8 @@ description: Tender Carrots With Cumin, Garlic And Lemon
 servings: 4-6
 region: North African
 country: Morocco
+methods:
+- Stovetop
 type: Dish
 highlight: false
 format: legacy

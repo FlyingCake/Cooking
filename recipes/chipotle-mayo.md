@@ -5,6 +5,8 @@ yield: About ½ Cup
 region: North American
 country: United States
 influences: [Mexico]
+methods:
+- No-Cook
 type: Condiment
 highlight: false
 format: legacy

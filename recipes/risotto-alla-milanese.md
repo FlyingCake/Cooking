@@ -6,6 +6,8 @@ servings: 4-6
 region: European
 country: Italy
 style: Lombardy
+methods:
+- Stovetop
 type: Side
 highlight: true
 format: legacy

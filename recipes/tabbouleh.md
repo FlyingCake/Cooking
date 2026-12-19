@@ -5,6 +5,8 @@ description: Lebanese Parsley Salad With Bulgur, Tomatoes, Mint And Lemon
 servings: 4-6
 region: Middle Eastern
 country: Lebanon
+methods:
+- No-Cook
 type: Side
 highlight: false
 format: legacy

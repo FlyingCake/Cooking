@@ -6,6 +6,9 @@ servings: 4-6
 region: European
 country: France
 style: Dauphiné
+methods:
+- Stovetop
+- Oven
 type: Side
 highlight: false
 format: legacy

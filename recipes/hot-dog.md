@@ -4,6 +4,9 @@ description: Classic Simple Hot Dog
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Stovetop
+- Grill
 type: Dish
 meat: Pork
 cut: Sausage

@@ -6,6 +6,8 @@ servings: 4-6
 region: European
 country: Italy
 style: Lombardy
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 cut: Pork Shank

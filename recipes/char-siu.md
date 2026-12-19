@@ -6,6 +6,9 @@ servings: 2-4
 region: East Asian
 country: China
 style: Cantonese
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Pork
 cut: Any

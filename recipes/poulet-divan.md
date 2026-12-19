@@ -5,6 +5,9 @@ servings: 4-6
 region: North American
 country: United States
 influences: [France]
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Chicken
 cut: Whole Cooked Chicken /Thigh / Breast

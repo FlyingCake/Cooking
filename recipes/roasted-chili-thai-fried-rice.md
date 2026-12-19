@@ -7,6 +7,9 @@ description: Thai Fried Rice with Roasted Chili Paste
 servings: 8-10
 region: Southeast Asian
 country: Thailand
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Chicken
 alternative: Shrimp

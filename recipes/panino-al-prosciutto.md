@@ -5,6 +5,8 @@ description: Classic Italian Sandwich With Prosciutto And Fresh Ingredients
 servings: 4-6
 region: European
 country: Italy
+methods:
+- No-Cook
 type: Dish
 meat: Pork
 cut: Prosciutto

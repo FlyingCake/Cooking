@@ -4,6 +4,8 @@ description: Pan-Fried Garlic Sausage with Crispy Potatoes, Caramelized Onions A
 servings: 2-4
 region: European
 country: Poland
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 cut: Sausage

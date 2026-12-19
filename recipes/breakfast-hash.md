@@ -5,6 +5,8 @@ servings: 2-4
 region: European
 country: United Kingdom
 style: English
+methods:
+- Stovetop
 type: Breakfast
 meat: Egg
 highlight: false

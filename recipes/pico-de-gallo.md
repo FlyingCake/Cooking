@@ -5,6 +5,8 @@ description: Fresh Mexican Tomato Salsa
 servings: 4-6
 region: Latin American
 country: Mexico
+methods:
+- No-Cook
 type: Side
 highlight: false
 format: legacy

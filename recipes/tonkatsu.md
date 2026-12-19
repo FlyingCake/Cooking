@@ -5,6 +5,8 @@ description: Japanese Deep-Fried Breaded Pork Cutlet
 servings: 4-6
 region: East Asian
 country: Japan
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 cut: Loin

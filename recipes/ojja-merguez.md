@@ -5,6 +5,8 @@ description: Spicy Tunisian Tomato And Egg Skillet With Merguez Sausage
 servings: 2-4
 region: North African
 country: Tunisia
+methods:
+- Stovetop
 type: Dish
 meat: Multi
 cut: Merguez Sausage

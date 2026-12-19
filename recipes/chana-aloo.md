@@ -6,6 +6,8 @@ servings: 4-6
 region: South Asian
 country: India
 style: Punjabi
+methods:
+- Stovetop
 type: Side
 highlight: false
 format: legacy

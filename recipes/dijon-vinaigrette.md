@@ -4,6 +4,8 @@ description: Classic Olive Oil, White Wine Vinegar And Dijon Mustard Dressing
 yield: About 1 Cup
 region: European
 country: France
+methods:
+- No-Cook
 type: Dressing
 highlight: false
 format: legacy

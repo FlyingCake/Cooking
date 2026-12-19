@@ -5,6 +5,9 @@ description: Hungarian Braised Chicken In A Creamy Paprika Sauce
 servings: 4-6
 region: European
 country: Hungary
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Chicken
 cut: Thigh

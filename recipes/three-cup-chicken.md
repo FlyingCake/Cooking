@@ -5,6 +5,8 @@ description: Taiwanese Chicken Braised with Soy Sauce, Sesame Oil, and Rice Wine
 servings: 4-6
 region: East Asian
 country: Taiwan
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 cut: Any

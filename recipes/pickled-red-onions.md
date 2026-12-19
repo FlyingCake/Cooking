@@ -5,6 +5,9 @@ description: Puerto Rican-Style Pickled Red Onions
 servings: 4-6
 region: Caribbean
 country: Puerto Rico
+methods:
+- Stovetop
+- Pickling
 type: Side
 highlight: false
 format: legacy

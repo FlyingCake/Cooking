@@ -6,6 +6,8 @@ region: European
 country: United Kingdom
 style: Scottish
 influences: [India]
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 highlight: true

@@ -5,6 +5,9 @@ description: Serbian Baked Beans With Sausage
 servings: 2-4
 region: European
 country: Serbia
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Pork
 cut: Sausage

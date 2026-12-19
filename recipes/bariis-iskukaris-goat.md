@@ -6,6 +6,9 @@ description: Somali Spiced Rice With Meat
 servings: 4-6
 region: Sub-Saharan African
 country: Somalia
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Goat
 cut: Any

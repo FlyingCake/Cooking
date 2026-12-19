@@ -4,6 +4,9 @@ description: Crispy Fried Chicken Burger With Creamy Pickle Burger Sauce
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Stovetop
+- Grill
 type: Dish
 meat: Chicken
 highlight: false

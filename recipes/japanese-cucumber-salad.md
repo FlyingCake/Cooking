@@ -5,6 +5,8 @@ description: Refreshing Japanese Cucumber Salad With A Light Sweet And Tangy Dre
 servings: 4-6
 region: East Asian
 country: Japan
+methods:
+- No-Cook
 type: Side
 highlight: false
 format: legacy

@@ -5,6 +5,8 @@ description: Classic Mexican Red Salsa
 yield: About 6 Tablespoons
 region: Latin American
 country: Mexico
+methods:
+- Stovetop
 type: Condiment
 highlight: false
 format: legacy

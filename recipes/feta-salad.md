@@ -5,6 +5,8 @@ servings: 4-6
 region: North American
 country: United States
 influences: [Greece]
+methods:
+- No-Cook
 type: Side
 highlight: false
 format: legacy

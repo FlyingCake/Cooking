@@ -4,6 +4,8 @@ description: Tangy Burger Sauce With Pickle And Mustard Notes
 yield: About 1 Cup
 region: North American
 country: United States
+methods:
+- No-Cook
 type: Condiment
 highlight: false
 format: legacy

@@ -5,6 +5,9 @@ description: Salmon Baked with Tomato, Feta and Herbs
 servings: 2-4
 region: European
 country: Greece
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Salmon
 highlight: false

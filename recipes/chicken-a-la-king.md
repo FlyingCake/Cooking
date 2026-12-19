@@ -4,6 +4,10 @@ description: Chicken In A Creamy Sauce With Mushrooms And Peppers
 servings: 2-4
 region: North American
 country: United States
+methods:
+- Pressure Cooker
+- Stovetop
+- Oven
 type: Dish
 meat: Chicken
 cut: Any

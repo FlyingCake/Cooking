@@ -7,6 +7,8 @@ region: East Asian
 country: Japan
 style: Tokyo
 influences: [China]
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 highlight: false

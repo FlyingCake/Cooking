@@ -4,6 +4,8 @@ description: Glazed Tofu Over Rice With Mango, Avocado And A Honey Lime Coconut 
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Stovetop
 type: Dish
 meat: Tofu
 highlight: false

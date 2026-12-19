@@ -5,6 +5,8 @@ description: Stir-fried Noodles with Vegetables and Protein of Choice
 servings: 2-4
 region: East Asian
 country: China
+methods:
+- Stovetop
 type: Dish
 meat: Multi
 cut: Chicken / Pork / Beef

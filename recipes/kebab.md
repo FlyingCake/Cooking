@@ -5,6 +5,9 @@ description: Spiced Ground Beef Skewers With Onion, Parsley And Fresh Herbs
 servings: 4-6
 region: Middle Eastern
 country: Lebanon
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Beef
 cut: Ground Beef

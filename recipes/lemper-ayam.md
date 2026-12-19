@@ -6,6 +6,9 @@ servings: 2-4
 region: Southeast Asian
 country: Indonesia
 style: Javanese
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Chicken
 cut: Any

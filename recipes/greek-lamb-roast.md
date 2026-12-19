@@ -5,6 +5,8 @@ description: Slow-Roasted Greek Lamb with Garlic, Lemon and Herbs
 servings: 4-6
 region: European
 country: Greece
+methods:
+- Oven
 type: Dish
 meat: Lamb
 cut: Lamb Leg

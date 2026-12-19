@@ -5,6 +5,8 @@ description: Golden Chickpea Patties Served With Creamy Lemon Tahini Sauce
 servings: 4-6
 region: European
 country: Greece
+methods:
+- Stovetop
 type: Appetizer
 highlight: false
 format: legacy

@@ -5,6 +5,8 @@ description: Fragrant Herb And Pepper Seasoning Base For Rice, Beans, Stews And 
 region: Caribbean
 country: Puerto Rico
 yield: Makes 4 Cups
+methods:
+- No-Cook
 type: Base
 meat: Pork
 cut: Bacon / Ham / Lard

@@ -7,6 +7,9 @@ description: Spicy Garlic Cilantro Potatoes
 servings: 4-6
 region: Middle Eastern
 country: Lebanon
+methods:
+- Stovetop
+- Oven
 type: Side
 highlight: false
 format: legacy

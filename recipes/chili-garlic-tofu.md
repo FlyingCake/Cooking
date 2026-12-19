@@ -5,6 +5,8 @@ servings: 4-6
 region: North American
 country: United States
 influences: [Indonesia]
+methods:
+- Stovetop
 type: Dish
 meat: Tofu
 highlight: false

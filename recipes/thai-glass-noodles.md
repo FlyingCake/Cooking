@@ -7,6 +7,8 @@ description: Thai Stir-Fried Glass Noodles With Chicken and Vegetables
 servings: 2-4
 region: Southeast Asian
 country: Thailand
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 cut: Thigh

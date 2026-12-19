@@ -5,6 +5,8 @@ description: Smoky Spanish-style Bean Stew Finished With Tender Spinach
 servings: 4-6
 region: European
 country: Spain
+methods:
+- Stovetop
 type: Dish
 meat: Pork
 cut: Sausage

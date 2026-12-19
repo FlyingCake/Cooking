@@ -5,6 +5,8 @@ description: Fermented Spicy Napa Cabbage
 servings: 4-6
 region: East Asian
 country: South Korea
+methods:
+- No-Cook
 type: Side
 highlight: false
 format: legacy

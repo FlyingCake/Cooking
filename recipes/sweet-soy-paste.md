@@ -5,6 +5,8 @@ description: Thick, Sweet Taiwanese Soy-based Condiment
 yield: About 1½ Cups
 region: East Asian
 country: Taiwan
+methods:
+- Stovetop
 type: Condiment
 highlight: false
 format: legacy

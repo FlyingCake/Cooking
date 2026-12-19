@@ -5,6 +5,8 @@ description: Puerto Rican Rice Made With Pigeon Peas, Sofrito And Sazón
 servings: 4-6
 region: Caribbean
 country: Puerto Rico
+methods:
+- Stovetop
 type: Side
 meat: Pork
 cut: Bacon

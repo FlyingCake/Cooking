@@ -4,6 +4,8 @@ description: Sweet, Tangy And Creamy Dipping Sauce
 yield: About 1 Cup
 region: North American
 country: United States
+methods:
+- No-Cook
 type: Sauce
 highlight: false
 format: legacy

@@ -7,6 +7,8 @@ description: Spicy Seasoned Green Onion Salad
 servings: 4-6
 region: East Asian
 country: South Korea
+methods:
+- No-Cook
 type: Side
 highlight: false
 format: legacy

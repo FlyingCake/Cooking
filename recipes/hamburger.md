@@ -4,6 +4,9 @@ description: Classic Grilled Beef Patty Sandwich
 servings: 4-6
 region: North American
 country: United States
+methods:
+- Stovetop
+- Grill
 type: Dish
 meat: Beef
 cut: Ground Beef

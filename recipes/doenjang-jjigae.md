@@ -5,6 +5,8 @@ description: Korean Fermented Soybean Paste Stew With Vegetables And Tofu
 servings: 4-6
 region: East Asian
 country: South Korea
+methods:
+- Stovetop
 type: Dish
 meat: Tofu
 highlight: false

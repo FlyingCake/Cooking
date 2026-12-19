@@ -5,6 +5,8 @@ description: Korean BBQ Beef (Marinated And Grilled)
 servings: 4-6
 region: East Asian
 country: South Korea
+methods:
+- Stovetop
 type: Dish
 meat: Beef
 cut: Any

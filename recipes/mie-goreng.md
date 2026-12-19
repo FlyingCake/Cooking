@@ -5,6 +5,8 @@ description: Indonesian Stir-Fried Noodles With Sweet Soy Sauce
 servings: 4-6
 region: Southeast Asian
 country: Indonesia
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 cut: Any

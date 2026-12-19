@@ -6,6 +6,8 @@ region: North American
 country: Canada
 style: Québécois
 influences: [Italy]
+methods:
+- Stovetop
 type: Dish
 highlight: false
 format: legacy

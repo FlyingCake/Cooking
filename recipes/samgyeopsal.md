@@ -5,6 +5,9 @@ description: Fresh Korean Grilled Pork Belly
 servings: 4-6
 region: East Asian
 country: South Korea
+methods:
+- Stovetop
+- Grill
 type: Dish
 meat: Pork
 cut: Pork Belly

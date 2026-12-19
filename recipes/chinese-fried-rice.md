@@ -5,6 +5,8 @@ description: Stir-Fried Rice with Vegetables, Egg, and Soy Sauce
 servings: 8-10
 region: East Asian
 country: China
+methods:
+- Stovetop
 type: Dish
 meat: Chicken
 cut: Any

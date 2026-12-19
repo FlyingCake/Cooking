@@ -6,6 +6,9 @@ servings: 2-4
 region: European
 country: France
 style: Languedoc
+methods:
+- Stovetop
+- Oven
 type: Dish
 meat: Duck
 cut: Any

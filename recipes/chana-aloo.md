@@ -54,8 +54,9 @@ format: legacy
 6. Add the stock (2 cups), potatoes (1½ cups) and salt (1 teaspoon). Bring to a simmer.
 7. Cover and simmer for 10–15 minutes, until the potatoes are almost tender.
 8. Add the chickpeas (2 cans) and simmer uncovered for 8–10 minutes, until the potatoes are tender and the sauce thickens.
-9. Taste and adjust the salt.
-10. Garnish with the cilantro, green onions (2), parsley (2 tablespoons) and a spoon of yogurt.
+9. Lightly mash a small amount of the chickpeas and potatoes against the side of the pan.
+10. Taste and adjust the salt.
+11. Garnish with the cilantro, green onions (2), parsley (2 tablespoons) and a spoon of yogurt.
 
 ## Sources
 

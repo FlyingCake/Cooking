@@ -73,6 +73,10 @@ table.dt .yes{font-weight:700;color:var(--accent)}
 .rhead{border-bottom:3px solid var(--band);padding:6px 0 18px;margin-bottom:22px}
 .rhead h1{font-size:clamp(32px,5vw,48px);font-weight:800;margin:0 0 6px}
 .rhead h1 .native{font-weight:500;color:var(--soft)}
+.variants{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:2px 0 10px}
+.variants span{font-weight:600;color:var(--soft);font-size:14px;margin-right:4px}
+.variants a{text-decoration:none;border:1.5px solid var(--accent);color:var(--accent);border-radius:18px;padding:6px 14px;font-weight:700;font-size:14px;min-height:36px}
+.variants a[aria-current]{background:var(--accent);color:var(--bg)}
 .rhead .variant{margin:0 0 4px;font-weight:700;color:var(--accent)}
 .rhead .desc{font-size:18px;margin:0 0 12px;text-transform:none}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}

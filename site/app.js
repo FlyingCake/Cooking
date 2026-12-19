@@ -141,7 +141,12 @@ function renderRecipe(r) {
   $('recipe').innerHTML = `<a class="back" href="#">← All recipes</a>
     <header class="rhead">
       <h1>${esc(r.title)}${r.native ? ` <span class="native">(${esc(r.native)})</span>` : ''}</h1>
-      ${r.variant ? `<p class="variant">Variation: ${esc(r.variant)}</p>` : ''}
+      ${(() => {
+        const sib = recipes.filter(x => x.title === r.title && (x.native || '') === (r.native || ''));
+        if (sib.length < 2) return r.variant ? `<p class="variant">Variation: ${esc(r.variant)}</p>` : '';
+        return `<nav class="variants" aria-label="Variations"><span>Variations</span>${sib.map(x =>
+          `<a href="#${esc(x.slug)}"${x === r ? ' aria-current="page"' : ''}>${esc(x.variant || 'Main')}</a>`).join('')}</nav>`;
+      })()}
       ${r.description ? `<p class="desc">${esc(r.description)}</p>` : ''}
       ${tags.length ? `<div class="tags">${tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
       <p class="facts">${facts.map(esc).join(' · ')}</p>

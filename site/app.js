@@ -44,6 +44,46 @@ function renderTable() {
       : `<td${k === 'highlight' && r.highlight ? ' class="yes"' : ''}>${esc(f(r) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 
+
+// ---- flag swatches for country tags (simplified flag colours as CSS backgrounds) ----
+const stripes = (dir, ...c) => `linear-gradient(${dir},${c.map((x, i) => `${x} ${i * 100 / c.length}% ${(i + 1) * 100 / c.length}%`).join(',')})`;
+const H = (...c) => stripes('to bottom', ...c), V = (...c) => stripes('to right', ...c);
+const dot = (c, bg, at = '50% 50%', r = 30) => `radial-gradient(circle at ${at},${c} ${r}%,transparent ${r + 1}%),${bg}`;
+const canton = (c, rest) => `linear-gradient(${c},${c}) 0 0/45% 55% no-repeat,${rest}`;
+const FLAGS = {
+  'China': dot('#FFDE00', '#DE2910', '25% 30%', 16), 'Taiwan': canton('#000095', '#FE0000'), 'Japan': dot('#BC002D', '#fff'),
+  'South Korea': `radial-gradient(circle,#CD2E3A 0 22%,#0047A0 23% 30%,transparent 31%),#fff`, 'North Korea': H('#024FA2', '#ED1C27', '#ED1C27', '#024FA2'),
+  'Thailand': H('#A51931', '#F4F5F8', '#2D2A4A', '#2D2A4A', '#F4F5F8', '#A51931'), 'Vietnam': dot('#FFFF00', '#DA251D', '50% 50%', 22),
+  'Cambodia': H('#032EA1', '#E00025', '#E00025', '#032EA1'), 'Laos': H('#CE1126', '#002868', '#002868', '#CE1126'), 'Malaysia': H('#CC0001', '#fff', '#CC0001', '#fff'),
+  'Singapore': H('#EF3340', '#fff'), 'Indonesia': H('#FF0000', '#fff'), 'Philippines': `linear-gradient(to right,#fff 0 35%,transparent 35%),${H('#0038A8', '#CE1126')}`,
+  'Myanmar': H('#FECB00', '#34B233', '#EA2839'), 'India': H('#FF9933', '#fff', '#138808'), 'Pakistan': `linear-gradient(to right,#fff 0 25%,#01411C 25%)`,
+  'Bangladesh': dot('#F42A41', '#006A4E', '45% 50%', 28), 'Sri Lanka': V('#FFB700', '#00534E', '#FF5B00', '#8D153A', '#8D153A', '#8D153A'), 'Nepal': '#DC143C',
+  'Uzbekistan': H('#0099B5', '#fff', '#1EB53A'), 'Kazakhstan': '#00AFCA', 'Afghanistan': V('#000', '#D32011', '#007A36'),
+  'Lebanon': H('#ED1C24', '#fff', '#fff', '#ED1C24'), 'Syria': H('#CE1126', '#fff', '#000'), 'Palestine': `linear-gradient(to right,#CE1126 0 30%,transparent 30%),${H('#000', '#fff', '#009736')}`,
+  'Israel': H('#fff', '#0038B8', '#fff', '#fff', '#0038B8', '#fff'), 'Jordan': `linear-gradient(to right,#CE1126 0 30%,transparent 30%),${H('#000', '#fff', '#007A3D')}`,
+  'Turkey': dot('#fff', '#E30A17', '40% 50%', 24), 'Iran': H('#239F40', '#fff', '#DA0000'), 'Iraq': H('#CE1126', '#fff', '#000'), 'Saudi Arabia': '#006C35', 'Yemen': H('#CE1126', '#fff', '#000'),
+  'Morocco': dot('#006233', '#C1272D', '50% 50%', 20), 'Algeria': V('#006233', '#fff'), 'Tunisia': dot('#fff', '#E70013', '50% 50%', 28), 'Libya': H('#E70013', '#000', '#000', '#239E46'), 'Egypt': H('#CE1126', '#fff', '#000'),
+  'Somalia': dot('#fff', '#4189DD', '50% 50%', 18), 'Ethiopia': H('#078930', '#FCDD09', '#DA121A'), 'Eritrea': H('#12AD2B', '#EA0437', '#4189DD'), 'Kenya': H('#000', '#BB0000', '#006600'),
+  'Nigeria': V('#008751', '#fff', '#008751'), 'Ghana': H('#CE1126', '#FCD116', '#006B3F'), 'Senegal': V('#00853F', '#FDEF42', '#E31B23'), 'South Africa': H('#E03C31', '#007749', '#001489'),
+  'France': V('#0055A4', '#fff', '#EF4135'), 'Italy': V('#009246', '#fff', '#CE2B37'), 'Spain': H('#AA151B', '#F1BF00', '#F1BF00', '#AA151B'), 'Portugal': V('#006600', '#006600', '#FF0000', '#FF0000', '#FF0000'),
+  'Greece': canton('#0D5EAF', H('#0D5EAF', '#fff', '#0D5EAF', '#fff', '#0D5EAF', '#fff', '#0D5EAF', '#fff', '#0D5EAF')),
+  'United Kingdom': `linear-gradient(#C8102E,#C8102E) 50% 0/18% 100% no-repeat,linear-gradient(#C8102E,#C8102E) 0 50%/100% 26% no-repeat,linear-gradient(#fff,#fff) 50% 0/34% 100% no-repeat,linear-gradient(#fff,#fff) 0 50%/100% 46% no-repeat,#012169`,
+  'Ireland': V('#169B62', '#fff', '#FF883E'), 'Germany': H('#000', '#DD0000', '#FFCE00'), 'Austria': H('#ED2939', '#fff', '#ED2939'), 'Switzerland': '#DA291C',
+  'Belgium': V('#000', '#FDDA24', '#EF3340'), 'Netherlands': H('#AE1C28', '#fff', '#21468B'), 'Hungary': H('#CE2939', '#fff', '#477050'), 'Czechia': `linear-gradient(to bottom right,#11457E 0 35%,transparent 35%),${H('#fff', '#D7141A')}`,
+  'Poland': H('#fff', '#DC143C'), 'Serbia': H('#C6363C', '#0C4076', '#fff'), 'Croatia': H('#FF0000', '#fff', '#171796'), 'Romania': V('#002B7F', '#FCD116', '#CE1126'),
+  'Ukraine': H('#0057B7', '#FFD700'), 'Russia': H('#fff', '#0039A6', '#D52B1E'), 'Sweden': '#006AA7', 'Norway': '#BA0C2F', 'Denmark': '#C8102E', 'Finland': '#fff',
+  'United States': canton('#3C3B6E', H('#B22234', '#fff', '#B22234', '#fff', '#B22234', '#fff', '#B22234')), 'Canada': V('#D52B1E', '#fff', '#fff', '#D52B1E'),
+  'Mexico': V('#006847', '#fff', '#CE1126'), 'Guatemala': V('#4997D0', '#fff', '#4997D0'), 'Peru': V('#D91023', '#fff', '#D91023'), 'Brazil': dot('#002776', '#009C3B', '50% 50%', 22),
+  'Argentina': H('#74ACDF', '#fff', '#74ACDF'), 'Colombia': H('#FCD116', '#FCD116', '#003893', '#CE1126'), 'Venezuela': H('#FFCC00', '#00247D', '#CF142B'), 'Chile': canton('#0039A6', H('#fff', '#D52B1E')),
+  'Cuba': `linear-gradient(to right,#CF142B 0 35%,transparent 35%),${H('#002A8F', '#fff', '#002A8F', '#fff', '#002A8F')}`,
+  'Puerto Rico': `linear-gradient(to right,#0050F0 0 35%,transparent 35%),${H('#ED0000', '#fff', '#ED0000', '#fff', '#ED0000')}`,
+  'Dominican Republic': `linear-gradient(#fff,#fff) 50% 0/14% 100% no-repeat,linear-gradient(#fff,#fff) 0 50%/100% 20% no-repeat,${V('#002D62', '#CE1126')}`,
+  'Jamaica': `linear-gradient(to bottom right,transparent 45%,#FED100 45% 55%,transparent 55%),linear-gradient(to bottom left,transparent 45%,#FED100 45% 55%,transparent 55%),${V('#000', '#009B3A', '#000')}`,
+  'Haiti': H('#00209F', '#D21034'), 'Trinidad and Tobago': `linear-gradient(to bottom right,transparent 40%,#fff 40% 45%,#000 45% 55%,#fff 55% 60%,transparent 60%),#CE1126`,
+  'Australia': canton('#012169', '#012169'), 'New Zealand': '#012169',
+};
+const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" aria-hidden="true"></i>` : '';
+
 let recipes = [];
 let pages = {};
 let regionOfCountry = {};
@@ -81,7 +121,7 @@ function renderChips() {
     }
     all = all.filter(v => counts[v] || state.sel[f].includes(v)); // hide options with no matching recipe
     $('f-' + f).closest('.frow').hidden = !all.length; // and the whole row when nothing is left
-    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
+    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${f === 'country' ? flag(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
   }
   $('f-highlight').setAttribute('aria-pressed', state.highlight);
   $('f-legacy').setAttribute('aria-pressed', state.legacy);
@@ -95,7 +135,7 @@ function card(r) {
     ${r.description ? `<p class="d">${esc(r.description)}</p>` : ''}
     <div class="meta">
       ${r.highlight ? '<span class="hl">Highlight</span>' : ''}
-      ${r.country ? `<span>${esc(r.style ? `${r.style}, ${r.country}` : r.country)}</span>` : ''}
+      ${r.country ? `<span>${flag(r.country)}${esc(r.style ? `${r.style}, ${r.country}` : r.country)}</span>` : ''}
       ${r.type ? `<span>${esc(r.type)}</span>` : ''}
       ${r.meat ? `<span>${esc(r.meat)}</span>` : ''}
       ${tags.map(t => `<span>${esc(t)}</span>`).join('')}
@@ -119,7 +159,7 @@ function renderList() {
   $('v-cards').setAttribute('aria-pressed', state.view === 'cards');
   $('v-table').setAttribute('aria-pressed', state.view === 'table');
   if (state.view === 'table') { $('list').innerHTML = shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>'; renderChips(); return; }
-  $('list').innerHTML = keys.length ? keys.map(k => `<section class="group"><h2>${esc(k)} <small>${esc(regionOf[k] === 'zz' ? '' : regionOf[k])} · ${groups[k].length}</small></h2>
+  $('list').innerHTML = keys.length ? keys.map(k => `<section class="group"><h2>${flag(k)}${esc(k)} <small>${esc(regionOf[k] === 'zz' ? '' : regionOf[k])} · ${groups[k].length}</small></h2>
     <div class="grid">${groups[k].map(card).join('')}</div></section>`).join('')
     : '<p class="empty">No recipe matches these filters.</p>';
   renderChips();

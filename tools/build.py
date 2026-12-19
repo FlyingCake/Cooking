@@ -126,7 +126,7 @@ def main():
     with open(os.path.join(dist, 'dish-summary.csv'), 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(['slug'] + cols)
         for r in sorted(recipes, key=lambda r: (r.get('region') or 'zz', r.get('country') or '', r['title'])):
-            w.writerow([r['slug']] + [', '.join(map(str, r[c])) if isinstance(r.get(c), list) else r.get(c, '') for c in cols])
+            w.writerow([r['slug']] + [(', '.join(map(str, r[c])) if isinstance(r.get(c), list) else str(r.get(c) if r.get(c) is not None else '')) or '—' for c in cols])
     for f in glob.glob(os.path.join(ROOT, 'site', '*')):
         shutil.copy(f, dist)
     img = os.path.join(ROOT, 'recipes', 'images')

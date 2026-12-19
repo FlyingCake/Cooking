@@ -4,7 +4,7 @@ Reads recipes/*.md and writes dist/ (index.html, app.js, style.css, recipes.json
 Usage: python tools/build.py
 """
 import os, re, json, glob, shutil
-import yaml, csv
+import yaml, csv, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATS = {'protein', 'carb', 'produce'}
@@ -43,6 +43,28 @@ def parse(path):
     meta['sections'] = sections
     return meta
 
+def md_inline(t):
+    t = html.escape(t)
+    t = re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
+    t = re.sub(r'\[([^\]]+)\]\(([a-z0-9-]+)\.md\)', r'<a href="#\2">\1</a>', t)
+    return re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', t)
+
+def md_page(path):
+    """Small Markdown -> HTML for the extra pages (glossary, to-try, notes)."""
+    out, title, inlist = [], None, False
+    for line in open(path, encoding='utf-8').read().splitlines():
+        if line.startswith('- '):
+            if not inlist: out.append('<ul class="plain">'); inlist = True
+            out.append(f'<li>{md_inline(line[2:])}</li>'); continue
+        if inlist: out.append('</ul>'); inlist = False
+        m = re.match(r'^(#{1,3}) (.*)$', line)
+        if m:
+            if len(m.group(1)) == 1 and title is None: title = m.group(2); continue
+            out.append(f'<h{len(m.group(1))}>{md_inline(m.group(2))}</h{len(m.group(1))}>'); continue
+        if line.strip(): out.append(f'<p>{md_inline(line)}</p>')
+    if inlist: out.append('</ul>')
+    return {'title': title or os.path.basename(path), 'html': '\n'.join(out)}
+
 def main():
     dist = os.path.join(ROOT, 'dist')
     shutil.rmtree(dist, ignore_errors=True)
@@ -51,6 +73,17 @@ def main():
     recipes.sort(key=lambda r: r['title'].lower())
     with open(os.path.join(dist, 'recipes.json'), 'w', encoding='utf-8') as fh:
         fh.write('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in recipes) + '\n]\n')
+    pages = {}
+    for name in ('glossary', 'to-try'):
+        f = os.path.join(ROOT, f'{name}.md')
+        if os.path.exists(f): pages[name] = md_page(f)
+    notes = sorted(glob.glob(os.path.join(ROOT, 'notes', '*.md')))
+    for f in notes:
+        pages['note-' + os.path.splitext(os.path.basename(f))[0]] = md_page(f)
+    pages['kitchen-notes'] = {'title': 'Kitchen Notes', 'html': '<p>Notes that are not recipes: equipment, techniques, experiments.</p><ul class="plain">' +
+        ''.join(f'<li><a href="#{k}">{html.escape(v["title"])}</a></li>' for k, v in pages.items() if k.startswith('note-')) + '</ul>'}
+    with open(os.path.join(dist, 'pages.json'), 'w', encoding='utf-8') as fh:
+        json.dump(pages, fh, ensure_ascii=False)
     # spreadsheet-style index (replaces the hand-kept Dish Summary)
     cols = ['title', 'native', 'methods', 'meat', 'alternative', 'cut', 'ethnicity_group', 'ethnicity', 'type', 'herbs', 'highlight', 'servings', 'format', 'status']
     with open(os.path.join(dist, 'dish-summary.csv'), 'w', newline='', encoding='utf-8') as fh:

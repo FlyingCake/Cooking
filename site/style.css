@@ -17,7 +17,14 @@ button,input{font:inherit;color:inherit}
 .top{background:var(--band);color:var(--band-ink);position:sticky;top:0;z-index:5}
 .bar{display:flex;gap:16px;align-items:center;min-height:64px;flex-wrap:wrap;padding-block:10px}
 .brand{font-weight:800;font-size:26px;text-decoration:none;letter-spacing:-.01em}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{text-decoration:none;font-weight:600;padding:10px 10px;border-radius:8px}
+.nav a:hover{background:rgba(255,255,255,.15)}
 .search{flex:1;min-width:220px}
+#page{padding-bottom:40px;max-width:860px}
+#page h1{font-size:clamp(32px,5vw,48px);font-weight:800;margin:6px 0 14px}
+#page h2{font-size:26px;margin:28px 0 8px}
+#page h3{font-size:18px;margin:18px 0 4px;font-family:Figtree,sans-serif}
 .search input{width:100%;height:44px;border-radius:22px;border:0;padding:0 18px;font-size:16px;background:#fff;color:#1b1714}
 
 .hero{background:var(--band);color:var(--band-ink);margin:0 calc(50% - 50vw);padding:28px calc(50vw - 50% + 20px) 30px}

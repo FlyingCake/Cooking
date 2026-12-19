@@ -1,6 +1,14 @@
 ---
-title: "Chicken Tfaya Tagine (طاجين الدجاج بالتفاية, tagine djaj b’tfaya)"
-main_recipe: chicken-tagine-with-onions-and-dried-fruits
+title: Chicken Tfaya Tagine
+native: طاجين الدجاج بالتفاية
+description: Moroccan Chicken Tagine with Sweet Caramelized Onion and Raisin Sauce
+ethnicity_group: North African
+ethnicity: Moroccan
+type: Dish
+meat: Chicken
+cut: Any
+highlight: false
+format: legacy
 ---
 
 ## Ingredients

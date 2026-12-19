@@ -1,6 +1,16 @@
 ---
-title: "Bariis Iskukaris (Chicken)(2)"
-main_recipe: bariis-iskukaris
+title: Bariis Iskukaris
+variant: Chicken
+description: Somali Spiced Rice With Meat
+ethnicity_group: Somali
+ethnicity: Somali
+type: Dish
+meat: Chicken
+cut: Any
+herbs:
+- Cilantro
+highlight: false
+format: legacy
 ---
 
 ## Ingredients
@@ -64,7 +74,7 @@ main_recipe: bariis-iskukaris
 
 ## Related Recipes
 
-- [Butter Chicken (बटर चिकन)](butter-chicken.md)
+- [Green Chutney](https://docs.google.com/document/d/1aJ9hejww8COIDJOt1JbHFl0PVNZclHNtYtwrT7n81P0/edit?tab=t.0)
 
 ## Sources
 

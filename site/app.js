@@ -20,6 +20,7 @@ try { Object.assign(state, JSON.parse(localStorage.getItem('recipe-filters') || 
 const save = () => { try { localStorage.setItem('recipe-filters', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy })); } catch (e) {} };
 
 let recipes = [];
+let pages = {};
 const bySlug = {};
 
 const haystack = r => [r.title, r.native, ...(r.also_known_as || []), r.description, r.ethnicity, r.ethnicity_group, r.type, r.meat, r.cut,
@@ -128,9 +129,14 @@ function renderRecipe(r) {
 
 function route() {
   const slug = decodeURIComponent(location.hash.slice(1));
-  const r = bySlug[slug];
-  $('home').hidden = !!r; $('recipe').hidden = !r;
-  if (r) renderRecipe(r); else { document.title = 'Recipe collection'; }
+  const r = bySlug[slug], pg = pages[slug];
+  $('home').hidden = !!(r || pg); $('recipe').hidden = !r; $('page').hidden = !pg;
+  if (r) renderRecipe(r);
+  else if (pg) {
+    // page HTML is generated at build time from our own Markdown files, with all text escaped
+    $('page').innerHTML = `<a class="back" href="#">← All recipes</a><h1>${esc(pg.title)}</h1>${pg.html}`;
+    document.title = pg.title; scrollTo(0, 0);
+  } else { document.title = 'Recipe collection'; }
 }
 
 document.addEventListener('click', e => {
@@ -159,6 +165,7 @@ addEventListener('hashchange', route);
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
   Dish: fullTitle(r), Description: r.description || '', Cuisine: r.ethnicity || '', Type: r.type || '', Protein: r.meat || '', Servings: r.servings || '' }))));
 
+fetch('pages.json').then(res => res.json()).then(p => { pages = p; route(); }).catch(() => {});
 fetch('recipes.json').then(res => res.json()).then(data => {
   recipes = data;
   recipes.forEach(r => { r._h = haystack(r); bySlug[r.slug] = r; });

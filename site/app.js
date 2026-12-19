@@ -49,7 +49,7 @@ function renderTable(list = shown) {
   const rows = [...list].sort((a, b) => { const x = c[2](a), y = c[2](b); if (!x !== !y) return x ? -1 : 1; return (x.localeCompare(y) || a.title.localeCompare(b.title)) * d; });
   return `<div class="tablewrap"><table class="dt"><thead><tr>${COLS.map(([k, l]) =>
     `<th data-sort="${k}" aria-sort="${k === c[0] ? (d > 0 ? 'ascending' : 'descending') : 'none'}" tabindex="0">${l}</th>`).join('')}</tr></thead><tbody>${
-    rows.map(r => `<tr>${COLS.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
+    rows.map(r => `<tr${r.status === 'inactive' ? ' class="inactive" title="Inactive: hidden from visitors"' : ''}>${COLS.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
       : k === 'country' && r.country ? `<td>${flag(r.country)}${esc(r.country)}</td>`
       : k === 'influences' && (r.influences || []).length ? `<td>${r.influences.map(c => `${flag(c)}${esc(c)}`).join(', ')}</td>`
       : k === 'meat' && (r.proteins || []).length ? `<td class="prot">${r.proteins.map(p => `<span>${picon(p)}${esc(p)}</span>`).join(', ')}</td>`
@@ -98,7 +98,7 @@ const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb
 const picon = p => PROTEIN_ICONS.includes(p) ? `<img class="picon" src="icons/${p.toLowerCase()}.svg" alt="" aria-hidden="true">` : '';
 const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" aria-hidden="true"></i>` : '';
 
-let recipes = [];
+let recipes = [], allRecipes = [];
 let pages = {};
 let regionOfCountry = {};
 const bySlug = {};
@@ -149,8 +149,9 @@ function renderList() {
     ? `${recipes.length} recipes from ${new Set(recipes.map(r => r.country)).size} countries`
     : `Showing ${shown.length} of ${recipes.length} recipes.`;
   $('home').classList.add('wide');
-  $('list').innerHTML = shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>';
-  renderChips();
+  $('list').innerHTML = window.RCAdmin?.editingTable ? RCAdmin.editTable(shown)
+    : shown.length ? renderTable() : '<p class="empty">No recipe matches these filters.</p>';
+  renderChips(); window.RCAdmin?.afterList();
 }
 
 function renderRecipe(r) {
@@ -194,11 +195,12 @@ function renderRecipe(r) {
     </header>
     <div class="cols"><div>${ing.map(sec).join('')}</div><div>${rest.map(sec).join('')}</div></div>`;
   document.title = fullTitle(r) + ' · Recipe Collection';
-  scrollTo(0, 0);
+  scrollTo(0, 0); window.RCAdmin?.afterRecipe(r);
 }
 
 function route() {
   const slug = decodeURIComponent(location.hash.slice(1));
+  if (window.RCAdmin?.route(slug)) return;  // admin pages: #admin, #new-recipe, #edit/<slug>
   const r = bySlug[slug], pg = pages[slug], an = slug === 'analytics';
   $('home').hidden = !!(r || pg || an); $('recipe').hidden = !r; $('page').hidden = !pg; $('analytics').hidden = !an;
   if (an) { if (recipes.length && window.renderAnalytics) renderAnalytics(); }
@@ -310,11 +312,14 @@ addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => 
   Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: (r.proteins || []).join(', '), Servings: r.servings || '' }))));
 
 // shared with analytics.js
-window.RC = { get recipes() { return recipes; }, esc, flag, picon, $ };
+window.RC = { get recipes() { return recipes; }, get allRecipes() { return allRecipes; }, get regionOfCountry() { return regionOfCountry; },
+  bySlug, esc, flag, picon, $, renderList: () => renderList(), route: () => route(), haystack: r => haystack(r) };
 fetch('regions.json', { cache: 'no-cache' }).then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
 fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { pages = p; route(); }).catch(() => {});
 fetch('recipes.json', { cache: 'no-cache' }).then(res => res.json()).then(data => {
-  recipes = data;
+  allRecipes = data;
+  // inactive recipes are hidden; admin mode shows them (greyed) so they can be edited and reactivated
+  recipes = data.filter(r => r.status !== 'inactive' || localStorage.getItem('rc-admin-token'));
   recipes.forEach(r => { r._h = haystack(r); bySlug[r.slug] = r; });
   buildSuggestions();
   renderList(); route();

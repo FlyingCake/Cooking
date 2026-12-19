@@ -191,3 +191,50 @@ td.prot .picon{width:24px;height:24px;margin:-5px 3px -5px 0}
 .a-card.wide .a-bars{display:block;columns:2 300px;column-gap:40px}
 .a-card.wide .a-row{break-inside:avoid;margin-bottom:2px}
 table.dt td .flag{margin-right:6px}
+
+/* ---- Admin (only visible after unlocking) ---- */
+.admin-link{color:var(--soft);margin-left:8px}
+.admin-bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  background:var(--bg);border:2px solid var(--accent);border-radius:14px;padding:8px 12px;box-shadow:0 6px 24px rgb(0 0 0/.18);max-width:calc(100vw - 24px);font-size:14px}
+.admin-status{font-size:13px;color:var(--soft)}.admin-status.ok{color:var(--produce)}.admin-status.err{color:var(--protein)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.btn.ghost{background:none}.btn.small{min-height:30px;padding:3px 10px;font-size:12px}
+.btn:disabled{opacity:.5;cursor:default}
+.ed-bar{margin:0 0 10px}.ed-inactive{font-size:13px;color:var(--protein);margin-left:8px}
+tr.inactive td{opacity:.5}
+.ed{max-width:980px;padding-bottom:120px}
+.ed h1{font-size:clamp(28px,4vw,40px);font-weight:800;margin:6px 0 14px}
+.ed h2{font-size:20px;margin:26px 0 10px}
+.ed-help{line-height:1.7}
+.ed-note,.ed-msg{color:var(--soft);font-size:14px}.ed-msg .err,.ed-msg.err{color:var(--protein)}
+.ed-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px 16px}
+.ed-f{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--soft)}.ed-f.wide{grid-column:1/-1}
+.ed-f input,.ed-f select,.ed textarea,.ed-item input,.ed-secname,.ed-grpname,.ed-tagin,.te input,.te select{
+  font:15px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 10px;min-height:38px}
+.ed-f.ed-check{flex-direction:row;align-items:center;gap:8px;font-size:15px;color:var(--ink)}.ed-check input{width:20px;height:20px;min-height:0}
+.ed-tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 10px}
+.ed-tl{font-size:13px;color:var(--soft);min-width:170px}
+.ed-tag{display:inline-flex;align-items:center;gap:4px;background:var(--chip);border:1px solid var(--line);border-radius:16px;padding:3px 4px 3px 12px;font-size:14px}
+.ed-tag button{border:0;background:none;cursor:pointer;font-size:16px;width:26px;height:26px;border-radius:50%}
+.ed-tag button:hover{background:var(--line)}
+.ed-tagin{width:180px}
+.ed-sec{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:16px 0}
+.ed-sechead,.ed-grphead{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.ed-secname{font:700 20px Archivo,sans-serif;flex:1}
+.ed-grp{border-left:3px solid var(--line);padding:4px 0 8px 12px;margin:8px 0}
+.ed-grpname{flex:1;font-weight:600}
+.ed-item{display:flex;gap:6px;align-items:flex-start;margin:4px 0}
+.ed-item input,.ed-item textarea{flex:1;width:100%}
+.ed textarea{resize:vertical;line-height:1.45}
+.ed-num{min-width:22px;padding-top:9px;text-align:right;color:var(--soft);font-variant-numeric:tabular-nums}
+.ed-col{font:600 12px Figtree,sans-serif;border:1px solid var(--line);border-radius:8px;min-height:38px;background:var(--bg);width:132px}
+.ed-col.c-protein{color:var(--protein)}.ed-col.c-carb{color:var(--carb)}.ed-col.c-produce{color:var(--produce)}.ed-col.c-pantry{color:var(--pantry)}
+.ed-ctl{display:flex;gap:2px;flex:none}
+.ed-ic{width:34px;height:38px;border:1px solid var(--line);background:var(--chip);border-radius:8px;cursor:pointer;font-size:15px}
+.ed-ic.del:hover,.ed-ic.armed{background:var(--protein);color:#fff;border-color:var(--protein)}.ed-ic.armed{width:auto;padding:0 8px;font-size:12px}
+.ed-img{flex:1;padding:8px 10px;color:var(--soft);font-size:14px}
+.ed-save{position:sticky;bottom:76px;display:flex;gap:10px;align-items:center;background:var(--bg);padding:12px 0;border-top:1px solid var(--line);margin-top:20px}
+.te-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px}.te-note{font-size:13px;color:var(--soft)}
+table.te td{padding:3px 4px;vertical-align:middle}table.te td.ro{color:var(--soft);white-space:nowrap}
+table.te input,table.te select{min-height:32px;padding:4px 6px;font-size:13px}
+table.te tr.dirty td{background:light-dark(#fff7d6,#2b2614)}

@@ -160,8 +160,10 @@ def main():
     everything = recipes
     recipes = [r for r in recipes if r.get('status', 'active') != 'inactive']  # inactive recipes are not on the site
     link_bases(recipes)
+    # inactive recipes are included (marked `status: inactive`) so the admin editor can list and reactivate them; visitors never see them
+    out = sorted(recipes + [r for r in everything if r.get('status') == 'inactive'], key=lambda r: r['title'].lower())
     with open(os.path.join(dist, 'recipes.json'), 'w', encoding='utf-8') as fh:
-        fh.write('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in recipes) + '\n]\n')
+        fh.write('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in out) + '\n]\n')
     pages = {}
     for name in ('glossary', 'to-try'):
         f = os.path.join(ROOT, f'{name}.md')
@@ -188,7 +190,7 @@ def main():
     # cache-busting: browsers must fetch the new app.js / style.css after every deploy
     import hashlib
     idx = os.path.join(dist, 'index.html'); h = open(idx, encoding='utf-8').read()
-    for name in ('app.js', 'analytics.js', 'style.css'):
+    for name in ('app.js', 'analytics.js', 'admin.js', 'style.css'):
         v = hashlib.sha1(open(os.path.join(dist, name), 'rb').read()).hexdigest()[:10]
         h = h.replace(f'"{name}"', f'"{name}?v={v}"')
     open(idx, 'w', encoding='utf-8').write(h)

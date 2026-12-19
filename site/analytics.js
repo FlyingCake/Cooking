@@ -46,7 +46,7 @@ function stat(label, value, note) {
 }
 
 window.renderAnalytics = function () {
-  const R = RC.recipes, N = R.length;
+  const R = RC.recipes.filter(r => r.status !== 'inactive'), N = R.length;
   const dishes = new Set(R.map(r => r.title)).size;
   const byRegion = countBy(R, r => r.region), byCountry = countBy(R, r => r.country);
   const ingLists = R.map(r => ingredientsOf(r));

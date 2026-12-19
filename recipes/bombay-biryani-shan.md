@@ -1,6 +1,6 @@
 ---
 title: Bombay Biryani (Shan)
-description: Classic Dum-Style Spiced Chicken And Fragrant Basmati Rice
+description: Tangy Tomato And Potato Curry With Chicken, Beef Or Lamb, Layered With Basmati Rice
 ethnicity_group: Indian
 ethnicity: Indian
 type: Dish

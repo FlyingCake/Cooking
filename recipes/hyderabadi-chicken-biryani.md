@@ -1,6 +1,6 @@
 ---
 title: Hyderabadi Chicken Biryani
-description: Classic Dum-Style Spiced Chicken And Fragrant Basmati Rice
+description: Layered Dum Biryani With Saffron Rice, Crispy Fried Onions, Ghee And Fresh Mint
 ethnicity_group: Indian
 ethnicity: Indian
 type: Dish

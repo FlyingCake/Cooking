@@ -19,11 +19,11 @@ const FACETS = {
   type: r => r.type ? [r.type] : [],
   meat: r => r.proteins || [],  // from the red ingredient lines
 };
-const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: []}, highlight: false, legacy: false };
-try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; delete state.sel.methods; state.sel.country = state.sel.country.slice(-1); } catch (e) {}
+const state = { q: '', sel: {region: [], country: [], style: [], type: [], meat: []}, highlight: false, legacy: false, terms: [] };
+try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; delete state.sel.methods; state.sel.country = state.sel.country.slice(-1); if (!Array.isArray(state.terms)) state.terms = []; } catch (e) {}
 const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'highlight', 'format'];
 if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
-const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, sort: state.sort })); } catch (e) {} };
+const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, legacy: state.legacy, terms: state.terms, sort: state.sort })); } catch (e) {} };
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
   ['native', 'Original', r => r.native || ''],
@@ -114,8 +114,9 @@ function matches(r, skip) {
   }
   if (state.highlight && !r.highlight) return false;
   if (state.legacy && r.format !== 'legacy') return false;
-  if (state.q) {
-    const q = state.q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  for (const t of [state.q, ...state.terms]) {
+    if (!t) continue;
+    const q = t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     if (!q.split(/\s+/).every(w => r._h.includes(w))) return false;
   }
   return true;
@@ -136,6 +137,8 @@ function renderChips() {
     $('f-' + f).closest('.frow').hidden = !all.length; // and the whole row when nothing is left
     $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${f === 'country' ? flag(v) : f === 'meat' ? picon(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
   }
+  $('f-terms').innerHTML = state.terms.map(t => `<button class="chip term" data-term="${esc(t)}" aria-label="Remove ${esc(t)}">${esc(t)}<span class="x" aria-hidden="true">×</span></button>`).join('');
+  $('f-terms').closest('.frow').hidden = !state.terms.length;
   $('f-highlight').setAttribute('aria-pressed', state.highlight);
   $('f-legacy').setAttribute('aria-pressed', state.legacy);
 }
@@ -212,6 +215,8 @@ function route() {
 }
 
 document.addEventListener('click', e => {
+  const term = e.target.closest('[data-term]');
+  if (term) { state.terms = state.terms.filter(t => t !== term.dataset.term); save(); renderList(); return; }
   const chip = e.target.closest('[data-f]');
   if (chip) {
     const list = state.sel[chip.dataset.f], v = chip.dataset.v, i = list.indexOf(v);
@@ -227,7 +232,7 @@ document.addEventListener('click', e => {
   if (th) { const k = th.dataset.sort; state.sort = { col: k, dir: state.sort.col === k ? -state.sort.dir : 1 }; save(); renderList(); return; }
   if (e.target.id === 'f-highlight') { state.highlight = !state.highlight; save(); renderList(); return; }
   if (e.target.id === 'f-legacy') { state.legacy = !state.legacy; save(); renderList(); return; }
-  if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.highlight = state.legacy = false; $('q').value = state.q = ''; save(); renderList(); return; }
+  if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.terms = []; state.highlight = state.legacy = false; $('q').value = state.q = ''; save(); renderList(); return; }
   const li = e.target.closest('ul.ing li');
   if (li && !e.target.closest('a')) { li.classList.toggle('done'); return; }
   if (e.target.id === 'copy-list') {
@@ -288,7 +293,7 @@ function pickSugg(s) {
     state.sel[s.act.facet] = [s.act.v];
     if (s.act.facet === 'style') { const r = recipes.find(r => r.style === s.act.v); if (r) state.sel.country = [r.country]; }
   }
-  if (s.act.q) $('q').value = state.q = s.act.q;
+  if (s.act.q && !state.terms.includes(s.act.q)) state.terms.push(s.act.q);  // shown as a removable tag in the Search row
   save(); if (location.hash) location.hash = ''; renderList();
 }
 $('q').addEventListener('keydown', e => {

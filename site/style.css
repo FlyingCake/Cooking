@@ -132,3 +132,6 @@ td.prot .picon{width:24px;height:24px;margin:-5px 3px -5px 0}
 #f-meat .chip .n{margin:0}
 #f-meat .chip[aria-pressed=true]{background:light-dark(#d3e4fb,#1d3a66);border:2px solid var(--accent);color:var(--ink);font-weight:600}
 .rhead h1,table.dt td a{color:var(--accent)}
+.chip.term{background:light-dark(#d3e4fb,#1d3a66);border-color:var(--accent);display:inline-flex;align-items:center;gap:6px}
+.chip.term .x{font-size:18px;line-height:1;opacity:.7}
+.chip.term:hover .x{opacity:1}

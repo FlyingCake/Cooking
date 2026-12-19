@@ -52,6 +52,7 @@ function renderTable(list = shown) {
   return `<div class="tablewrap"><table class="dt"><thead><tr>${COLS.map(([k, l]) =>
     `<th data-sort="${k}" aria-sort="${k === c[0] ? (d > 0 ? 'ascending' : 'descending') : 'none'}" tabindex="0">${l}</th>`).join('')}</tr></thead><tbody>${
     rows.map(r => `<tr>${COLS.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
+      : k === 'meat' && (r.proteins || []).length ? `<td class="prot">${r.proteins.map(p => `<span>${picon(p)}${esc(p)}</span>`).join(', ')}</td>`
       : `<td${k === 'highlight' && r.highlight ? ' class="yes"' : ''}>${esc(f(r) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 

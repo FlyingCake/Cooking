@@ -30,11 +30,11 @@ format: legacy
 ### Sauce
 
 - Thai Dark Soy Sauce (1 Tablespoons)
-- Thai Thin Soy Sauce (2 Tablespoons)
+- Thai Light Soy Sauce (2 Tablespoons)
 - Thai Sweet Soy Sauce (2 Tablespoons)
 - Thai Oyster Sauce (1 Tablespoons)
 - Fish Sauce (2 Teaspoons)
-- White Vinegar (1 Tablespoon)(Optional)
+- White Vinegar (1 Tablespoon)
 - Water (1-2 Tablespoons)
 - Golden Mountain (1 Tablespoon)
 

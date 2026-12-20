@@ -10,6 +10,8 @@ style: Creole
 methods:
 - Stovetop
 - Oven
+tags:
+- Rice Dish
 type: Dish
 meat: Multi
 cut: Sausage / Chicken / Shrimp

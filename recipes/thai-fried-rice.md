@@ -9,6 +9,8 @@ region: Southeast Asian
 country: Thailand
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Multi
 cut: Any

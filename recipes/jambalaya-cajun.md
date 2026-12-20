@@ -10,6 +10,8 @@ servings: 4-6
 methods:
 - Stovetop
 - Oven (Optional)
+tags:
+- Rice Dish
 type: Dish
 meat: Multi
 cut: Sausage / Chicken / Shrimp

@@ -7,6 +7,8 @@ influences: [South Korea]
 servings: 4-6
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Beef
 cut: Ground Beef

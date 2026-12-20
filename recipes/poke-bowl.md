@@ -9,6 +9,8 @@ style: Hawaiian
 influences: [Japan]
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Salmon
 highlight: false

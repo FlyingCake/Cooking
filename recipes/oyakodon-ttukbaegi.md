@@ -10,6 +10,8 @@ yield: Single Serving
 methods:
 - Stovetop
 - Ttukbaegi
+tags:
+- Rice Dish
 type: Dish
 meat: Chicken
 cut: Thigh / Breast

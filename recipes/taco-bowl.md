@@ -8,6 +8,8 @@ style: Tex-Mex
 influences: [Mexico]
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Beef
 cut: Ground Beef

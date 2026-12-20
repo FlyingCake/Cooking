@@ -7,6 +7,8 @@ country: United States
 influences: [China]
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Pork
 alternative: Beef

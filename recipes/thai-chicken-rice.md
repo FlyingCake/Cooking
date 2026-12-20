@@ -10,6 +10,8 @@ country: Thailand
 influences: [China]
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Chicken
 cut: Any

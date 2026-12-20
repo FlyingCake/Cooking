@@ -8,6 +8,8 @@ style: Bombay
 methods:
 - Stovetop
 - Oven
+tags:
+- Rice Dish
 type: Dish
 meat: Multi
 cut: Any

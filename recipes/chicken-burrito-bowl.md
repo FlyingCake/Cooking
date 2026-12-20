@@ -7,6 +7,8 @@ country: United States
 influences: [Mexico]
 methods:
 - Pressure Cooker
+tags:
+- Rice Dish
 type: Dish
 meat: Chicken
 cut: Any

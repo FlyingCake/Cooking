@@ -7,6 +7,8 @@ region: East Asian
 country: China
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Chicken
 cut: Any

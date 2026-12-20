@@ -7,6 +7,8 @@ region: East Asian
 country: South Korea
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 highlight: false
 format: legacy

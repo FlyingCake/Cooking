@@ -9,6 +9,8 @@ country: Japan
 methods:
 - Stovetop
 - Pan
+tags:
+- Rice Dish
 type: Dish
 meat: Chicken
 cut: Thigh / Breast

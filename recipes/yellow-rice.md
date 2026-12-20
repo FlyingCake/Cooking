@@ -6,6 +6,8 @@ region: South Asian
 country: India
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Side
 highlight: false
 format: legacy

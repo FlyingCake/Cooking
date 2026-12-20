@@ -8,6 +8,8 @@ country: Morocco
 methods:
 - Tagine
 - Stovetop
+tags:
+- Tagine
 type: Dish
 meat: Chicken
 cut: Any

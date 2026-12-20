@@ -7,6 +7,8 @@ region: North African
 country: Morocco
 methods:
 - Tagine
+tags:
+- Tagine
 type: Dish
 meat: Chicken
 cut: Any

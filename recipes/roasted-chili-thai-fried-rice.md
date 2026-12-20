@@ -10,6 +10,8 @@ country: Thailand
 methods:
 - Stovetop
 - Oven
+tags:
+- Rice Dish
 type: Dish
 meat: Chicken
 alternative: Shrimp

@@ -7,6 +7,8 @@ region: Southeast Asian
 country: Indonesia
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Chicken
 alternative: Shrimp

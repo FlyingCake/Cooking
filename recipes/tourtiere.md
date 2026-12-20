@@ -59,7 +59,7 @@ status: active
 ## Notes
 
 - Pack the filling firmly into the crusts, pressing it down with the back of a spoon, so it holds together and keeps its shape when sliced instead of crumbling.
-- Traditional variations: many Québec families simmer the filling with a little water or stock for 30–45 minutes before filling the crusts, and make their own lard pastry.
+- Many Québec families simmer the filling with a little water or stock for 30–45 minutes before filling the crusts.
 
 ## Sources
 

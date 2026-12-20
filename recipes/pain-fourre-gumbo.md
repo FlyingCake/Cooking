@@ -34,7 +34,7 @@ format: legacy
 - Brown Sugar (1 Teaspoon)(Optional)
 - Chili Powder (1 Teaspoon)(Optional)
 
-### Unsure
+### Optional
 
 - [produce] Green Bell Pepper (1)(Diced)
 

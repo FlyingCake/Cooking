@@ -14,6 +14,7 @@ meat: Multi
 complete: false
 photo: thai-peanut-stir-fry-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

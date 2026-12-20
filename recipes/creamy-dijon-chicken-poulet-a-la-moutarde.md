@@ -41,7 +41,7 @@ format: current
 
 ## Instructions
 
-1. Pat the chicken thighs (2lb / 900g) dry with paper towels.
+1. Pat the chicken thighs (2 lb / 900 g) dry with paper towels.
 2. Season both sides with salt (1 teaspoon) and black pepper (½ teaspoon).
 3. Lightly coat the chicken with all-purpose flour (2 tablespoons).
 4. Heat olive oil (1 tablespoon) and butter (1 tablespoon) over medium-high heat.

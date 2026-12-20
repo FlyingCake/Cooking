@@ -26,7 +26,7 @@ format: legacy
 - [protein] Beef Chuck / Boneless Bottom Blade Roast (1.5 kg)(3 lb)(Big Cubes)
 - [produce] Garlic (3-4)
 - [produce] Rosemary (1 Sprig)
-- Red Wine (Chianti)(3 Cups)(750ml)(1 Bottle)
+- Red Wine (Chianti)(3 Cups)(750 ml)(1 Bottle)
 - Black Peppercorns (2-3 Tablespoons)(Coarsely Crushed)(Use Less)
 - Black Pepper (2 Teaspoons)(Use Less)
 - Salt (1 Tablespoon)(Use Less)
@@ -42,7 +42,7 @@ format: legacy
 - [produce] Thyme
 - [produce] Sage
 - [produce] Parsley (I Added This)
-- Cannellini Beans / White Kidney Beans (26oz / 750 g Can)(12oz / 350 g Dry)
+- Cannellini Beans / White Kidney Beans (26 oz / 750 g Can)(12 oz / 350 g Dry)
 - Olive Oil (2 Tablespoons)
 - Salt
 - Pepper

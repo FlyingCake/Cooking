@@ -28,7 +28,7 @@ format: legacy
 - [produce] Parsley (Garnish)
 - [produce] Green Bell Pepper (Finely Chopped)(Optional)
 - Olive Oil (2 Tablespoons)
-- Crushed Tomatoes (1 Can)(14oz)
+- Crushed Tomatoes (1 Can)(14 oz)
 - Tomato Paste (1 Tablespoon)(?)
 - Cumin (Optional)
 - Paprika (Optional)

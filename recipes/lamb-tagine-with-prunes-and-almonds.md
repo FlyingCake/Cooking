@@ -19,7 +19,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Lamb (700g-1 kg)
+- [protein] Lamb (700 g-1 kg)
 - [carb] Couscous
 - [carb] Bread
 - [produce] Onions (1-2)(Yellow)
@@ -73,7 +73,7 @@ format: legacy
 
 ## Notes
 
-- I had 700g of lamb shoulder cuts (probably needs more).
+- I had 700 g of lamb shoulder cuts (probably needs more).
 - Spices were pretty strong (might not need the extra cinnamon pinch).
 - Raisins were soaked in water then added in at the end.
 - Maybe less prunes (sugar).

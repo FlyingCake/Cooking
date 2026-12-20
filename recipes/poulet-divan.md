@@ -19,7 +19,7 @@ format: legacy
 ## Ingredients
 
 - [protein] Chicken (4 Breasts)
-- [produce] Broccoli (2 X 10oz)(6-8 Cups?)
+- [produce] Broccoli (2 X 10 oz)(6-8 Cups?)
 - Cheese (1 Cup)(Cheddar)
 - Breadcrumbs (¾ Cup)
 - Butter (Melted)(2 Tablespoons)
@@ -32,7 +32,7 @@ format: legacy
 - Curry Powder (½ Teaspoon)(Add More!)
 - Milk (Splash)(Optional)
 
-### Chicken Spices (For 900g to 1.4kg)
+### Chicken Spices (For 900 g to 1.4 kg)
 
 - Salt (1 Teaspoon)
 - Black Pepper (1/2 Teaspoon)

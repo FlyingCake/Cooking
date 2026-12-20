@@ -61,7 +61,7 @@ format: legacy
 
 ## Notes
 
-- The 400g noodle packet was enough.
+- The 400 g noodle packet was enough.
 - Probably needs more sauce with the extra meat.
 - Chow Mein is dry / Lo Mein has a sauce
 - Chow Mein noodles are thin, firm and crisp / Low Mein noodles are softer and thicker

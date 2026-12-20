@@ -54,7 +54,7 @@ format: current
 
 1. Heat the coconut cream.
 2. Add the green curry paste (⅓ cup) and fry for 2-3 minutes.
-3. Add the chicken (900g) and cook for 3-4 minutes.
+3. Add the chicken (900 g) and cook for 3-4 minutes.
 4. Gradually add the remaining coconut milk.
 5. Add the makrut lime leaves (5) and bring to a gentle simmer.
 6. Simmer uncovered for approximately 10 minutes.

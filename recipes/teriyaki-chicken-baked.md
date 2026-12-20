@@ -19,7 +19,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chicken (Thighs)(800g–1000 g)
+- [protein] Chicken (Thighs)(800 g–1000 g)
 - [carb] Rice (Short Grain)
 - Neutral Oil (1 Tablespoon)
 - Cornstarch (1 Tablespoon) + Water (2 Tablespoons)(Optional For Thickening)

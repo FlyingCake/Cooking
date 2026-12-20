@@ -40,7 +40,7 @@ format: legacy
 ## Notes
 
 - Add more cream / milk if there isn’t enough.
-- 2.2lb fits in the low baking dish.
+- 2.2 lb fits in the low baking dish.
 - The liquid will thicken over time with the cheese.
 - Not dry but maybe it would be better with the heavy cream?
 - Timing to be tested for real next time.

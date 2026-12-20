@@ -64,7 +64,7 @@ format: current
 - Often served with fried ripe plantains (maduros).
 - Potatoes can be boiled before being added to the pan.
 - Water can be added if needed.
-- Ended up using the whole can of tomato sauce for 1.1kg of ground beef.
+- Ended up using the whole can of tomato sauce for 1.1 kg of ground beef.
 - Avocados on the side are often included.
 
 ## Related Recipes

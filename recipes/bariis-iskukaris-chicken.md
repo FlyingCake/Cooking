@@ -21,7 +21,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chicken (1kg)
+- [protein] Chicken (1 kg)
 - [carb] Basmati Rice (Sella)(2 Cups)
 - [produce] Onions (1-2)
 - [produce] Garlic (4-5)

@@ -28,7 +28,7 @@ format: legacy
 - Smoked Paprika (1 Teaspoon)
 - Peppercorns (Pinch)
 - Bay Leaves (3-4)
-- Tomato Juice (100ml) / Blended Tomatoes (1-3)
+- Tomato Juice (100 ml) / Blended Tomatoes (1-3)
 - Vegetable Oil (3 Tablespoons)
 - Salt (1 Teaspoon)
 
@@ -46,11 +46,11 @@ format: legacy
 3. Remove the water.
 4. Add water so that it is slightly above the beans.
 5. Add peppercorns (pinch), bay leaves (3-4) and salt (1 teaspoon)
-6. Add the tomato juice (100ml).
+6. Add the tomato juice (100 ml).
 7. Cook.
 8. Add water if the beans dry up.
 9. It’s ready when they are soft and start to pop (it will take a while so keep slowly adding water).
-10. In a separate pan, saute the onions (3-4)(400g) with garlic.
+10. In a separate pan, saute the onions (3-4)(400 g) with garlic.
 11. Add bacon or lard
 12. Add the sweet paprika (2 tablespoons) and the smoked paprika (1 teaspoon)
 13. Combine everything.

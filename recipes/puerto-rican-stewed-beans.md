@@ -26,7 +26,7 @@ format: current
 - [produce] Potato (1 Large)(Peeled & Diced)
 - [produce] Calabaza / Caribbean Pumpkin (1 Cup)(Diced)
 - Tomato Sauce (½ Cup)
-- Pink Beans / Pinto Beans (2 Cans)(540ml Each)(Drained & Rinsed)
+- Pink Beans / Pinto Beans (2 Cans)(540 ml Each)(Drained & Rinsed)
 - Olive Oil (2 Tablespoons)
 - Green Olives (⅓ Cup)(Spanish-Style)
 - Chicken Stock (1 Cup)

@@ -20,7 +20,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chicken (Thighs)(300g-500 g)(Diced) / Shrimp (300 g)
+- [protein] Chicken (Thighs)(300 g-500 g)(Diced) / Shrimp (300 g)
 - [protein] Eggs (Fried)(1 Per Person)
 - [protein] Eggs (2-3)(Scrambled)(Optional)
 - [carb] Rice (Long Grain / Jasmine)(Day Old)

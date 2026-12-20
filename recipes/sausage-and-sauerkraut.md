@@ -45,7 +45,7 @@ format: legacy
 
 ## Notes
 
-- Might not need the full 500g of sauerkraut.
+- Might not need the full 500 g of sauerkraut.
 - Light brown beer can be used in the sauerkraut.
 - More potatoes could be added.
 - Used 1 smoked Kielbasa and 3 Bratwursts.

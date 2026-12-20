@@ -61,7 +61,7 @@ format: current
 2. In a pan, cook the onions, green onions, ginger, garlic and dried red chilies with neutral oil.
 3. Add sugar, tomatoes, doubanjiang, tomato paste, light soy sauce, dark sauce sauce and Shaoxing wine.
 4. Add the beef, cooked mixture and herbs to the pressure cooker.
-5. Add 2L of water (8 cups).
+5. Add 2 L of water (8 cups).
 6. Cook the noodles then add the bok choy at the end in the boiling water pot.
 7. Serve with mustard greens.
 

@@ -20,7 +20,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Pork (453 g)(16oz)
+- [protein] Pork (453 g)(16 oz)
 - [carb] Rice
 - [produce] Peppers
 - [produce] Carrots

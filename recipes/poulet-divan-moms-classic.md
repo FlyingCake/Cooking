@@ -38,7 +38,7 @@ format: legacy
 6. In a separate bowl, mix the breadcrumbs and the margarine then pour over.
 7. Put the baking dish in the oven for 20 minutes at 350°F (175°C).
 
-### Chicken Spices (For 900g to 1.4kg)
+### Chicken Spices (For 900 g to 1.4 kg)
 
 8. Salt (1 Teaspoon)
 9. Black Pepper (1/2 Teaspoon)

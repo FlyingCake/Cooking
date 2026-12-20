@@ -26,7 +26,7 @@ format: legacy
 
 ### Marinade
 
-- [protein] Pork Shoulder / Pork Belly (800g-1200 g)(Cut Into Bite-Sized Chunks)
+- [protein] Pork Shoulder / Pork Belly (800 g-1200 g)(Cut Into Bite-Sized Chunks)
 - [produce] Garlic (6-8 Cloves)(Crushed)
 - [produce] Onion (1 Medium)(Sliced)(Optional)
 - Bay Leaves (3-4)

@@ -29,7 +29,7 @@ format: legacy
 - [produce] Garlic (4 Cloves)(Minced)
 - [produce] Parsley (2 Tablespoons)(Fresh)(Chopped)
 - [produce] Lemon (1)(Cut Into Wedges)
-- Chicken Stock (1L)(1 Carton)
+- Chicken Stock (1 L)(1 Carton)
 - Crushed Tomatoes (¾ cup)
 - Frozen Peas (1 Cup)
 - Olive Oil (2 Tablespoons)

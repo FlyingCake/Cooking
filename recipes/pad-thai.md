@@ -21,7 +21,7 @@ format: legacy
 ## Ingredients
 
 - [protein] Eggs (2-3)
-- [carb] Rice Noodles (225g)(8oz)
+- [carb] Rice Noodles (225 g)(8 oz)
 - [produce] Garlic (4-6 Cloves)
 - [produce] Shallots (2) / Onions
 - [produce] Bean Sprouts (2 Cups)
@@ -32,7 +32,7 @@ format: legacy
 
 ### Sauce
 
-- Tamarind Paste (57g)(3-4 Tablespoons)(Mixed with ½ cup of boiling water)(Strained)
+- Tamarind Paste (57 g)(3-4 Tablespoons)(Mixed with ½ cup of boiling water)(Strained)
 - Palm Sugar (3 Tablespoons)
 - Fish Sauce (3 Tablespoons)
 - Dark Soy Sauce (1 Tablespoon)(Max)(Less Common)
@@ -42,7 +42,7 @@ format: legacy
 
 ### Marinade
 
-- [protein] Chicken (300g) / Shrimp (300g)
+- [protein] Chicken (300 g) / Shrimp (300 g)
 - Salt (Splash)
 - White Pepper (1 Teaspoon)
 - Cornstarch (2-4 Teaspoons)

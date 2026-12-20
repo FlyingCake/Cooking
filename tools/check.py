@@ -47,6 +47,7 @@ def check(path):
         if re.search(r'\)[^\W\d_]', t): probs.append('no space after ")"')
         if re.search(r'[,;][^\W\d_]', t): probs.append('no space after punctuation')
         if re.search(r'\S {2,}\S', t): probs.append('double space')
+        if re.search(r'\d(kg|g|mg|ml|mL|L|lb|lbs|oz)\b', t): probs.append('no space between number and unit (1 kg, 300 g)')
         if t.count('(') != t.count(')'): probs.append('unbalanced brackets')
         links = re.findall(r'\[[^\]]*\]\([^)]*\)', line)
         if len(links) != len(set(links)): probs.append('same link repeated')

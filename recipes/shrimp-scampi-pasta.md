@@ -45,7 +45,7 @@ format: legacy
 4. Pour in dry white wine (4 tablespoons) and simmer for 1–2 minutes to reduce slightly.
 5. Stir in lemon juice (2 tablespoons) and lemon zest (½ teaspoon).
 6. Add the tomatoes.
-7. Add the cooked shrimp (300g).
+7. Add the cooked shrimp (300 g).
 8. Add the cooked pasta to the skillet along with a splash of the reserved pasta water.
 9. Stir in the remaining butter (1 tablespoon) and parsley (2 tablespoons).
 10. Season with salt and black pepper.

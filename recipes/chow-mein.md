@@ -19,7 +19,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Pork / Chicken (200g-600 g)
+- [protein] Pork / Chicken (200 g-600 g)
 - [carb] Chow Mein Noodles (Egg Noodles)(400 g)
 - [produce] Carrots (2)(Matchsticks)
 - [produce] Bell Pepper (1)(Optional)

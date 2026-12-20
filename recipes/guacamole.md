@@ -6,7 +6,7 @@ methods: [No-Cook]
 region: Latin American
 country: Mexico
 type: Dip
-complete: false
+complete: true
 photo: guacamole-dish.jpg
 format: current
 status: active

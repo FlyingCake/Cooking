@@ -79,10 +79,6 @@ format: legacy
 - Easier to cook smaller cuts of meats.
 - Cook on low to avoid burning the bottom.
 
-## Related Recipes
-
-- [Green Chutney](https://docs.google.com/document/d/1aJ9hejww8COIDJOt1JbHFl0PVNZclHNtYtwrT7n81P0/edit?tab=t.0)
-
 ## Sources
 
 - [One Pot Rice & Goat Meat (Bariis Isku-karis) Potée de Riz à la Viande de Chèvre](https://www.youtube.com/watch?v=bSarNgoid3s)

@@ -12,6 +12,7 @@ cut: Ground Pork
 complete: false
 photo: meatloaf-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

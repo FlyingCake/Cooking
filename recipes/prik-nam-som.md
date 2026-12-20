@@ -18,8 +18,8 @@ format: legacy
 
 - [produce] Thai Bird’s Eye Chilies (4–6)(Thinly Sliced)
 - White Vinegar (4 Tablespoons)
-- Sugar (1/4 Teaspoon)(Optional)
-- Salt (Small Pinch)(Optional)
+- Sugar (1/4 Teaspoon)
+- Salt (Small Pinch)
 
 ## Instructions
 

@@ -14,7 +14,7 @@ type: Dish
 meat: Beef
 cut: Any
 complete: true
-photo: pad-see-ew-photo.jpg
+photo: pad-see-ew-duotone.jpg
 format: legacy
 ---
 

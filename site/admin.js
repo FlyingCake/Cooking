@@ -157,12 +157,16 @@ function status(html, kind = '', raw = false) {
   el.className = 'admin-status ' + kind; el[raw ? 'innerHTML' : 'textContent'] = raw ? html : html;
   clearTimeout(statusTimer); if (kind === 'ok') statusTimer = setTimeout(() => { el.textContent = ''; }, 15000);
 }
+let barRecipe = null;  // slug of the recipe page being shown, if any
 function bar() {
   document.getElementById('admin-bar')?.remove();
   if (!token()) return;
   const b = document.createElement('div'); b.id = 'admin-bar'; b.className = 'admin-bar';
-  b.innerHTML = `<strong>Admin</strong><button class="btn" data-a="new">New recipe</button>
-    <button class="btn" data-a="table" aria-pressed="${!!RCAdmin.editingTable}">${RCAdmin.editingTable ? 'Stop editing table' : 'Edit table'}</button>
+  // on a recipe page the bar also holds Edit Recipe, the last modified date and the inactive notice
+  const r = barRecipe && RC.allRecipes.find(x => x.slug === barRecipe);
+  const rec = r ? `<button class="btn primary" id="ed-open" data-slug="${esc(r.slug)}">Edit Recipe</button>${r.updated ? `<span class="ed-date">Last Modified ${esc(r.updated)}</span>` : ''}${r.status === 'inactive' ? '<span class="ed-inactive">Inactive: Hidden From Visitors</span>' : ''}` : '';
+  b.innerHTML = `<strong>Admin</strong>${rec}<button class="btn" data-a="new">New Recipe</button>
+    <button class="btn" data-a="table" aria-pressed="${!!RCAdmin.editingTable}">${RCAdmin.editingTable ? 'Stop Editing Table' : 'Edit Table'}</button>
     <button class="btn" data-a="lock">Lock</button><span id="admin-status" class="admin-status" role="status"></span>`;
   document.body.appendChild(b); document.body.classList.add('is-admin');
 }
@@ -197,12 +201,12 @@ async function unlock() {
 let ed = null;  // { slug, isNew, meta, sections, raw }
 function afterRecipe(r) {
   if (!token()) return;
-  const h = document.querySelector('#recipe .rhead h1'); if (!h || document.getElementById('ed-open')) return;
-  h.insertAdjacentHTML('afterend', `<p class="ed-bar"><button class="btn primary" id="ed-open" data-slug="${esc(r.slug)}">Edit recipe</button>${r.updated ? ` <span class="ed-date">Last modified ${esc(r.updated)}</span>` : ''}${r.status === 'inactive' ? ' <span class="ed-inactive">Inactive: hidden from visitors</span>' : ''}</p>`);
+  const h = document.querySelector('#recipe .rhead h1'); if (!h || document.querySelector('#recipe .ed-complete')) return;
+  barRecipe = r.slug; bar();
   // admin-only Complete / Incomplete tag beside the method tags
   const chip = `<span class="ed-complete ${r.complete ? 'yes' : 'no'}" data-slug="${esc(r.slug)}" role="button" tabindex="0" title="Click to change">${r.complete ? 'Complete' : 'Incomplete'}</span>`;
   const tags = document.querySelector('#recipe .rhead .tags');
-  if (tags) tags.insertAdjacentHTML('beforeend', chip); else document.querySelector('#recipe .ed-bar').insertAdjacentHTML('afterend', `<div class="tags">${chip}</div>`);
+  if (tags) tags.insertAdjacentHTML('beforeend', chip); else h.insertAdjacentHTML('afterend', `<div class="tags">${chip}</div>`);
 }
 function paintChip(r) {
   const c = document.querySelector(`#recipe .ed-complete[data-slug="${CSS.escape(r.slug)}"]`); if (!c) return;
@@ -467,6 +471,7 @@ function todoDel(i) {
 // ---------- wiring ----------
 // pages owned by the admin: #admin (unlock), #new-recipe, #edit/<slug>. Called by app.js route().
 function adminRoute(slug) {
+  if (barRecipe && slug !== barRecipe) { barRecipe = null; bar(); }  // left the recipe page: its buttons leave the bar
   if (slug !== 'admin' && slug !== 'new-recipe' && !slug.startsWith('edit/')) return false;
   $('home').hidden = $('page').hidden = $('analytics').hidden = true; $('recipe').hidden = false; scrollTo(0, 0);
   if (!token()) unlockPanel();

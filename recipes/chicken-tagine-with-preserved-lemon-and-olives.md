@@ -32,7 +32,7 @@ format: legacy
 - Olive Oil
 - Saffron Water (Optional)
 
-### Tagine
+### Ingredients
 
 - [carb] Couscous
 - [carb] Bread

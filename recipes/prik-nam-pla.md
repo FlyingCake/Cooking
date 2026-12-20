@@ -9,7 +9,7 @@ country: Thailand
 methods:
 - No-Cook
 type: Condiment
-complete: false
+complete: true
 photo: prik-nam-pla-dish.jpg
 format: legacy
 ---

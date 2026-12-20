@@ -160,8 +160,11 @@ function renderRecipe(r) {
     r.influences && r.influences.length && `Influences: ${r.influences.join(', ')}`,
     r.type, (r.proteins || []).join(', '), (r.tags || []).join(', ')].filter(Boolean);
   const sec = s => {
-    const body = s.groups.map(g => {
-      const head = g.name ? `<h3>${inline(g.name)}</h3>` : '';
+    // a section that starts straight with a named group shows no section title of its own
+    const noTitle = !!s.groups[0]?.name;
+    const btn = s.name === 'Ingredients' ? '<button class="btn" id="copy-list">Copy shopping list</button>' : '';
+    const body = s.groups.map((g, gi) => {
+      const head = g.name ? `<h3>${inline(g.name)}${noTitle && gi === 0 ? btn : ''}</h3>` : '';
       const lis = g.items.filter(i => i.k === 'li'), steps = g.items.filter(i => i.k === 'step');
       const ps = g.items.filter(i => i.k === 'p'), imgs = g.items.filter(i => i.k === 'img');
       let h = head;
@@ -172,8 +175,7 @@ function renderRecipe(r) {
       if (imgs.length) h += `<div class="pics">${imgs.map(i => `<img loading="lazy" src="images/${esc(i.t)}" alt="${esc(r.title)}">`).join('')}</div>`;
       return h;
     }).join('');
-    const btn = s.name === 'Ingredients' ? '<button class="btn" id="copy-list">Copy shopping list</button>' : '';
-    return `<section class="sec"><h2>${esc(s.name || 'Recipe')}${btn}</h2>${body}</section>`;
+    return `<section class="sec">${noTitle ? '' : `<h2>${esc(s.name || 'Recipe')}${btn}</h2>`}${body}</section>`;
   };
   const ing = r.sections.filter(s => s.name === 'Ingredients');
   // skip sections with nothing in them (empty Notes, Sources, Pictures...)

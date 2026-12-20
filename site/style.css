@@ -87,6 +87,7 @@ table.dt .yes{font-weight:700;color:var(--accent)}
 .notice{background:var(--chip);border-left:4px solid var(--accent);padding:10px 14px;border-radius:6px;font-size:14px;margin:0 0 18px}
 .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px}
 @media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr);gap:8px}}
+.sec>h3:first-child{margin-top:0;display:flex;justify-content:space-between;align-items:center;gap:10px}
 .sec h2{font-size:24px;margin:0 0 10px;display:flex;justify-content:space-between;align-items:center;gap:10px}
 .sec h3{font-size:24px;margin:22px 0 10px;font-weight:700}
 .sec + .sec{margin-top:28px}

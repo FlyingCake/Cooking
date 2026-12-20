@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Thigh
-complete: false
+complete: true
 photo: chicken-adobo-dish.jpg
 format: current
 ---

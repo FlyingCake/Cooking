@@ -30,7 +30,7 @@ format: legacy
 
 ## Notes
 
-- Pretty spicy.
+- It's pretty spicy.
 
 ## Pictures
 

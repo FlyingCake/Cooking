@@ -49,6 +49,7 @@ def parse(path):
     meta['sections'] = sections
     meta['proteins'] = proteins_of(meta)
     meta['protein_groups'] = protein_groups(meta)
+    meta['vegetables'] = vegetables_of(meta)
     meta['slug'] = os.path.splitext(os.path.basename(path))[0]
     meta['sections'] = sections
     return meta
@@ -126,6 +127,35 @@ def protein_groups(r):
                 if line and line not in groups: groups.append(line)
     # a line whose options are all covered by another line adds nothing ("Chicken" + "Chicken Bones / Chicken Fat")
     return groups
+
+# Vegetables filter: any ingredient line (any colour) whose text names the vegetable, plural included.
+# "Onion" never counts green onions or spring onions.
+VEG_WORDS = [
+    ('Onion', r'(?<!green )(?<!spring )\bonions?\b'),
+    ('Carrot', r'\bcarrots?\b'),
+    ('Bell Pepper', r'\bbell peppers?\b'),
+    ('Tomato', r'\btomato(e?s)?\b'),
+    ('Cucumber', r'\bcucumbers?\b'),
+    ('Jalapeño', r'\bjalape[ñn]os?\b'),
+    ('Lettuce', r'\blettuces?\b'),
+    ('Celery', r'\bcelery\b'),
+    ('Mushroom', r'\bmushrooms?\b'),
+    ('Avocado', r'\bavocados?\b'),
+    ('Bean Sprouts', r'\bbean ?sprouts?\b'),
+    ('Zucchini', r'\bzucchinis?\b'),
+    ('Sweet Potatoes', r'\bsweet potato(e?s)?\b'),
+]
+def vegetables_of(r):
+    found = []
+    for s in r['sections']:
+        if s['name'] != 'Ingredients': continue
+        for g in s['groups']:
+            for i in g['items']:
+                if i['k'] != 'li': continue
+                t = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', i['t']).lower()
+                for tag, pat in VEG_WORDS:
+                    if tag not in found and re.search(pat, t): found.append(tag)
+    return [tag for tag, _ in VEG_WORDS if tag in found]
 
 def proteins_of(r):
     """Every protein the recipe can use (for the filter): all options of all lines."""

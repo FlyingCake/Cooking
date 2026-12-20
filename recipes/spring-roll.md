@@ -30,6 +30,10 @@ format: legacy
 - [produce] Cilantro
 - [produce] Lime
 
+### Side
+
+- Thai Peanut Sauce
+
 ## Related Recipes
 
 - [Thai Peanut Sauce (น้ำจิ้มถั่วลิสง)](thai-peanut-sauce.md)

@@ -51,7 +51,7 @@ format: legacy
 
 ### Optional
 
-- [produce] Sweet Potatoes
+- [produce] Sweet Potatoes (Grated)
 - [produce] Peas
 
 ## Instructions
@@ -65,7 +65,7 @@ format: legacy
 7. Add the vegetable seasoning (1-2 tablespoons).
 8. Add the xawaash (1-2 tablespoons).
 9. Add the chicken back.
-10. Add the carrots.
+10. Add the carrots and sweet potatoes (if using).
 11. Add a bit of water and cook for 20-30 minutes.
 12. Add 1-2 cups of boiling water.
 13. Drain the rice and add to the pot.

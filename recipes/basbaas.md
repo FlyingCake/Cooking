@@ -8,7 +8,7 @@ methods: [No-Cook]
 region: Sub-Saharan African
 country: Somalia
 type: Sauce
-complete: false
+complete: true
 format: current
 status: active
 ---

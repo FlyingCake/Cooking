@@ -70,7 +70,7 @@ table.dt .yes{font-weight:700;color:light-dark(#2e8b3e,#6fd07f)}
 .rhead .rphoto{image-rendering:pixelated;float:right;width:200px;aspect-ratio:1;object-fit:cover;border-radius:12px;margin:0 0 0 24px}
 @media (max-width:640px){.rhead .rphoto{display:none}}
 .rhead h1{font-size:clamp(32px,5vw,48px);font-weight:800;margin:0 0 6px}
-.rhead h1 .native{display:block;font-weight:500;color:var(--soft)}
+.rhead h1 .native{display:block;font-weight:500;color:var(--soft);line-height:1.6;padding-top:.08em}  /* tall marks (Thai, Hindi, Arabic) need room above */
 .variants{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:2px 0 10px}
 .variants span{font-weight:600;color:var(--soft);font-size:14px;margin-right:4px}
 .variants a{text-decoration:none;border:1.5px solid var(--accent);color:var(--accent);border-radius:18px;padding:6px 14px;font-weight:700;font-size:14px;min-height:36px}

@@ -16,6 +16,7 @@ cut: Any
 complete: false
 photo: chicken-tfaya-tagine-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

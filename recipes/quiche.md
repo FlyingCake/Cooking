@@ -8,6 +8,8 @@ country: France
 style: Lorraine
 methods:
 - Oven
+tags:
+- Pie
 type: Breakfast
 meat: Egg
 complete: false

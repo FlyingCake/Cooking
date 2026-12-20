@@ -10,6 +10,8 @@ style: Québécois
 methods:
 - Stovetop
 - Oven
+tags:
+- Pie
 type: Dish
 meat: Pork
 complete: false

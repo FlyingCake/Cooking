@@ -8,7 +8,7 @@ country: Lebanon
 methods:
 - Oven
 type: Salad
-highlight: false
+complete: false
 photo: fattoush-dish.jpg
 format: legacy
 ---

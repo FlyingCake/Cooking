@@ -12,7 +12,7 @@ methods:
 type: Dish
 meat: Chicken
 cut: Thigh
-highlight: false
+complete: false
 photo: teriyaki-chicken-baked-dish.jpg
 format: legacy
 ---

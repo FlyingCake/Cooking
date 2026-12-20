@@ -7,7 +7,7 @@ country: France
 methods:
 - No-Cook
 type: Dressing
-highlight: false
+complete: false
 photo: dijon-vinaigrette-dish.jpg
 format: legacy
 ---

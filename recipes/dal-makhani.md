@@ -12,7 +12,7 @@ methods:
 tags:
 - Curry
 type: Dish
-highlight: false
+complete: true
 photo: dal-makhani-dish.jpg
 format: current
 ---

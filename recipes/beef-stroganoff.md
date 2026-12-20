@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Beef
 cut: Cubes
-highlight: false
+complete: false
 photo: beef-stroganoff-dish.jpg
 format: legacy
 ---

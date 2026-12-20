@@ -11,7 +11,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Pepperoni
-highlight: true
+complete: false
 photo: pepperoni-pizza-dish.jpg
 format: legacy
 ---

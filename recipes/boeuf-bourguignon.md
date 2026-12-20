@@ -14,7 +14,7 @@ tags:
 type: Dish
 meat: Beef
 cut: Beef Cubes
-highlight: false
+complete: false
 photo: boeuf-bourguignon-dish.jpg
 format: legacy
 ---

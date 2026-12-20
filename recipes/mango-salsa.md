@@ -8,7 +8,7 @@ influences: [Mexico]
 methods:
 - No-Cook
 type: Side
-highlight: false
+complete: false
 photo: mango-salsa-dish.jpg
 format: legacy
 ---

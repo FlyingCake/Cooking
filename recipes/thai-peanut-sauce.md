@@ -8,7 +8,7 @@ country: Thailand
 methods:
 - Stovetop
 type: Sauce
-highlight: false
+complete: false
 photo: thai-peanut-sauce-dish.jpg
 format: legacy
 ---

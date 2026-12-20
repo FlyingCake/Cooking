@@ -13,7 +13,7 @@ type: Dish
 meat: Chicken
 alternative: Shrimp
 cut: Any
-highlight: true
+complete: false
 photo: pad-thai-dish.jpg
 format: legacy
 ---

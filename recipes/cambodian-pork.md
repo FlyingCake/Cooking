@@ -12,7 +12,7 @@ type: Dish
 meat: Pork
 alternative: Beef
 cut: Ground Pork
-highlight: false
+complete: false
 photo: cambodian-pork-dish.jpg
 format: legacy
 ---

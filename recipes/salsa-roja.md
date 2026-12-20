@@ -8,7 +8,7 @@ country: Mexico
 methods:
 - Stovetop
 type: Condiment
-highlight: false
+complete: false
 photo: salsa-roja-dish.jpg
 format: legacy
 ---

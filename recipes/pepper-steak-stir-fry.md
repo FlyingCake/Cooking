@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Beef
 cut: Steak
-highlight: false
+complete: false
 photo: pepper-steak-stir-fry-dish.jpg
 format: legacy
 ---

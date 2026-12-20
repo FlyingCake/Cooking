@@ -14,7 +14,7 @@ type: Dish
 meat: Beef
 alternative: Chicken
 cut: Chuck
-highlight: false
+complete: false
 photo: massaman-curry-dish.jpg
 format: current
 ---

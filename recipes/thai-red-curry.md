@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Thigh
-highlight: true
+complete: true
 photo: thai-red-curry-dish.jpg
 format: current
 ---

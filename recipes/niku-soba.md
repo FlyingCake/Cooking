@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Beef
 cut: Any
-highlight: false
+complete: false
 photo: niku-soba-dish.jpg
 format: legacy
 ---

@@ -13,7 +13,7 @@ type: Dish
 meat: Beef
 alternative: Lamb
 cut: Ground Beef / Ground Lamb
-highlight: false
+complete: true
 photo: keema-matar-dish.jpg
 format: current
 ---

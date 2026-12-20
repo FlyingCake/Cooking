@@ -8,7 +8,7 @@ country: Lebanon
 methods:
 - No-Cook
 type: Side
-highlight: false
+complete: false
 photo: tabbouleh-dish.jpg
 format: legacy
 ---

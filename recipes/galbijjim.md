@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Beef
 cut: Beef Short Ribs (English-Style)
-highlight: true
+complete: false
 photo: galbijjim-dish.jpg
 format: legacy
 ---

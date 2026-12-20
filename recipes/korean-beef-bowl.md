@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Beef
 cut: Ground Beef
-highlight: false
+complete: false
 photo: korean-beef-bowl-dish.jpg
 format: current
 ---

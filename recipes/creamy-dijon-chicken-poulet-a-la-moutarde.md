@@ -10,7 +10,7 @@ methods:
 - Stovetop
 type: Dish
 meat: Chicken
-highlight: false
+complete: false
 photo: creamy-dijon-chicken-poulet-a-la-moutarde-dish.jpg
 format: current
 ---

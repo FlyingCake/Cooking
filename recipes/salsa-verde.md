@@ -9,7 +9,7 @@ methods:
 - Stovetop
 - Oven
 type: Condiment
-highlight: false
+complete: false
 photo: salsa-verde-dish.jpg
 format: legacy
 ---

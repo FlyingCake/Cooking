@@ -7,7 +7,7 @@ country: United States
 methods:
 - No-Cook
 type: Condiment
-highlight: false
+complete: false
 photo: big-mac-sauce-dish.jpg
 format: legacy
 ---

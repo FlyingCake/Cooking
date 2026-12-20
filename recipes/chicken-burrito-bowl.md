@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: false
+complete: false
 photo: chicken-burrito-bowl-dish.jpg
 format: legacy
 ---

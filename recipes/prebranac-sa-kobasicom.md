@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Pork
 cut: Sausage
-highlight: false
+complete: false
 photo: prebranac-sa-kobasicom-dish.jpg
 format: legacy
 ---

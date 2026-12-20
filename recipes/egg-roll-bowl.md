@@ -13,7 +13,7 @@ type: Dish
 meat: Pork
 alternative: Beef
 cut: Ground Pork
-highlight: false
+complete: false
 photo: egg-roll-bowl-dish.jpg
 format: legacy
 status: inactive

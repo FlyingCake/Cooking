@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Ground Pork
-highlight: false
+complete: false
 photo: asian-pork-patties-dish.jpg
 format: legacy
 status: inactive

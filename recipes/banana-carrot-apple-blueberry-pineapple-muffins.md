@@ -7,7 +7,7 @@ country: United States
 methods:
 - Oven
 type: Dessert
-highlight: false
+complete: false
 photo: banana-carrot-apple-blueberry-pineapple-muffins-dish.jpg
 format: legacy
 ---

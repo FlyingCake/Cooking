@@ -11,7 +11,7 @@ tags:
 - Pasta
 type: Dish
 meat: Shrimp
-highlight: false
+complete: false
 photo: shrimp-scampi-pasta-dish.jpg
 format: legacy
 ---

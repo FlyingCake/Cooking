@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Thigh / Breast
-highlight: false
+complete: false
 photo: pesto-pasta-dish.jpg
 format: legacy
 ---

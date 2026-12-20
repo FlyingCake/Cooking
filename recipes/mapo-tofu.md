@@ -12,7 +12,7 @@ type: Dish
 meat: Pork / Tofu
 alternative: Beef
 cut: Ground Pork
-highlight: false
+complete: false
 photo: mapo-tofu-dish.jpg
 format: current
 ---

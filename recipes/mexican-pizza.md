@@ -12,7 +12,7 @@ methods:
 type: Dish
 meat: Beef
 cut: Ground Beef
-highlight: true
+complete: false
 photo: mexican-pizza-dish.jpg
 format: legacy
 ---

@@ -9,7 +9,7 @@ const TOKEN_KEY = 'rc-admin-token';
 const TYPES = ['Dish', 'Side', 'Salad', 'Sauce', 'Condiment', 'Dressing', 'Broth', 'Base', 'Spice Blend', 'Bread', 'Breakfast', 'Appetizer', 'Dessert', 'Dip'];
 const COLOURS = [['protein', 'Protein (red)'], ['carb', 'Carb (orange)'], ['produce', 'Produce (green)'], ['', 'Pantry (purple)']];
 const KEY_ORDER = ['title', 'native', 'also_known_as', 'variant', 'description', 'servings', 'yield', 'methods', 'region', 'country', 'style',
-  'influences', 'tags', 'type', 'meat', 'alternative', 'cut', 'highlight', 'format', 'status'];
+  'influences', 'tags', 'type', 'meat', 'alternative', 'cut', 'complete', 'format', 'status'];
 const token = () => localStorage.getItem(TOKEN_KEY);
 
 // ---------- GitHub API ----------
@@ -199,14 +199,14 @@ async function openEditor(slug) {
   } catch (e) { m.innerHTML = `<p class="ed-msg err">Could not open the file: ${esc(e.message)}</p>`; }
 }
 function newRecipe() {
-  ed = { slug: '', isNew: true, fm: 'format: current\nstatus: active', meta: { ...pickMeta({}), highlight: false },
+  ed = { slug: '', isNew: true, fm: 'format: current\nstatus: active', meta: { ...pickMeta({}), complete: false },
     sections: [{ name: 'Ingredients', groups: [{ name: '', items: [{ k: 'li', t: '' }] }] }, { name: 'Instructions', groups: [{ name: '', items: [{ k: 'step', t: '' }] }] },
       { name: 'Notes', groups: [{ name: '', items: [{ k: 'li', t: '', keep: true }] }] }, { name: 'Sources', groups: [{ name: '', items: [{ k: 'li', t: '', keep: true }] }] }] };
   renderEditor();
 }
 const pickMeta = r => ({ title: r.title || '', native: r.native || '', also_known_as: r.also_known_as || [], variant: r.variant || '', description: r.description || '',
   servings: r.servings || '', yield: r.yield || '', methods: r.methods || [], country: r.country || '', style: r.style || '', influences: r.influences || [], tags: r.tags || [],
-  type: r.type || '', highlight: !!r.highlight, status: r.status || 'active' });
+  type: r.type || '', complete: !!r.complete, status: r.status || 'active' });
 
 function field(label, key, value, opts = {}) {
   const v = Array.isArray(value) ? value.join(', ') : value ?? '';
@@ -252,7 +252,7 @@ function renderEditor() {
       ${field('Country', 'country', M.country, { list: 'ed-countries' })}
       <label class="ed-f"><span>Region</span><input value="${esc(RC.regionOfCountry[M.country] || '')}" disabled id="ed-region"></label>
       ${field('Style', 'style', M.style, { ph: 'Optional: Sichuan, Cajun…' })}
-      <label class="ed-f ed-check"><input type="checkbox" data-m="highlight"${M.highlight ? ' checked' : ''}><span>Highlight</span></label>
+      <label class="ed-f ed-check"><input type="checkbox" data-m="complete"${M.complete ? ' checked' : ''}><span>Complete</span></label>
     </div>
     <h2>Tags</h2>
     ${tagEditor('Cooking methods', 'methods', M.methods, 'ed-methods')}
@@ -304,8 +304,8 @@ async function saveRecipe() {
   try {
     if (ed.isNew && (RC.allRecipes.some(r => r.slug === slug) || await fileExists(`recipes/${slug}.md`))) throw new Error(`a recipe file named ${slug}.md already exists`);
     let fm = ed.isNew ? ed.fm : splitFile(await readFile(`recipes/${slug}.md`)).fm;  // re-read so nothing changed since opening is lost
-    const vals = { ...M, region: RC.regionOfCountry[M.country], also_known_as: list(M.also_known_as), highlight: !!M.highlight };
-    const O = ed.orig ? { ...ed.orig, region: RC.regionOfCountry[ed.orig.country], also_known_as: list(ed.orig.also_known_as), highlight: !!ed.orig.highlight } : {};
+    const vals = { ...M, region: RC.regionOfCountry[M.country], also_known_as: list(M.also_known_as), complete: !!M.complete };
+    const O = ed.orig ? { ...ed.orig, region: RC.regionOfCountry[ed.orig.country], also_known_as: list(ed.orig.also_known_as), complete: !!ed.orig.complete } : {};
     for (const k of KEY_ORDER) if (k in vals && JSON.stringify(vals[k]) !== JSON.stringify(O[k])) fm = setMeta(fm, k, k === 'status' && vals[k] === 'active' && !/^status:/m.test(fm) ? '' : vals[k]);
     const content = `---\n${fm}\n---\n${writeBody(ed.sections)}`;
     const sha = await commitFiles([{ path: `recipes/${slug}.md`, content }], `${ed.isNew ? 'Add' : 'Edit'} ${M.title} (from the site)`);
@@ -331,18 +331,18 @@ function editTable(rows) {
   return `<div class="te-bar"><button class="btn primary" data-a="te-save"${n ? '' : ' disabled'}>Save ${n || ''} change${n === 1 ? '' : 's'}</button>
     <button class="btn ghost" data-a="te-cancel">Discard changes</button><span class="te-note">Protein comes from the red ingredient lines and Region from the country, so edit those in the recipe.</span></div>
     <datalist id="te-countries">${countries.map(c => `<option value="${esc(c)}">`).join('')}</datalist>
-    <div class="tablewrap"><table class="dt te"><thead><tr><th>Dish</th><th>Variation</th><th>Original</th><th>Protein</th><th>Region</th><th>Country</th><th>Style</th><th>Influences</th><th>Type</th><th>Highlight</th><th>Status</th></tr></thead><tbody>
+    <div class="tablewrap"><table class="dt te"><thead><tr><th>Dish</th><th>Variation</th><th>Original</th><th>Protein</th><th>Region</th><th>Country</th><th>Style</th><th>Influences</th><th>Type</th><th>Complete</th><th>Status</th></tr></thead><tbody>
     ${rows.map(r => `<tr class="${tableEdits[r.slug] ? 'dirty' : ''}${r.status === 'inactive' ? ' inactive' : ''}"><td>${inp(r, 'title', 28)}</td><td>${inp(r, 'variant', 10)}</td><td>${inp(r, 'native', 14)}</td>
       <td class="ro">${esc((r.proteins || []).join(', ') || '—')}</td><td class="ro">${esc(RC.regionOfCountry[v(r, 'country')] || '—')}</td>
       <td>${inp(r, 'country', 14)}</td><td>${inp(r, 'style', 10)}</td><td>${inp(r, 'influences', 16)}</td><td>${sel(r, 'type', TYPES)}</td>
-      <td><input type="checkbox" data-te="${esc(r.slug)}" data-k="highlight"${v(r, 'highlight') ? ' checked' : ''} aria-label="Highlight"></td>
+      <td><input type="checkbox" data-te="${esc(r.slug)}" data-k="complete"${v(r, 'complete') ? ' checked' : ''} aria-label="Complete"></td>
       <td>${sel(r, 'status', ['active', 'inactive'])}</td></tr>`).join('')}</tbody></table></div>`;
 }
 function tableInput(el) {
   const slug = el.dataset.te, k = el.dataset.k, r = RC.allRecipes.find(x => x.slug === slug);
   let val = el.type === 'checkbox' ? el.checked : el.value;
   if (k === 'influences') val = list(val);
-  const orig = k === 'status' ? (r.status || 'active') : k === 'highlight' ? !!r.highlight : r[k] ?? (k === 'influences' ? [] : '');
+  const orig = k === 'status' ? (r.status || 'active') : k === 'complete' ? !!r.complete : r[k] ?? (k === 'influences' ? [] : '');
   const same = JSON.stringify(orig) === JSON.stringify(val);
   if (same) { if (tableEdits[slug]) { delete tableEdits[slug][k]; if (!Object.keys(tableEdits[slug]).length) delete tableEdits[slug]; } }
   else (tableEdits[slug] ??= {})[k] = val;

@@ -15,7 +15,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: true
+complete: false
 photo: thai-chicken-rice-dish.jpg
 format: legacy
 ---

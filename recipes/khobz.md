@@ -8,7 +8,7 @@ country: Morocco
 methods:
 - Oven
 type: Bread
-highlight: false
+complete: false
 photo: khobz-dish.jpg
 format: legacy
 ---

@@ -8,7 +8,7 @@ country: Mexico
 methods:
 - No-Cook
 type: Side
-highlight: false
+complete: false
 photo: pico-de-gallo-dish.jpg
 format: legacy
 ---

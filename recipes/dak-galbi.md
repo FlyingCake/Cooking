@@ -11,7 +11,7 @@ methods:
 type: Dish
 meat: Chicken
 cut: Thigh
-highlight: false
+complete: false
 photo: dak-galbi-dish.jpg
 format: legacy
 ---

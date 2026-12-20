@@ -9,7 +9,7 @@ country: Country
 style: Regional Style   # optional, remove if not needed
 type: Dish
 meat: Chicken
-highlight: false
+complete: false
 format: current
 status: active
 ---

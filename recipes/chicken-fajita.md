@@ -12,7 +12,7 @@ methods:
 type: Dish
 meat: Chicken
 cut: Thigh / Breast
-highlight: false
+complete: false
 photo: chicken-fajita-dish.jpg
 format: current
 status: inactive

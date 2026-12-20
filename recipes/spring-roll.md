@@ -11,7 +11,7 @@ methods:
 type: Side
 meat: Shrimp
 cut: Shrimp
-highlight: true
+complete: false
 photo: spring-roll-dish.jpg
 format: legacy
 ---

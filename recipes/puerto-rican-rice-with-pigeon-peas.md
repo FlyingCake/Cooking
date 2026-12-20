@@ -12,7 +12,7 @@ tags:
 type: Side
 meat: Pork
 cut: Bacon
-highlight: false
+complete: false
 photo: puerto-rican-rice-with-pigeon-peas-dish.jpg
 format: legacy
 ---

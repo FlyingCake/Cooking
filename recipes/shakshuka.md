@@ -9,7 +9,7 @@ methods:
 - Stovetop
 type: Dish
 meat: Egg
-highlight: false
+complete: false
 photo: shakshuka-dish.jpg
 format: legacy
 ---

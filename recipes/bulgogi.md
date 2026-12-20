@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Beef
 cut: Any
-highlight: false
+complete: false
 photo: bulgogi-dish.jpg
 format: legacy
 ---

@@ -8,7 +8,7 @@ country: Japan
 methods:
 - Stovetop
 type: Dressing
-highlight: true
+complete: false
 photo: japanese-sesame-dressing-dish.jpg
 format: legacy
 ---

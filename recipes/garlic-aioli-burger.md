@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Beef
 cut: Ground Beef
-highlight: false
+complete: false
 photo: garlic-aioli-burger-dish.jpg
 format: legacy
 ---

@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: false
+complete: false
 photo: chicken-salad-croissant-dish.jpg
 format: legacy
 ---

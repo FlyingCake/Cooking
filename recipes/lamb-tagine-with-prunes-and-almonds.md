@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Lamb
 cut: Any
-highlight: false
+complete: false
 photo: lamb-tagine-with-prunes-and-almonds-dish.jpg
 format: legacy
 ---

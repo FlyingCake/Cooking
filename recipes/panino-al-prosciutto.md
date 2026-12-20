@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Prosciutto
-highlight: false
+complete: false
 photo: panino-al-prosciutto-dish.jpg
 format: legacy
 ---

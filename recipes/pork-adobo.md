@@ -11,7 +11,7 @@ tags:
 - Stew
 type: Dish
 meat: Pork
-highlight: true
+complete: false
 photo: pork-adobo-dish.jpg
 format: legacy
 ---

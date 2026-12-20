@@ -11,7 +11,7 @@ methods:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: false
+complete: false
 photo: chicken-a-la-king-dish.jpg
 format: legacy
 status: inactive

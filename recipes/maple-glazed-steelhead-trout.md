@@ -8,7 +8,7 @@ methods:
 - Stovetop
 type: Dish
 meat: Trout
-highlight: false
+complete: false
 photo: maple-glazed-steelhead-trout-dish.jpg
 format: legacy
 ---

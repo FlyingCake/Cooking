@@ -10,7 +10,7 @@ tags:
 - Rice Dish
 type: Dish
 meat: Tofu
-highlight: false
+complete: false
 photo: mango-coconut-tofu-bowl-dish.jpg
 format: legacy
 ---

@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Lamb
 cut: Lamb Leg
-highlight: false
+complete: false
 photo: greek-lamb-roast-dish.jpg
 format: legacy
 ---

@@ -15,7 +15,7 @@ type: Dish
 meat: Beef
 alternative: Pork
 cut: Ground Beef
-highlight: true
+complete: false
 photo: thai-basil-stir-fry-dish.jpg
 format: legacy
 ---

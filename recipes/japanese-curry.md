@@ -14,7 +14,7 @@ type: Dish
 meat: Beef
 alternative: Chicken
 cut: Any
-highlight: false
+complete: false
 photo: japanese-curry-dish.jpg
 format: legacy
 ---

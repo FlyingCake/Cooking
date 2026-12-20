@@ -8,7 +8,7 @@ influences: [Morocco]
 methods:
 - No-Cook
 type: Salad
-highlight: false
+complete: false
 photo: couscous-salad-with-feta-dish.jpg
 format: legacy
 ---

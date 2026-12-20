@@ -12,7 +12,7 @@ methods:
 type: Dish
 meat: Chicken
 cut: Whole Cooked Chicken /Thigh / Breast
-highlight: false
+complete: false
 photo: poulet-divan-moms-classic-dish.jpg
 format: legacy
 ---

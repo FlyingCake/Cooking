@@ -8,7 +8,7 @@ country: Italy
 methods:
 - Oven
 type: Appetizer
-highlight: false
+complete: false
 photo: bruschetta-dish.jpg
 format: legacy
 ---

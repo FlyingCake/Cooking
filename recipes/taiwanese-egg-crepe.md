@@ -11,7 +11,7 @@ methods:
 - Stovetop
 type: Breakfast
 meat: Egg
-highlight: false
+complete: false
 photo: taiwanese-egg-crepe-dish.jpg
 format: legacy
 ---

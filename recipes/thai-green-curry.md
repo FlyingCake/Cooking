@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: false
+complete: true
 photo: thai-green-curry-dish.jpg
 format: current
 ---

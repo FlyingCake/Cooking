@@ -8,7 +8,7 @@ country: Japan
 methods:
 - No-Cook
 type: Side
-highlight: false
+complete: false
 photo: japanese-cucumber-salad-dish.jpg
 format: legacy
 ---

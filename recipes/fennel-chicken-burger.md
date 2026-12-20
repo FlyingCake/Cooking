@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Chicken
 cut: Thigh
-highlight: false
+complete: false
 photo: fennel-chicken-burger-dish.jpg
 format: legacy
 ---

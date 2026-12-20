@@ -9,7 +9,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Ground Pork
-highlight: false
+complete: false
 photo: meatloaf-dish.jpg
 format: legacy
 ---

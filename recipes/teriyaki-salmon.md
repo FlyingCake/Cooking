@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Salmon
 cut: Salmon
-highlight: false
+complete: false
 photo: teriyaki-salmon-dish.jpg
 format: legacy
 ---

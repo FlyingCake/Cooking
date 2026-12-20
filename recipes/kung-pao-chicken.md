@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: true
+complete: false
 photo: kung-pao-chicken-dish.jpg
 format: legacy
 ---

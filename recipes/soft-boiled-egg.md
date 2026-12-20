@@ -8,7 +8,7 @@ methods:
 - Stovetop
 type: Side
 meat: Egg
-highlight: false
+complete: false
 photo: soft-boiled-egg-dish.jpg
 format: legacy
 ---

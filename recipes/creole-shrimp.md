@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Shrimp
 cut: Shrimp
-highlight: false
+complete: false
 photo: creole-shrimp-dish.jpg
 format: legacy
 ---

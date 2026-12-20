@@ -14,7 +14,7 @@ type: Dish
 meat: Chicken
 alternative: Shrimp
 cut: Any
-highlight: true
+complete: false
 photo: pad-thai-western-dish.jpg
 format: legacy
 ---

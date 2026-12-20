@@ -10,7 +10,7 @@ country: South Korea
 methods:
 - Stovetop
 type: Broth
-highlight: false
+complete: false
 photo: korean-dried-anchovy-broth-dish.jpg
 format: legacy
 ---

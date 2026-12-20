@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: false
+complete: false
 photo: chicken-tagine-with-onions-and-dried-fruits-dish.jpg
 format: legacy
 ---

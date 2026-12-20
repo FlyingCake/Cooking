@@ -22,7 +22,7 @@ type: Dish                        # Dish, Side, Salad, Sauce, Condiment, Dressin
 meat: Lamb                        # no longer shown: the site's Protein tags come from the red [protein] ingredient lines
 alternative: Goat                 # optional: alternative protein
 cut: Lamb Shoulder                # optional: cut used
-highlight: false                  # true = favourite
+complete: false                   # true = reviewed, complete recipe (shown as a green Yes)
 # photo: <slug>-1.jpg           # optional: header photo from recipes/images/
 format: current                   # current = follows this guide; legacy = older recipe still to update
 status: active                    # active (shown on the site, the default) or inactive (hidden: incomplete or not in use)

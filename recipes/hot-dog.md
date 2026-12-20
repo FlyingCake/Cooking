@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Sausage
-highlight: false
+complete: false
 photo: hot-dog-dish.jpg
 format: legacy
 ---

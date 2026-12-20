@@ -9,7 +9,7 @@ methods:
 - Stovetop
 type: Dish
 meat: Tofu
-highlight: false
+complete: false
 photo: chili-garlic-tofu-dish.jpg
 format: legacy
 ---

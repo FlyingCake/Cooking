@@ -10,7 +10,7 @@ methods:
 - Stovetop
 - Oven
 type: Side
-highlight: false
+complete: false
 photo: gratin-dauphinois-dish.jpg
 format: legacy
 ---

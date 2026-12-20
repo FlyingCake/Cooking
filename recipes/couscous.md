@@ -8,7 +8,7 @@ country: Morocco
 methods:
 - Stovetop
 type: Side
-highlight: false
+complete: false
 photo: couscous-dish.jpg
 format: legacy
 ---

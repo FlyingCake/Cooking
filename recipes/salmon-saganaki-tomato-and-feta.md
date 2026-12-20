@@ -10,7 +10,7 @@ methods:
 - Oven
 type: Dish
 meat: Salmon
-highlight: false
+complete: false
 photo: salmon-saganaki-tomato-and-feta-dish.jpg
 format: legacy
 ---

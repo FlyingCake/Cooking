@@ -14,7 +14,7 @@ tags:
 type: Dish
 meat: Duck
 cut: Any
-highlight: false
+complete: false
 photo: cassoulet-dish.jpg
 format: legacy
 status: inactive

@@ -8,7 +8,7 @@ country: Japan
 methods:
 - Stovetop
 type: Broth
-highlight: false
+complete: false
 photo: dashi-dish.jpg
 format: legacy
 ---

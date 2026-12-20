@@ -9,7 +9,7 @@ methods:
 - Grill
 type: Dish
 meat: Chicken
-highlight: false
+complete: false
 photo: chicken-burger-dish.jpg
 format: legacy
 ---

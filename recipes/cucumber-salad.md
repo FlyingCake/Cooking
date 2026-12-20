@@ -10,7 +10,7 @@ country: South Korea
 methods:
 - No-Cook
 type: Side
-highlight: false
+complete: false
 photo: cucumber-salad-dish.jpg
 format: legacy
 ---

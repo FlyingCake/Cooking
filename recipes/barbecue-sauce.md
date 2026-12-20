@@ -7,7 +7,7 @@ country: United States
 methods:
 - No-Cook
 type: Sauce
-highlight: false
+complete: false
 photo: barbecue-sauce-dish.jpg
 format: legacy
 ---

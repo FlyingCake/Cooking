@@ -11,7 +11,7 @@ methods:
 - Stovetop
 - Oven
 type: Side
-highlight: false
+complete: false
 photo: lebanese-spicy-potatoes-dish.jpg
 format: legacy
 ---

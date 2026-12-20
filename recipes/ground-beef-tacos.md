@@ -11,7 +11,7 @@ methods:
 type: Dish
 meat: Beef
 cut: Ground Beef
-highlight: true
+complete: false
 photo: ground-beef-tacos-dish.jpg
 format: legacy
 ---

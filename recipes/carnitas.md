@@ -11,7 +11,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Pork Picnic Shoulder
-highlight: false
+complete: false
 photo: carnitas-dish.jpg
 format: legacy
 ---

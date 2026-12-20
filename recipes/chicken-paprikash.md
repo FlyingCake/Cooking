@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Thigh
-highlight: true
+complete: false
 photo: chicken-paprikash-dish.jpg
 format: legacy
 ---

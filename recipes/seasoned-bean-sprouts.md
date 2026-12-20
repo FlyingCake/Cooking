@@ -10,7 +10,7 @@ country: South Korea
 methods:
 - Stovetop
 type: Side
-highlight: false
+complete: false
 photo: seasoned-bean-sprouts-dish.jpg
 format: legacy
 ---

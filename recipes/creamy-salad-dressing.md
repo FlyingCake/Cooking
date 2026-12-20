@@ -7,7 +7,7 @@ country: United States
 methods:
 - No-Cook
 type: Dressing
-highlight: false
+complete: false
 photo: creamy-salad-dressing-dish.jpg
 format: legacy
 ---

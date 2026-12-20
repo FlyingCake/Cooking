@@ -9,7 +9,7 @@ methods:
 - Stovetop
 - Pickling
 type: Side
-highlight: false
+complete: false
 photo: pickled-red-onions-dish.jpg
 format: legacy
 ---

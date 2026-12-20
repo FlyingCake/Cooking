@@ -11,7 +11,7 @@ type: Dish
 meat: Lamb
 alternative: Chicken
 cut: Sausage
-highlight: true
+complete: false
 photo: couscous-with-merguez-dish.jpg
 format: legacy
 ---

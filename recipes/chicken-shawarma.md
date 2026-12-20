@@ -12,7 +12,7 @@ methods:
 type: Dish
 meat: Chicken
 cut: Thigh / Breast
-highlight: false
+complete: false
 photo: chicken-shawarma-dish.jpg
 format: legacy
 ---

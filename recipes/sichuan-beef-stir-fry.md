@@ -14,7 +14,7 @@ tags:
 type: Dish
 meat: Beef
 cut: Round
-highlight: false
+complete: false
 photo: sichuan-beef-stir-fry-dish.jpg
 format: legacy
 ---

@@ -8,7 +8,7 @@ methods:
 - Stovetop
 type: Broth
 meat: Chicken
-highlight: false
+complete: false
 photo: chicken-stock-dish.jpg
 format: legacy
 ---

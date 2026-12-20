@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Chicken Leg
-highlight: true
+complete: false
 photo: red-braised-chicken-leg-dish.jpg
 format: legacy
 ---

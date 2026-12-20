@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: false
+complete: false
 photo: couscous-bidaoui-dish.jpg
 format: legacy
 status: inactive

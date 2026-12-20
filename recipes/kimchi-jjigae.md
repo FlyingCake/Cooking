@@ -14,7 +14,7 @@ type: Dish
 meat: Pork
 alternative: Chicken
 cut: Pork Belly
-highlight: false
+complete: false
 photo: kimchi-jjigae-dish.jpg
 format: legacy
 ---

@@ -9,7 +9,7 @@ methods:
 - No-Cook
 - Microwave
 type: Salad
-highlight: true
+complete: false
 photo: north-africanstyle-couscous-salad-with-feta-dish.jpg
 format: legacy
 ---

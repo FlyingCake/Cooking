@@ -15,7 +15,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Thigh / Breast
-highlight: false
+complete: false
 photo: oyakodon-ttukbaegi-dish.jpg
 format: current
 ---

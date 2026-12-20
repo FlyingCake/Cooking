@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Loin
-highlight: false
+complete: false
 photo: tonkatsu-dish.jpg
 format: legacy
 ---

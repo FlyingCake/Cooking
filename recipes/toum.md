@@ -8,7 +8,7 @@ country: Lebanon
 methods:
 - No-Cook
 type: Sauce
-highlight: false
+complete: false
 photo: toum-dish.jpg
 format: legacy
 ---

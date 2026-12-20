@@ -14,7 +14,7 @@ tags:
 type: Dish
 meat: Multi
 cut: Sausage / Chicken
-highlight: true
+complete: false
 photo: gumbo-dish.jpg
 format: legacy
 ---

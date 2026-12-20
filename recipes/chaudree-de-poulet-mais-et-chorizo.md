@@ -12,7 +12,7 @@ type: Dish
 meat: Chicken
 alternative: Pork
 cut: Any / Sausage
-highlight: false
+complete: false
 photo: chaudree-de-poulet-mais-et-chorizo-dish.jpg
 format: legacy
 ---

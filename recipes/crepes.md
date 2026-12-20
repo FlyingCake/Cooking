@@ -9,7 +9,7 @@ style: Breton
 methods:
 - Stovetop
 type: Breakfast
-highlight: false
+complete: false
 photo: crepes-dish.jpg
 format: legacy
 ---

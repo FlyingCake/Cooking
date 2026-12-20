@@ -12,7 +12,7 @@ type: Dish
 meat: Chicken
 alternative: Beef
 cut: Any
-highlight: false
+complete: false
 photo: neuros-yellow-curry-slow-cooker-dish.jpg
 format: legacy
 ---

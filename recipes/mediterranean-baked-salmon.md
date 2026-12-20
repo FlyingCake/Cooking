@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Salmon
 cut: Salmon
-highlight: false
+complete: false
 photo: mediterranean-baked-salmon-dish.jpg
 format: legacy
 ---

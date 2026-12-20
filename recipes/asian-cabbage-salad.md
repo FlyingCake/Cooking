@@ -8,7 +8,7 @@ influences: [China]
 methods:
 - No-Cook
 type: Salad
-highlight: false
+complete: false
 photo: asian-cabbage-salad-dish.jpg
 format: legacy
 ---

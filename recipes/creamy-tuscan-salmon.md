@@ -9,7 +9,7 @@ methods:
 - Stovetop
 type: Dish
 meat: Salmon
-highlight: false
+complete: false
 photo: creamy-tuscan-salmon-dish.jpg
 format: legacy
 ---

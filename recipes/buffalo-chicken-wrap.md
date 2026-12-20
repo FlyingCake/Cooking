@@ -9,7 +9,7 @@ methods:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: false
+complete: false
 photo: buffalo-chicken-wrap-dish.jpg
 format: legacy
 ---

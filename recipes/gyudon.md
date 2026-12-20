@@ -11,7 +11,7 @@ tags:
 - Rice Dish
 type: Dish
 meat: Beef
-highlight: false
+complete: false
 photo: gyudon-dish.jpg
 format: legacy
 ---

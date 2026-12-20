@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Ham
-highlight: false
+complete: false
 photo: ham-and-cauliflower-casserole-dish.jpg
 format: legacy
 ---

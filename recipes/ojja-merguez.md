@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Multi
 cut: Merguez Sausage
-highlight: false
+complete: false
 photo: ojja-merguez-dish.jpg
 format: legacy
 ---

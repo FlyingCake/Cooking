@@ -8,7 +8,7 @@ country: Italy
 methods:
 - Stovetop
 type: Side
-highlight: false
+complete: false
 photo: polenta-dish.jpg
 format: legacy
 ---

@@ -8,7 +8,7 @@ influences: [Mexico]
 methods:
 - No-Cook
 type: Condiment
-highlight: false
+complete: false
 photo: chipotle-mayo-dish.jpg
 format: legacy
 ---

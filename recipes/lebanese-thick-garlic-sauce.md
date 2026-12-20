@@ -8,7 +8,7 @@ country: Lebanon
 methods:
 - No-Cook
 type: Sauce
-highlight: false
+complete: false
 photo: lebanese-thick-garlic-sauce-dish.jpg
 format: legacy
 ---

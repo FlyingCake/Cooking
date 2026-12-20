@@ -7,7 +7,7 @@ country: United States
 methods:
 - Oven
 type: Dip
-highlight: false
+complete: false
 photo: warm-cheesy-sour-cream-vegetable-dip-dish.jpg
 format: legacy
 ---

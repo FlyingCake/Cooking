@@ -11,7 +11,7 @@ tags:
 - Braise
 type: Dish
 meat: Beef
-highlight: false
+complete: false
 photo: beef-sirloin-in-cream-sauce-pixel.jpg
 format: current
 status: active

@@ -9,7 +9,7 @@ methods:
 - Stovetop
 type: Side
 meat: Tofu
-highlight: false
+complete: false
 photo: spicy-tofu-bites-dish.jpg
 format: legacy
 ---

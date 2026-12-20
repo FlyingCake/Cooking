@@ -11,7 +11,7 @@ methods:
 tags:
 - Rice Dish
 type: Side
-highlight: true
+complete: false
 photo: risotto-alla-milanese-dish.jpg
 format: legacy
 ---

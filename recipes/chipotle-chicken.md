@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: true
+complete: false
 photo: chipotle-chicken-dish.jpg
 format: legacy
 ---

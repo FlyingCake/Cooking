@@ -12,7 +12,7 @@ type: Dish
 meat: Beef
 alternative: Egg
 cut: Ground Beef
-highlight: false
+complete: false
 photo: crunch-wrap-supreme-dish.jpg
 format: legacy
 ---

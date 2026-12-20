@@ -11,7 +11,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Shoulder
-highlight: true
+complete: false
 photo: sweet-and-sour-pork-dish.jpg
 format: legacy
 ---

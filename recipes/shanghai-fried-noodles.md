@@ -14,7 +14,7 @@ type: Dish
 meat: Pork
 alternative: Beef
 cut: Any
-highlight: false
+complete: false
 photo: shanghai-fried-noodles-dish.jpg
 format: legacy
 ---

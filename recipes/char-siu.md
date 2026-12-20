@@ -12,7 +12,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Any
-highlight: false
+complete: false
 photo: char-siu-dish.jpg
 format: legacy
 ---

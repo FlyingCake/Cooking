@@ -7,7 +7,7 @@ country: Morocco
 methods:
 - Stovetop
 type: Dish
-highlight: false
+complete: false
 photo: moroccan-carrot-salad-dish.jpg
 format: legacy
 ---

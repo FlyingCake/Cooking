@@ -9,7 +9,7 @@ methods:
 type: Dish
 meat: Salmon
 cut: Salmon
-highlight: false
+complete: false
 photo: baked-lemon-parmesan-salmon-dish.jpg
 format: legacy
 ---

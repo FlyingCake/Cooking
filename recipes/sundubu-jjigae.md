@@ -14,7 +14,7 @@ type: Dish
 meat: Pork
 alternative: Tofu
 cut: Any
-highlight: false
+complete: false
 photo: sundubu-jjigae-dish.jpg
 format: legacy
 ---

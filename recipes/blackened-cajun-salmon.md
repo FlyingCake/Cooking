@@ -9,7 +9,7 @@ methods:
 - Stovetop
 type: Dish
 meat: Salmon
-highlight: false
+complete: false
 photo: blackened-cajun-salmon-dish.jpg
 format: legacy
 ---

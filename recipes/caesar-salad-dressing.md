@@ -8,7 +8,7 @@ influences: [Italy, United States]
 methods:
 - No-Cook
 type: Dressing
-highlight: false
+complete: false
 photo: caesar-salad-dressing-dish.jpg
 format: legacy
 ---

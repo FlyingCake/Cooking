@@ -10,7 +10,7 @@ methods:
 tags:
 - Rice Dish
 type: Dish
-highlight: false
+complete: false
 photo: kimchi-fried-rice-dish.jpg
 format: legacy
 ---

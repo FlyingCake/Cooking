@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Beef
 cut: Ground Beef
-highlight: true
+complete: false
 photo: kefta-tagine-with-eggs-and-tomato-sauce-dish.jpg
 format: legacy
 ---

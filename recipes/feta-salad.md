@@ -8,7 +8,7 @@ influences: [Greece]
 methods:
 - No-Cook
 type: Side
-highlight: false
+complete: false
 photo: feta-salad-dish.jpg
 format: legacy
 ---

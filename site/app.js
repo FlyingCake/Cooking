@@ -20,9 +20,9 @@ const FACETS = {
   tags: r => r.tags || [],
   meat: r => r.proteins || [],  // from the red ingredient lines
 };
-const state = { q: '', sel: {region: [], country: [], style: [], type: [], tags: [], meat: []}, highlight: false, terms: [] };
+const state = { q: '', sel: {region: [], country: [], style: [], type: [], tags: [], meat: []}, complete: false, terms: [] };
 try { localStorage.removeItem('recipe-filters-v2'); } catch (e) {}  // filters always start fresh on page load
-const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'highlight'];
+const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'complete'];
 if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
@@ -33,7 +33,7 @@ const COLS = [
   ['style', 'Style', r => r.style || ''],
   ['influences', 'Influences', r => (r.influences || []).join(', ')],
   ['type', 'Type', r => r.type || ''],
-  ['highlight', 'Highlight', r => r.highlight ? 'Yes' : 'No'],
+  ['complete', 'Complete', r => r.complete ? 'Yes' : 'No'],
 ];
 // The page is as wide as the table of ALL recipes, so neither the table nor the filters
 // change width while filtering. Measured once off-screen.
@@ -52,7 +52,7 @@ function renderTable(list = shown) {
     rows.map(r => `<tr${r.status === 'inactive' ? ' class="inactive" title="Inactive: hidden from visitors"' : ''}>${COLS.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
       : k === 'country' && r.country ? `<td>${flag(r.country)}${esc(r.country)}</td>`
       : k === 'meat' && (r.proteins || []).length ? `<td class="prot">${r.proteins.map(p => `<span>${picon(p)}${esc(p)}</span>`).join(', ')}</td>`
-      : `<td${k === 'highlight' && r.highlight ? ' class="yes"' : ''}>${esc(f(r) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      : `<td${k === 'complete' && r.complete ? ' class="yes"' : ''}>${esc(f(r) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 
 
@@ -112,7 +112,7 @@ function matches(r, skip) {
     const want = state.sel[f];
     if (want.length && !FACETS[f](r).some(v => want.includes(v))) return false;
   }
-  if (state.highlight && !r.highlight) return false;
+  if (state.complete && !r.complete) return false;
   for (const t of [state.q, ...state.terms]) {
     if (!t) continue;
     const q = t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -138,7 +138,7 @@ function renderChips() {
   }
   $('f-terms').innerHTML = state.terms.map(t => `<button class="chip term" data-term="${esc(t)}" aria-label="Remove ${esc(t)}">${esc(t)}<span class="x" aria-hidden="true">×</span></button>`).join('');
   $('f-terms').closest('.frow').hidden = !state.terms.length;
-  $('f-highlight').setAttribute('aria-pressed', state.highlight);
+  $('f-complete').setAttribute('aria-pressed', state.complete);
 }
 
 let shown = [];
@@ -230,8 +230,8 @@ document.addEventListener('click', e => {
   }
   const th = e.target.closest('th[data-sort]');
   if (th) { const k = th.dataset.sort; state.sort = { col: k, dir: state.sort.col === k ? -state.sort.dir : 1 }; renderList(); return; }
-  if (e.target.id === 'f-highlight') { state.highlight = !state.highlight; renderList(); return; }
-  if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.terms = []; state.highlight = false; $('q').value = state.q = ''; renderList(); return; }
+  if (e.target.id === 'f-complete') { state.complete = !state.complete; renderList(); return; }
+  if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.terms = []; state.complete = false; $('q').value = state.q = ''; renderList(); return; }
   const li = e.target.closest('ul.ing li');
   if (li && !e.target.closest('a')) { li.classList.toggle('done'); return; }
   if (e.target.id === 'copy-list') {
@@ -286,7 +286,7 @@ function closeSugg() { $('sugg').hidden = true; $('q').setAttribute('aria-expand
 function pickSugg(s) {
   closeSugg();
   // start from a clean slate so the picked item is always shown
-  for (const f in state.sel) state.sel[f] = []; state.highlight = false; $('q').value = state.q = '';
+  for (const f in state.sel) state.sel[f] = []; state.complete = false; $('q').value = state.q = '';
   if (s.act.slug) { renderList(); location.hash = s.act.slug; return; }
   if (s.act.facet) {
     state.sel[s.act.facet] = [s.act.v];

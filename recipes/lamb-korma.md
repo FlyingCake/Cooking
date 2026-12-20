@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Lamb
 cut: Lamb Leg
-highlight: false
+complete: false
 photo: lamb-korma-dish.jpg
 format: legacy
 status: inactive

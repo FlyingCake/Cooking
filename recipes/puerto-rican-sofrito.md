@@ -10,7 +10,7 @@ methods:
 type: Base
 meat: Pork
 cut: Bacon / Ham / Lard
-highlight: false
+complete: false
 photo: puerto-rican-sofrito-dish.jpg
 format: current
 ---

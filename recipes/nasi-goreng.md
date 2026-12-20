@@ -13,7 +13,7 @@ type: Dish
 meat: Chicken
 alternative: Shrimp
 cut: Thigh
-highlight: false
+complete: false
 photo: nasi-goreng-dish.jpg
 format: legacy
 ---

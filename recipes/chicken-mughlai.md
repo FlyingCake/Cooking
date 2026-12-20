@@ -12,7 +12,7 @@ tags:
 - Curry
 type: Dish
 meat: Chicken
-highlight: false
+complete: true
 photo: chicken-mughlai-pixel.jpg
 format: current
 ---

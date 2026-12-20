@@ -8,7 +8,7 @@ country: Japan
 methods:
 - Stovetop
 type: Side
-highlight: false
+complete: false
 photo: miso-soup-dish.jpg
 format: legacy
 ---

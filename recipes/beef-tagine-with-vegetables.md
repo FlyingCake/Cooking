@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Beef
 cut: Any
-highlight: false
+complete: false
 photo: beef-tagine-with-vegetables-dish.jpg
 format: legacy
 ---

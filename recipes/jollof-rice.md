@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Any
-highlight: true
+complete: false
 photo: jollof-rice-dish.jpg
 format: legacy
 ---

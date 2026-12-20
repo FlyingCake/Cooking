@@ -8,7 +8,7 @@ country: South Korea
 methods:
 - No-Cook
 type: Side
-highlight: false
+complete: false
 photo: kimchi-dish.jpg
 format: legacy
 ---

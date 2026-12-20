@@ -8,7 +8,7 @@ country: Greece
 methods:
 - No-Cook
 type: Sauce
-highlight: false
+complete: false
 photo: tzatziki-dish.jpg
 format: legacy
 ---

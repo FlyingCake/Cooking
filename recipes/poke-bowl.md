@@ -13,7 +13,7 @@ tags:
 - Rice Dish
 type: Dish
 meat: Salmon
-highlight: false
+complete: false
 photo: poke-bowl-dish.jpg
 format: legacy
 ---

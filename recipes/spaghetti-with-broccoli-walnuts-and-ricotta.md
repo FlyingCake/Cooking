@@ -11,7 +11,7 @@ tags:
 type: Dish
 alternative: Chicken
 cut: Any
-highlight: false
+complete: false
 photo: spaghetti-with-broccoli-walnuts-and-ricotta-dish.jpg
 format: legacy
 ---

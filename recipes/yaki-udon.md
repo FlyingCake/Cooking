@@ -13,7 +13,7 @@ type: Dish
 meat: Beef
 alternative: Chicken
 cut: Any
-highlight: true
+complete: false
 photo: yaki-udon-dish.jpg
 format: legacy
 ---

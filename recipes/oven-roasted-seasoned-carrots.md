@@ -7,7 +7,7 @@ country: United States
 methods:
 - Oven
 type: Side
-highlight: true
+complete: false
 photo: oven-roasted-seasoned-carrots-dish.jpg
 format: legacy
 ---

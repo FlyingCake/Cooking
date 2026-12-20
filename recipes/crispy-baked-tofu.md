@@ -8,7 +8,7 @@ methods:
 - Oven
 type: Side
 meat: Tofu
-highlight: false
+complete: false
 photo: crispy-baked-tofu-dish.jpg
 format: legacy
 ---

@@ -9,7 +9,7 @@ methods:
 tags:
 - Rice Dish
 type: Side
-highlight: false
+complete: false
 photo: yellow-rice-dish.jpg
 format: legacy
 ---

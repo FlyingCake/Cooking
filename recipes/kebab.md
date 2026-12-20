@@ -11,7 +11,7 @@ methods:
 type: Dish
 meat: Beef
 cut: Ground Beef
-highlight: false
+complete: false
 photo: kebab-dish.jpg
 format: legacy
 ---

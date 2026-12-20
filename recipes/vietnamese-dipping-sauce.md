@@ -10,7 +10,7 @@ country: Vietnam
 methods:
 - No-Cook
 type: Condiment
-highlight: false
+complete: false
 photo: vietnamese-dipping-sauce-dish.jpg
 format: legacy
 ---

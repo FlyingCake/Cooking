@@ -11,7 +11,7 @@ tags:
 - Stew
 type: Dish
 meat: Tofu
-highlight: false
+complete: false
 photo: doenjang-jjigae-dish.jpg
 format: legacy
 ---

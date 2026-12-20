@@ -10,7 +10,7 @@ methods:
 tags:
 - Noodles
 type: Dish
-highlight: false
+complete: false
 photo: japchae-dish.jpg
 format: legacy
 ---

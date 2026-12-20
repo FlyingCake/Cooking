@@ -8,7 +8,7 @@ country: Taiwan
 methods:
 - Stovetop
 type: Condiment
-highlight: false
+complete: false
 photo: sweet-soy-paste-dish.jpg
 format: legacy
 ---

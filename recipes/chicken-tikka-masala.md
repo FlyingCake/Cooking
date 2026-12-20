@@ -12,7 +12,7 @@ tags:
 - Curry
 type: Dish
 meat: Chicken
-highlight: true
+complete: true
 photo: chicken-tikka-masala-dish.jpg
 format: legacy
 ---

@@ -9,7 +9,7 @@ methods:
 - Slow Cooker
 type: Dish
 meat: Beef
-highlight: false
+complete: false
 photo: barbacoa-dish.jpg
 format: legacy
 ---

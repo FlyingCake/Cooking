@@ -11,7 +11,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Pork Belly
-highlight: true
+complete: false
 photo: samgyeopsal-dish.jpg
 format: legacy
 ---

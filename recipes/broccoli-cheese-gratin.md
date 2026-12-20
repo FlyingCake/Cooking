@@ -9,7 +9,7 @@ methods:
 - Stovetop
 - Oven
 type: Side
-highlight: false
+complete: false
 photo: broccoli-cheese-gratin-dish.jpg
 format: legacy
 ---

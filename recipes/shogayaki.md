@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Pork
 cut: Pork Loin
-highlight: false
+complete: false
 photo: shogayaki-dish.jpg
 format: legacy
 ---

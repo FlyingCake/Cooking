@@ -10,7 +10,7 @@ methods:
 - Oven
 type: Breakfast
 meat: Egg
-highlight: false
+complete: false
 photo: quiche-dish.jpg
 format: legacy
 ---

@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Pork
 cut: Ham / Bacon
-highlight: true
+complete: false
 photo: puerto-rican-stewed-beans-dish.jpg
 format: current
 ---

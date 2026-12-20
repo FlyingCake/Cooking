@@ -14,7 +14,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Thigh / Breast
-highlight: false
+complete: false
 photo: oyakodon-pan-dish.jpg
 format: legacy
 ---

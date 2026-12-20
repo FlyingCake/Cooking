@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Beef
 cut: Any
-highlight: false
+complete: false
 photo: bulgogi-jeongol-dish.jpg
 format: legacy
 ---

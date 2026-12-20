@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Multi
 cut: Chicken / Pork / Beef
-highlight: false
+complete: false
 photo: chow-mein-dish.jpg
 format: legacy
 ---

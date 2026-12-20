@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Chicken
-highlight: false
+complete: true
 photo: kadai-chicken-pixel.jpg
 format: current
 ---

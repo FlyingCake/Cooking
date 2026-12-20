@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Thigh
-highlight: true
+complete: true
 photo: butter-chicken-dish.jpg
 format: current
 ---

@@ -8,7 +8,7 @@ methods:
 - Stovetop
 type: Dish
 meat: Tuna
-highlight: false
+complete: false
 photo: tuna-melt-dish.jpg
 format: legacy
 ---

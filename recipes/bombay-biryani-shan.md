@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Multi
 cut: Any
-highlight: false
+complete: false
 photo: bombay-biryani-shan-dish.jpg
 format: legacy
 ---

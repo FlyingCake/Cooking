@@ -9,7 +9,7 @@ methods:
 - Stovetop
 type: Breakfast
 meat: Egg
-highlight: false
+complete: false
 photo: breakfast-hash-dish.jpg
 format: legacy
 ---

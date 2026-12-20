@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Pork
 cut: Pork Belly
-highlight: false
+complete: false
 photo: jjajangmyeon-dish.jpg
 format: legacy
 ---

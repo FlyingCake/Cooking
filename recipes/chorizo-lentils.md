@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Pork
 cut: Sausage
-highlight: true
+complete: false
 photo: chorizo-lentils-dish.jpg
 format: legacy
 ---

@@ -8,7 +8,7 @@ yield: Makes About ½ Cup
 methods:
 - No-Cook
 type: Spice Blend
-highlight: false
+complete: false
 photo: puerto-rican-sazon-dish.jpg
 format: current
 ---

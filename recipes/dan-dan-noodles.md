@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Pork
 cut: Ground Pork
-highlight: false
+complete: false
 photo: dan-dan-noodles-dish.jpg
 format: legacy
 ---

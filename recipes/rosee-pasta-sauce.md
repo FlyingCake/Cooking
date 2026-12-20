@@ -11,7 +11,7 @@ methods:
 tags:
 - Pasta
 type: Dish
-highlight: false
+complete: false
 photo: rosee-pasta-sauce-dish.jpg
 format: legacy
 ---

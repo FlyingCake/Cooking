@@ -9,7 +9,7 @@ methods:
 - Stovetop
 type: Side
 meat: Egg
-highlight: false
+complete: false
 photo: braised-soy-eggs-dish.jpg
 format: legacy
 ---

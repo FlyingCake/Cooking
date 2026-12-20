@@ -8,7 +8,7 @@ country: China
 methods:
 - Stovetop
 type: Side
-highlight: false
+complete: false
 photo: scallion-pancakes-dish.jpg
 format: legacy
 ---

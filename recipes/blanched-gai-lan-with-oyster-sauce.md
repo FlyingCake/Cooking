@@ -9,7 +9,7 @@ style: Cantonese
 methods:
 - Stovetop
 type: Side
-highlight: false
+complete: false
 photo: blanched-gai-lan-with-oyster-sauce-dish.jpg
 format: legacy
 ---

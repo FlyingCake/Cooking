@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Pork
 cut: Sausage
-highlight: false
+complete: false
 photo: italian-sausage-pasta-dish.jpg
 format: legacy
 ---

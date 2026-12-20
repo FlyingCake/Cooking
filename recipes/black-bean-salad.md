@@ -8,7 +8,7 @@ influences: [Mexico]
 methods:
 - No-Cook
 type: Salad
-highlight: false
+complete: false
 photo: black-bean-salad-dish.jpg
 format: legacy
 ---

@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Thigh
-highlight: false
+complete: true
 photo: sri-lankan-kukul-mas-dish.jpg
 format: current
 ---

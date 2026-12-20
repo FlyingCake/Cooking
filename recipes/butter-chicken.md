@@ -1,7 +1,7 @@
 ---
 title: Butter Chicken
 native: बटर चिकन
-description: Creamy North Indian Chicken Curry With Tomato, Cream And aromatic Spices
+description: Creamy North Indian Chicken Curry With Tomato, Cream And Aromatic Spices
 region: South Asian
 country: India
 style: Punjabi
@@ -58,16 +58,6 @@ format: current
 - Cardamom Pods (6)
 - Cloves (5)
 
-### Green Chutney (To Blend)
-
-- [produce] Cilantro (2 Cups)
-- [produce] Garlic (3)
-- [produce] Kosher Salt (⅔ Teaspoon)
-- [produce] Ginger (1 Inch Cube)
-- [produce] Green Thai Chilis (3)(Small) / Serrano Pepper (1-2)
-- Toasted Cumin Seeds (1 Teaspoon)
-- Water (Splash)
-
 ### Sides / Garnishes
 
 - [carb] Basmati Rice
@@ -75,6 +65,7 @@ format: current
 - [produce] Cilantro (Garnish)
 - Kasuri Methi (Garnish)
 - Heavy Cream (Garnish)
+- Green Chutney
 
 ## Instructions
 

@@ -22,7 +22,7 @@ format: legacy
 
 ## Ingredients
 
-### Chicken / Chicken Broth
+### Chicken & Chicken Broth
 
 - [protein] Chicken (Preferably Whole In Pieces With Bones)(Can Use Anything)
 - [produce] Garlic (1 Whole Thing)
@@ -43,13 +43,13 @@ format: legacy
 
 - [produce] Ginger (1 Tablespoon)
 - [produce] Garlic (2)
-- [produce] Thai Chilies (1-2)(Optional)
+- [produce] Thai Chilies (1-2)
 - Tao Jiew (2 Tablespoons)
 - Light Soy Sauce (1 Tablespoon)
 - Dark Soy Sauce (1 Tablespoon)
 - Vinegar (1 Tablespoon)
 - Sugar (1 Tablespoon)
-- Chicken Broth (1-2 Tablespoons)(From The Pot)(To Thin The Sauce)
+- Chicken Broth (1-2 Tablespoons)(From The Pot)
 
 ### Garnish / Side
 

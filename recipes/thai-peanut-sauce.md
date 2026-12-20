@@ -24,7 +24,7 @@ format: legacy
 - Sesame Oil (1 Tablespoon)
 - Red Thai Curry Paste (1–2 Tablespoons)
 - Coconut Milk (Half A Can)
-- Water (Texture)
+- Water (For Desired Consistency)
 
 ### Optional
 

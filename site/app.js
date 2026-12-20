@@ -118,11 +118,15 @@ const haystack = r => [r.title, r.native, ...(r.also_known_as || []), r.descript
   ...(r.sections || []).filter(s => s.name === 'Ingredients').flatMap(s => s.groups.flatMap(g => g.items.map(i => i.t)))]
   .filter(Boolean).join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
+// protein, tags and vegetables narrow down: every selected option must be in the recipe (AND);
+// region, country, style and type widen: any selected option (OR)
+const ALL_OF = new Set(['meat', 'tags', 'veg']);
 function matches(r, skip) {
   for (const f in FACETS) {
     if (f === skip) continue;
     const want = state.sel[f];
-    if (want.length && !FACETS[f](r).some(v => want.includes(v))) return false;
+    const have = FACETS[f](r);
+    if (want.length && !(ALL_OF.has(f) ? want.every(v => have.includes(v)) : have.some(v => want.includes(v)))) return false;
   }
   if (state.complete && !r.complete) return false;
   for (const t of [state.q, ...state.terms]) {
@@ -136,7 +140,7 @@ function matches(r, skip) {
 function renderChips() {
   for (const f in FACETS) {
     const counts = {};
-    recipes.filter(r => matches(r, f)).forEach(r => FACETS[f](r).forEach(v => counts[v] = (counts[v] || 0) + 1));
+    recipes.filter(r => matches(r, ALL_OF.has(f) ? undefined : f)).forEach(r => FACETS[f](r).forEach(v => counts[v] = (counts[v] || 0) + 1));
     let all = [...new Set(recipes.flatMap(FACETS[f]))].sort((a, b) => a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b));
     // nested: countries only for the chosen regions, styles only for the chosen countries
     if (f === 'country' && state.sel.region.length)

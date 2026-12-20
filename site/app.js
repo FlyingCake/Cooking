@@ -27,7 +27,7 @@ if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'tit
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
   ['native', 'Original', r => r.native || ''],
-  ['meat', 'Protein', r => (r.proteins || []).join(', ')],
+  ['meat', 'Protein', r => ptext(r)],
   ['region', 'Region', r => r.region || ''],
   ['country', 'Country', r => r.country || ''],
   ['style', 'Style', r => r.style || ''],
@@ -51,7 +51,7 @@ function renderTable(list = shown) {
     `<th data-sort="${k}" aria-sort="${k === c[0] ? (d > 0 ? 'ascending' : 'descending') : 'none'}" tabindex="0">${l}</th>`).join('')}</tr></thead><tbody>${
     rows.map(r => `<tr${r.status === 'inactive' ? ' class="inactive" title="Inactive: hidden from visitors"' : ''}>${COLS.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
       : k === 'country' && r.country ? `<td>${flag(r.country)}${esc(r.country)}</td>`
-      : k === 'meat' && (r.proteins || []).length ? `<td class="prot">${r.proteins.map(p => `<span>${picon(p)}${esc(p)}</span>`).join(', ')}</td>`
+      : k === 'meat' && (r.proteins || []).length ? `<td class="prot">${pgroups(r).map(g => g.map(p => `<span>${picon(p)}${esc(p)}</span>`).join(' / ')).join(', ')}</td>`
       : k === 'complete' ? `<td data-complete="${esc(r.slug)}"><span class="cpill ${r.complete ? 'yes' : 'no'}">${r.complete ? 'Complete' : 'Incomplete'}</span></td>`
       : `<td>${esc(f(r) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
@@ -95,6 +95,9 @@ const FLAGS = {
   'Australia': canton('#012169', '#012169'), 'New Zealand': '#012169',
 };
 const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb', 'Salmon', 'Trout', 'Tuna', 'Duck', 'Goat', 'Veal', 'Lentils', 'Curry', 'Noodles', 'Tagine', 'Pasta', 'Rice Dish', 'Stew', 'Braise', 'Stir-Fry', 'Pie'];
+// " / " on an ingredient line means OR: one group per line, options joined with " / ", lines with ", "
+const pgroups = r => r.protein_groups || (r.proteins || []).map(p => [p]);
+const ptext = r => pgroups(r).map(g => g.join(' / ')).join(', ');
 const picon = p => PROTEIN_ICONS.includes(p) ? `<img class="picon" src="icons/${p.toLowerCase().replace(/ /g, '-')}.svg" alt="" aria-hidden="true">` : '';
 const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" aria-hidden="true"></i>` : '';
 
@@ -158,7 +161,7 @@ function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
     r.influences && r.influences.length && `Influences: ${r.influences.join(', ')}`,
-    r.type, (r.proteins || []).join(', '), (r.tags || []).join(', ')].filter(Boolean);
+    r.type, ptext(r), (r.tags || []).join(', ')].filter(Boolean);
   const sec = s => {
     // a section that starts straight with a named group shows no section title of its own
     const noTitle = !!s.groups[0]?.name;
@@ -314,7 +317,7 @@ $('q').addEventListener('focus', suggest);
 addEventListener('hashchange', route);
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('th[data-sort]')) e.target.click(); });
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
-  Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: (r.proteins || []).join(', '), Servings: r.servings || '' }))));
+  Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: ptext(r), Servings: r.servings || '' }))));
 
 // shared with analytics.js
 window.RC = { get recipes() { return recipes; }, get allRecipes() { return allRecipes; }, get regionOfCountry() { return regionOfCountry; },

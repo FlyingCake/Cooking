@@ -48,6 +48,7 @@ def parse(path):
     meta['regions'] = list(dict.fromkeys(r for r in [meta.get('region'), *(COUNTRY_REGION.get(c) for c in cs)] if r))
     meta['sections'] = sections
     meta['proteins'] = proteins_of(meta)
+    meta['protein_groups'] = protein_groups(meta)
     meta['slug'] = os.path.splitext(os.path.basename(path))[0]
     meta['sections'] = sections
     return meta
@@ -96,14 +97,16 @@ def top_split(t):
             out.append(cur); cur = ''; i += 3; continue
         cur += c; i += 1
     return out + [cur]
-def proteins_of(r):
-    found = []
+def protein_groups(r):
+    """One list per red ingredient line: the proteins it can be. " / " means OR, separate lines mean AND."""
+    groups = []
     for s in r['sections']:
         if s['name'] != 'Ingredients': continue
         for g in s['groups']:
             for i in g['items']:
                 if i['k'] != 'li' or i.get('c') != 'protein': continue
                 t = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', i['t'])
+                line = []
                 for part in top_split(t):
                     name = part.split('(')[0].strip()
                     if name.lower() == 'protein':  # "Protein (Chicken / Shrimp)"
@@ -113,8 +116,18 @@ def proteins_of(r):
                     for n in names:
                         for tag, pat in PROTEIN_WORDS:
                             if re.search(pat, n.lower()):
-                                if tag not in found: found.append(tag)
+                                if tag not in line: line.append(tag)
                                 break
+                if line and line not in groups: groups.append(line)
+    # a line whose options are all covered by another line adds nothing ("Chicken" + "Chicken Bones / Chicken Fat")
+    return groups
+
+def proteins_of(r):
+    """Every protein the recipe can use (for the filter): all options of all lines."""
+    found = []
+    for line in protein_groups(r):
+        for tag in line:
+            if tag not in found: found.append(tag)
     return found
 
 def link_bases(recipes):
@@ -126,7 +139,8 @@ def link_bases(recipes):
         if b.get('type') in BASE_TYPES:
             keys = {b['title'].lower()} | {a.lower() for a in b.get('also_known_as') or []}
             if b.get('native'): keys.add(b['native'].lower())
-            bases.append((b, [re.compile(r'(?<![\w])' + re.escape(k) + r's?(?![\w])(?!\s+(powder|cube|bouillon|concentrate|paste|juice))') for k in keys]))
+            # "Plain Couscous" is the basic product, not the recipe: never auto-linked
+            bases.append((b, [re.compile(r'(?<![\w])(?<!plain )' + re.escape(k) + r's?(?![\w])(?!\s+(powder|cube|bouillon|concentrate|paste|juice))') for k in keys]))
     for r in recipes:
         for s in r['sections']:
             for g in s['groups']:

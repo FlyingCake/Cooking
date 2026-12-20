@@ -364,7 +364,7 @@ function editTable(rows) {
     <datalist id="te-countries">${countries.map(c => `<option value="${esc(c)}">`).join('')}</datalist>
     <div class="tablewrap"><table class="dt te"><thead><tr><th>Dish</th><th>Variation</th><th>Original</th><th>Protein</th><th>Region</th><th>Country</th><th>Style</th><th>Influences</th><th>Type</th><th>Complete</th><th>Status</th></tr></thead><tbody>
     ${rows.map(r => `<tr class="${tableEdits[r.slug] ? 'dirty' : ''}${r.status === 'inactive' ? ' inactive' : ''}"><td>${inp(r, 'title', 28)}</td><td>${inp(r, 'variant', 10)}</td><td>${inp(r, 'native', 14)}</td>
-      <td class="ro">${esc((r.proteins || []).join(', ') || '—')}</td><td class="ro">${esc(RC.regionOfCountry[v(r, 'country')] || '—')}</td>
+      <td class="ro">${esc(ptext(r) || '—')}</td><td class="ro">${esc(RC.regionOfCountry[v(r, 'country')] || '—')}</td>
       <td>${inp(r, 'country', 14)}</td><td>${inp(r, 'style', 10)}</td><td>${inp(r, 'influences', 16)}</td><td>${sel(r, 'type', TYPES)}</td>
       <td><input type="checkbox" data-te="${esc(r.slug)}" data-k="complete"${v(r, 'complete') ? ' checked' : ''} aria-label="Complete"></td>
       <td>${sel(r, 'status', ['active', 'inactive'])}</td></tr>`).join('')}</tbody></table></div>`;

@@ -7,7 +7,9 @@ const fmt = n => n.toLocaleString('en-CA');
 const pct = (a, b) => b ? Math.round(a * 100 / b) + '%' : '—';
 const countBy = (list, key) => { const m = {}; list.forEach(r => [].concat(key(r) || []).forEach(v => m[v] = (m[v] || 0) + 1)); return m; };
 const ranked = m => Object.entries(m).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-const ingName = t => t.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '').split('(')[0].trim();
+// " / " outside brackets means OR: "Fresno Chilies (2) / Bird's Eye Chillies (2)" is one line, two possible ingredients
+const topSplit = t => { const out = []; let d = 0, cur = ''; for (let i = 0; i < t.length; i++) { const c = t[i]; d += (c === '(') - (c === ')'); if (!d && t.startsWith(' / ', i)) { out.push(cur); cur = ''; i += 2; continue; } cur += c; } return [...out, cur]; };
+const ingNames = t => topSplit(t.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '')).map(p => p.split('(')[0].trim()).filter(Boolean);
 const ingredientsOf = r => (r.sections || []).filter(s => s.name === 'Ingredients')
   .flatMap(s => s.groups.filter(g => !/optional|garnish|topping|serve/i.test(g.name || '')).flatMap(g => g.items.filter(i => i.k === 'li')));
 // sequential blue, light → dark (100 → 650 of the reference ramp)
@@ -52,7 +54,7 @@ window.renderAnalytics = function () {
   const ingLists = R.map(r => ingredientsOf(r));
   // count each ingredient once per recipe; "Onion" and "Onions" are the same ingredient (shown under the more common spelling)
   const keyOf = n => n.toLowerCase().replace(/(oes|s)$/, m => m === 'oes' ? 'o' : ''), byKey = {}, spell = {};
-  ingLists.forEach(l => new Set(l.map(i => ingName(i.t)).filter(Boolean)).forEach(n => { const k = keyOf(n); byKey[k] = (byKey[k] || 0) + 1; (spell[k] ??= {})[n] = (spell[k][n] || 0) + 1; }));
+  ingLists.forEach(l => new Set(l.flatMap(i => ingNames(i.t))).forEach(n => { const k = keyOf(n); byKey[k] = (byKey[k] || 0) + 1; (spell[k] ??= {})[n] = (spell[k][n] || 0) + 1; }));
   const ingCount = {}; for (const k in byKey) ingCount[ranked(spell[k])[0][0]] = byKey[k];
   const avgIng = ingLists.reduce((a, l) => a + l.length, 0) / N;
   const hl = R.filter(r => r.complete).length;
@@ -62,7 +64,7 @@ window.renderAnalytics = function () {
   let h = `<a class="back" href="#">← All recipes</a><h1>Analytics</h1>
   <div class="a-kpis">${stat('Recipes', fmt(N), `${fmt(dishes)} distinct dishes`)}${stat('Countries', fmt(Object.keys(byCountry).length), `${Object.keys(byRegion).length} regions`)}
     ${stat('Complete', fmt(hl), `${pct(hl, N)} of recipes`)}${stat('Distinct ingredients', fmt(Object.keys(ingCount).length), `${avgIng.toFixed(1)} per recipe on average`)}
-    ${stat('Fusion recipes', fmt(withInfl), 'with influences from another country')}${stat('Proteins', fmt(new Set(R.flatMap(r => r.proteins || [])).size), `${R.filter(r => (r.proteins || []).length > 1).length} recipes use more than one`)}</div>
+    ${stat('Fusion recipes', fmt(withInfl), 'with influences from another country')}${stat('Proteins', fmt(new Set(R.flatMap(r => r.proteins || [])).size), `${R.filter(r => (r.protein_groups || []).length > 1).length} recipes use more than one`)}</div>
   <div class="a-grid">`;
 
   // ---- map by region
@@ -81,7 +83,7 @@ window.renderAnalytics = function () {
 
   // ---- proteins
   const prot = countBy(R, r => r.proteins || []), noProt = R.filter(r => !(r.proteins || []).length).length;
-  h += card('Proteins', `A recipe with two proteins counts for both. ${noProt} recipes have no protein.`, bars(ranked(prot), { icon: picon, total: N }));
+  h += card('Proteins', `A recipe counts once for each protein it uses or offers as a choice. ${noProt} recipes have no protein.`, bars(ranked(prot), { icon: picon, total: N }));
 
   h += card('Countries', '', bars(ranked(byCountry), { icon: flag, total: N }), true);
   // ---- protein × region heatmap

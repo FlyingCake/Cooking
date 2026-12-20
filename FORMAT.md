@@ -92,7 +92,10 @@ The Protein filter and column are built from the red lines: every alternative on
 - Volumes and counts are spelled out in full: `(1 Cup)`, `(2 Tablespoons)`, `(½ Teaspoon)`, `(6 Cloves)`, `(1 Can / 400 ml)`.
 - Weights always give pounds then metric, abbreviated: `(3 lb / 1.4 kg)`. Under 1 kg use grams: `(1.5 lb / 680 g)`.
 - Use fractions characters: ½ ⅓ ⅔ ¼ ¾ ⅛. Ranges use an en dash: `(2–3 Cups)`.
-- Alternatives on the same line with ` / `: `Lamb Stock (2–3 Cups) / Water (2–3 Cups)`.
+- Alternatives on the same line with ` / ` (it always means OR): `Lamb Stock (2–3 Cups) / Water (2–3 Cups)`.
+  Separate lines mean AND.
+- An ingredient named like a recipe in the collection (Couscous, Dashi, Chicken Stock) links to that recipe.
+  Write `Plain X` when the basic product is meant, not the recipe: `Plain Couscous` is not linked.
 - Mark optional or non-traditional items: `(Optional)`, `(Not Traditional)`.
 - **Order inside every group: protein (red) first, then carbs (orange), then fresh produce (green), then pantry (purple).**
 - Group with `###` subheadings when it helps: Marinade, Sauce, Spices, Garnish, Toppings, Served With...

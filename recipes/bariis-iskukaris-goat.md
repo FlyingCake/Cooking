@@ -22,7 +22,7 @@ format: legacy
 ## Ingredients
 
 - [protein] Goat (1 kg)(Cubes)
-- [carb] Basmati Rice (Sella)(2Cups)
+- [carb] Basmati Rice (Sella)(2 Cups)
 - [produce] Onions (1-2)
 - [produce] Garlic (4-5)
 - [produce] Green Chilies (1-2)

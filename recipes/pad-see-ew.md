@@ -21,7 +21,7 @@ format: legacy
 ## Ingredients
 
 - [protein] Beef (1 lb / 453 g)(Thinly Sliced)
-- [protein] Eggs (2-3)
+- [protein] Eggs (2-3)(Scrambled)(Omelette)
 - [carb] Wide Rice Noodles (⅔ of the 400 g package)(Or All)
 - [produce] Garlic (4)
 - [produce] Chinese Broccoli (Gai Lan)(1 Packet)
@@ -55,12 +55,13 @@ format: legacy
 ## Instructions
 
 1. Dried noodles need to be soaked in warm water (25-45 minutes).
-2. Cook the eggs separately and set aside.
+2. Cook the eggs (scrambled or in an omelette) separately and set aside.
 3. Make the sauce.
 4. Cook the meat with garlic.
 5. Bigger broccoli stems can be added.
 6. Add the noodles and the sauce.
-7. Add the remaining chinese broccoli.
+7. Add the remaining Chinese broccoli.
+8. Add the eggs (cut into small strips).
 
 ## Notes
 

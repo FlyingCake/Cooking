@@ -33,7 +33,7 @@ format: current
 - Turmeric (½ Teaspoon)
 - Kasuri Methi / Dried Fenugreek Leaves (1 Teaspoon)(Crushed)
 - Salt (1 Teaspoon)
-- Mustard Oil (1 Teaspoon)(Optional)
+- Mustard Oil (1 Teaspoon)
 
 ### Curry
 
@@ -86,7 +86,6 @@ format: current
 
 ## Notes
 
-- Mustard oil can also be used in the marinade.
 - Could broil the chicken.
 - A cinnamon stick, 6 cardamon pods and 5 cloves can be added in the curry before blending (in a pouch).
 - Raw tomatoes could possibly be added in the mix.

@@ -11,6 +11,7 @@ type: Appetizer
 complete: false
 photo: chickpea-fritters-with-a-lemon-tahini-sauce-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

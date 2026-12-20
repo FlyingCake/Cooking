@@ -44,7 +44,7 @@ format: legacy
 4. Add the cheese and sour cream.
 5. Assemble the casserole in a greased baking dish and mix everything.
 6. Add the breadcrumbs with the melted butter.
-7. Cook at 350°F for 40-45 minutes (if the top browns too quickly, cover it).
+7. Cook at 350°F (175°C) for 40-45 minutes (if the top browns too quickly, cover it).
 
 ## Notes
 

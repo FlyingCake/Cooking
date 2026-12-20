@@ -66,7 +66,7 @@ format: legacy
 
 ### 02
 
-8. Roast at 425°F for 20 minutes before flipping.
+8. Roast at 425°F (220°C) for 20 minutes before flipping.
 9. Another 20 minutes.
 10. Add water in the baking tray.
 11. Flip and add marinade and cook for 5 minutes.

@@ -35,7 +35,7 @@ format: legacy
 4. Add the potatoes, salt and pepper.
 5. Cook on lower heat for 15 minutes.
 6. Add the cheese.
-7. Place in a baking dish and cook for 50 minutes at 400°F.
+7. Place in a baking dish and cook for 50 minutes at 400°F (200°C).
 
 ## Notes
 

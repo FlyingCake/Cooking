@@ -99,7 +99,7 @@ format: legacy
 ### Chicken
 
 14. Make the marinade
-15. Baked in the oven for 40 minutes at 425°F.
+15. Baked in the oven for 40 minutes at 425°F (220°C).
 16. Turn halfway through.
 
 ### Plantain

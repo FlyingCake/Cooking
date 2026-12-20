@@ -61,15 +61,15 @@ format: legacy
 ### Cooking Time
 
 11. Preheat the oven to 435°F (175°C).
-12. Put the lamb in the oven and lower the temperature to 325°F
+12. Put the lamb in the oven and lower the temperature to 325°F (160°C)
 13. It should take 2 hours and 15 minutes to cook.
 
 ### Cooking Temperature
 
-14. Rare: 125°F
-15. Medium-Rare: 130°F - 135°F
-16. Medium: 135 °F - 140°F
-17. Medium is also listed between 140°F to 160°F.
+14. Rare: 125°F (52°C)
+15. Medium-Rare: 130–135°F (54–57°C)
+16. Medium: 135–140°F (57–60°C)
+17. Medium is also listed between 140°F (60°C) to 160°F (71°C).
 
 ## Notes
 

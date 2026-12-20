@@ -116,6 +116,8 @@ The Protein filter and column are built from the red lines: every alternative on
 - Numbered, short, in cooking order. No filler, no explanations of basics.
 - Every listed ingredient is used in the instructions, and nothing is used that isn't listed.
 - Every ingredient mentioned carries its amount, in lowercase: `add the garlic (6 cloves) and ginger (1 tablespoon)`.
+- Temperatures: Fahrenheit first, Celsius in brackets, with the degree sign: `375°F (190°C)`, ranges `400–425°F (200–220°C)`.
+  Oven temperatures round to the nearest 5°C; internal (meat, fish) temperatures to the nearest degree.
 - Give heat level and time where it matters: `over medium heat for 8–10 minutes (until deep golden)`.
 - Use `###` subheadings for separate components (`### Raita`, `### Rice`).
 

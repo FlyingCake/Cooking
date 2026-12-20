@@ -51,7 +51,7 @@ format: legacy
 5. In a bowl, mix the sauce then pour over.
 6. Add the cheese.
 7. In a separate bowl, mix the breadcrumbs and the butter and lay over.
-8. Bake in the oven at 375°F for 20-30 minutes.
+8. Bake in the oven at 375°F (190°C) for 20-30 minutes.
 
 ## Notes
 

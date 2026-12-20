@@ -56,7 +56,7 @@ format: legacy
 ### Cooking (#1)
 
 - Cook at 300°F (150°C) for 2.5 to 3 hours in foil.
-- Broil for 3-5 minutes / Cook at 400°F - 425°F for 10-15 minutes.
+- Broil for 3-5 minutes / Cook at 400–425°F (200–220°C) for 10-15 minutes.
 
 ### Cooking (#2)
 
@@ -65,7 +65,7 @@ format: legacy
 - Cook for 30 minutes.
 - Apply sauce.
 - Cook for 15 minutes.
-- Cook at 400°F - 425°F for 10-15 minutes / Apply sauce.
+- Cook at 400–425°F (200–220°C) for 10-15 minutes / Apply sauce.
 
 ## Instructions
 

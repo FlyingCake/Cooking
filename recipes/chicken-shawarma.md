@@ -33,7 +33,7 @@ format: legacy
 ## Instructions
 
 1. Mix everything.
-2. Cook for 30-45 minutes at 450°F.
+2. Cook for 30-45 minutes at 450°F (230°C).
 
 ### Toum
 

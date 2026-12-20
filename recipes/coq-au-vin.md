@@ -70,7 +70,7 @@ format: legacy
 12. Gradually pour in beef stock while stirring to prevent lumps.
 13. Add the reduced wine, chicken, mushrooms, bacon, and reserved herbs to the pot.
 14. Stir well and bring to a simmer.
-15. Cover the pot and transfer to a 180°C / 350°F (160°C fan) oven for 45 minutes.
+15. Cover the pot and transfer to a 350°F (180°C) oven (160°C fan) for 45 minutes.
 16. After cooking, check sauce thickness—if too thin, simmer uncovered on the stove until it reduces to a gravy-like consistency.
 17. Taste and adjust salt to your preference, depending on the saltiness of the bacon used.
 18. For best flavour, refrigerate overnight and reheat before serving.

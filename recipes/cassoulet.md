@@ -65,7 +65,7 @@ status: inactive
 9. Return beans and meats to the pot in layers (beans → meat → beans → sausage).
 10. Add herbs, season with salt and pepper, and pour in enough stock to barely cover.
 11. Simmer gently for 30 minutes on low heat.
-12. Preheat oven to 160°C / 325°F.
+12. Preheat oven to 325°F (160°C).
 13. Transfer pot to oven uncovered.
 14. Bake for 1.5 to 2 hours, occasionally pressing the crust down with a spoon.
 15. Optionally, sprinkle breadcrumbs and drizzle duck fat on top in the last 30 minutes for a golden crust.

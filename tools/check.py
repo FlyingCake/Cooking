@@ -26,6 +26,14 @@ def check(path):
         meta = yaml.safe_load(fm) or {}
     except Exception as e:
         return [f'metadata block unreadable: {e}'], []
+    # temperatures read 375°F (190°C); the owner's Notes are left as written
+    for sec in re.split(r'\n(?=## )', body):
+        if sec.startswith('## Notes'): continue
+        for m in re.finditer(r'\d{2,3}(?:[–-]\d{2,3})?\s?°\s?F|\b\d{2,3}\s?F\b|\d+\s*degrees|\d{2,3}°C\s*[(/]\s*\d{2,3}°F', sec):
+            if 'F' in m.group(0) and not m.group(0).endswith('C') and re.match(r'°?F (\(\d{2,3}(?:–\d{2,3})?°C\))', sec[m.end() - 1:] if sec[m.end() - 1] == 'F' else 'x'):
+                continue
+            line = sec[sec.rfind('\n', 0, m.start()) + 1:].split('\n')[0]
+            warns.append(f'temperature should read like 375°F (190°C): {line.strip()}')
     for k in REQUIRED:
         if not meta.get(k):
             errs.append(f'metadata: `{k}` missing')

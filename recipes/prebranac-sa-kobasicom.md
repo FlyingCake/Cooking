@@ -55,7 +55,7 @@ format: legacy
 12. Add the sweet paprika (2 tablespoons) and the smoked paprika (1 teaspoon)
 13. Combine everything.
 14. Add vegetable seasoning?
-15. Bake at 390°F.
+15. Bake at 390°F (200°C).
 16. When it has a crust, add the sausages (browned in the separate pan)(whole or sliced).
 17. Bake until a nice colour.
 

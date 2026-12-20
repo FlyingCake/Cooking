@@ -47,7 +47,7 @@ format: legacy
 5. Simmer uncovered for 15–20 minutes until the filling thickens (liquid is reduced).
 6. Lightly butter and toast the buns if desired.
 7. Spoon the hot gumbo filling into the buns.
-8. Bake at 350°F for 10 minutes or so.
+8. Bake at 350°F (175°C) for 10 minutes or so.
 
 ### Ricardo
 

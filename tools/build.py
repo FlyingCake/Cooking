@@ -75,6 +75,11 @@ def md_page(path):
     if inlist: out.append('</ul>')
     return {'title': title or os.path.basename(path), 'html': '\n'.join(out)}
 
+# Glossary and Kitchen Notes pages are turned off for now (their files are kept). Set to True to bring them back,
+# and put their links back in site/index.html (<nav class="nav">).
+SHOW_GLOSSARY = False
+SHOW_KITCHEN_NOTES = False
+
 BASE_TYPES = {'Broth', 'Base', 'Sauce', 'Condiment', 'Dressing', 'Spice Blend', 'Dip', 'Bread', 'Side'}
 
 
@@ -232,12 +237,13 @@ def main():
         fh.write('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in out) + '\n]\n')
     pages = {}
     for name in ('glossary', 'to-do'):
+        if name == 'glossary' and not SHOW_GLOSSARY: continue
         f = os.path.join(ROOT, f'{name}.md')
         if os.path.exists(f): pages[name] = md_page(f)
-    notes = sorted(glob.glob(os.path.join(ROOT, 'notes', '*.md')))
+    notes = sorted(glob.glob(os.path.join(ROOT, 'notes', '*.md'))) if SHOW_KITCHEN_NOTES else []
     for f in notes:
         pages['note-' + os.path.splitext(os.path.basename(f))[0]] = md_page(f)
-    pages['kitchen-notes'] = {'title': 'Kitchen Notes', 'html': '<p>Notes that are not recipes: equipment, techniques, experiments.</p><ul class="plain">' +
+    if SHOW_KITCHEN_NOTES: pages['kitchen-notes'] = {'title': 'Kitchen Notes', 'html': '<p>Notes that are not recipes: equipment, techniques, experiments.</p><ul class="plain">' +
         ''.join(f'<li><a href="#{k}">{html.escape(v["title"])}</a></li>' for k, v in pages.items() if k.startswith('note-')) + '</ul>'}
     with open(os.path.join(dist, 'regions.json'), 'w', encoding='utf-8') as fh:
         json.dump(COUNTRY_REGION, fh, ensure_ascii=False)

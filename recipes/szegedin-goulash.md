@@ -1,5 +1,5 @@
 ---
-title: Czech Szegedin Goulash
+title: Szegedin Goulash
 native: Segedínský Guláš
 description: Pork And Sauerkraut Goulash With Sweet Paprika, Caraway And Sour Cream
 region: European

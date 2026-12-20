@@ -83,7 +83,7 @@ PROTEIN_WORDS = [
     ('Duck', r'duck'), ('Veal', r'veal'), ('Goat', r'goat'), ('Lamb', r'lamb|merguez'), ('Chicken', r'chicken'),
     ('Beef', r'beef|brisket|chuck|short rib|bottom blade|steak|barbacoa'),
     ('Pork', r'pork|bacon|ham\b|pancetta|prosciutto|lard|chorizo|andouille|kielbasa|kobasica|bratwurst|pepperoni|chashu|sausage'),
-    ('Egg', r'\beggs?\b'), ('Lentils', r'lentil'),
+    ('Egg', r'\beggs?\b'), ('Lentils', r'lentil|\bdal\b'),
 ]
 def top_split(t):
     """Split 'A (x / y) / B' on the slashes outside parentheses."""

@@ -20,7 +20,7 @@ format: current
 
 ### Dal
 
-- Whole Black Urad Dal (1 Cup)(Sabut Urad Black Gram)
+- [protein] Whole Black Urad Dal (1 Cup)(Sabut Urad Black Gram)
 - Kidney Beans (¼ Cup)(Dry) / Kidney Beans (½ Cup)(Can)
 - Water (5 Cups)
 - Salt (1 Teaspoon)

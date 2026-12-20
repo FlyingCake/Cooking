@@ -1,7 +1,6 @@
 ---
-title: Svíčková Na Smetaně
+title: Beef Sirloin In Cream Sauce
 native: Svíčková Na Smetaně
-also_known_as: [Beef Sirloin In Cream Sauce]
 description: Larded Beef Simmered With Root Vegetables In A Sweet-Sour Cream Sauce
 servings: 6-8
 region: European
@@ -96,7 +95,6 @@ status: active
 
 ## Notes
 
-- English Name: Beef Sirloin In Cream Sauce
 - 
 - Traditional variations: many families marinate the beef and vegetables in the vinegar for 1-3 days before cooking. Beef sirloin or round is also common. The sauce is better the next day; thin with a little water when reheating.
 

@@ -35,15 +35,15 @@ format: legacy
 
 ## Instructions
 
-1. Cook the bacon in the oil.
-2. Add the sofrito.
-3. Add the sazón, chicken bouillon and adobo seasoning.
-4. Add the tomato sauce and green olives.
+1. Cook the bacon (4–5 slices) in the oil (1 tablespoon).
+2. Add the sofrito (¼ cup).
+3. Add the sazón (1–2 teaspoons), chicken bouillon and adobo seasoning (1 teaspoon).
+4. Add the tomato sauce (½ cup) and green olives (¼ cup).
 5. Add the water.
-6. Add the beans and rice.
+6. Add the beans and rice (2 cups).
 7. Cover and simmer.
 8. Stir.
-9. Cover again and cook on low for 25-30 minutes.
+9. Cover again and cook on low for 25–30 minutes.
 10. Let it sit for 10 minutes
 
 ## Related Recipes

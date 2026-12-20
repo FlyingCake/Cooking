@@ -55,11 +55,11 @@ format: legacy
 2. Form the mixture into small meatballs, about 1 inch in diameter.
 3. Heat olive oil in a large skillet or tagine pot over medium heat.
 4. Brown the meatballs lightly on all sides (they don’t need to be fully cooked). Remove and set aside.
-5. In the same pan, add crushed tomatoes, tomato paste, and water. Stir and simmer for 5 minutes.
+5. In the same pan, add crushed tomatoes (1 can), tomato paste (1 tablespoon), and water. Stir and simmer for 5 minutes.
 6. Gently return the meatballs to the sauce. Cover and cook on low heat for 15–20 minutes, until meatballs are cooked through and sauce thickens.
-7. Using a spoon, make small wells in the sauce and crack eggs into each well.
+7. Using a spoon, make small wells in the sauce and crack eggs (4–6) into each well.
 8. Cover again and cook gently until eggs are just set (about 5–7 minutes), with whites firm but yolks still runny.
-9. Garnish with extra chopped parsley or cilantro.
+9. Garnish with extra chopped parsley or cilantro (¼ cup).
 
 ## Notes
 

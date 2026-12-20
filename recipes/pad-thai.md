@@ -57,16 +57,16 @@ format: legacy
 
 ## Instructions
 
-1. Soak the rice noodles in warm water for 30 minutes.
+1. Soak the rice noodles (225 g) in warm water for 30 minutes.
 2. Mix the pad thai sauce ingredients in a small bowl.
-3. Marinate the chicken.
-4. Cook the eggs then remove (or cook in a separate pan).
+3. Marinate the chicken (300 g).
+4. Cook the eggs (2–3) then remove (or cook in a separate pan).
 5. Cook the chicken / shrimp in oil then remove.
-6. Add more oil if needed then sauté the shallots and garlic.
+6. Add more oil if needed then sauté the shallots (2) and garlic.
 7. Add the shrimp paste (if using).
 8. Add the noodles and the sauce.
 9. Add the cooked chicken back in.
-10. Add the green onions and bean sprouts.
+10. Add the green onions (1 cup) and bean sprouts.
 11. Add the eggs.
 12. Garnish with crushed peanuts and lime wedges.
 

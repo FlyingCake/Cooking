@@ -52,17 +52,17 @@ format: legacy
 ## Instructions
 
 1. Make the marinade.
-2. Soak the rice for 1 hour.
-3. Fry the onions in oil until golden.
-4. Add the diced tomatoes and fry until the oil separates.
+2. Soak the rice (3½ normal cups) for 1 hour.
+3. Fry the onions (3) in oil until golden.
+4. Add the diced tomatoes (3–4) and fry until the oil separates.
 5. Add the marinade and cook for 10 minutes.
 6. Add water (Chicken: 2 Cups)(Beef / Lamb: 4 Cups)
-7. Cover and cook on low heat until the meat is tender (25-40 minutes for chicken?).
+7. Cover and cook on low heat until the meat is tender (25–40 minutes for chicken?).
 8. Increase the heat and cook until the oil separates from the sauce.
 9. In 15 cups of water, add 3 tablespoons of salt and 3½ cups of pre-soaked rice.
 10. Boil until the rice is ¾ cooked (5 minutes).
 11. Remove and strain.
-12. Assemble the rice and meat layers and cook for 5-10 minutes.
+12. Assemble the rice and meat layers and cook for 5–10 minutes.
 
 ## Notes
 

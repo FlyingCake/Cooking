@@ -45,7 +45,7 @@ format: current
 2. Season both sides with salt (1 teaspoon) and black pepper (½ teaspoon).
 3. Lightly coat the chicken with all-purpose flour (2 tablespoons).
 4. Heat olive oil (1 tablespoon) and butter (1 tablespoon) over medium-high heat.
-5. Add the chicken and brown for approximately 4-5 minutes per side.
+5. Add the chicken and brown for approximately 4–5 minutes per side.
 6. Remove from the pan and set aside.
 7. Add the shallots (2) and mushrooms.
 8. Add the garlic (3) and cook briefly.

@@ -48,13 +48,13 @@ status: inactive
 ## Instructions
 
 1. Skim the thick cream from the top of the coconut milk (about 1 cup) and set aside.
-2. Put the beef in a large pot with the remaining coconut milk, water (2 cups), cinnamon stick (1), cardamom pods (6), bay leaves (3) and star anise (1). Simmer covered on low heat for 1½–2 hours (until the beef is tender).
+2. Put the beef (3 lb / 1.4 kg) in a large pot with the remaining coconut milk, water (2 cups), cinnamon stick (1), cardamom pods (6), bay leaves (3) and star anise (1). Simmer covered on low heat for 1½–2 hours (until the beef is tender).
 3. In a wok, heat the coconut cream (1 cup) and oil (1 tablespoon) over medium heat until the oil separates (5 minutes).
 4. Add the curry paste (6 tablespoons) and fry for 3–4 minutes (fragrant, darker).
 5. Stir the fried paste into the beef pot.
-6. Add the potatoes, shallots and peanuts (¾ cup). Simmer uncovered for 25–30 minutes (until the potatoes are tender and the sauce thickens).
+6. Add the potatoes (1.5 lb / 680 g), shallots (8) and peanuts (¾ cup). Simmer uncovered for 25–30 minutes (until the potatoes are tender and the sauce thickens).
 7. Season with tamarind (3 tablespoons), palm sugar (3 tablespoons) and fish sauce (3 tablespoons). Balance to salty-sweet-sour.
-8. Serve with jasmine rice.
+8. Serve with jasmine rice (3 cups).
 
 ## Notes
 

@@ -74,16 +74,16 @@ format: current
 ## Instructions
 
 1. Place coriander seeds (2 tablespoons), cumin seeds (2 teaspoons), fennel seeds (1 teaspoon), black peppercorns (1 teaspoon) and dried red chilies (3) in a dry skillet.
-2. Toast over medium heat for 2-3 minutes until fragrant. Cool and grind into a coarse powder.
+2. Toast over medium heat for 2–3 minutes until fragrant. Cool and grind into a coarse powder.
 3. Heat vegetable oil (4 tablespoons) and ghee (1 tablespoon) in a large pan over medium-high heat.
-4. Add the onions (2 medium) and cook for 8-10 minutes.
-5. Add the garlic (5 cloves) and grated ginger (1 tablespoon) or the ginger garlic paste (1-2 Tablespoons). Cook for 1 minute.
-6. Add the chicken thighs (2.5 lb / 1.1 kg) and brown for 6-8 minutes.
+4. Add the onions (2 medium) and cook for 8–10 minutes.
+5. Add the garlic (5 cloves) and grated ginger (1 tablespoon) or the ginger garlic paste (1–2 tablespoons). Cook for 1 minute.
+6. Add the chicken thighs (2.5 lb / 1.1 kg) and brown for 6–8 minutes.
 7. Add the blended spices, turmeric (½ teaspoon), Kashmiri chili powder (2 teaspoons) and salt (2 teaspoons).
 8. Add the tomatoes (5 medium) and tomato paste (1 tablespoon).
-9. Cook uncovered for 12-15 minutes.
-10. Add water (½ cup) if needed. Cover and simmer for 15-20 minutes.
-11. Add the green bell pepper (1 large), red bell pepper (1 large) and green chilies (3). Cook uncovered for 5-7 minutes.
+9. Cook uncovered for 12–15 minutes.
+10. Add water (½ cup) if needed. Cover and simmer for 15–20 minutes.
+11. Add the green bell pepper (1 large), red bell pepper (1 large) and green chilies (3). Cook uncovered for 5–7 minutes.
 12. Add the julienned ginger (2 tablespoons), garam masala (1 teaspoon) and kasuri methi (1 tablespoon)(crushed).
 13. Finish with cilantro (½ cup) and lemon juice (1 tablespoon), if using.
 

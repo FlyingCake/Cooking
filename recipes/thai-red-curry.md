@@ -45,14 +45,14 @@ format: current
 
 ## Instructions
 
-1. Heat the oil, add the curry paste and fry for 1–2 minutes .
+1. Heat the oil, add the curry paste (4 tablespoons) and fry for 1–2 minutes .
 2. Add the thick coconut cream (top part of the can) and cook for 3–5 minutes.
 3. Add the chicken and stir to coat. Cook for 2–3 minutes.
-4. Add the remaining coconut milk, fish sauce, palm sugar, garlic, ginger and makrut lime leaves.
-5. Add the bamboo shoots and bell pepper.
+4. Add the remaining coconut milk, fish sauce (2 tablespoons), palm sugar, garlic (3 cloves), ginger (1 tablespoon) and makrut lime leaves.
+5. Add the bamboo shoots (1 cup) and bell pepper (1).
 6. Simmer for 8–10 minutes until the chicken is cooked.
 7. Stir in the Thai basil and remove from heat.
-8. Garnish with Thai basil, sliced red chili and finely sliced makrut lime leaves.
+8. Garnish with Thai basil, sliced red chili (1) and finely sliced makrut lime leaves.
 9. Serve with steamed jasmine rice.
 
 ## Notes

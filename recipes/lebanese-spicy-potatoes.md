@@ -36,8 +36,8 @@ format: legacy
 
 ## Instructions
 
-1. Toss cubed potatoes with olive oil and salt. Roast at 425°F (220°C) for 30–35 minutes until golden and crispy.
-2. In a large pan, heat 3 tablespoons olive oil over medium heat. Add the minced garlic, chopped chili, and cilantro. Sauté for 1–2 minutes until fragrant but not browned.
-3. Add the crispy potatoes to the pan and toss well for 2–3 minutes to coat evenly. Squeeze lemon juice on top and adjust salt.
+1. Toss cubed potatoes (4) with olive oil (3 tablespoons) and salt. Roast at 425°F (220°C) for 30–35 minutes until golden and crispy.
+2. In a large pan, heat 3 tablespoons olive oil over medium heat. Add the minced garlic (4), chopped chili, and cilantro. Sauté for 1–2 minutes until fragrant but not browned.
+3. Add the crispy potatoes to the pan and toss well for 2–3 minutes to coat evenly. Squeeze lemon juice (½ lemon) on top and adjust salt.
 
 ## Notes

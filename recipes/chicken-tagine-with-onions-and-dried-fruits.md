@@ -51,7 +51,7 @@ status: inactive
 
 1. Add onions, oil, black pepper, paprika and turmeric.
 2. Add the meat with cilantro and parsley.
-3. Add onions with tomatoes.
+3. Add onions with tomatoes (3–4 slices).
 4. Add parsley and cilantro.
 5. Add a slice of lemon with dried grapes.
 6. Add a hot pepper.

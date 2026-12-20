@@ -61,12 +61,12 @@ format: legacy
 
 ## Instructions
 
-1. Marinade the meat with the spices, butter, olive oil, saffron water and honey in the cooking pot.
+1. Marinade the meat with the spices, butter (1 tablespoon), olive oil (1–3 tablespoons), saffron water and honey in the cooking pot.
 2. Brown the meat.
-3. Add the onions and sprinkle cinnamon or add a cinnamon stick.
+3. Add the onions (1–2) and sprinkle cinnamon or add a cinnamon stick.
 4. Lower the heat and cook for 1h and 15 minutes (covered).
-5. Add honey (1-2 tablespoons) and cook for 15 minutes.
-6. In a separate pot, mix the ingredients for the prunes and cook on low heat until it reduces (10-15 minutes).
+5. Add honey (1–2 tablespoons) and cook for 15 minutes.
+6. In a separate pot, mix the ingredients for the prunes and cook on low heat until it reduces (10–15 minutes).
 7. The same can be done for apricots and raisins.
 8. Almonds can be toasted in oil or in a pan.
 9. Assemble the tagine.

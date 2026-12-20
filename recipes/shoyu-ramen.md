@@ -64,22 +64,22 @@ format: legacy
 
 ### - Shoyu Ramen Tare
 
-1. Combine soy sauce, mirin, sake and ¼ cup stock in a small saucepan.
+1. Combine soy sauce, mirin (1 tablespoon), sake (1 tablespoon) and ¼ cup stock in a small saucepan.
 2. Heat gently over low–medium heat until steaming.
 3. Set aside.
 
 ### - Chashu Pork
 
-4. Roll or flatten pork belly if thick.
+4. Roll or flatten pork belly (150 g) if thick.
 5. Sear the pork belly on all sides
-6. Combine soy sauce, mirin, sake, sugar and water in a small pan.
+6. Combine soy sauce, mirin, sake, sugar (½ tablespoon) and water in a small pan.
 7. Add pork and simmer gently for 30–40 minutes, turning occasionally, until caramelized.
 8. Remove pork, slice thinly, and set aside.
 
 ### - Broth
 
 9. Bring 4 cups chicken stock to a gentle simmer.
-10. Add garlic, ginger, sesame oil and simmer for 10 minutes.
+10. Add garlic, ginger, sesame oil (½ teaspoon) and simmer for 10 minutes.
 
 ### - Noodles
 
@@ -88,10 +88,10 @@ format: legacy
 
 ### - Assemble
 
-13. Place 1-2 tablespoons of tare in each serving bowl.
-14. Add the drained noodles on top of the tare.
+13. Place 1–2 tablespoons of tare in each serving bowl.
+14. Add the drained noodles (200 g) on top of the tare.
 15. Ladle hot chicken broth over noodles and tare to mix evenly.
-16. Arrange chashu pork slices, soft-boiled eggs, green onions, nori, corn and bean sprouts on top.
+16. Arrange chashu pork slices, soft-boiled eggs (2), green onions, nori, corn (¼ cup) and bean sprouts (½ cup) on top.
 
 ## Notes
 

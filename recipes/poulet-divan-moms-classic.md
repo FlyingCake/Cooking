@@ -34,19 +34,19 @@ format: legacy
 2. Steam the broccoli (or cook in water).
 3. In a baking dish, put the chicken at the bottom.
 4. Cover with broccoli.
-5. In a bowl, mix the cream of chicken and the milk and then pour over.
+5. In a bowl, mix the cream of chicken (1 can) and the milk (½ can) and then pour over.
 6. In a separate bowl, mix the breadcrumbs and the margarine then pour over.
 7. Put the baking dish in the oven for 20 minutes at 350°F (175°C).
 
 ### Chicken Spices (For 900 g to 1.4 kg)
 
-8. Salt (1 Teaspoon)
-9. Black Pepper (1/2 Teaspoon)
-10. Garlic Powder (1 Teaspoon)
-11. Onion Powder (1 Teaspoon)
-12. Paprika (1/2 Teaspoon)
-13. Poultry Seasoning (1/2 Teaspoon)(Optional)
-14. Dried Thyme (1/2 Teaspoon)(Optional)
+8. Salt (1 teaspoon)
+9. Black Pepper (½ teaspoon)
+10. Garlic Powder (1 teaspoon)
+11. Onion Powder (1 teaspoon)
+12. Paprika (½ teaspoon)
+13. Poultry Seasoning (½ teaspoon)(Optional)
+14. Dried Thyme (½ teaspoon)(Optional)
 
 ## Notes
 

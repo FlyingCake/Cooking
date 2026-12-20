@@ -24,4 +24,4 @@ status: active
 
 ## Instructions
 
-1. Blend the cilantro (2 cups), garlic (3 cloves), ginger (1-inch cube), green Thai chilies (3) or serrano peppers (1-2), kosher salt (⅔ teaspoon), toasted cumin seeds (1 teaspoon) and water (splash) until smooth.
+1. Blend the cilantro (2 cups), garlic (3 cloves), ginger (1-inch cube), green Thai chilies (3) or serrano peppers (1–2), kosher salt (⅔ teaspoon), toasted cumin seeds (1 teaspoon) and water (splash) until smooth.

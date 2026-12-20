@@ -48,7 +48,7 @@ format: legacy
 
 ## Instructions
 
-1. Cook the marinated pork until brown (after liquids evaporate).
+1. Cook the marinated pork (600 g) until brown (after liquids evaporate).
 2. Cook the noodles.
 3. Assemble the ingredients.
 

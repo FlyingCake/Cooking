@@ -41,13 +41,13 @@ format: legacy
 
 ## Instructions
 
-1. Heat the Korean anchovy broth .
-2. Mix in the doenjang.
-3. Add Korean radish, potato, and onion.
+1. Heat the Korean anchovy broth (5 cups) .
+2. Mix in the doenjang (3 tablespoons).
+3. Add Korean radish (100 g), potato (1), and onion.
 4. Cook for 10 minutes.
-5. Add zucchini, tofu, mushrooms and garlic.
+5. Add zucchini, tofu (200 g), mushrooms and garlic (2–3).
 6. Continue simmering for another 5–7 minutes.
-7. Add green onion, gochugaru and fresh chili pepper.
+7. Add green onion, gochugaru (1 teaspoon) and fresh chili pepper (1).
 8. Taste and adjust seasoning—add a little salt or more doenjang if needed.
 
 ## Notes

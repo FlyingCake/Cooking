@@ -56,11 +56,11 @@ format: legacy
 
 ### 01
 
-1. In a bowl, whisk together hoisin sauce, soy sauce, rice wine, honey, sugar, five-spice powder, garlic powder and ginger powder.
-2. Place the pork strips in a resealable plastic bag or shallow dish and pour the marinade over. Seal and refrigerate for at least 4 hours, preferably overnight.
+1. In a bowl, whisk together hoisin sauce (2 tablespoons), soy sauce, rice wine, honey, sugar, five-spice powder, garlic powder (½ teaspoon) and ginger powder (½ teaspoon).
+2. Place the pork strips in a resealable plastic bag or shallow dish and pour the marinade (3 tablespoons) over. Seal and refrigerate for at least 4 hours, preferably overnight.
 3. Preheat your oven to 375°F (190°C).
 4. Line a baking sheet with aluminum foil and place a rack on top. Arrange the marinated pork strips on the rack.
-5. Roast the pork for 25–30 minutes, basting with the marinade every 10 minutes.
+5. Roast the pork (450 g) for 25–30 minutes, basting with the marinade every 10 minutes.
 6. Once the pork is cooked and has a nice caramelized glaze, remove it from the oven and let it rest for 5 minutes.
 7. Slice the pork and serve over rice or as a component in other dishes like noodles or steamed buns.
 

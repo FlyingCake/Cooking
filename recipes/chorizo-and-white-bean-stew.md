@@ -44,12 +44,12 @@ format: legacy
 ## Instructions
 
 1. Cook the onions (1) in the olive oil (2 tablespoons) and butter (1 tablespoon).
-2. Add the garlic (3-4).
+2. Add the garlic (3–4).
 3. Add the chorizo (sliced or removed from the casing).
 4. Add the carrots (1), seasonings and white wine (¼ cup).
 5. Add the diced tomatoes (1½ cup) and tomato paste (1 tablespoon).
 6. Add the chicken stock (3 cups) and cook for 15 minutes.
-7. Add the spinach (4-6 cups) and beans (1-2 cans) and cook for 10 minutes.
+7. Add the spinach (4–6 cups) and beans (1–2 cans) and cook for 10 minutes.
 
 ## Notes
 

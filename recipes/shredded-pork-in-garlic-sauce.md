@@ -55,10 +55,10 @@ format: legacy
 
 ## Instructions
 
-1. Marinate the pork.
+1. Marinate the pork (453 g).
 2. Make the sauce.
 3. Cook the pork and remove it.
-4. Cook the garlic, ginger, doubanjiang and fermented black beans.
+4. Cook the garlic (6), ginger, doubanjiang (2 tablespoons) and fermented black beans.
 5. Add the vegetables.
 6. Add the pork.
 7. Add the sauce.

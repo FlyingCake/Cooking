@@ -42,7 +42,7 @@ format: current
 ## Instructions
 
 1. Make the marinade.
-2. Heat the oil (1 tablespoon) then add the chicken and sear until lightly browned (without the marinade liquid).
+2. Heat the oil (1 tablespoon) then add the chicken (1.75–2.75 lb / 800 g–1.2 kg) and sear until lightly browned (without the marinade liquid).
 3. Add the onions, salt and pepper then the rest of the marinade.
 4. Add the water (½–1 cup).
 5. Cover and cook for 30–45 minutes.

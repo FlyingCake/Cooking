@@ -35,12 +35,12 @@ format: legacy
 
 ## Instructions
 
-1. Cook the onions.
-2. Add the garlic, fennel seeds, oregano, and chili pepper flakes.
-3. Add the tomatoes
+1. Cook the onions (1).
+2. Add the garlic (2), fennel seeds (½ teaspoon), oregano, and chili pepper flakes.
+3. Add the tomatoes (28 ounce can or diced fresh tomatoes)
 4. Add the herbs.
-5. Season the salmon with salt and pepper.
-6. Add the sauce over it and cook in the oven at 400°F (200°C) for 10-15 minutes.
+5. Season the salmon (1 pound) with salt and pepper.
+6. Add the sauce over it and cook in the oven at 400°F (200°C) for 10–15 minutes.
 
 ## Notes
 

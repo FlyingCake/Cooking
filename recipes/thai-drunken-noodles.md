@@ -45,9 +45,9 @@ format: legacy
 
 1. If using dried rice noodles, soak in warm water until softened but still chewy. Drain and set aside.
 2. Mix all the ingredients for the sauce.
-3. Heat oil and add the garlic and chilies and stir-fry until fragrant (10–15 seconds).
+3. Heat oil and add the garlic (2–5) and chilies (3–7) and stir-fry until fragrant (10–15 seconds).
 4. Add your meat and stir-fry until mostly cooked through.
-5. Add the onions / shallots, bell pepper and any optional vegetables.
+5. Add the onions / shallots (2–3), bell pepper (1) and any optional vegetables.
 6. Add the noodles and pour in the sauce.
 7. Cook over high heat until noodles are well-coated and slightly charred in spots.
 8. Turn off the heat, add the Thai basil and stir just until wilted.

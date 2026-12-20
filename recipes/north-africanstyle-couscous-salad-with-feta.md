@@ -45,11 +45,11 @@ format: legacy
 
 ## Instructions
 
-1. Cook the couscous, let it rest and then add the oil and spices.
+1. Cook the couscous (2 cups), let it rest and then add the oil and spices.
 2. Combine the ingredients for the dressing.
 3. Chop the vegetables and herbs and add to the couscous.
 4. Pour the dressing over the couscous.
-5. Add the crumbled feta cheese, chickpeas and raisins.
+5. Add the crumbled feta cheese (150 g / 200 g), chickpeas and raisins.
 6. Chill for at least 30 minutes before serving.
 
 ## Notes

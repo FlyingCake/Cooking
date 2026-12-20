@@ -33,13 +33,13 @@ format: legacy
 
 1. Preheat the oven to 400°F (200°C).
 2. Blanch the broccoli florets for 2–3 minutes.
-3. In a saucepan, melt the butter over medium heat. Add the garlic and cook for 30 seconds until fragrant.
-4. Stir in the flour and whisk constantly for 1–2 minutes to make a roux.
+3. In a saucepan, melt the butter (4 tablespoon) over medium heat. Add the garlic (2) and cook for 30 seconds until fragrant.
+4. Stir in the flour (3 tablespoons) and whisk constantly for 1–2 minutes to make a roux.
 5. Slowly add the milk while whisking to avoid lumps. Cook until thickened, about 3–5 minutes.
-6. Stir in the Dijon mustard, salt, pepper, and nutmeg.
+6. Stir in the Dijon mustard (1 teaspoon), salt, pepper, and nutmeg (¼ teaspoon).
 7. Add the cheddar and half of the Parmesan. Stir until melted and smooth.
-8. Mix the cheese sauce with the broccoli and transfer to a greased baking dish.
-9. Combine panko breadcrumbs, the remaining Parmesan and olive oil.
+8. Mix the cheese sauce with the broccoli (6 cups) and transfer to a greased baking dish.
+9. Combine panko breadcrumbs (½ cup), the remaining Parmesan and olive oil.
 10. Bake uncovered for 20–25 minutes.
 11. Broil for the last 2 minutes.
 

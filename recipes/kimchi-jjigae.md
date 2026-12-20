@@ -47,9 +47,9 @@ format: legacy
 ## Instructions
 
 1. In oil, add the pork belly.
-2. Add the garlic and onion.
-3. Stir in the chopped kimchi.
-4. Add gochugaru, gochujang, soy sauce, sugar, and sesame oil.
+2. Add the garlic (2–3) and onion.
+3. Stir in the chopped kimchi (1 cup ish).
+4. Add gochugaru, gochujang (1 tablespoon), soy sauce (1 tablespoon), sugar (½ teaspoon), and sesame oil (1 teaspoon).
 5. Pour in the anchovy-kelp stock or water.
 6. Bring to a boil, then reduce to a simmer.
 7. Let it cook uncovered for 20–25 minutes.

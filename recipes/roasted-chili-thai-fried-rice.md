@@ -52,12 +52,12 @@ format: legacy
 
 ## Instructions
 
-1. Add the garlic and roasted chili flakes.
+1. Add the garlic (4) and roasted chili flakes.
 2. Cook the chicken.
-3. Add the cooked rice.
-4. Add the Nam Prik Pao, fish sauce, soy sauce, and sugar.
-5. Add the onion, chilies and tomato.
-6. Toss in the green onions and thai basil.
+3. Add the cooked rice (4 cups).
+4. Add the Nam Prik Pao (2 tablespoons), fish sauce (2 tablespoons), soy sauce (1 tablespoon), and sugar (1 teaspoon).
+5. Add the onion, chilies and tomato (1).
+6. Toss in the green onions (2) and thai basil.
 7. Serve hot with lime wedges and cucumber slices on the side.
 
 ## Notes

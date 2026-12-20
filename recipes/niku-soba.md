@@ -19,7 +19,7 @@ format: legacy
 
 ## Ingredients
 
-- [carb] Dried Buckwheat Soba Noodles (12 Oz)(340 g)
+- [carb] Dried Buckwheat Soba Noodles (12 Ounces)(340 g)
 - [produce] Green Onions (2)
 - Soy Sauce (3 Tablespoons)
 - Mirin (2 Tablespoons)
@@ -39,13 +39,13 @@ format: legacy
 
 ## Instructions
 
-1. Cook the noodles.
+1. Cook the noodles (12 ounces).
 2. Rinse under cold water.
-3. Heat the dashi stock until simmering.
+3. Heat the dashi stock (6 cups) until simmering.
 4. Add 3 tablespoons soy sauce, 2 tablespoons mirin and 1 tablespoon sugar.
-5. In a separate skillet, heat the sesame oil over medium heat.
+5. In a separate skillet, heat the sesame oil (1 teaspoon) over medium heat.
 6. Add the sliced onion and sauté.
-7. Add the beef to the skillet with 3 tablespoons soy sauce, 2 tablespoons mirin, 2 tablespoons sake and 1 tablespoon sugar.
+7. Add the beef (340 g) to the skillet with 3 tablespoons soy sauce, 2 tablespoons mirin, 2 tablespoons sake and 1 tablespoon sugar.
 8. Briefly dip the cooked soba noodles in hot water to warm them up again.
 9. Divide the noodles evenly into 4 bowls.
 10. Pour the hot dashi broth over the noodles.

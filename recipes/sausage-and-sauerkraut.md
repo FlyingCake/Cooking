@@ -36,9 +36,9 @@ format: legacy
 ## Instructions
 
 1. Boil the potatoes.
-2. Cook the onions in the butter.
-3. Add the grated apple.
-4. Add the sauerkraut, caraway seeds, bay leaf, white wine and chicken stock.
+2. Cook the onions (1) in the butter (1 tablespoon).
+3. Add the grated apple (1).
+4. Add the sauerkraut (500 g), caraway seeds (1 teaspoon), bay leaf (1), white wine (½ cup) and chicken stock.
 5. Bring to a simmer then reduce heat to low.
 6. Cook for 20–25 minutes.
 7. Add the sausages and potatoes into the sauerkraut mixture, cover again and simmer for another 15 minutes.

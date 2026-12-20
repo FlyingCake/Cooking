@@ -45,7 +45,7 @@ format: legacy
 
 ## Instructions
 
-1. In a mixing bowl, combine Bread Flour, Tapioca Flour, Cold Water, Chopped Scallions, and a Pinch of Salt. Whisk until smooth.
+1. In a mixing bowl, combine Bread Flour (3 tablespoons), Tapioca Flour (1 tablespoon), Cold Water, Chopped Scallions, and a Pinch of Salt. Whisk until smooth.
 2. Let the batter rest for 10 minutes to allow the starches to fully hydrate.
 3. Heat a non-stick skillet over medium heat and lightly coat with Cooking Oil.
 4. Pour a portion of the batter into the pan, swirling to create a thin, even crepe.

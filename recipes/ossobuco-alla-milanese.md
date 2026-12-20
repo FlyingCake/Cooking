@@ -49,16 +49,16 @@ format: legacy
 
 ## Instructions
 
-1. Season the pork shanks with salt and pepper.
+1. Season the pork shanks (4–6) with salt and pepper.
 2. Cover them in flour.
 3. Heat olive oil and brown the shanks and remove.
-4. Add onion, carrot, celery and garlic.
+4. Add onion, carrot (2 medium), celery and garlic.
 5. Stir in tomato paste (if using).
-6. Deglaze the pot with white wine and let it reduce by half.
+6. Deglaze the pot with white wine (1 cup) and let it reduce by half.
 7. Return the pork shanks to the pot.
-8. Add stock, bay leaf, thyme and rosemary.
+8. Add stock, bay leaf (1), thyme and rosemary (2 sprigs).
 9. Liquid should come about halfway up the meat.
 10. Simmer, cover and cook on low heat for 2 to 2.5 hours.
-11. Mix lemon zest, parsley and garlic together.
+11. Mix lemon zest, parsley (3 tablespoons) and garlic together.
 
 ## Notes

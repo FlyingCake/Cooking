@@ -45,10 +45,10 @@ format: legacy
 
 ## Instructions
 
-1. Fry the chunjang in 1 tablespoon of oil and sugar and then remove.
-2. Cook the pork.
-3. Add the garlic, onion, potato, zucchini and cabbage.
+1. Fry the chunjang (4–6 tablespoons) in 1 tablespoon of oil and sugar and then remove.
+2. Cook the pork (200 g).
+3. Add the garlic (2–4), onion, potato (1 cup), zucchini (1 cup) and cabbage (½ cup).
 4. Add the sauce.
 5. Add in the water or broth.
-6. Add the cornstarch.
+6. Add the cornstarch (1 tablespoon).
 7. Cook the rice.

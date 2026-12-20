@@ -65,20 +65,20 @@ format: current
 2. Dry-toast the coriander seeds (2 tablespoons), cumin seeds (2 teaspoons), fennel seeds (1 teaspoon) and black peppercorns (1 teaspoon) for 2–3 minutes until fragrant.
 3. Grind / blend the toasted spices into a coarse powder.
 4. Heat vegetable oil (2 tablespoons) in a large heavy pot.
-5. Place the chicken thighs skin-side down and brown for 5-7 minutes.
-6. Flip and brown the other side for 2-3 minutes and then remove the chicken.
-7. Reduce the heat to medium and add the onion and cook for 5-7 minutes.
-8. Add the garlic, ginger, green chilies, curry leaves, pandan leaf, cinnamon stick, cardamom and cloves.
-9. Add the roasted spice mixture, Sri Lankan roasted curry powder, turmeric, chili powder and paprika.
-10. Add the tomatoes and cook for 4-5 minutes until they soften and form a thick paste.
+5. Place the chicken thighs skin-side down and brown for 5–7 minutes.
+6. Flip and brown the other side for 2–3 minutes and then remove the chicken.
+7. Reduce the heat to medium and add the onion (1 large) and cook for 5–7 minutes.
+8. Add the garlic (5–6 cloves), ginger (1 tablespoon), green chilies (2–3), curry leaves, pandan leaf (1 small piece), cinnamon stick (1), cardamom and cloves (3).
+9. Add the roasted spice mixture, Sri Lankan roasted curry powder (2 tablespoons), turmeric (1 teaspoon), chili powder (1–2 teaspoons) and paprika (1 teaspoon).
+10. Add the tomatoes (2 medium) and cook for 4–5 minutes until they soften and form a thick paste.
 11. Return the chicken to the pot, skin-side up.
 12. Add water (1½ cups)(the liquid should come roughly halfway up the chicken, not completely cover it).
 13. Bring to a gentle simmer, then reduce the heat to low.
-14. Cover partially and simmer for 35-45 minutes, turning the chicken once halfway through.
-15. Add coconut milk (½ cup) and simmer uncovered for another 5-10 minutes until the curry thickens.
+14. Cover partially and simmer for 35–45 minutes, turning the chicken once halfway through.
+15. Add coconut milk (½ cup) and simmer uncovered for another 5–10 minutes until the curry thickens.
 16. Taste and adjust the salt and chili level.
 17. Turn off the heat and stir in lime juice (1 tablespoon).
-18. Let the curry rest for 5-10 minutes.
+18. Let the curry rest for 5–10 minutes.
 19. Garnish with fresh cilantro and curry leaves.
 20. Serve hot with rice and roti.
 

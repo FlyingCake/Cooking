@@ -49,9 +49,9 @@ format: legacy
 3. In a greased baking dish, put the cooked chicken at the bottom.
 4. Cover with broccoli.
 5. In a bowl, mix the sauce then pour over.
-6. Add the cheese.
-7. In a separate bowl, mix the breadcrumbs and the butter and lay over.
-8. Bake in the oven at 375°F (190°C) for 20-30 minutes.
+6. Add the cheese (1 cup).
+7. In a separate bowl, mix the breadcrumbs (¾ cup) and the butter (2 tablespoons) and lay over.
+8. Bake in the oven at 375°F (190°C) for 20–30 minutes.
 
 ## Notes
 

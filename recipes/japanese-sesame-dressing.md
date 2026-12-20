@@ -25,7 +25,7 @@ format: legacy
 
 ## Instructions
 
-1. Roast the sesame seeds and then crush them.
+1. Roast the sesame seeds (3 tablespoons) and then crush them.
 2. Mix everything in a bowl.
 
 ## Sources

@@ -27,7 +27,7 @@ format: legacy
 ## Instructions
 
 1. Wipe the kombu gently with a damp cloth to clean (do not scrub or remove the white powder; it’s full of umami).
-2. Add the kombu and water to a pot and let it soak for 30 minutes.
+2. Add the kombu (10 g) and water to a pot and let it soak for 30 minutes.
 3. Turn the heat to medium and slowly bring it to just below boiling. Remove the kombu right before the water boils.
 4. Add the katsuobushi flakes to the hot water and bring to a gentle boil.
 5. Once it starts boiling, turn off the heat and let the bonito flakes sink to the bottom (about 2–3 minutes).

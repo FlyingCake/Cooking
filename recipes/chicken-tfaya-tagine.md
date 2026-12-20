@@ -58,14 +58,14 @@ status: inactive
 
 ### Tfaya
 
-1. In a bowl, mix the chicken with grated onion, garlic, ginger, turmeric, saffron, salt, pepper, herbs, and a drizzle of olive oil. Let sit 1 hour (or overnight in the fridge).
+1. In a bowl, mix the chicken with grated onion, garlic (3), ginger, turmeric, saffron, salt, pepper, herbs, and a drizzle of olive oil. Let sit 1 hour (or overnight in the fridge).
 2. In a tagine or heavy pot, heat 3 Tablespoons olive oil over medium heat.
 3. Add the chicken and brown lightly for 5–8 minutes.
 4. Add water and cinnamon stick. Bring to a simmer, cover, and cook over low heat for 45–60 minutes, turning chicken occasionally, until very tender and sauce reduces.
 5. Remove the chicken and keep warm. Let sauce simmer uncovered until thickened, if needed.
-6. In a skillet, melt the butter over medium heat.
+6. In a skillet, melt the butter (2 tablespoons) over medium heat.
 7. Add sliced onions and a pinch of salt. Cook slowly, stirring often, until golden and soft (25–30 minutes).
-8. Add drained raisins, cinnamon, and honey. Stir and continue to cook another 10–15 minutes until syrupy and caramelized.
+8. Add drained raisins (¾ cup), cinnamon (1 teaspoon), and honey (2–3 tablespoons). Stir and continue to cook another 10–15 minutes until syrupy and caramelized.
 9. Place the chicken on a serving platter, spoon sauce over it, then pile the caramelized onion-raisin mixture (tfaya) on top.
 
 ### One Pot

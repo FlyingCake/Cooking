@@ -46,13 +46,13 @@ format: legacy
 
 ## Instructions
 
-1. Marinade the chicken, cook it and then remove it.
-2. Break up any clumps in the cold rice with your hands or a fork so it’s loose and easy to stir-fry.
-3. In a large wok or nonstick skillet, heat (1 Tablespoon) vegetable oil over medium-high heat. Add the beaten eggs and scramble until just set. Remove and set aside.
-4. Add the remaining (1 Tablespoon) oil. Sauté garlic for 10 seconds, then add carrots and peas. Stir-fry for about 2 minutes until tender.
+1. Marinade the chicken (1 ½ cup), cook it and then remove it.
+2. Break up any clumps in the cold rice (4 cups) with your hands or a fork so it’s loose and easy to stir-fry.
+3. In a large wok or nonstick skillet, heat (1 tablespoon) vegetable oil over medium-high heat. Add the beaten eggs (3) and scramble until just set. Remove and set aside.
+4. Add the remaining (1 tablespoon) oil. Sauté garlic (2) for 10 seconds, then add carrots (1) and peas. Stir-fry for about 2 minutes until tender.
 5. Push veggies to one side. Add the rice and stir well to combine. Flatten slightly and let it fry undisturbed for 30 seconds to develop some light browning.
-6. Stir in soy sauce, oyster sauce, sesame oil, white pepper, and a pinch of salt. Mix well so everything is evenly coated.
-7. Return scrambled eggs to the pan and mix in green onions. Stir-fry for 1 more minute. Taste and adjust seasoning as needed.
+6. Stir in soy sauce, oyster sauce (1 tablespoon), sesame oil (1 teaspoon), white pepper, and a pinch of salt. Mix well so everything is evenly coated.
+7. Return scrambled eggs to the pan and mix in green onions (3). Stir-fry for 1 more minute. Taste and adjust seasoning as needed.
 8. Serve immediately as a side dish or main meal.
 
 ## Notes

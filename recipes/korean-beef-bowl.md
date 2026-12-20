@@ -44,10 +44,10 @@ format: current
 ## Instructions
 
 1. In a small bowl, whisk together the sauce.
-2. Add the beef to the pan.
+2. Add the beef (2 lb / 900 g) to the pan.
 3. Drain the excess fat.
-4. Add the garlic and onions.
-5. Stir in soy sauce mixture and green onions.
+4. Add the garlic (5–7) and onions.
+5. Stir in soy sauce mixture and green onions (2).
 
 ## Notes
 

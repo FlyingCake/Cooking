@@ -72,16 +72,16 @@ format: current
 1. Combine the marinade ingredients.
 2. Heat oil in a large skillet and add the chicken and cook in batches until browned then set aside.
 3. Melt the butter (2 tablespoons) in the same skillet over medium heat.
-4. Add the onion and cook until softened and lightly golden, about 5-7 minutes.
-5. Add the garlic and ginger and cook for 1 minute.
-6. Add the tomato paste, Kashmiri chili powder, cumin, coriander, turmeric, kasuri methi and garam masala.
-7. Add the tomato passata.
-8. Cook for 10-15 minutes, stirring occasionally, until the sauce thickens.
-9. If using, add a cinnamon stick, 6 cardamon pods and 5 cloves.
+4. Add the onion (1 medium) and cook until softened and lightly golden, about 5–7 minutes.
+5. Add the garlic and ginger (1 tablespoon) and cook for 1 minute.
+6. Add the tomato paste (1 tablespoon), Kashmiri chili powder (1 teaspoon), cumin (1 teaspoon), coriander (1 teaspoon), turmeric (½ teaspoon), kasuri methi and garam masala (1 teaspoon).
+7. Add the tomato passata (2 cups).
+8. Cook for 10–15 minutes, stirring occasionally, until the sauce thickens.
+9. If using, add a cinnamon stick (1), 6 cardamon pods and 5 cloves.
 10. Transfer the sauce to a blender and blend until completely smooth. Return the sauce to the skillet and stir in the water (½ cup).
-11. Return the chicken and any accumulated juices to the skillet. Simmer for 8-10 minutes, until the chicken is fully cooked and tender.
+11. Return the chicken and any accumulated juices to the skillet. Simmer for 8–10 minutes, until the chicken is fully cooked and tender.
 12. Reduce the heat to low and stir in the heavy cream (¾ cup) and remaining butter (2 tablespoons).
-13. Add the sugar and additional salt to taste.
+13. Add the sugar (1–2 teaspoons) and additional salt to taste.
 14. Garnish with crushed kasuri methi and chopped cilantro.
 
 ## Notes

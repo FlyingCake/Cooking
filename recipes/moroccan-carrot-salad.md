@@ -29,11 +29,11 @@ format: legacy
 ## Instructions
 
 1. Boil water.
-2. Cook the carrots until tender (8–15 minutes).
+2. Cook the carrots (700 g) until tender (8–15 minutes).
 3. Drain.
-4. In a skillet over low heat, warm the olive oil and gently cook the garlic (30 seconds).
-5. Stir in the cumin, paprika and cayenne pepper, then immediately add the cooked carrots.
-6. Remove from the heat and mix in the lemon juice, parsley or cilantro, salt and black pepper.
+4. In a skillet over low heat, warm the olive oil (3 tablespoons) and gently cook the garlic (30 seconds).
+5. Stir in the cumin (1½ teaspoons), paprika (½ teaspoon) and cayenne pepper, then immediately add the cooked carrots.
+6. Remove from the heat and mix in the lemon juice (2 tablespoons), parsley or cilantro (2–3 tablespoons), salt and black pepper.
 7. Let the salad cool slightly before serving.
 
 ## Notes

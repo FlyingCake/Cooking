@@ -84,28 +84,28 @@ format: current
 
 ### Mughlai Curry
 
-6. Soak the cashews and almonds in hot water for 15 minutes.
+6. Soak the cashews (½ cup) and almonds in hot water for 15 minutes.
 7. Drain and blend with a little fresh water until completely smooth.
 8. Heat the remaining cooking oil and ghee (2 tablespoons) over medium heat.
 9. Add the cinnamon stick (1), cumin seeds (1 teaspoon) and cardamom pods (5).
-10. Add the onions and cook for 10-15 minutes until deeply golden brown.
-11. Add the garlic (4) and ginger (1 tablespoon). Cook for 1-2 minutes.
+10. Add the onions and cook for 10–15 minutes until deeply golden brown.
+11. Add the garlic (4) and ginger (1 tablespoon). Cook for 1–2 minutes.
 12. Add the ground coriander (2 teaspoons), ground cumin (1 teaspoon), Kashmiri chili powder (1 teaspoon) and turmeric (½ teaspoon). Stir for 30 seconds.
-13. Add the tomatoes (2) and cook for 5-8 minutes until softened and thickened.
-14. Add the cashew-almond paste and cook for 2-3 minutes, stirring frequently.
+13. Add the tomatoes (2) and cook for 5–8 minutes until softened and thickened.
+14. Add the cashew-almond paste and cook for 2–3 minutes, stirring frequently.
 15. Return the browned chicken to the pot, including any accumulated juices.
 16. Add the sliced green chillies (optional).
-17. Add the water (1 cup), bring to a gentle simmer, then cover and cook for 15-20 minutes.
+17. Add the water (1 cup), bring to a gentle simmer, then cover and cook for 15–20 minutes.
 18. Stir occasionally and add a little more water if the sauce becomes too thick.
 
 ### Finish
 
-19. Reduce the heat to low and stir in the heavy cream (¾ cup)(if needed), garam masala (1½ teaspoons) and crushed kasuri methi (1-2 teaspoons).
-20. Simmer gently for 3-5 minutes. Avoid boiling vigorously after adding the cream.
+19. Reduce the heat to low and stir in the heavy cream (¾ cup)(if needed), garam masala (1½ teaspoons) and crushed kasuri methi (1–2 teaspoons).
+20. Simmer gently for 3–5 minutes. Avoid boiling vigorously after adding the cream.
 21. Taste and adjust the salt.
 22. Add lemon juice (1 tablespoon) if desired.
 23. Stir in the chopped cilantro (⅓ cup).
-24. Rest for 5-10 minutes before serving.
+24. Rest for 5–10 minutes before serving.
 25. Garnish with sliced almonds, fried onions, cilantro and a drizzle of cream.
 26. Serve with basmati rice, naan or roti.
 

@@ -34,11 +34,11 @@ format: legacy
 
 ## Instructions
 
-1. Cook the couscous.
+1. Cook the couscous (200 g).
 2. Chop the vegetables.
-3. Combine olive oil, lemon juice, garlic, salt and black pepper.
+3. Combine olive oil, lemon juice (3 tablespoons), garlic (1), salt and black pepper (½ teaspoon).
 4. Pour the dressing over the couscous.
-5. Fold in the crumbled feta cheese.
+5. Fold in the crumbled feta cheese (150 g).
 6. Chill for at least 30 minutes before serving for best flavour.
 
 ## Notes

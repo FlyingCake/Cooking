@@ -42,13 +42,13 @@ format: legacy
 
 ## Instructions
 
-1. Mix grated ginger, soy sauce, mirin, sake, and sugar in a bowl.
+1. Mix grated ginger (3 tablespoons), soy sauce (4 tablespoons), mirin (4 tablespoons), sake (2 tablespoons), and sugar (1 tablespoon) in a bowl.
 2. Add pork slices and let sit for 15–30 minutes.
 3. Heat oil in a skillet over medium-high heat.
 4. Add onions and cook for 3–4 minutes.
 5. Add pork (in batches if needed) and cook for 2–3 minutes, stirring often.
 6. Pour in remaining marinade and cook 1–2 minutes until the sauce lightly thickens and coats the pork.
-7. Remove from heat and top with green onions or sesame seeds if using.
+7. Remove from heat and top with green onions (2 tablespoons) or sesame seeds (1 tablespoon) if using.
 
 ## Related Recipes
 

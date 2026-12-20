@@ -71,7 +71,7 @@ format: legacy
 
 ## Instructions
 
-1. Cook the noodles.
+1. Cook the noodles (600 g).
 2. Cook the meat in oil and remove.
 3. Sauté the garlic and onions.
 4. Add carrots and cabbage.

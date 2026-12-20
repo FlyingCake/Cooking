@@ -24,8 +24,8 @@ format: legacy
 ## Instructions
 
 1. Slice the chillies into thin rings.
-2. Pour the white vinegar over the chilies until fully submerged.
-3. Stir in the sugar and salt.
+2. Pour the white vinegar (4 tablespoons) over the chilies (4–6) until fully submerged.
+3. Stir in the sugar (¼ teaspoon) and salt.
 4. Let sit for at least 10–15 minutes before serving.
 
 ## Notes

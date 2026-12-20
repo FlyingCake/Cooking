@@ -43,7 +43,7 @@ format: legacy
 
 ## Instructions
 
-1. Marinade the beef.
+1. Marinade the beef (2 pounds).
 2. Cook at somewhat high heat until brown.
 
 ## Notes

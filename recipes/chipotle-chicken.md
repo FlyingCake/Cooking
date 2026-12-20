@@ -52,7 +52,7 @@ format: legacy
 
 ## Instructions
 
-1. Bake for 20-35 minutes at 425°F (220°C).
+1. Bake for 20–35 minutes at 425°F (220°C).
 2. Broil for a few minutes.
 
 ## Related Recipes

@@ -71,7 +71,7 @@ format: legacy
 ### Tikka Paste
 
 1. Toast the seeds for 2 minutes then blend them.
-2. Blend the garlic, peeled ginger, garam masala, turmeric powder and fresno chilis.
+2. Blend the garlic, peeled ginger (2 inch piece), garam masala (1 tablespoon), turmeric powder and fresno chilis.
 3. Add water and blend until smooth.
 4. Drizzle in canola oil while blending until smooth.
 
@@ -79,15 +79,15 @@ format: legacy
 
 5. Make the tikka paste.
 6. Make the marinade.
-7. In a pan, add oil and sear then chicken (3-5 minutes per side)(until all liquid is gone).
+7. In a pan, add oil and sear then chicken (3–5 minutes per side)(until all liquid is gone).
 8. Remove and set aside.
 9. Reduce the heat and add in the butter (4 tablespoons) before adding the diced onion (1).
 10. Add the tikka masala paste along with paprika (1 tablespoon) and chili powder (1 teaspoon).
 11. Cook and stir often until the paste starts to stick to the pan.
-12. Add the crushed tomatoes and cook over medium heat for 10 minutes.
+12. Add the crushed tomatoes (3⅓ cups) and cook over medium heat for 10 minutes.
 13. Add the heavy cream (1¼ cup).
 14. Add chicken back to the pan.
-15. Cook for an additional 10-15 minutes.
+15. Cook for an additional 10–15 minutes.
 16. Season to taste with salt and plate with rice.
 17. Garnish with cilantro and serve with naan bread.
 

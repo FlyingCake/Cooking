@@ -45,7 +45,7 @@ status: inactive
 ### Cooking Time
 
 5. Preheat the oven to 350°F (175°C).
-6. Cook for 20-25 minutes.
+6. Cook for 20–25 minutes.
 
 ## Notes
 

@@ -51,11 +51,11 @@ format: current
 ## Instructions
 
 1. If the beef isn’t lean, cook it a bit and drain excess fat and then remove from the pan.
-2. Add the onions, bell peppers and salt (½ teaspoon).
-3. Add the garlic.
-4. Add the beef.
-5. Add the cumin, oregano, black pepper, salt (½ teaspoon) and bay leaf.
-6. Add the tomato sauce, tomato paste, raisins, olives, olive brine and capers.
+2. Add the onions (1–2 medium), bell peppers (1) and salt (½ teaspoon).
+3. Add the garlic (6–8).
+4. Add the beef (900 g).
+5. Add the cumin (2 teaspoons), oregano (2 teaspoons), black pepper (1 teaspoon), salt (½ teaspoon) and bay leaf (2).
+6. Add the tomato sauce (1½ cups), tomato paste (2 tablespoons), raisins (¼ cup), olives (½ cup), olive brine (1–3 tablespoons) and capers (1–2 tablespoons).
 7. Pour in the dry white wine (½ cup).
 8. Reduce the heat to medium-low and simmer uncovered for 20–25 minutes.
 

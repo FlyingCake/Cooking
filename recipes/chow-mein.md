@@ -57,9 +57,9 @@ format: legacy
 1. Cook chow mein noodles according to package instructions. Drain and set aside.
 2. Heat vegetable oil in a large pan or wok over medium-high heat.
 3. Add chicken (and shrimp, if using), and stir-fry until cooked through. Remove and set aside.
-4. In the same pan, add garlic, onion, bell pepper, and carrots. Stir-fry for 2–3 minutes.
-5. Add the cooked noodles, soy sauce, oyster sauce, hoisin sauce, and sesame oil. Stir well to coat.
-6. Return the chicken (and shrimp) to the pan, adding the bean sprouts and green onions. Toss everything together.
+4. In the same pan, add garlic (4), onion, bell pepper (1), and carrots. Stir-fry for 2–3 minutes.
+5. Add the cooked noodles (400 g), soy sauce, oyster sauce (2 tablespoons), hoisin sauce, and sesame oil. Stir well to coat.
+6. Return the chicken (and shrimp) to the pan, adding the bean sprouts (1–2 cup) and green onions (2–3). Toss everything together.
 7. Stir-fry for another 2–3 minutes, ensuring everything is evenly mixed and heated through.
 8. Season with salt and pepper to taste.
 9. Serve hot, garnished with extra green onions if desired.

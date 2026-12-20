@@ -29,8 +29,8 @@ format: legacy
 
 ## Instructions
 
-1. Boil the tomatoes and the chiles.
-2. Add the tomatoes, chiles, salt, garlic, vinegar and water to the blender.
+1. Boil the tomatoes (2–4) and the chiles.
+2. Add the tomatoes, chiles, salt, garlic (2), vinegar and water to the blender.
 
 ## Notes
 

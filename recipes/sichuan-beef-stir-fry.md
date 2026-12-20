@@ -50,9 +50,9 @@ format: legacy
 
 ## Instructions
 
-1. Stir fry the beef and remove.
-2. Add the bell peppers.
-3. Add ginger and garlic and sichuan peppercorns.
+1. Stir fry the beef (1 rib eye steak) and remove.
+2. Add the bell peppers (1).
+3. Add ginger and garlic and sichuan peppercorns (1 tablespoon).
 4. Add the sauce
 
 ## Notes

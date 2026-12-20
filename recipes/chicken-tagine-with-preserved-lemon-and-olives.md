@@ -57,11 +57,11 @@ format: legacy
 ## Instructions
 
 1. Make the marinade.
-2. In olive oil, add the chicken.
-3. Add the onions and garlic (3-4).
+2. In olive oil, add the chicken (6–8 pieces).
+3. Add the onions and garlic (3–4).
 4. Add a dash of paprika, turmeric, cumin, ground ginger, ras el hanout, salt and black pepper.
 5. Add parsley and cilantro.
-6. Add the chopped preserved lemon and nestle in the peels.
+6. Add the chopped preserved lemon (1) and nestle in the peels.
 7. Add water if needed.
 8. Cover and simmer on low for 1.5 to 2 hours.
 9. Add green olives (at least 1 hour in).

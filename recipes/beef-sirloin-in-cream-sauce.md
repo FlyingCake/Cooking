@@ -72,7 +72,7 @@ status: active
 4. Heat the lard (1½ tablespoons) in a large heavy pot over high heat and sear the beef on all sides. Set aside.
 5. Lower the heat to medium, add the butter (4 tablespoons) and cook the carrots (2), parsley root (2) and celeriac (200 g) until lightly golden.
 6. Add the onions (3) and cook until lightly golden.
-7. Add the apple (1) and cook for 3-4 minutes.
+7. Add the apple (1) and cook for 3–4 minutes.
 8. Stir in the sugar (½ cup) and let it caramelize.
 9. Add the vinegar (⅓ cup) and cook until it has evaporated.
 10. Return the beef to the pot and add hot water until it is almost covered.
@@ -86,7 +86,7 @@ status: active
 15. Melt the butter (4 tablespoons) in a frying pan over medium heat.
 16. Add the flour (3 tablespoons) and stir until lightly golden.
 17. Press the roux through a sieve into the sauce, stirring constantly.
-18. Simmer for 15-20 minutes, stirring often.
+18. Simmer for 15–20 minutes, stirring often.
 
 ### Finish
 

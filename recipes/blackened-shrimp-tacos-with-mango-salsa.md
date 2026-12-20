@@ -43,7 +43,7 @@ format: legacy
 
 ## Instructions
 
-1. Marinade the shrimp.
+1. Marinade the shrimp (1 pack).
 2. Make the salsa.
 3. Cook the shrimp for 3 minutes on each side.
 4. Grill the tortillas in the same pan.

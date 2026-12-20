@@ -59,14 +59,14 @@ format: legacy
 
 1. Wash the rice (2 cups) and soak it for 2 hours.
 2. Brown the goat cubes in oil (can be marinated prior with xawaash, black pepper and salt).
-3. Cook onions (1-2) in oil and a pinch of turmeric, ground coriander, cumin and cumin seeds.
-4. Add the cinnamon sticks (2-3).
-5. Add the garlic (4-5), cloves (8), cardamom pods (8) and green chilies (1-2).
+3. Cook onions (1–2) in oil and a pinch of turmeric, ground coriander, cumin and cumin seeds.
+4. Add the cinnamon sticks (2–3).
+5. Add the garlic (4–5), cloves (8), cardamom pods (8) and green chilies (1–2).
 6. Add the tomato paste (3 tablespoons) / tomato puree (3 tomatoes) / tomatoes (3).
-7. Add the vegetable seasoning (1-2 tablespoons).
-8. Add the xawaash (1-2 tablespoons).
+7. Add the vegetable seasoning (1–2 tablespoons).
+8. Add the xawaash (1–2 tablespoons).
 9. Cook for 30 minutes (add water if too dry).
-10. Add 1-2 cups of boiling water (to be tested)(previously 12 but had more rice).
+10. Add 1–2 cups of boiling water (to be tested)(previously 12 but had more rice).
 11. Cover and cook for 1 1/2 hour.
 12. During the cooking process, add the carrots and sweet potatoes (if using).
 13. During the end of the cooking process, add the raisins.

@@ -50,13 +50,13 @@ format: legacy
 ## Instructions
 
 1. Cook the lo mein noodles according to package instructions. Drain and set aside.
-2. Toss sliced pork with the marinade and let sit for 10–15 minutes.
+2. Toss sliced pork (250 g) with the marinade and let sit for 10–15 minutes.
 3. It’s suggested to not over cook the noodles (low end of instructions).
 4. Heat vegetable oil in a wok or large skillet over high heat.
 5. Add pork and stir-fry until just cooked through. Remove and set aside.
-6. In the same wok, add more oil if needed. Stir-fry garlic, carrots, mushrooms, bell pepper, and cabbage for 2–3 minutes.
+6. In the same wok, add more oil if needed. Stir-fry garlic (4), carrots (2), mushrooms (5–6), bell pepper (1), and cabbage for 2–3 minutes.
 7. Add noodles, cooked pork, and the sauce mixture. Toss well to coat everything evenly.
-8. Stir in bean sprouts and green onions. Stir-fry another 1–2 minutes.
+8. Stir in bean sprouts (1 cup) and green onions (2–3). Stir-fry another 1–2 minutes.
 9. Serve hot, optionally garnished with extra sesame oil or green onions
 
 ## Notes

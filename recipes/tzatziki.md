@@ -29,7 +29,7 @@ format: legacy
 
 ## Instructions
 
-1. Remove all the water from the cucumber.
+1. Remove all the water from the cucumber (½ cup).
 2. Mix everything in a bowl.
 
 ## Notes

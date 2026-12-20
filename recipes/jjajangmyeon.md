@@ -47,12 +47,12 @@ format: legacy
 
 ## Instructions
 
-1. Fry the chunjang in 1 tablespoon of oil and sugar and then remove (seems low and sugar appears optional).
-2. Cook the pork in a good amount of oil.
-3. Add the garlic, onion, potato, zucchini and cabbage.
+1. Fry the chunjang (4–6 tablespoons) in 1 tablespoon of oil and sugar and then remove (seems low and sugar appears optional).
+2. Cook the pork (200 g) in a good amount of oil.
+3. Add the garlic (2–4), onion, potato (1 cup), zucchini (1 cup) and cabbage (½ cup).
 4. Add the paste.
 5. Add in the water or broth.
-6. Add the cornstarch and water mix to thicken the sauce.
+6. Add the cornstarch (1 tablespoon) and water mix to thicken the sauce.
 7. Cook the noodles.
 
 ## Notes

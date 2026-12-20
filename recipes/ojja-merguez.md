@@ -49,16 +49,16 @@ format: legacy
 2. Cook the merguez pieces until browned then remove.
 3. Sauté the chopped onion (1 large) then add the garlic (4).
 4. Add raw tomatoes and stir in the tomato paste (2 tablespoons).
-5. Add the crushed tomatoes (0-2 cups depending on the tomato contents) and green bell pepper (1).
+5. Add the crushed tomatoes (0–2 cups depending on the tomato contents) and green bell pepper (1).
 6. Add the harissa paste (2 tablespoons).
 7. Add the paprika (1 teaspoon), cumin (1 teaspoon) and chili flakes (½ teaspoon).
-8. Add the salt (1 teaspoon) and black pepper (1/2 teaspoon).
-9. Let the sauce simmer for about 10-15 minutes until slightly thickened.
+8. Add the salt (1 teaspoon) and black pepper (½ teaspoon).
+9. Let the sauce simmer for about 10–15 minutes until slightly thickened.
 10. Add water when needed.
 11. Return the merguez to the skillet.
-12. Add the eggs.
+12. Add the eggs (4–6).
 13. Cover and cook.
-14. Add fresh parsley and cilantro over the top before serving.
+14. Add fresh parsley (¼ cup) and cilantro (¼ cup) over the top before serving.
 
 ## Notes
 

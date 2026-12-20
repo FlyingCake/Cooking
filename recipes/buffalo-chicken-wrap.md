@@ -35,9 +35,9 @@ format: legacy
 
 ## Instructions
 
-1. Season the chicken with salt, pepper, and garlic powder.
+1. Season the chicken (600 g) with salt (1 teaspoon), pepper, and garlic powder (1 teaspoon).
 2. Cook the chicken and slice.
-3. In a pan, melt the butter and mix in the buffalo sauce.
+3. In a pan, melt the butter (2 tablespoons) and mix in the buffalo sauce (½ cup).
 4. Toss the chicken in the sauce.
 5. Warm the tortillas so they’re soft and pliable.
 6. Assemble all the toppings.

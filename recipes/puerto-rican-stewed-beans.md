@@ -46,18 +46,18 @@ format: current
 
 ## Instructions
 
-1. Heat the olive oil and add the ham..
+1. Heat the olive oil (2 tablespoons) and add the ham (1½ cups)..
 2. Add the sofrito (⅔ cup) and garlic (3).
 3. Add the tomato sauce (½ cup), adobo seasoning (1 teaspoon), oregano (½ teaspoon), cumin (½ teaspoon), black pepper (½ teaspoon), sazón (1 packet) and bay leaves (2).
 4. Add the potatoes (1 large), olives (⅓ cup) and calabaza (1 cup).
 5. Add the beans (2 cans) and chicken stock (1 cup).
 6. Add ½ cup of water. Add more later if the beans become too thick.
 7. Bring to a gentle boil, then reduce the heat to low.
-8. Cover partially and simmer for 25-35 minutes, stirring occasionally.
+8. Cover partially and simmer for 25–35 minutes, stirring occasionally.
 9. Mash some of the beans and potatoes against the side of the pot and stir them back into the stew. This naturally thickens the sauce.
 10. Adjust the salt and seasonings as needed.
 11. Stir in chopped cilantro.
-12. Let the beans rest for 5-10 minutes so the sauce thickens further.
+12. Let the beans rest for 5–10 minutes so the sauce thickens further.
 13. Serve hot over white rice.
 
 ## Related Recipes

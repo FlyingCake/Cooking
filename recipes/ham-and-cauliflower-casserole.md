@@ -38,13 +38,13 @@ format: legacy
 
 ## Instructions
 
-1. Slightly cook the cauliflower.
-2. In a separate pot, melt the butter and slowly stir in the flour.
-3. Add the cream of mushroom or milk with mushrooms.
-4. Add the cheese and sour cream.
+1. Slightly cook the cauliflower (4 cups).
+2. In a separate pot, melt the butter and slowly stir in the flour (⅓ cup).
+3. Add the cream of mushroom (1 can) or milk with mushrooms.
+4. Add the cheese and sour cream (½ cup).
 5. Assemble the casserole in a greased baking dish and mix everything.
-6. Add the breadcrumbs with the melted butter.
-7. Cook at 350°F (175°C) for 40-45 minutes (if the top browns too quickly, cover it).
+6. Add the breadcrumbs (1 cup) with the melted butter.
+7. Cook at 350°F (175°C) for 40–45 minutes (if the top browns too quickly, cover it).
 
 ## Notes
 

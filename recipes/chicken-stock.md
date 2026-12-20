@@ -30,7 +30,7 @@ format: legacy
 1. Add the chicken and water.
 2. Bring the pot slowly to a gentle simmer.
 3. Skim off any foam that rises.
-4. Add the onion, carrot, celery, garlic, bay leaf, and peppercorns.
+4. Add the onion (1), carrot (1), celery, garlic (3), bay leaf, and peppercorns.
 5. Reduce the heat to low and let the stock simmer gently for 2–3 hours.
 6. Add a little more water if the bones are no longer submerged.
 7. Remove from heat and strain the liquid.

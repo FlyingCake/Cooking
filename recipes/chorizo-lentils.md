@@ -45,8 +45,8 @@ format: legacy
 ## Instructions
 
 1. Dice the onions (2).
-2. Cut the carrots (2-3) in round slices.
-3. Cook the chorizo sausages (2-3) for 15-20 minutes in the oven at 375°F (190°C) (flipping them over halfway) until cooked.
+2. Cut the carrots (2–3) in round slices.
+3. Cook the chorizo sausages (2–3) for 15–20 minutes in the oven at 375°F (190°C) (flipping them over halfway) until cooked.
 4. Drain the excess fat into the pot as the sausages cook.
 5. Cut the sausages in small slices.
 6. In a somewhat big pot, on medium-high heat add a bit of butter, olive oil, onions and salt and pepper.

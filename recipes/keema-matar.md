@@ -65,10 +65,10 @@ format: current
 7. Add the meat.
 8. Add the water (1 cup).
 9. Add the yogurt (4 tablespoons).
-10. Add the green peas.
+10. Add the green peas (1½ cups).
 11. Cover and cook for 20 minutes on low heat.
 12. Add kasuri methi (1 teaspoon) and garam masala (1½ teaspoons).
-13. Add the cilantro and lemon juice (1½ tablespoons) if using.
+13. Add the cilantro (⅓ cup) and lemon juice (1½ tablespoons) if using.
 
 ## Notes
 

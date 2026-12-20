@@ -45,7 +45,7 @@ format: legacy
 
 ## Instructions
 
-1. Combine the hot pepper flakes, sesame oil, and black pepper in a small bowl.
+1. Combine the hot pepper flakes, sesame oil (1 teaspoon), and black pepper in a small bowl.
 2. Cook in the pot.
 
 ## Notes

@@ -54,9 +54,9 @@ format: legacy
 
 ## Instructions
 
-1. If using chicken, cook it in oil then remove.
-2. In oil, cook the shrimp paste, shallots, garlic and chilies.
-3. Add the chicken / shrimp.
+1. If using chicken (300 g-500 g), cook it in oil then remove.
+2. In oil, cook the shrimp paste (1 teaspoon), shallots, garlic (4–6) and chilies.
+3. Add the chicken / shrimp (300 g).
 4. Cook the eggs separately or cook them in the pan.
 5. Add the chilled rice.
 6. Add the M.S.G (splash).

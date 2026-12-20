@@ -41,8 +41,8 @@ format: legacy
 1. Make the marinade.
 2. Heat the oil (1 tablespoon) then add the pork and sear until lightly browned (without the marinade liquid).
 3. Add the onions, salt and pepper then the rest of the marinade.
-4. Add the pork and 1-2 cups of water.
-5. Cover and cook for 1-1.5 hours with the lid on.
+4. Add the pork and 1–2 cups of water.
+5. Cover and cook for 1–1.5 hours with the lid on.
 6. Remove the cover and cook for 30 minutes.
 7. It’s ready when the sauce thickens.
 

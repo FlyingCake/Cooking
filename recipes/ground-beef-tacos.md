@@ -52,10 +52,10 @@ format: legacy
 ## Instructions
 
 1. Add the ground beef.
-2. Add the onion.
-3. Add the garlic.
+2. Add the onion (1–2).
+3. Add the garlic (2–5).
 4. Add the seasoning.
-5. Add the tomato paste and broth.
+5. Add the tomato paste (1–4 tablespoons) and broth.
 
 ## Notes
 

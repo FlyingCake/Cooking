@@ -56,11 +56,11 @@ status: inactive
 1. Wash the rice until the water runs clear and then soak it for a minimum of 2 hours, you can even soak it overnight.
 2. Steam the rice in a rice steamer, or if you don’t have one (like me), you can easily create your own by using a large pan and a vegetable steamer (or colander) which fits snuggly in the pan.
 3. Add a layer of water to large pan with a lid, the water should not touch the bottom of the steamer. Add the vegetable steamer on top and bring the water to a simmer. Drain the rice and add it into the steamer, close the lid and let steam for 40 minutes.
-4. In a separate pan add the santen, 1 liter water, pandan leaves, lime leaves and lemon grass and bring to a simmer, stirring until the santen has melted.
+4. In a separate pan add the santen (250 g), 1 liter water, pandan leaves (2), lime leaves and lemon grass and bring to a simmer, stirring until the santen has melted.
 5. Add the steamed rice and turn the heat down, keep stirring for 5 minutes until all the liquid has been absorbed.
-6. Once absorbed remove all the leaves and lemon grass stalk, your rice is now ready but let it cool slightly so easier to work with.
+6. Once absorbed remove all the leaves and lemon grass stalk (1), your rice is now ready but let it cool slightly so easier to work with.
 7. Boil the chicken filets (kept whole) in enough water cover it. Amount of time needed depends on size of the chicken breast, ± 10 minutes.
-8. Remove the chicken, keep the water for later use. Finely chop the cooked chicken.
+8. Remove the chicken (500 g), keep the water for later use. Finely chop the cooked chicken.
 9. In a food processor add the rest of the filling ingredients, EXCEPT THE LIME LEAVES, and blend into a smooth spice paste (bumbu).
 10. Heat 1 tbsp of vegetable or peanut oil in a pan and add the bumbu and the lime leaves. Sauté on medium heat while you keep stirring for ± 5 minutes. When fragrant and the oils start to separate add the chicken.
 11. Pour 50 ml of the held back chicken ‘stock’ to the mix, stir and heat through. f the chicken pieces are still too big you can pulse the mixture with a handheld blender to get your desired consistency. It should be wet but still hold together well. Add more of the stock if desired.

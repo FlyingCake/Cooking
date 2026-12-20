@@ -42,10 +42,10 @@ format: legacy
 
 ## Instructions
 
-1. Pat the salmon dry and coat with olive oil.
+1. Pat the salmon dry and coat with olive oil (2–3 tablespoons).
 2. Preheat the oven to 400°F (200°C).
-3. Combine crumbled feta cheese, chopped sun-dried tomatoes, olive oil, minced garlic, dried oregano, thyme and a pinch of salt and pepper.
-4. Season the salmon with salt and pepper and place skin-side down.
+3. Combine crumbled feta cheese, chopped sun-dried tomatoes (¾ cup), olive oil, minced garlic, dried oregano (1–2 teaspoons), thyme (1 teaspoon) and a pinch of salt and pepper.
+4. Season the salmon (1.2–1.5 kg) with salt and pepper and place skin-side down.
 5. Spoon the feta and sun-dried tomato mixture evenly over each salmon fillet.
 6. Cover the baking dish with aluminum foil.
 7. Bake for 15 minutes, then remove the foil and bake for an additional 10 minutes.

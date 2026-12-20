@@ -57,11 +57,11 @@ status: inactive
 
 ## Instructions
 
-1. Mix the seasoning. Toss the chicken with half the seasoning, the garlic (4 cloves), lime juice (2 limes) and oil (2 tablespoons). Marinate 30 minutes (up to 4 hours).
+1. Mix the seasoning. Toss the chicken (3 lb / 1.4 kg) with half the seasoning, the garlic (4 cloves), lime juice (2 limes) and oil (2 tablespoons). Marinate 30 minutes (up to 4 hours).
 2. Heat a cast iron pan over high heat with oil (1 tablespoon). Sear the chicken in batches, 5–6 minutes per batch (charred, cooked through). Set aside.
-3. Add the remaining oil (1 tablespoon), the peppers, onions and the rest of the seasoning. Cook 5–6 minutes (charred edges, still crisp).
+3. Add the remaining oil (1 tablespoon), the peppers, onions (2) and the rest of the seasoning. Cook 5–6 minutes (charred edges, still crisp).
 4. Return the chicken to the pan and toss 1 minute.
-5. Warm the tortillas in a dry pan. Serve with the toppings.
+5. Warm the tortillas (16) in a dry pan. Serve with the toppings.
 
 ## Notes
 

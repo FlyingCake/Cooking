@@ -66,7 +66,7 @@ format: legacy
 
 ## Instructions
 
-1. In a large pot, add chicken, water, pandan leaves, garlic, salt, sugar and ginger.
+1. In a large pot, add chicken, water, pandan leaves, garlic, salt (1 tablespoon), sugar (1 tablespoon) and ginger.
 2. Simmer gently for 45–60 min until the chicken is cooked through. Skim any scum from the surface.
 3. Once cooked, remove the chicken and let it rest. Reserve the broth.
 4. In a pot or pan, cook chicken fat to release oil.

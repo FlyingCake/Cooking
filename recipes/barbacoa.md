@@ -69,9 +69,9 @@ format: legacy
 
 ## Instructions
 
-1. Cut the beef into large chunks.
-2. Blend the chipotle peppers (3-4), adobo sauce (2 tablespoons), garlic (5), lime juice (2 tablespoons), apple cider vinegar (2 tablespoons), beef broth (1 cup) and all spices into a smooth sauce.
-3. Place the chopped onion and bay leaves at the bottom of a slow cooker or pot then add the beef on top.
+1. Cut the beef (1.5–2 kg) into large chunks.
+2. Blend the chipotle peppers (3–4), adobo sauce (2 tablespoons), garlic (5), lime juice (2 tablespoons), apple cider vinegar (2 tablespoons), beef broth (1 cup) and all spices into a smooth sauce.
+3. Place the chopped onion and bay leaves (2) at the bottom of a slow cooker or pot then add the beef on top.
 4. Pour the blended sauce over the beef.
 5. Cover and cook on low heat for 8–10 hours (or 3–4 hours on high) until the beef tender.
 6. Remove the beef and shred it using two forks, then return it to the sauce and mix well.

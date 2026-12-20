@@ -25,6 +25,6 @@ format: legacy
 
 ## Instructions
 
-1. Cook in the oven at 425°F (220°C) for around 40-50 minutes.
+1. Cook in the oven at 425°F (220°C) for around 40–50 minutes.
 
 ## Sources

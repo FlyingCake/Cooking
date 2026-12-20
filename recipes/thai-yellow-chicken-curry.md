@@ -46,16 +46,16 @@ format: current
 ## Instructions
 
 1. Heat the oil in a large pot over medium heat.
-2. Add the yellow curry paste and fry for 1-2 minutes.
+2. Add the yellow curry paste (3–4 tablespoons) and fry for 1–2 minutes.
 3. Add the thick coconut cream from the top of the can and cook for 2–3 minutes.
 4. Add the tamarin paste if using.
-5. Add the chicken and onion.
+5. Add the chicken (1½ lb / 680 g) and onion (1 large).
 6. Add the remaining coconut milk and enough water or stock to create a moderately thin curry.
-7. Add the potatoes, carrots (if using), fish sauce, makrut lime leaves and palm sugar.
-8. Simmer for 15-20 minutes.
-9. If using, add the tomatoes and bell peppers.
+7. Add the potatoes (3 medium / 450 g), carrots (if using), fish sauce (1½ tablespoons), makrut lime leaves (3–4) and palm sugar.
+8. Simmer for 15–20 minutes.
+9. If using, add the tomatoes (1–2) and bell peppers (1).
 10. Stir in Thai basil (if using) and remove from heat.
-11. Garnish with cilantro and fresh red chilis.
+11. Garnish with cilantro and fresh red chilis (1).
 12. Serve with steamed jasmine rice.
 
 ## Notes

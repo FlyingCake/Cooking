@@ -65,13 +65,13 @@ format: legacy
 ## Instructions
 
 1. Mix the sauce ingredients in a small bowl.
-2. Scramble the eggs (3-6), remove and set aside.
-3. Heat the oil (2 tablespoons) and stir fry the shallots (2-4) / onions (1-2) and garlic (4-8) for a few seconds until fragrant.
-4. Add the chicken and cook for 1-2 minutes.
-5. Add the Thai red chilies (4-12) and sprinkle salt and pepper to taste.
+2. Scramble the eggs (3–6), remove and set aside.
+3. Heat the oil (2 tablespoons) and stir fry the shallots (2–4) / onions (1–2) and garlic (4–8) for a few seconds until fragrant.
+4. Add the chicken and cook for 1–2 minutes.
+5. Add the Thai red chilies (4–12) and sprinkle salt and pepper to taste.
 6. Add the cooked rice and pour the sauce mixture over the rice.
 7. Bring the heat to a high and stir fry for about 2 minutes or until the sauce is combined well.
-8. Add the green onions (2-3) and toss everything well for another 1-2 minutes.
+8. Add the green onions (2–3) and toss everything well for another 1–2 minutes.
 9. Garnish with cucumber slices, lime wedges and cilantro.
 
 ## Notes

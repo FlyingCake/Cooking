@@ -32,11 +32,11 @@ format: legacy
 ## Instructions
 
 1. Thinly slice the red onion and pack it into a clean jar.
-2. Add the vinegar, water, sugar, salt, garlic, peppercorns, oregano, and bay leaf to a saucepan.
+2. Add the vinegar, water, sugar (1 tablespoon), salt (1 teaspoon), garlic (2 cloves), peppercorns (½ teaspoon), oregano (½ teaspoon), and bay leaf (1) to a saucepan.
 3. Bring the mixture to a gentle simmer.
 4. Pour pickling liquid over the onions.
 5. Let cool to room temperature.
 6. Refrigerate for at least 1 hour, though 24 hours gives a better flavour.
-7. Keep refrigerated and use within approximately 2-3 weeks.
+7. Keep refrigerated and use within approximately 2–3 weeks.
 
 ## Sources

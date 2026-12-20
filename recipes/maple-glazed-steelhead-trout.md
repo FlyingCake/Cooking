@@ -32,7 +32,7 @@ format: legacy
 2. Season with salt and black pepper.
 3. Combine the sauce.
 4. Cook undisturbed for 5–6 minutes until the skin is deeply crisp.
-5. Flip the fillets and reduce the heat to medium (1-2 minutes).
+5. Flip the fillets and reduce the heat to medium (1–2 minutes).
 6. Flip them over.
 7. Spoon the maple glaze over the trout and cook for another 2–3 minutes.
 

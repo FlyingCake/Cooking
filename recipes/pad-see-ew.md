@@ -54,12 +54,12 @@ format: legacy
 
 ## Instructions
 
-1. Dried noodles need to be soaked in warm water (25-45 minutes).
+1. Dried noodles need to be soaked in warm water (25–45 minutes).
 2. Cook the eggs (scrambled or in an omelette) separately and set aside.
 3. Make the sauce.
-4. Cook the meat with garlic.
+4. Cook the meat with garlic (4).
 5. Bigger broccoli stems can be added.
-6. Add the noodles and the sauce.
+6. Add the noodles (⅔ of the 400 g package) and the sauce.
 7. Add the remaining Chinese broccoli.
 8. Add the eggs (cut into small strips).
 

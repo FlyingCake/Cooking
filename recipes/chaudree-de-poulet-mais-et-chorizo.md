@@ -35,9 +35,9 @@ format: legacy
 
 ## Instructions
 
-1. Cook the onions.
-2. Cook the chicken, chorizo, potatoes, garlic and cumin.
-3. Add everything else except the spinach.
+1. Cook the onions (1).
+2. Cook the chicken (2 breasts), chorizo (½ cup), potatoes (1 cup), garlic (2) and cumin.
+3. Add everything else except the spinach (1 cup).
 4. Cook for 15 minutes.
 5. Add the spinach.
 

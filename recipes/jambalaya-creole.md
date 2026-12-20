@@ -56,7 +56,7 @@ format: legacy
 ## Instructions
 
 1. Heat oil in a large pot or Dutch oven over medium heat. Add sausage and cook until browned (about 5 mins). Remove and set aside. In the same pot, brown the chicken pieces until cooked through. Remove and set aside.
-2. Add onion, bell pepper, and celery to the pot. Cook until softened (about 5-7 mins). Add garlic and cook for 1 minute.
+2. Add onion, bell pepper, and celery to the pot. Cook until softened (about 5–7 mins). Add garlic (2–5) and cook for 1 minute.
 3. Stir in paprika, thyme, cayenne, oregano, salt, and pepper. Let bloom for 30 seconds.
 4. Stir in diced tomatoes (with juice), rice, chicken broth, and bay leaves. Return sausage and chicken to the pot. Stir well.
 5. Bring to a boil, then reduce to a simmer. Cover and cook for about 25 minutes, or until rice is tender and liquid is absorbed.

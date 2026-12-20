@@ -35,7 +35,7 @@ format: legacy
 
 ## Instructions
 
-1. In the pressure cooker, combine the chicken, corn, broth, salsa, black beans and chili powder. Season with salt and pepper. Sprinkle in the rice without stirring.
+1. In the pressure cooker, combine the chicken, corn, broth, salsa (1 cup), black beans and chili powder (1 tablespoon). Season with salt and pepper. Sprinkle in the rice without stirring.
 2. Cover and select the Poultry function. Set the machine to cook for 10 minutes.
 3. Let the pressure release and remove the lid. Mix well and let rest for 5 minutes. Adjust the seasoning.
 

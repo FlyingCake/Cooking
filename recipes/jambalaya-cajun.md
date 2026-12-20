@@ -62,10 +62,10 @@ format: current
 
 1. Heat oil and brown the sausages. Remove and set aside.
 2. Brown the chicken pieces until cooked through. Remove and set aside.
-3. Add onion, bell pepper, and celery to the pot. Cook until softened (about 5-7 mins). Add garlic and cook for 1 minute.
-4. Stir in paprika, thyme, cayenne, oregano, salt, and pepper.
-5. Stir in diced tomatoes (with juice), rice, chicken broth, and bay leaves.
-6. Return sausage and chicken to the pot.
+3. Add onion, bell pepper (1), and celery to the pot. Cook until softened (about 5–7 mins). Add garlic (3–5) and cook for 1 minute.
+4. Stir in paprika, thyme (1 teaspoon), cayenne, oregano (1 teaspoon), salt (1 teaspoon), and pepper.
+5. Stir in diced tomatoes (with juice), rice (2 cups), chicken broth, and bay leaves (1–2).
+6. Return sausage and chicken (1 lb / 450 g) to the pot.
 7. Bring to a boil, then reduce to a simmer. Cover and cook for about 25 minutes, or until rice is tender and liquid is absorbed. Alternatively, cook a bit on the stove then in the oven.
 8. Stir in shrimp during the last 5 minutes of cooking until pink and cooked through.
 9. Remove bay leaves. Top with chopped green onions and parsley. Add a dash of hot sauce for an extra kick!

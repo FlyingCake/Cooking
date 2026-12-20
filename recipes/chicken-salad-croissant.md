@@ -36,8 +36,8 @@ format: legacy
 
 ## Instructions
 
-1. Combine the cooked chicken, chopped celery.
-2. Add the mayonnaise, Dijon mustard, lemon juice, salt and black pepper.
+1. Combine the cooked chicken (500 g), chopped celery (2 stalks).
+2. Add the mayonnaise (6 tablespoons), Dijon mustard (1 teaspoon), lemon juice (1 tablespoon), salt (1 teaspoon) and black pepper (½ teaspoon).
 3. Slice the croissants in half horizontally.
 4. Assemble the sandwich.
 

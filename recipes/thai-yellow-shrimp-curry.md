@@ -46,15 +46,15 @@ format: current
 ## Instructions
 
 1. Heat the oil in a large pan over medium heat.
-2. Add the yellow curry paste and fry for 1-2 minutes.
+2. Add the yellow curry paste (3–4 tablespoons) and fry for 1–2 minutes.
 3. Add the thick coconut cream from the top of the can and cook for 2–3 minutes.
-4. Add the potatoes and onion.
+4. Add the potatoes (3 medium / 450 g) and onion (1 large).
 5. Add the remaining coconut milk and enough water or stock to create a moderately thin curry.
-6. Add the fish sauce, palm sugar and makrut lime leaves (if using).
-7. Simmer for 12-15 minutes, until the potatoes are nearly tender.
-8. Add the shrimp and simmer for 3–5 minutes.
+6. Add the fish sauce (1½ tablespoons), palm sugar and makrut lime leaves (if using).
+7. Simmer for 12–15 minutes, until the potatoes are nearly tender.
+8. Add the shrimp (1½ lb / 680 g) and simmer for 3–5 minutes.
 9. Stir in Thai basil (if using) and lime juice.
-10. Garnish with sliced red chili and additional Thai basil.
+10. Garnish with sliced red chili (1) and additional Thai basil.
 11. Serve with steamed jasmine rice.
 
 ## Notes

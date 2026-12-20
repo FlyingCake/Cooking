@@ -44,22 +44,22 @@ format: current
 
 1. Heat the pork lard (3 tablespoons) over medium-high heat.
 2. Brown the pork (900 g) in batches, then transfer it to a plate.
-3. Add the onions (3) to the pot and cook for 8-10 minutes.
+3. Add the onions (3) to the pot and cook for 8–10 minutes.
 4. Add the garlic (2 cloves) and ground caraway (1 teaspoon).
 5. Reduce the heat to low and briefly remove the pot from the burner.
 6. Stir in the sweet paprika (2 tablespoons), taking care not to burn it.
 7. Return the pork and any accumulated juices to the pot.
 8. Add the black pepper (½ teaspoon), bay leaf (1) and stock (2 cups / 500 mL).
-9. Bring to a gentle simmer, cover and cook over low heat for about 45-60 minutes.
+9. Bring to a gentle simmer, cover and cook over low heat for about 45–60 minutes.
 10. Add the sauerkraut (680 g).
-11. Stir, cover and simmer for another 30-45 minutes.
+11. Stir, cover and simmer for another 30–45 minutes.
 12. Add water (up to 1 cup) as needed to prevent the sauce from becoming too thick.
 13. Taste and add salt as needed.
 
 ### Finish
 
 14. Whisk the flour (2 tablespoons) with the cold water (¼ cup) until smooth.
-15. Stir the flour mixture in and simmer for 5-10 minutes.
+15. Stir the flour mixture in and simmer for 5–10 minutes.
 16. Reduce the heat and add the tempered sour cream (1 cup).
 17. Serve with additional sour cream if desired.
 

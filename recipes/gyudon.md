@@ -32,15 +32,15 @@ format: legacy
 
 ## Instructions
 
-1. In a pan, add the dashi stock, soy sauce, sugar, mirin, and sake.
-2. Add the sliced onions.
-3. Add the thinly sliced beef.
+1. In a pan, add the dashi stock, soy sauce (4 tablespoons), sugar (2 tablespoons), mirin (3 tablespoons), and sake (2 tablespoons).
+2. Add the sliced onions (2).
+3. Add the thinly sliced beef (500 g).
 4. Simmer for about 5–7 minutes.
-5. Stir in the grated ginger.
+5. Stir in the grated ginger (1 teaspoon).
 6. Remove the foam.
 7. Fill bowls with rice, beef and broth.
 8. Cook the soft boiled eggs.
-9. Top with green onions.
+9. Top with green onions (2).
 
 ## Notes
 

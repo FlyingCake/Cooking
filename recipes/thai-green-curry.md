@@ -53,15 +53,15 @@ format: current
 ## Instructions
 
 1. Heat the coconut cream.
-2. Add the green curry paste (⅓ cup) and fry for 2-3 minutes.
-3. Add the chicken (900 g) and cook for 3-4 minutes.
+2. Add the green curry paste (⅓ cup) and fry for 2–3 minutes.
+3. Add the chicken (900 g) and cook for 3–4 minutes.
 4. Gradually add the remaining coconut milk.
 5. Add the makrut lime leaves (5) and bring to a gentle simmer.
 6. Simmer uncovered for approximately 10 minutes.
 7. Add the Thai eggplants (2 cups) and bamboo shoots (1½ cups).
-8. Add the red bell pepper (1), if using, and simmer for 2-3 minutes.
+8. Add the red bell pepper (1), if using, and simmer for 2–3 minutes.
 9. Season with fish sauce (3 tablespoons) and palm sugar (2 tablespoons).
-10. Turn off the heat and stir in the Thai sweet basil (1 cup) and sliced Thai green chilies (2-4).
+10. Turn off the heat and stir in the Thai sweet basil (1 cup) and sliced Thai green chilies (2–4).
 11. Garnish with additional Thai basil and sliced red chilies, if desired.
 
 ## Notes

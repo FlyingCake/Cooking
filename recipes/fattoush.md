@@ -50,7 +50,7 @@ format: legacy
 
 1. Cut pita into small squares or triangles. Toast in the oven at 375°F (190°C) for 8–10 minutes until golden, or pan-fry in a little oil until crisp.
 2. Chop all vegetables and herbs as listed, and combine in a large bowl.
-3. In a small bowl or jar, whisk together olive oil, lemon juice, red wine vinegar (if using), minced garlic, sumac, salt, and pepper.
+3. In a small bowl or jar, whisk together olive oil (⅓ cup), lemon juice (3 tablespoons), red wine vinegar (if using), minced garlic (1), sumac, salt, and pepper.
 4. Just before serving, toss the vegetables with the dressing. Add the toasted pita pieces and toss again so they stay partly crisp.
 
 ## Notes

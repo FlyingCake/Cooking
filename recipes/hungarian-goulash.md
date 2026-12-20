@@ -40,10 +40,10 @@ format: legacy
 
 ## Instructions
 
-1. Set the pressure cooker to Sauté mode. Heat the oil and add onions. Cook until golden and soft (about 6–8 minutes). Add garlic and cook another minute.
-2. Turn off the heat briefly (to avoid burning the paprika). Stir in the paprika, caraway, and tomato paste. Mix well.
+1. Set the pressure cooker to Sauté mode. Heat the oil (2 tablespoon) and add onions (2). Cook until golden and soft (about 6–8 minutes). Add garlic (2) and cook another minute.
+2. Turn off the heat briefly (to avoid burning the paprika). Stir in the paprika (2 tablespoons), caraway, and tomato paste (1 tablespoon). Mix well.
 3. Return to sauté mode. Add beef chunks and brown on all sides (about 5–7 minutes).
-4. Toss in the carrots, bell pepper, potatoes, bay leaf, and pour in the broth until just covered. Season with salt and pepper.
+4. Toss in the carrots (2), bell pepper, potatoes (2), bay leaf, and pour in the broth until just covered. Season with salt and pepper.
 5. Close the lid, set to High Pressure, and cook for 30 minutes.
 6. Let pressure release naturally for 10–15 minutes, then do a quick release.
 7. Taste and adjust seasoning. If you want it thicker, simmer uncovered for 5–10 minutes on sauté mode.

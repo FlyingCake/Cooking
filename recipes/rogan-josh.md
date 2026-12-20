@@ -72,15 +72,15 @@ format: current
 2. Pat the lamb dry and season with salt (2 teaspoons).
 3. Heat the oil (⅓ cup) over medium-high heat.
 4. Add the green cardamom pods (6), black cardamom pods (2), cinnamon stick (1), cloves (6), bay leaves (2) and cumin seeds (1 teaspoon).
-5. Add the onion (1 large) and cook for 8-10 minutes (they need to brown).
+5. Add the onion (1 large) and cook for 8–10 minutes (they need to brown).
 6. Add the garlic (4) and ginger (1 tablespoon).
-7. Add the lamb and brown on all sides for 6-8 minutes.
-8. Lower the heat and add the Kashmiri chili powder (2-3 tablespoons), ground coriander (1-2 tablespoons), ground cumin (1 teaspoon) and turmeric (½ teaspoon).
+7. Add the lamb (2.5 lb / 1.1 kg) and brown on all sides for 6–8 minutes.
+8. Lower the heat and add the Kashmiri chili powder (2–3 tablespoons), ground coriander (1–2 tablespoons), ground cumin (1 teaspoon) and turmeric (½ teaspoon).
 9. If using, add tomato paste (4 tablespoons).
-10. Add water or lamb stock (2-3 cups)(possibly more over time) and bring to a gentle simmer (1 hour).
+10. Add water or lamb stock (2–3 cups)(possibly more over time) and bring to a gentle simmer (1 hour).
 11. Add the ground fennel (2 teaspoons), ground ginger (1 teaspoon) and saffron to the yogurt.
 12. Whisk the plain yogurt (1 cup) until smooth. Add it gradually, one tablespoon at a time, stirring continuously to prevent curdling.
-13. Cover and cook for another 30-60 minutes (add liquid if needed).
+13. Cover and cook for another 30–60 minutes (add liquid if needed).
 14. Add garam masala (½ teaspoon) and adjust the salt to taste.
 15. Remove the bay leaves and cinnamon stick before serving.
 

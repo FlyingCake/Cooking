@@ -91,6 +91,6 @@ format: legacy
 
 ## Instructions
 
-1. Cook at 425°F (220°C) for 15-20 minutes.
+1. Cook at 425°F (220°C) for 15–20 minutes.
 
 ## Notes

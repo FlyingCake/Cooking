@@ -51,7 +51,7 @@ format: legacy
 ## Instructions
 
 1. Cook the onion, celery, garlic and bell pepper.
-2. Add the tomato paste, seasoning, chicken stock, Worcestershire and bay leaves.
+2. Add the tomato paste, seasoning, chicken stock (1 cup), Worcestershire and bay leaves.
 3. Add green onions and shrimps.
 
 ## Notes

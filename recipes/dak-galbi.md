@@ -48,16 +48,16 @@ format: legacy
 ## Instructions
 
 1. Combine all the sauce ingredients.
-2. Add the chicken and marinate for 30 minutes (or up to overnight).
-3. If using frozen rice cakes, soak them in warm water for 20 minutes, then drain.
+2. Add the chicken (800 g) and marinate for 30 minutes (or up to overnight).
+3. If using frozen rice cakes (300 g), soak them in warm water for 20 minutes, then drain.
 4. Heat neutral oil in a pan.
-5. Add the sweet potato and onion and cook for 3–4 minutes.
-6. Add the cabbage and carrot and cook for 2–3 minutes.
+5. Add the sweet potato (1 large) and onion and cook for 3–4 minutes.
+6. Add the cabbage (½ medium head) and carrot (1 medium) and cook for 2–3 minutes.
 7. Add the marinated chicken along with all of the marinade.
 8. Stir-fry for 8–10 minutes, until the chicken is cooked through.
 9. Stir in the rice cakes and cook for 3–5 minutes, until they are soft and chewy.
-10. Add the green onions.
-11. Sprinkle with sesame seeds and add cheese before serving.
+10. Add the green onions (3).
+11. Sprinkle with sesame seeds (1 tablespoon) and add cheese before serving.
 
 ## Notes
 

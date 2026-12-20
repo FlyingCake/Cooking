@@ -41,7 +41,7 @@ format: legacy
 4. Place skin side down in the pan until the skin is crispy.
 5. You can cover the pan to steam it and contain the oil splash.
 6. Remove the excess fat with sponge towels.
-7. Flip the chicken, and add the sauce.
+7. Flip the chicken (600 g), and add the sauce.
 8. Remove the heat to avoid burning the sauce.
 9. Spoon over sauce.
 10. It’s ready once the sauce is thicker.

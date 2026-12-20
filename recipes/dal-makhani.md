@@ -56,7 +56,7 @@ format: current
 
 ### Dal
 
-1. Rinse the urad dal and kidney beans and soak for 8 hours or overnight.
+1. Rinse the urad dal (1 cup) and kidney beans and soak for 8 hours or overnight.
 2. Drain and rinse the soaked dal and kidney beans.
 3. Add the urad dal, kidney beans, water (5 cups) and salt (1 teaspoon) to the pressure cooker.
 4. Pressure cook on high pressure for 30 minutes.
@@ -65,13 +65,13 @@ format: current
 ### Dal Base
 
 6. Heat the butter (3 tablespoons) and ghee (1 tablespoon) in a large pot over medium heat.
-7. Add the onion (1) and cook for 7-10 minutes until softened and lightly browned.
-8. Add the garlic (5-6), ginger (1 tablespoon) and green chili (1). Cook for 1-2 minutes.
+7. Add the onion (1) and cook for 7–10 minutes until softened and lightly browned.
+8. Add the garlic (5–6), ginger (1 tablespoon) and green chili (1). Cook for 1–2 minutes.
 9. Add the Kashmiri chili powder (1 teaspoon), ground cumin (1 teaspoon), ground coriander (1 teaspoon), turmeric (½ teaspoon), kasuri methi (1 teaspoon) and garam masala (1 teaspoon).
-10. Add the tomato puree (1½ cups) and tomato paste (1 tablespoon). Cook for 10-15 minutes until thickened and the oil begins to separate.
+10. Add the tomato puree (1½ cups) and tomato paste (1 tablespoon). Cook for 10–15 minutes until thickened and the oil begins to separate.
 11. Add the cooked dal and kidney beans with 1 cup (or all) of the cooking liquid.
 12. Mash some of the dal and kidney beans with a spoon or potato masher.
-13. Simmer uncovered over low heat for 30-45 minutes, stirring occasionally.
+13. Simmer uncovered over low heat for 30–45 minutes, stirring occasionally.
 
 ### Finish
 
@@ -80,8 +80,8 @@ format: current
 16. Simmer gently for 5 minutes.
 17. Add additional water if necessary to reach the desired consistency.
 18. Taste and adjust the salt.
-19. Rest the dal for 10-15 minutes.
-20. Garnish with fresh cilantro and serve with jeera rice, basmati rice, naan or roti.
+19. Rest the dal for 10–15 minutes.
+20. Garnish with fresh cilantro (2 tablespoons) and serve with jeera rice, basmati rice, naan or roti.
 
 ## Notes
 

@@ -33,7 +33,7 @@ format: legacy
 ## Instructions
 
 1. Mix everything.
-2. Cook for 30-45 minutes at 450°F (230°C).
+2. Cook for 30–45 minutes at 450°F (230°C).
 
 ### Toum
 
@@ -41,12 +41,12 @@ format: legacy
 
 ### Fattoush Dressing
 
-4. Garlic (3 Cloves)
-5. Olive Oil (6 Tablespoons)
-6. Lemon Juice (4 Tablespoons)
-7. Salt (1/2 Teaspoon)
-8. Dried Mint (1/2 Teaspoon)
-9. Allspice (Splash)
+4. Garlic (3 cloves)
+5. Olive Oil (6 tablespoons)
+6. Lemon Juice (4 tablespoons)
+7. Salt (½ teaspoon)
+8. Dried Mint (½ teaspoon)
+9. Allspice (splash)
 10. Balsamic Vinegar (Drop)(Optional)
 
 ### Pita Filling

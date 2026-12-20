@@ -41,15 +41,15 @@ format: legacy
 ## Instructions
 
 1. Preheat the oven to 400°F (200°C).
-2. Mix the soy sauce, mirin, sake, brown sugar, garlic and ginger in a bowl.
+2. Mix the soy sauce (½ cup), mirin (½ cup), sake (¼ cup), brown sugar (2 tablespoons), garlic (3) and ginger in a bowl.
 3. Place chicken thighs in a baking dish and lightly coat them with oil.
-4. Pour the sauce over the chicken.
-5. Bake uncovered for 25-35 minutes, flipping once halfway through.
+4. Pour the sauce over the chicken (800 g–1000 g).
+5. Bake uncovered for 25–35 minutes, flipping once halfway through.
 6. While baking, spoon some of the sauce over the chicken occasionally to build glaze.
 7. If you want a thicker sauce, pour the remaining liquid into a small pot and simmer with cornstarch slurry until glossy.
 8. Once chicken is cooked through and slightly caramelized, remove from the oven.
 9. Let it rest for a few minutes, then slice or serve whole.
-10. Drizzle extra sauce on top and garnish with green onions and sesame seeds.
+10. Drizzle extra sauce on top and garnish with green onions (2) and sesame seeds.
 
 ## Notes
 

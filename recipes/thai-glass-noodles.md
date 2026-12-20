@@ -43,7 +43,7 @@ format: legacy
 
 1. Soak the glass noodles (200 g) in room-temperature water for 10–15 minutes then drain.
 2. Cut the chicken (500 g) into thin bite-sized pieces.
-3. Scramble the eggs (3-4) and set aside.
+3. Scramble the eggs (3–4) and set aside.
 4. Heat the vegetable oil (2 tablespoons) over medium-high heat.
 5. Add the garlic (4).
 6. Add chicken and cook until mostly cooked through.

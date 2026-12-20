@@ -50,8 +50,8 @@ format: legacy
 ## Instructions
 
 1. Sear the chicken and add to the slow cooker.
-2. Add ginger slices, smashed garlic, chopped green onions, star anise, cinnamon stick, and dried red chilies (if using).
-3. In a separate bowl, mix together the light soy sauce, dark soy sauce, Chinese cooking wine, and sugar. Stir until the sugar is dissolved.
+2. Add ginger slices, smashed garlic (2–4), chopped green onions, star anise (1–2), cinnamon stick (1), and dried red chilies (if using).
+3. In a separate bowl, mix together the light soy sauce (2–3 tablespoons), dark soy sauce (5–6 tablespoons), Chinese cooking wine, and sugar (2 tablespoons). Stir until the sugar is dissolved.
 4. Add water or chicken broth to cover the chicken halfway.
 5. At the end, if the sauce is very liquid, heat some of it in a saucepan to dilute it (possibly adding cornstarch if needed).
 

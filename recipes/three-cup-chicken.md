@@ -36,12 +36,12 @@ format: legacy
 ## Instructions
 
 1. Heat sesame oil in a clay pot or deep skillet over medium heat.
-2. Add smashed garlic and ginger slices. Stir-fry until fragrant.
+2. Add smashed garlic (10–15) and ginger slices. Stir-fry until fragrant.
 3. Add chicken and cook until lightly browned.
-4. Add the sugar.
-5. Pour in soy sauce, rice wine and sesame oil (if you haven’t already). Stir to coat chicken evenly.
+4. Add the sugar (1 tablespoon).
+5. Pour in soy sauce, rice wine and sesame oil (if you haven’t already). Stir to coat chicken (907 g) evenly.
 6. Simmer uncovered over medium-low heat for 20–30 minutes, stirring occasionally, until the sauce thickens and glazes the chicken.
-7. Add Thai basil and optional chili. Stir just until the basil wilts.
+7. Add Thai basil (1–2 cups) and optional chili. Stir just until the basil wilts.
 8. Serve immediately with hot steamed rice.
 
 ## Notes

@@ -32,9 +32,9 @@ format: legacy
 1. In a pot, heat the milk (3 cups), cream (1 cup), onion (1), garlic (3) to a boil.
 2. Cook for 5 minutes.
 3. Remove the garlic and onions.
-4. Add the potatoes, salt and pepper.
+4. Add the potatoes (4.4 lb), salt (½ teaspoon) and pepper.
 5. Cook on lower heat for 15 minutes.
-6. Add the cheese.
+6. Add the cheese (1 cup).
 7. Place in a baking dish and cook for 50 minutes at 400°F (200°C).
 
 ## Notes

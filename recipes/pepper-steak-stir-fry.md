@@ -36,4 +36,4 @@ format: legacy
 
 ## Instructions
 
-1. In a small bowl, whisk the garlic, brown sugar, soy sauce, sesame oil, ginger and cornstarch.
+1. In a small bowl, whisk the garlic, brown sugar (¼ cup), soy sauce (¼ cup to ½ cup), sesame oil, ginger and cornstarch.

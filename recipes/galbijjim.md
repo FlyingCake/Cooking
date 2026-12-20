@@ -46,19 +46,19 @@ format: legacy
 
 ## Instructions
 
-1. Place the short ribs in a large bowl and cover with cold water and soak for 30–60 minutes, changing the water once or twice.
+1. Place the short ribs (1.5 kg) in a large bowl and cover with cold water and soak for 30–60 minutes, changing the water once or twice.
 2. Place the short ribs in a large pot and cover with fresh water.
 3. Bring to a boil and cook for 5–10 minutes.
 4. Drain the ribs and rinse them thoroughly under cold water. Clean the pot.
-5. Return the ribs to the pot and add the soy sauce, water, Asian pear, brown sugar, mirin, sesame oil, garlic, ginger and black pepper.
+5. Return the ribs to the pot and add the soy sauce (½ cup), water, Asian pear (½), brown sugar (3 tablespoons), mirin, sesame oil (1 tablespoon), garlic (6–10 cloves), ginger (1 tablespoon) and black pepper (½ teaspoon).
 6. Bring to a boil, then reduce the heat to low.
 7. Cover and simmer for 1½–2 hours, skimming excess fat from the surface as needed.
-8. Add the Korean radish and carrots and continue simmering for 20 minutes.
-9. Add the potatoes, onion and shiitake mushrooms.
+8. Add the Korean radish and carrots (2) and continue simmering for 20 minutes.
+9. Add the potatoes (2 medium), onion and shiitake mushrooms (100 g).
 10. Continue simmering for 20–30 minutes, until the meat is very tender and the vegetables are cooked through.
 11. Remove the lid and simmer for 10–15 minutes, allowing the sauce to reduce and become thick and glossy.
 12. Taste and adjust with additional soy sauce or brown sugar if needed.
-13. Garnish with green onions and sesame seeds before serving.
+13. Garnish with green onions (3) and sesame seeds before serving.
 14. Serve with steamed white rice.
 
 ### For Dried Shiitake Mushrooms

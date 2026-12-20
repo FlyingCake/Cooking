@@ -32,10 +32,10 @@ status: inactive
 
 1. Preheat the oven to 400°F (200°C) and lightly grease the foil.
 2. Season with salt and pepper.
-3. Melt the butter and stir in garlic, lemon and seasoning.
+3. Melt the butter (½ cup) and stir in garlic (2–3), lemon and seasoning.
 4. Pour over the salmon and asparagus.
-5. Sprinkle the parmesan.
-6. Cook for 10 minutes and then broil for 5-7 minutes.
+5. Sprinkle the parmesan (½ cup).
+6. Cook for 10 minutes and then broil for 5–7 minutes.
 
 ## Sources
 

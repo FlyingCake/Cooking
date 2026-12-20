@@ -54,13 +54,13 @@ format: legacy
 
 1. In olive oil (2 tablespoons), brown the beef (small batches).
 2. Deglaze with some red wine.
-3. Add the beef back, black peppercorns, garlic, red wine, black pepper, salt and a splash of olive oil.
+3. Add the beef back, black peppercorns (2–3 tablespoons), garlic (3–4), red wine (3 cups), black pepper (2 teaspoons), salt and a splash of olive oil.
 4. Cook for 3 hours covered (low heat on the stove or 285°F (140°C) in the oven).
 5. Uncover to reduce the sauce if needed.
 
 ### Tuscan Beans
 
-6. In olive oil (2 tablespoons), cook the onions.
+6. In olive oil (2 tablespoons), cook the onions (1).
 7. Add the beans (add water if there is no liquid in the can).
 8. Add the herbs, salt and pepper.
 

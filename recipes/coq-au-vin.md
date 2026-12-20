@@ -64,8 +64,8 @@ format: legacy
 6. In the same pot, cook thick-cut bacon (lardons) until golden. Remove and set aside.
 7. Sauté mushrooms in bacon fat until lightly golden. Remove and set aside.
 8. Sauté onions in remaining fat until golden patches form.
-9. Add butter, then garlic; cook for 1 minute until fragrant.
-10. Stir in tomato paste and cook for 2 minutes to mellow and concentrate flavour.
+9. Add butter, then garlic (3); cook for 1 minute until fragrant.
+10. Stir in tomato paste (2 tablespoons) and cook for 2 minutes to mellow and concentrate flavour.
 11. Add flour and cook for another 2 minutes to eliminate raw flour taste.
 12. Gradually pour in beef stock while stirring to prevent lumps.
 13. Add the reduced wine, chicken, mushrooms, bacon, and reserved herbs to the pot.

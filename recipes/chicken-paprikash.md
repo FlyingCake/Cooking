@@ -40,22 +40,22 @@ format: legacy
 
 ## Instructions
 
-1. Season the chicken with salt and pepper (you can also add flour).
-2. Melt the butter in a Dutch oven or large skillet and add a bit of oil.
+1. Season the chicken (900 g) with salt (1½ teaspoons) and pepper (you can also add flour).
+2. Melt the butter (2 tablespoons) in a Dutch oven or large skillet and add a bit of oil.
 3. Sear the chicken skin side down and remove.
-4. Add the onion and cook for 8–10 minutes.
-5. Stir in the garlic and bell pepper.
-6. Stir in the sweet paprika, smoked paprika and tomato paste.
-7. Pour in the chicken stock.
+4. Add the onion (2) and cook for 8–10 minutes.
+5. Stir in the garlic (4 cloves) and bell pepper (1).
+6. Stir in the sweet paprika, smoked paprika (1 teaspoon) and tomato paste (2 tablespoons).
+7. Pour in the chicken stock (2 cups).
 8. Add a splash of dry white wine (optional).
 9. Add the chicken, skin-side up, and bring to a gentle simmer.
 10. Cover and cook for 40–45 minutes, until the chicken is tender.
-11. In a bowl, whisk together the sour cream and flour until smooth.
+11. In a bowl, whisk together the sour cream (1 cup) and flour until smooth.
 12. Stir a few spoonfuls of the hot sauce into the sour cream mixture to temper it.
 13. Temporarily remove the chicken to finish the sauce with the sour cream.
 14. Slowly stir the sour cream mixture into the pot then add the chicken back in.
 15. Cook over low heat for 5 minutes until the sauce thickens. Do not allow it to boil.
-16. Garnish with chopped parsley.
+16. Garnish with chopped parsley (2 tablespoons).
 17. Serve over Hungarian nokedli, buttered egg noodles or mashed potatoes.
 
 ## Notes

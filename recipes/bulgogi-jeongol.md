@@ -52,11 +52,11 @@ format: legacy
 
 ## Instructions
 
-1. Soak the sweet potato noodles in warm water for about 30 minutes until soft. Drain and set aside.
+1. Soak the sweet potato noodles (100 g) in warm water for about 30 minutes until soft. Drain and set aside.
 2. Mix all bulgogi marinade ingredients in a bowl. Add the beef slices and marinate for at least 30 minutes (or up to overnight for deeper flavour).
 3. Store bought beef broth can be simmered with Korean radish, onions, shiitake mushrooms and kelp.
-4. Prepare a large shallow pot or a Korean hot pot dish. Arrange napa cabbage on the bottom, then layer the marinated beef, mushrooms, carrot, zucchini, onion, tofu, and soaked noodles in sections around the pot. Top with green onions.
-5. In a separate bowl, mix the beef broth with soy sauce, garlic, and sesame oil. Pour the mixture gently into the pot without disturbing the arrangement too much.
+4. Prepare a large shallow pot or a Korean hot pot dish. Arrange napa cabbage (2 cups) on the bottom, then layer the marinated beef (400 g), mushrooms, carrot (1), zucchini (1), onion, tofu (½ block), and soaked noodles in sections around the pot. Top with green onions (2).
+5. In a separate bowl, mix the beef broth (5 cups) with soy sauce, garlic (2), and sesame oil (1 tablespoon). Pour the mixture gently into the pot without disturbing the arrangement too much.
 6. Bring the pot to a boil over medium-high heat. Once boiling, reduce to a simmer and cook for 10–15 minutes, until all ingredients are tender and the beef is fully cooked.
 7. Adjust seasoning with salt or extra soy sauce as needed. Serve hot, directly from the pot, with individual bowls of rice on the side.
 

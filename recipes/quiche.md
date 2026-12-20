@@ -35,9 +35,9 @@ format: legacy
 
 1. Roll the dough on a thin layer of flour .
 2. Bake the crust at 375°F (190°C) for 10 minutes (probably needs a bit more).
-3. Mix the milk, cream, salt and pepper.
+3. Mix the milk (½ cup), cream, salt (¼ teaspoon) and pepper (¼ teaspoon).
 4. Mix in the ham, broccoli and cheese.
-5. Bake at 375°F (190°C) for 35-45 minutes or 350°F (177°C) for 45-55 minutes.
+5. Bake at 375°F (190°C) for 35–45 minutes or 350°F (177°C) for 45–55 minutes.
 
 ## Notes
 

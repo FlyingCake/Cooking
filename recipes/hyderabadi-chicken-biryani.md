@@ -88,11 +88,11 @@ format: legacy
 
 ## Instructions
 
-1. Fry the onions (3) in vegetable oil (2-3 batches) and leave on a towel.
+1. Fry the onions (3) in vegetable oil (2–3 batches) and leave on a towel.
 2. Mix the marinade.
 3. Wash and soak the rice (40 minutes).
 4. Boil water with aromatics.
-5. Cook rice for 4-5 minutes max once it simmers again.
+5. Cook rice for 4–5 minutes max once it simmers again.
 6. Cook chicken on high to start and stir.
 7. Take out half the chicken to start layering.
 8. Add melted ghee (half).

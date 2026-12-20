@@ -25,11 +25,11 @@ format: legacy
 ## Instructions
 
 1. Bring the water to a boil in a large saucepan.
-2. Add the salt.
+2. Add the salt (1 teaspoon).
 3. Slowly whisk in the polenta while stirring continuously to prevent lumps.
 4. Reduce the heat to low and cook for 35–45 minutes, stirring frequently.
 5. Add additional hot water if the polenta becomes too thick while cooking.
-6. Remove from heat and stir in the butter and Parmigiano Reggiano until fully incorporated.
+6. Remove from heat and stir in the butter (2 tablespoons) and Parmigiano Reggiano (½ cup) until fully incorporated.
 7. Season with black pepper.
 
 ## Notes

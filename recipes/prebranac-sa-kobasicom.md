@@ -45,12 +45,12 @@ format: legacy
 2. Cook the beans for 20 minutes (using a dutch oven).
 3. Remove the water.
 4. Add water so that it is slightly above the beans.
-5. Add peppercorns (pinch), bay leaves (3-4) and salt (1 teaspoon)
+5. Add peppercorns (pinch), bay leaves (3–4) and salt (1 teaspoon)
 6. Add the tomato juice (100 ml).
 7. Cook.
 8. Add water if the beans dry up.
 9. It’s ready when they are soft and start to pop (it will take a while so keep slowly adding water).
-10. In a separate pan, saute the onions (3-4)(400 g) with garlic.
+10. In a separate pan, saute the onions (3–4)(400 g) with garlic (3–4).
 11. Add bacon or lard
 12. Add the sweet paprika (2 tablespoons) and the smoked paprika (1 teaspoon)
 13. Combine everything.

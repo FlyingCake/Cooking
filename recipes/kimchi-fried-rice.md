@@ -41,13 +41,13 @@ format: legacy
 
 ## Instructions
 
-1. Cook the pork in the oil.
+1. Cook the pork in the oil (2 tablespoons).
 2. Add the onion (1) and garlic (4).
-3. Add the chopped Kimchi (2.5-3 cups).
+3. Add the chopped Kimchi (2.5–3 cups).
 4. Add the gochujang (1 tablespoon) and soy sauce (1 tablespoon).
 5. Add the cooked rice.
 6. In a separate pan, cook the eggs.
-7. Drizzle in the sesame oil and add the green onions.
+7. Drizzle in the sesame oil (1 tablespoon) and add the green onions (3).
 8. Add a sprinkle of toasted sesame seeds.
 
 ## Notes

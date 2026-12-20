@@ -46,7 +46,7 @@ format: legacy
 
 ## Instructions
 
-1. Boil the glass noodles for 6–7 minutes.
+1. Boil the glass noodles (⅔ of a 400 g packet) for 6–7 minutes.
 2. Drain, rinse with cold water and cut with scissors if very long.
 3. Drizzle sesame oil (1 tablespoon) and soy sauce (1 tablespoon) onto the noodles.
 4. Blanch the spinach in boiling water for 30 seconds.

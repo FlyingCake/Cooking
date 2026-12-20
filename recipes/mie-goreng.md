@@ -56,14 +56,14 @@ format: legacy
 
 ## Instructions
 
-1. Cook the noodles in water, drain and add a splash of soy sauce.
-2. Cook the chicken in oil until fully cooked then remove (2 batches can be done).
-3. Add the garlic, onions and ginger and add more oil if necessary.
+1. Cook the noodles (4 packets) in water, drain and add a splash of soy sauce.
+2. Cook the chicken (2–3) in oil until fully cooked then remove (2 batches can be done).
+3. Add the garlic (3), onions and ginger (1–2 chunk) and add more oil if necessary.
 4. Add the shrimp paste (if using).
-5. Add the celery leaves, chicken bouillon and nappa cabbage.
-6. Add the sauce, noodles, green onions and chicken.
+5. Add the celery leaves, chicken bouillon (1 cube / 1 tablespoon) and nappa cabbage (6 leaves).
+6. Add the sauce, noodles, green onions (4–5) and chicken.
 7. Add the bean sprouts at the very end.
-8. Place the egg on top.
+8. Place the egg (1 per person) on top.
 
 ## Notes
 

@@ -63,7 +63,8 @@ table.dt .yes{font-weight:700;color:light-dark(#2e8b3e,#6fd07f)}
 .empty{padding:40px 0;color:var(--soft)}
 
 /* recipe page */
-#recipe{padding-bottom:40px}
+#recipe{padding-bottom:40px;max-width:1480px}  /* recipe pages are wider than the list; the header follows */
+body.in-recipe .top .wrap{max-width:1480px}
 .back{display:inline-block;margin:18px 0 0;font-weight:600;text-decoration:none;color:var(--accent);min-height:44px;line-height:44px}
 .rhead{border-bottom:3px solid var(--band);padding:6px 0 18px;margin-bottom:22px}
 .rhead.has-photo{display:flow-root}

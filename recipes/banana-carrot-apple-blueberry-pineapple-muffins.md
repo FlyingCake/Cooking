@@ -10,6 +10,7 @@ type: Dessert
 complete: false
 photo: banana-carrot-apple-blueberry-pineapple-muffins-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

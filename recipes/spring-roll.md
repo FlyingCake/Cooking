@@ -38,3 +38,8 @@ format: legacy
 1. Cook and strain the vermicelli.
 2. Briefly dip the roll wrapper in warm water.
 3. Assemble the spring roll.
+
+## Notes
+
+- Shrimp: poach for 1–2 minutes until pink, then halve them lengthwise so they lie flat.
+- Vermicelli: rinse under cold water after straining so it doesn't clump.

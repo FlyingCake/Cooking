@@ -20,15 +20,15 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chorizo (2-3)(225 g)
+- [protein] Chorizo (2-3)(Fresh)(225 g)
 - [protein] Green Lentils (1 Cup)
-- [carb] Plain Couscous
+- [carb] Couscous
 - [produce] Onions (2)
-- [produce] Carottes (2-3)(300 g)
+- [produce] Carrots (2-3)(300 g)
 - [produce] Garlic (2 Cloves)
 - Butter
 - Olive Oil
-- Paprika Or Smoked Paprika (2 Teaspoon)
+- Smoked Paprika / Paprika (2 Teaspoon)
 - Dried Bay Leaf (2)
 - Tomato Paste (1 Can)(Concentrated Tomatoes)
 - Beef Broth (1 Carton)(3 Cups And ½)

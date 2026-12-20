@@ -14,28 +14,35 @@ const token = () => localStorage.getItem(TOKEN_KEY);
 
 // ---------- GitHub API ----------
 async function gh(path, opts = {}) {
-  const res = await fetch(API + path, { ...opts, headers: { Authorization: `Bearer ${token()}`, Accept: 'application/vnd.github+json',
+  // no-store: GitHub lets browsers cache API answers for 60 s, which made a save right after another one start from an old commit
+  const res = await fetch(API + path, { cache: 'no-store', ...opts, headers: { Authorization: `Bearer ${token()}`, Accept: 'application/vnd.github+json',
     'X-GitHub-Api-Version': '2022-11-28', ...(opts.body ? { 'Content-Type': 'application/json' } : {}) } });
   if (!res.ok) { let m = ''; try { m = (await res.json()).message; } catch (e) {} throw new Error(`GitHub ${res.status}${m ? ': ' + m : ''}`); }
   return res.status === 204 ? null : res.json();
 }
 const b64decode = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, '')), c => c.charCodeAt(0)));
-let lastSha = null;  // our latest commit: read from it so quick successive saves never see a stale file
 async function readFile(path) {
-  const f = await gh(`/repos/${REPO}/contents/${path.split('/').map(encodeURIComponent).join('/')}?ref=${lastSha || BRANCH}`);
+  const f = await gh(`/repos/${REPO}/contents/${path.split('/').map(encodeURIComponent).join('/')}?ref=${BRANCH}`);
   return b64decode(f.content);
 }
 const fileExists = path => gh(`/repos/${REPO}/contents/${path}?ref=${BRANCH}`).then(() => true, e => (/404/.test(e.message) ? false : Promise.reject(e)));
 // one commit for any number of files (git data API)
 async function commitFiles(files, message) {
-  const ref = await gh(`/repos/${REPO}/git/ref/heads/${BRANCH}`);
-  const head = await gh(`/repos/${REPO}/git/commits/${ref.object.sha}`);
-  const tree = await gh(`/repos/${REPO}/git/trees`, { method: 'POST', body: JSON.stringify({ base_tree: head.tree.sha,
-    tree: files.map(f => ({ path: f.path, mode: '100644', type: 'blob', content: f.content })) }) });
-  const commit = await gh(`/repos/${REPO}/git/commits`, { method: 'POST', body: JSON.stringify({ message, tree: tree.sha, parents: [head.sha] }) });
-  await gh(`/repos/${REPO}/git/refs/heads/${BRANCH}`, { method: 'PATCH', body: JSON.stringify({ sha: commit.sha }) });
-  lastSha = commit.sha;
-  return commit.sha;
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const ref = await gh(`/repos/${REPO}/git/ref/heads/${BRANCH}`);
+      const head = await gh(`/repos/${REPO}/git/commits/${ref.object.sha}`);
+      const tree = await gh(`/repos/${REPO}/git/trees`, { method: 'POST', body: JSON.stringify({ base_tree: head.tree.sha,
+        tree: files.map(f => ({ path: f.path, mode: '100644', type: 'blob', content: f.content })) }) });
+      const commit = await gh(`/repos/${REPO}/git/commits`, { method: 'POST', body: JSON.stringify({ message, tree: tree.sha, parents: [head.sha] }) });
+      await gh(`/repos/${REPO}/git/refs/heads/${BRANCH}`, { method: 'PATCH', body: JSON.stringify({ sha: commit.sha }) });
+      return commit.sha;
+    } catch (e) {
+      // someone else saved in between (another tab, a GitHub edit): start again from the newest commit
+      if (attempt < 3 && /fast forward/i.test(e.message)) { await new Promise(r => setTimeout(r, 1500)); continue; }
+      throw e;
+    }
+  }
 }
 // follow the site rebuild for a commit and report it in the admin bar
 async function watchDeploy(sha) {

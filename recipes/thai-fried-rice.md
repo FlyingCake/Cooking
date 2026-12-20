@@ -31,19 +31,19 @@ format: legacy
 - Oil (2 Tablespoons)(Neutral)(Canola)
 - Salt & Pepper (To Taste)
 
-### Khao Pad Sauce Alternative
-
-- Fish Sauce (3 Tablespoons)
-- Light Soy Sauce (3 Tablespoons)
-- Brown Sugar (2-3 Tablespoons)
-- Oyster Sauce (1 Tablespoon)
-
 ### Khao Pad Sauce
 
 - Golden Mountain (2-3 Tablespoons)
 - Fish Sauce (2 Tablespoon)
 - Light Soy Sauce (1 Tablespoons)
 - Brown Sugar (1 Tablespoon)
+- Oyster Sauce (1 Tablespoon)
+
+### Khao Pad Sauce Alternative
+
+- Fish Sauce (3 Tablespoons)
+- Light Soy Sauce (3 Tablespoons)
+- Brown Sugar (2-3 Tablespoons)
 - Oyster Sauce (1 Tablespoon)
 
 ### Garnish

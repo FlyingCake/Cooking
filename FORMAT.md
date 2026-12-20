@@ -23,6 +23,7 @@ meat: Lamb                        # no longer shown: the site's Protein tags com
 alternative: Goat                 # optional: alternative protein
 cut: Lamb Shoulder                # optional: cut used
 highlight: false                  # true = favourite
+# photo: <slug>-1.jpg           # optional: header photo from recipes/images/
 format: current                   # current = follows this guide; legacy = older recipe still to update
 status: active                    # active (shown on the site, the default) or inactive (hidden: incomplete or not in use)
 variant: Mom's Classic            # optional: when the same dish has several versions (Cajun / Creole, Ttukbaegi / Pan)

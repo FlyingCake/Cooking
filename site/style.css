@@ -66,6 +66,9 @@ table.dt .yes{font-weight:700;color:var(--accent)}
 #recipe{padding-bottom:40px}
 .back{display:inline-block;margin:18px 0 0;font-weight:600;text-decoration:none;color:var(--accent);min-height:44px;line-height:44px}
 .rhead{border-bottom:3px solid var(--band);padding:6px 0 18px;margin-bottom:22px}
+.rhead.has-photo{display:flow-root}
+.rhead .rphoto{float:right;width:min(340px,38%);aspect-ratio:1;object-fit:cover;border-radius:14px;margin:0 0 12px 24px;box-shadow:0 2px 10px rgb(0 0 0/.12)}
+@media (max-width:640px){.rhead .rphoto{float:none;display:block;width:100%;aspect-ratio:4/3;margin:0 0 16px}}
 .rhead h1{font-size:clamp(32px,5vw,48px);font-weight:800;margin:0 0 6px}
 .rhead h1 .native{display:block;font-weight:500;color:var(--soft)}
 .variants{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:2px 0 10px}

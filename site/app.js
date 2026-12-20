@@ -179,7 +179,8 @@ function renderRecipe(r) {
   // skip sections with nothing in them (empty Notes, Sources, Pictures...)
   const rest = r.sections.filter(s => s.name !== 'Ingredients' && s.groups.some(g => g.items.length));
   $('recipe').innerHTML = `<a class="back" href="#">← All recipes</a>
-    <header class="rhead">
+    <header class="rhead${r.photo ? ' has-photo' : ''}">
+      ${r.photo ? `<img class="rphoto" src="images/${esc(r.photo)}" alt="${esc(r.title)}">` : ''}
       <h1>${esc(r.title)}${nativeShown(r) ? ` <span class="native">(${esc(nativeShown(r))})</span>` : ''}</h1>
       ${(() => {
         const sib = recipes.filter(x => x.title === r.title && (x.native || '') === (r.native || ''));

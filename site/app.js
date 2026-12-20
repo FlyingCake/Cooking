@@ -205,6 +205,7 @@ function route() {
   if (slug === 'to-try') { location.replace('#to-do'); return; }  // old name of the To Do page
   if (window.RCAdmin?.route(slug)) return;  // admin pages: #admin, #new-recipe, #edit/<slug>
   const r = bySlug[slug], pg = pages[slug], an = slug === 'analytics';
+  document.body.classList.toggle('in-recipe', !!r);  // phones hide the blue header on recipe pages
   $('home').hidden = !!(r || pg || an); $('recipe').hidden = !r; $('page').hidden = !pg; $('analytics').hidden = !an;
   if (an) { if (recipes.length && window.renderAnalytics) renderAnalytics(); }
   else if (r) renderRecipe(r);

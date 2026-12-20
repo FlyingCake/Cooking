@@ -74,7 +74,6 @@ format: legacy
 
 ## Notes
 
-- English Name: Thai Chicken Rice
 - Doenjang can be used instead of tao jiew.
 - Maybe add salt to rice if you are not using chicken broth.
 
@@ -88,5 +87,4 @@ format: legacy
 - Tao Jiew
 - Pandan Leaves
 ![](images/thai-chicken-rice-1.jpg)
-
 ![](images/thai-chicken-rice-2.jpg)

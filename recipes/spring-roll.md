@@ -20,6 +20,7 @@ format: legacy
 
 - [protein] Shrimps
 - [protein] Tofu
+- [carb] Spring Roll Wrappers
 - [carb] Rice Vermicelli
 - [produce] Cucumber
 - [produce] Lettuce

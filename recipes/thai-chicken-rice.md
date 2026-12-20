@@ -82,9 +82,11 @@ format: legacy
 - Make ramen with the broth, shredded chicken, soy sauce, eggs, green onions, salt and chili crisp (don’t need much).
 - I microwaved the dry noodles with the broth.
 
-### Ingredients (Pictures)
+## Pictures
 
-- Tao Jiew
-- Pandan Leaves
+![](images/thai-chicken-rice-3.jpg)
+
+### Ingredient Pictures
+
 ![](images/thai-chicken-rice-1.jpg)
 ![](images/thai-chicken-rice-2.jpg)

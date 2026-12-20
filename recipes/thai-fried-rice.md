@@ -72,10 +72,6 @@ format: legacy
 8. Add green onions and toss everything well for another 1-2 mins.
 9. Garnish with cucumber slices, lime wedges and cilantro.
 
-## Related Recipes
-
-- [Prik Nam Pla (พริกน้ำปลา)](prik-nam-pla.md)
-
 ## Notes
 
 - English Name: Thai Fried Rice

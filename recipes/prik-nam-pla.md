@@ -20,9 +20,9 @@ format: legacy
 
 - [produce] Thai Red Chilies (4-6)
 - [produce] Lime Juice (½ Lime)
-- [produce] Garlic (1-2)(Finely Chopped)(Optional)
-- [produce] Water (1 Tablespoon)(Optional)
-- [produce] Cilantro (Optional)
+- [produce] Garlic (1-2)(Finely Chopped)
+- [produce] Water (1 Tablespoon)
+- [produce] Cilantro
 - Fish Sauce (3 Tablespoons)
 - Palm Sugar (1-2 Teaspoons)(Or Any Sugar)
 

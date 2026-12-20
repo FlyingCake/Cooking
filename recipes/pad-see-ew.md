@@ -22,7 +22,7 @@ format: legacy
 
 - [protein] Beef (1 lb / 453 g)(Thinly Sliced)
 - [protein] Eggs (2-3)
-- [carb] Wide Rice Noodles (⅔ of the 400 g package)
+- [carb] Wide Rice Noodles (⅔ of the 400 g package)(Or All)
 - [produce] Garlic (4)
 - [produce] Chinese Broccoli (Gai Lan)(1 Packet)
 - Oil (Canola)

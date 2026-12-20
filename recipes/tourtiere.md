@@ -59,7 +59,7 @@ status: active
 ## Notes
 
 - 
-- Traditional variations: many Québec families simmer the filling with a little water or stock for 30–45 minutes before filling the crusts, and make their own lard pastry. Tourtière du Lac-Saint-Jean is a different dish: a deep pie of cubed meats and potatoes.
+- Traditional variations: many Québec families simmer the filling with a little water or stock for 30–45 minutes before filling the crusts, and make their own lard pastry.
 
 ## Sources
 

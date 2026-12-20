@@ -66,11 +66,15 @@ format: legacy
 
 ## Instructions
 
-1. In a large pot, add chicken, water, pandan leaves, garlic, salt, sugar and ginger. Simmer gently for 45–60 min until the chicken is cooked through. Skim any scum from the surface. Once cooked, remove the chicken and let it rest. Reserve the broth.
-2. In a pot or pan, cook chicken fat to release oil. Once you have a lot of oil, remove the chicken fat and sauté minced garlic until golden. Crispy skin can be chopped and added back in.
-3. In a port or rice cooker, add rinsed rice. Cook with chicken broth, chicken fat oil, garlic, ginger slices and pandan leaves.
-4. For the sauce, mix all sauce ingredients in a small bowl. Adjust to taste: it should be salty, sour, slightly sweet, and garlicky with a little heat.
-5. Slice the chicken and serve it over rice with cucumber and cilantro. Serve with a small bowl of broth and the dipping sauce on the side.
+1. In a large pot, add chicken, water, pandan leaves, garlic, salt, sugar and ginger.
+2. Simmer gently for 45–60 min until the chicken is cooked through. Skim any scum from the surface.
+3. Once cooked, remove the chicken and let it rest. Reserve the broth.
+4. In a pot or pan, cook chicken fat to release oil.
+5. Once you have a lot of oil, remove the chicken fat and sauté minced garlic until golden. Crispy skin can be chopped and added back in.
+6. In a port or rice cooker, add rinsed rice. Cook with chicken broth, chicken fat oil, garlic, ginger slices and pandan leaves.
+7. For the sauce, mix all sauce ingredients in a small bowl.
+8. Slice the chicken and serve it over rice with cucumber and cilantro.
+9. Serve with a small bowl of broth and the dipping sauce on the side.
 
 ## Notes
 

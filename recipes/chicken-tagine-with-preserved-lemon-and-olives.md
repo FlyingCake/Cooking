@@ -43,7 +43,7 @@ format: legacy
 - [produce] Green Olives (Some)(1 Cup)
 - [produce] Hot Peppers (Optional)
 - [produce] Lemon Slices (Optional)
-- Preserved Lemons (1)(Quartered)(Skin & Flesh Separated)
+- Preserved Lemons (1)(Quartered)(Peel & Flesh Separated)
 - Paprika
 - Turmeric
 - Cumin

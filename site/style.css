@@ -252,3 +252,4 @@ table.te tr.dirty td{background:light-dark(#fff7d6,#2b2614)}
 .todo-in{flex:1;font:inherit;padding:7px 10px;border:1.5px solid transparent;border-radius:8px;background:var(--chip);color:var(--ink)}.todo-in::placeholder{color:var(--soft)}
 .todo-in:hover{border-color:var(--line)}.todo-in:focus{outline:none;border-color:var(--accent);background:var(--bg)}.todo-row.add .todo-in{background:var(--bg);border-color:var(--line)}
 @media (max-width:640px){body.in-recipe .top{display:none}}
+body:not(.is-admin) .admin-only{display:none}  /* Complete filter etc.: admin mode only */

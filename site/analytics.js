@@ -58,12 +58,13 @@ window.renderAnalytics = function () {
   const ingCount = {}; for (const k in byKey) ingCount[ranked(spell[k])[0][0]] = byKey[k];
   const avgIng = ingLists.reduce((a, l) => a + l.length, 0) / N;
   const hl = R.filter(r => r.complete).length;
+  const admin = !!localStorage.getItem('rc-admin-token');  // Complete is for the owner only
   const withInfl = R.filter(r => (r.influences || []).length).length;
 
   // ---- KPI row
   let h = `<a class="back" href="#">← All recipes</a><h1>Analytics</h1>
   <div class="a-kpis">${stat('Recipes', fmt(N), `${fmt(dishes)} distinct dishes`)}${stat('Countries', fmt(Object.keys(byCountry).length), `${Object.keys(byRegion).length} regions`)}
-    ${stat('Complete', fmt(hl), `${pct(hl, N)} of recipes`)}${stat('Distinct ingredients', fmt(Object.keys(ingCount).length), `${avgIng.toFixed(1)} per recipe on average`)}
+    ${admin ? stat('Complete', fmt(hl), `${pct(hl, N)} of recipes`) : ''}${stat('Distinct ingredients', fmt(Object.keys(ingCount).length), `${avgIng.toFixed(1)} per recipe on average`)}
     ${stat('Fusion recipes', fmt(withInfl), 'with influences from another country')}${stat('Proteins', fmt(new Set(R.flatMap(r => r.proteins || [])).size), `${R.filter(r => (r.protein_groups || []).length > 1).length} recipes use more than one`)}</div>
   <div class="a-grid">`;
 
@@ -127,7 +128,7 @@ window.renderAnalytics = function () {
   h += card('Cross-cultural influences', 'Countries whose cuisine influences recipes from elsewhere.', bars(ranked(infl), { icon: flag }));
 
   // ---- complete recipes by country
-  h += card('Complete recipes by country', '', bars(ranked(countBy(R.filter(r => r.complete), r => r.country)), { icon: flag, total: hl }));
+  if (admin) h += card('Complete recipes by country', '', bars(ranked(countBy(R.filter(r => r.complete), r => r.country)), { icon: flag, total: hl }));
 
   $('analytics').innerHTML = h + '</div><div id="a-tip" class="a-tip" hidden></div>';
   document.title = 'Analytics · Recipe Collection'; scrollTo(0, 0);

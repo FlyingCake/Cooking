@@ -34,7 +34,7 @@ const COLS = [
   ['style', 'Style', r => r.style || ''],
   ['influences', 'Influences', r => (r.influences || []).join(', ')],
   ['type', 'Type', r => r.type || ''],
-  ['complete', 'Complete', r => r.complete ? 'Yes' : 'No'],
+  ['complete', 'Complete', r => r.complete ? 'Yes' : 'No', 'admin'],  // admin mode only
   ['status', 'Status', r => r.status === 'inactive' ? 'Inactive' : 'Active', 'admin'],  // admin mode only
 ];
 const cols = () => COLS.filter(c => c[3] !== 'admin' || isAdmin());

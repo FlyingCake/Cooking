@@ -39,14 +39,4 @@ format: legacy
 ## Sources
 
 - [Easy Thai Peanut Sauce](http://shesimmers.com/2009/03/how-to-make-thai-peanut-sauce-my-moms.html)
-
-### Peanut Sauce (Ricardo)
-
-- Coconut Milk (1 Can)(160ml / 5.5oz)
-- Chicken Broth (½ Cup)(125ml)
-- Peanut Butter (½ Cup)(125ml)
-- Hoisin Sauce (2 Tablespoons)
-- Soy Sauce (1 Tablespoon)
-- Sambal Oelek (1 Teaspoon)
-- Cornstarch (1 Teaspoon)
-- Garlic (1)
+- Alternative recipe: [Peanut Sauce, Ricardo](https://www.ricardocuisine.com/en/recipes/7000-peanut-sauce)

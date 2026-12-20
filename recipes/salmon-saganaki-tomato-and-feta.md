@@ -40,7 +40,7 @@ format: legacy
 3. Add the tomatoes
 4. Add the herbs.
 5. Season the salmon with salt and pepper.
-6. Add the sauce over it and cook in the oven at 400F for 10-15 minutes.
+6. Add the sauce over it and cook in the oven at 400°F (200°C) for 10-15 minutes.
 
 ## Notes
 

@@ -29,7 +29,7 @@ format: legacy
 
 ## Instructions
 
-1. Preheat the oven to 400 and lightly grease the foil.
+1. Preheat the oven to 400°F (200°C) and lightly grease the foil.
 2. Season with salt and pepper.
 3. Melt the butter and stir in garlic, lemon and seasoning.
 4. Pour over the salmon and asparagus.

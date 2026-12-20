@@ -46,7 +46,7 @@ format: legacy
 
 ## Instructions
 
-1. Bake for 15-20 minutes at 400 degrees F.
+1. Bake for 15-20 minutes at 400°F (200°C).
 
 ## Notes
 

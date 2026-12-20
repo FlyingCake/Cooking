@@ -36,7 +36,7 @@ format: legacy
 4. Cover with broccoli.
 5. In a bowl, mix the cream of chicken and the milk and then pour over.
 6. In a separate bowl, mix the breadcrumbs and the margarine then pour over.
-7. Put the baking dish in the oven for 20 minutes at 350.
+7. Put the baking dish in the oven for 20 minutes at 350°F (175°C).
 
 ### Chicken Spices (For 900g to 1.4kg)
 

@@ -108,7 +108,7 @@ window.renderAnalytics = function () {
   // ---- ingredient mix: one whole split into 4 parts → tall segmented bar
   const mix = { protein: 0, carb: 0, produce: 0, pantry: 0 }; ingLists.flat().forEach(i => mix[i.c || 'pantry']++);
   const mixTotal = Object.values(mix).reduce((a, b) => a + b, 0);
-  const MIXN = { protein: 'Protein', carb: 'Rice, bread & noodles', produce: 'Fresh produce', pantry: 'Pantry' };
+  const MIXN = { protein: 'Protein', carb: 'Rice, Bread & Noodles', produce: 'Fresh Produce', pantry: 'Pantry' };
   h += card('Ingredient mix', 'Share of all ingredient lines by colour group.',
     `<div class="a-seg" role="img" aria-label="${esc(Object.keys(mix).map(k => `${MIXN[k]} ${pct(mix[k], mixTotal)}`).join(', '))}">${Object.keys(mix).map(k =>
       `<span class="s-${k}" style="flex:${mix[k]}" data-tip="${esc(`${MIXN[k]}: ${fmt(mix[k])} lines (${pct(mix[k], mixTotal)})`)}">${mix[k] / mixTotal > .07 ? pct(mix[k], mixTotal) : ''}</span>`).join('')}</div>

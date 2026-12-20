@@ -234,7 +234,7 @@ document.addEventListener('click', e => {
   if (li && !e.target.closest('a')) { li.classList.toggle('done'); return; }
   if (e.target.id === 'copy-list') {
     const r = bySlug[decodeURIComponent(location.hash.slice(1))];
-    const names = {protein: 'Protein', carb: 'Rice, bread & noodles', produce: 'Fresh produce', pantry: 'Pantry'};
+    const names = {protein: 'Protein', carb: 'Rice, Bread & Noodles', produce: 'Fresh Produce', pantry: 'Pantry'};
     const by = {};
     r.sections.filter(s => s.name === 'Ingredients').forEach(s => s.groups.forEach(g => g.items.filter(i => i.k === 'li').forEach(i => (by[i.c || 'pantry'] ??= []).push(i.t))));
     const text = fullTitle(r) + '\n' + Object.keys(names).filter(k => by[k]).map(k => `\n${names[k]}\n` + by[k].map(t => `- ${t}`).join('\n')).join('\n');

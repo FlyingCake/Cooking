@@ -14,7 +14,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Any
-complete: false
+complete: true
 photo: bariis-iskukaris-chicken-dish.jpg
 format: legacy
 ---

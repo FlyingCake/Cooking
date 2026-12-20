@@ -66,7 +66,6 @@ format: current
 ## Notes
 
 - Used homemade chicken stock.
-- Solid all around
 - Parsley can be used as garnish.
 
 ## Sources

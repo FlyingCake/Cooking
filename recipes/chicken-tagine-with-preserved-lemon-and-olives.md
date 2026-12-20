@@ -19,28 +19,9 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chicken (Thighs)(Bone-in)(6-8 Pieces)
-- [carb] Couscous
-- [carb] Bread
-- [produce] Red Onions (A Lot)
-- [produce] Garlic (3-4)
-- [produce] Cilantro
-- [produce] Parsley
-- [produce] Green Olives (Some)(1 Cup)
-- [produce] Hot Peppers (Optional)
-- [produce] Lemon Slices (Optional)
-- Preserved Lemons (1)(Quartered)(Skin & Flesh Seperated)
-- Paprika
-- Turmeric
-- Cumin
-- Ground Ginger
-- Ras El Hanout
-- Salt & Black Pepper
-- Water
-- Dried Apricots (Optional)
-
 ### Marinade
 
+- [protein] Chicken (Thighs)(Bone-in)(6-8 Pieces)
 - Turmeric (1 Teaspoon)
 - Cumin (1 Teaspoon)
 - Ginger (1 Teaspoon)
@@ -50,6 +31,27 @@ format: legacy
 - Salt & Pepper
 - Olive Oil
 - Saffron Water (Optional)
+
+### Tagine
+
+- [carb] Couscous
+- [carb] Bread
+- [produce] Red Onions (A Lot)
+- [produce] Garlic (3-4)
+- [produce] Cilantro
+- [produce] Parsley
+- [produce] Green Olives (Some)(1 Cup)
+- [produce] Hot Peppers (Optional)
+- [produce] Lemon Slices (Optional)
+- Preserved Lemons (1)(Quartered)(Skin & Flesh Separated)
+- Paprika
+- Turmeric
+- Cumin
+- Ground Ginger
+- Ras El Hanout
+- Salt & Black Pepper
+- Water
+- Dried Apricots (Optional)
 
 ### Optional
 

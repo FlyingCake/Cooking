@@ -37,7 +37,3 @@ status: active
 1. Blend the green chilies (6–8), garlic (2 cloves), cilantro (1 small bunch), onion (a bit), olive oil (1 tablespoon), salt (½ teaspoon) and lemon juice (2 tablespoons) until smooth.
 2. Add the water (1–3 tablespoons) a little at a time until it reaches the consistency you like.
 3. If using, blend in the tomato (1), white vinegar (¼ cup or less), dates (2), cumin (pinch) and ground coriander (pinch).
-
-## Notes
-
-- English name: Somali Green Chili Sauce.

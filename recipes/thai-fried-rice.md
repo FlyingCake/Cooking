@@ -76,7 +76,7 @@ format: legacy
 
 ## Notes
 
-- Day old rice is better. Cook it 1 day in advance.
+- Day old rice is better (cook it 1 day in advance).
 - I would marinate the chicken in soy sauce and sugar prior to cooking.
 
 ## Pictures

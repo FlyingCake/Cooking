@@ -14,7 +14,7 @@ tags:
 - Pie
 type: Dish
 meat: Pork
-complete: false
+complete: true
 photo: tourtiere-dish.jpg
 format: current
 status: active

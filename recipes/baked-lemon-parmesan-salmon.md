@@ -12,6 +12,7 @@ cut: Salmon
 complete: false
 photo: baked-lemon-parmesan-salmon-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

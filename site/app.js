@@ -164,6 +164,8 @@ function renderList() {
 }
 
 // "recipe →" after an ingredient that is a recipe in the collection; one per option for "Basbaas / Green Chutney"
+// Header thumbnails on recipe pages are turned off for now; set to true to bring them back (files and photo fields are kept)
+const SHOW_HEADER_PHOTO = false;
 function rlinks(i) {
   const ls = (i.links || (i.link ? [i.link] : [])).filter(l => bySlug[l]);
   if (ls.length === 1) return ` <a class="rlink" href="#${esc(ls[0])}" title="Open the ${esc(bySlug[ls[0]].title)} recipe">recipe →</a>`;
@@ -196,8 +198,8 @@ function renderRecipe(r) {
   // skip sections with nothing in them (empty Notes, Sources, Pictures...)
   const rest = r.sections.filter(s => s.name !== 'Ingredients' && s.groups.some(g => g.items.length));
   $('recipe').innerHTML = `<a class="back" href="#">← All recipes</a>
-    <header class="rhead${r.photo ? ' has-photo' : ''}">
-      ${r.photo ? `<img class="rphoto" src="images/${esc(r.photo)}" alt="${esc(r.title)}">` : ''}
+    <header class="rhead${r.photo && SHOW_HEADER_PHOTO ? ' has-photo' : ''}">
+      ${r.photo && SHOW_HEADER_PHOTO ? `<img class="rphoto" src="images/${esc(r.photo)}" alt="${esc(r.title)}">` : ''}
       <h1>${esc(r.title)}${nativeShown(r) ? ` <span class="native">(${esc(nativeShown(r))})</span>` : ''}</h1>
       ${(() => {
         const sib = recipes.filter(x => x.title === r.title && (x.native || '') === (r.native || ''));

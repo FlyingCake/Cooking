@@ -9,7 +9,7 @@ style: Cajun
 servings: 4-6
 methods:
 - Stovetop
-- Oven (Optional)
+- Oven
 tags:
 - Rice Dish
 type: Dish

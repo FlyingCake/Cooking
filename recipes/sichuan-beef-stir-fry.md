@@ -9,6 +9,8 @@ country: China
 style: Sichuan
 methods:
 - Stovetop
+tags:
+- Stir-Fry
 type: Dish
 meat: Beef
 cut: Round

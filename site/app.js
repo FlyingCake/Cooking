@@ -93,7 +93,7 @@ const FLAGS = {
   'Haiti': H('#00209F', '#D21034'), 'Trinidad and Tobago': `linear-gradient(to bottom right,transparent 40%,#fff 40% 45%,#000 45% 55%,#fff 55% 60%,transparent 60%),#CE1126`,
   'Australia': canton('#012169', '#012169'), 'New Zealand': '#012169',
 };
-const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb', 'Salmon', 'Trout', 'Tuna', 'Duck', 'Goat', 'Veal', 'Lentils', 'Curry', 'Noodles', 'Tagine', 'Pasta', 'Rice Dish', 'Stew', 'Braise'];
+const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb', 'Salmon', 'Trout', 'Tuna', 'Duck', 'Goat', 'Veal', 'Lentils', 'Curry', 'Noodles', 'Tagine', 'Pasta', 'Rice Dish', 'Stew', 'Braise', 'Stir-Fry'];
 const picon = p => PROTEIN_ICONS.includes(p) ? `<img class="picon" src="icons/${p.toLowerCase().replace(/ /g, '-')}.svg" alt="" aria-hidden="true">` : '';
 const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" aria-hidden="true"></i>` : '';
 

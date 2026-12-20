@@ -7,6 +7,8 @@ country: United States
 influences: [China]
 methods:
 - Stovetop
+tags:
+- Stir-Fry
 type: Dish
 meat: Beef
 cut: Steak

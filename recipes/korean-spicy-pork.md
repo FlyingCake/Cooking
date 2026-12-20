@@ -9,6 +9,8 @@ region: East Asian
 country: South Korea
 methods:
 - Stovetop
+tags:
+- Stir-Fry
 type: Dish
 meat: Pork
 cut: Any

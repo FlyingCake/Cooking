@@ -101,20 +101,21 @@ function parseBody(body) {
     if (!grp) { grp = { name: '', items: [] }; sec.groups.push(grp); }
     let m = line.match(/^!\[[^\]]*\]\(images\/([^)]+)\)/);
     if (m) { grp.items.push({ k: 'img', t: m[1] }); continue; }
-    if (line.trim() === '-') { grp.items.push({ k: 'li', t: '', keep: true }); continue; }  // empty bullet left for the owner's notes
+    if (line.trim() === '-') continue;  // an empty bullet is not an entry: ignore it
     m = line.match(/^-\s+(?:\[(\w+)\]\s+)?(.*)$/);
     if (m) { const it = { k: 'li', t: m[2].trim() }; if (['protein', 'carb', 'produce'].includes(m[1])) it.c = m[1]; else if (m[1]) it.t = `[${m[1]}] ` + it.t; grp.items.push(it); continue; }
     m = line.match(/^(\d+)\.\s+(.*)$/);
     if (m) { grp.items.push({ k: 'step', t: m[2].trim(), n: +m[1] }); continue; }
     grp.items.push({ k: 'p', t: line.trim() });
   }
+  for (const s of sections) if (!s.groups.length) s.groups.push({ name: '', items: [] });  // an empty section (Notes) still gets a "+ Line" button
   return sections;
 }
 function writeBody(sections) {
   const out = [];
   for (const s of sections) {
     if (s.name) out.push('', `## ${s.name}`);
-    const groups = s.groups.map(g => ({ ...g, items: g.items.filter(i => i.t.trim() || i.keep) }));
+    const groups = s.groups.map(g => ({ ...g, items: g.items.filter(i => i.t.trim()) }));
     let n = 0;  // steps are numbered through the whole section, across groups
     for (const g of groups) {
       if (g.name) out.push('', `### ${g.name}`);

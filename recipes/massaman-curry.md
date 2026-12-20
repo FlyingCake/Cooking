@@ -57,8 +57,6 @@ format: current
 
 ## Notes
 
-- 
 
 ## Sources
 
-- 

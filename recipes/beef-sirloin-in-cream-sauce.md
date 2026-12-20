@@ -98,7 +98,6 @@ status: active
 
 ## Notes
 
-- 
 - Traditional variations: many families marinate the beef and vegetables in the vinegar for 1-3 days before cooking. Beef sirloin or round is also common. The sauce is better the next day; thin with a little water when reheating.
 
 ## Sources

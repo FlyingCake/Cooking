@@ -22,6 +22,6 @@ region of origin, with its characteristic ingredients and technique. No modern s
    - Ingredients grouped (main, marinade, sauce, spices, garnish, served with...), each tagged `[protein]`, `[carb]`, `[produce]` or untagged pantry. Inside each group: protein first, then carbs, then produce, then pantry.
    - Instructions: numbered, short, no filler; heat level and time; every ingredient with its amount in lowercase.
    - Non-traditional items marked `(Not Traditional)`; optional items `(Optional)`.
-   - `## Notes`: leave one `- ` bullet empty for the owner. You may add one line on traditional variations only if useful.
+   - `## Notes`: no empty bullets (the owner adds notes from the site editor). You may add one line on traditional variations only if useful.
 5. Run `python tools/check.py recipes/<slug>.md` and fix every ERROR and warning that applies.
 6. Run `python tools/build.py`. Report the file path and anything you were unsure about (amounts, authenticity choices).

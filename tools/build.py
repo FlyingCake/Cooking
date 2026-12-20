@@ -154,7 +154,8 @@ def link_bases(recipes):
 def recipe_body(text):
     """The recipe itself: everything after the frontmatter (ingredients, instructions, notes and their headings)."""
     parts = text.split('\n---', 1) if text.startswith('---') else ['', text]
-    return parts[-1].strip()
+    body = re.sub(r'(?m)^-\s*\n', '', parts[-1] + '\n')  # empty bullets are not content
+    return body.strip()
 
 def last_modified():
     """Date (YYYY-MM-DD) each recipe's body last changed, from git history.

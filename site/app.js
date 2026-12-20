@@ -118,9 +118,9 @@ const haystack = r => [r.title, r.native, ...(r.also_known_as || []), r.descript
   ...(r.sections || []).filter(s => s.name === 'Ingredients').flatMap(s => s.groups.flatMap(g => g.items.map(i => i.t)))]
   .filter(Boolean).join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
-// protein, tags and vegetables narrow down: every selected option must be in the recipe (AND);
-// region, country, style and type widen: any selected option (OR)
-const ALL_OF = new Set(['meat', 'tags', 'veg']);
+// protein, tags, vegetables, type and region narrow down: every selected option must be in the recipe (AND);
+// country and style widen: any selected option (OR)
+const ALL_OF = new Set(['meat', 'tags', 'veg', 'type', 'region']);
 function matches(r, skip) {
   for (const f in FACETS) {
     if (f === skip) continue;

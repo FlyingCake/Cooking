@@ -1,5 +1,5 @@
 ---
-title: Pad Woon Sen
+title: Pad Woon Sen (Thai Glass Noodles)
 native: ผัดวุ้นเส้น
 also_known_as:
 - Thai Glass Noodles

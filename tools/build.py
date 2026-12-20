@@ -138,6 +138,7 @@ def link_bases(recipes):
     for b in recipes:
         if b.get('type') in BASE_TYPES:
             keys = {b['title'].lower()} | {a.lower() for a in b.get('also_known_as') or []}
+            keys.add(re.sub(r'\s*\([^)]*\)$', '', b['title']).lower())  # "Prik Nam Pla (Chili Fish Sauce)" also matches "Prik Nam Pla"
             if b.get('native'): keys.add(b['native'].lower())
             # "Plain Couscous" is the basic product, not the recipe: never auto-linked
             bases.append((b, [re.compile(r'(?<![\w])(?<!plain )' + re.escape(k) + r's?(?![\w])(?!\s+(powder|cube|bouillon|concentrate|paste|juice))') for k in keys]))

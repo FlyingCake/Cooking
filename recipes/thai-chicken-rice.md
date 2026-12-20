@@ -1,5 +1,5 @@
 ---
-title: Khao Man Gai
+title: Khao Man Gai (Thai Chicken Rice)
 native: ข้าวมันไก่
 also_known_as:
 - Thai Chicken Rice

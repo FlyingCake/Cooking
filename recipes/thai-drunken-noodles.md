@@ -1,5 +1,5 @@
 ---
-title: Pad Kee Mao
+title: Pad Kee Mao (Thai Drunken Noodles)
 native: ผัดขี้เมา
 also_known_as:
 - Thai Drunken Noodles

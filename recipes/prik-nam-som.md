@@ -1,6 +1,7 @@
 ---
-title: Prik Nam Som
+title: Prik Nam Som (Chili Vinegar)
 native: พริกน้ำส้ม
+also_known_as: [Chili Vinegar]
 description: Thai Chili Vinegar Condiment
 yield: About 4 Tablespoons
 region: Southeast Asian

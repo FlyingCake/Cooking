@@ -1,5 +1,5 @@
 ---
-title: Khao Pad
+title: Khao Pad (Thai Fried Rice)
 native: ข้าวผัด
 also_known_as:
 - Thai Fried Rice

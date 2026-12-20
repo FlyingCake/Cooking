@@ -1,5 +1,5 @@
 ---
-title: Pad Kra Pao
+title: Pad Kra Pao (Thai Basil Stir-Fry)
 native: ผัดกะเพรา
 also_known_as:
 - Thai Basil Stir-Fry

@@ -1,5 +1,5 @@
 ---
-title: Khao Pad Nam Prik Pao
+title: Khao Pad Nam Prik Pao (Roasted Chili Thai Fried Rice)
 native: ข้าวผัดน้ำพริกเผา
 also_known_as:
 - Roasted Chili Thai Fried Rice

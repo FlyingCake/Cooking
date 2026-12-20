@@ -43,7 +43,7 @@ status: active
 ## Notes
 
 - 
-- Traditional variations: the tomato is left out in many homes, and lime is a common addition but not in the oldest versions. Pomegranate seeds or chicharrón are regional toppings.
+- Traditional variations: the tomato is left out in many homes, and lime is a common addition but not in the oldest versions.
 
 ## Sources
 

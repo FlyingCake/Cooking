@@ -70,16 +70,14 @@ format: legacy
 4. Add the chicken and cook for 1-2 minutes.
 5. Add the Thai red chilies (4-12) and sprinkle salt and pepper to taste.
 6. Add the cooked rice and pour the sauce mixture over the rice.
-7. Bring the heat to a high and stir fry for about 2 mins or until the sauce is combined well.
-8. Add the green onions (2-3) and toss everything well for another 1-2 mins.
+7. Bring the heat to a high and stir fry for about 2 minutes or until the sauce is combined well.
+8. Add the green onions (2-3) and toss everything well for another 1-2 minutes.
 9. Garnish with cucumber slices, lime wedges and cilantro.
 
 ## Notes
 
-- English Name: Thai Fried Rice
 - Day old rice is better. Cook it 1 day in advance.
 - I would marinate the chicken in soy sauce and sugar prior to cooking.
-- Cooking the egg separately before works better for me.
 
 ## Pictures
 

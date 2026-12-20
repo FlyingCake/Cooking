@@ -38,7 +38,7 @@ format: current
 
 - Sour Cream (1 Cup / 240 mL)(Full-Fat)
 - All-Purpose Flour (2 Tablespoons)
-- Cold Water (¼ Cup / 60 mL
+- Cold Water (¼ Cup / 60 mL)
 
 ## Instructions
 

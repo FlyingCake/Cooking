@@ -42,7 +42,7 @@ format: legacy
 
 1. Heat and brown the ground beef until fully cooked.
 2. Drain excess fat if needed.
-3. Add the onion (1 medium), celery (2 stalks), and garlic(2).
+3. Add the onion (1 medium), celery (2 stalks), and garlic (2).
 4. Stir in the canned gumbo soup (2), Worcestershire sauce (1 tablespoon), mustard (1 tablespoon), ketchup (2 tablespoons), paprika (1 teaspoon), chili powder (1 teaspoon) and black pepper.
 5. Simmer uncovered for 15–20 minutes until the filling thickens (liquid is reduced).
 6. Lightly butter and toast the buns if desired.

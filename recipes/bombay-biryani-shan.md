@@ -46,7 +46,7 @@ format: legacy
 - [produce] Mint (⅓ Cup)
 - Garam Masala (Pinch)
 - Cumin (Pinch)
-- Salt (Pinch
+- Salt (Pinch)
 - Yogurt (Plain Full Fat)(¾ Cup)
 
 ## Instructions

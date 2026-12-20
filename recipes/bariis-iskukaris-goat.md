@@ -48,7 +48,7 @@ format: legacy
 - [produce] Garlic (2 cloves)
 - [produce] Cilantro (1 Small Bunch)
 - [produce] Onion (A Bit)
-- [produce] Tomato (1)Optional)
+- [produce] Tomato (1)(Optional)
 - Olive Oil (1 Tablespoon)
 - Salt (½ Teaspoon)
 - Lemon Juice (2 Tablespoons) / Pulp Of A Lemon

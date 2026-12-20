@@ -34,6 +34,23 @@ def check(path):
                 continue
             line = sec[sec.rfind('\n', 0, m.start()) + 1:].split('\n')[0]
             warns.append(f'temperature should read like 375°F (190°C): {line.strip()}')
+    # spacing and bracket typos: "garlic(2)", "(1)Optional)", "meats,cook", double spaces, unbalanced brackets
+    sec = ''
+    for line in body.splitlines():
+        if line.startswith('## '): sec = line[3:].strip()
+        if line.startswith('!') or sec == 'Sources': continue  # source titles are quoted as published
+        t = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', line)  # links -> their text
+        t = re.sub(r'^- \[\w+\] ', '- ', t).strip()
+        t = re.sub(r'https?://\S+', '', t)
+        probs = []
+        if re.search(r'[^\W\d_]\(', t): probs.append('no space before "("')
+        if re.search(r'\)[^\W\d_]', t): probs.append('no space after ")"')
+        if re.search(r'[,;][^\W\d_]', t): probs.append('no space after punctuation')
+        if re.search(r'\S {2,}\S', t): probs.append('double space')
+        if t.count('(') != t.count(')'): probs.append('unbalanced brackets')
+        links = re.findall(r'\[[^\]]*\]\([^)]*\)', line)
+        if len(links) != len(set(links)): probs.append('same link repeated')
+        if probs: warns.append(f'{", ".join(probs)}: {line.strip()[:100]}')
     for k in REQUIRED:
         if not meta.get(k):
             errs.append(f'metadata: `{k}` missing')

@@ -73,7 +73,7 @@ format: current
 ## Notes
 
 - The ratio for celery, green bell pepper and onions is 1 to 1.
-- Sear the meats,cook the vegetables, add the liquids.
+- Sear the meats, cook the vegetables, add the liquids.
 - Cook on the stove then in the oven.
 - Creole jambalaya will have tomatoes.
 - Last time I used frozen jalapeño and tomatoes instead of bell peppers.

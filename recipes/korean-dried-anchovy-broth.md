@@ -37,7 +37,7 @@ format: legacy
 
 ## Used In
 
-- [Kimchi Jjigae (김치찌개)](kimchi-jjigae.md)[Kimchi Jjigae (김치찌개)](kimchi-jjigae.md)[Kimchi Jjigae (김치찌개)](kimchi-jjigae.md)[Kimchi Jjigae (김치찌개)](kimchi-jjigae.md)[Kimchi Jjigae (김치찌개)](kimchi-jjigae.md)
+- [Kimchi Jjigae (김치찌개)](kimchi-jjigae.md)
 - [Sundubu Jjigae (순두부찌개)](sundubu-jjigae.md)
 - [Doenjang Jjigae (된장찌개)](doenjang-jjigae.md)
 

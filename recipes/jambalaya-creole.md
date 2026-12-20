@@ -65,7 +65,7 @@ format: legacy
 
 ## Notes
 
-- Sear the meats,cook the vegetables, add the liquids.
+- Sear the meats, cook the vegetables, add the liquids.
 - Cook on the stove then in the oven.
 - Creole jambalaya will have tomatoes.
 - Last time I used frozen jalapeño and tomatoes instead of bell peppers.

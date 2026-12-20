@@ -32,3 +32,9 @@ format: legacy
 ### Side
 
 - Thai Peanut Sauce
+
+## Instructions
+
+1. Cook and strain the vermicelli.
+2. Briefly dip the roll wrapper in warm water.
+3. Assemble the spring roll.

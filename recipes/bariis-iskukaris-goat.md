@@ -44,7 +44,8 @@ format: legacy
 
 ### Garnish
 
-- Basbaas / Green Chutney
+- Basbaas
+- Green Chutney
 
 ### Optional
 

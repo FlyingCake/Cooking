@@ -47,7 +47,8 @@ format: legacy
 
 - [produce] Banana
 - [produce] Cilantro
-- Basbaas / Green Chutney
+- Basbaas
+- Green Chutney
 
 ### Optional
 

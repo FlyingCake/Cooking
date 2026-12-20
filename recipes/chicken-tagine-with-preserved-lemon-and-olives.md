@@ -64,28 +64,15 @@ format: legacy
 
 ## Instructions
 
-1. Cook the meat with oil.
-2. Add spices, onion and garlic.
-3. Add parsley, cilantro and lemon slices.
-4. Add preserved lemons.
-5. Add green olives (at least 1 hour in).
-
-### GPT
-
-6. Make the marinade for the chicken.
-7. Add oil.
-8. Add onions and garlic.
-9. Push onions aside. Add marinated chicken skin-side down.
-10. Brown lightly on both sides (not necessary in a traditional tagine, but good for depth).
-11. Nestle in the preserved lemon pieces and olives.
-12. Pour in the water or broth, add the bay leaf (if needed).
-13. Sprinkle chopped herbs on top.
-14. In a tagine or Dutch oven on the stovetop: cover and simmer on low for 1.5 to 2 hours.
-15. In the oven: bake covered at 300°F (150°C) for 1.5 hours.
-16. In a slow cooker: cook on low for 6–8 hours.
-17. Finish and serve:
-18. Remove the lid for the last 15 minutes if you want to thicken the sauce slightly.
-19. Adjust seasoning, garnish with more herbs if desired.
+1. Make the marinade.
+2. In olive oil, add the chicken.
+3. Add the onions and garlic (3-4).
+4. Add a dash of paprika, turmeric, cumin, ground ginger, ras el hanout, salt and black pepper.
+5. Add parsley and cilantro.
+6. Add the chopped preserved lemon and nestle in the peels.
+7. Add water if needed.
+8. Cover and simmer on low for 1.5 to 2 hours.
+9. Add green olives (at least 1 hour in).
 
 ## Notes
 

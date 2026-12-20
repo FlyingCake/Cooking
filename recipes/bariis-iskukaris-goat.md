@@ -21,25 +21,27 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Goat (1 kg)
+- [protein] Goat (1 kg)(Cubes)
 - [carb] Basmati Rice (Sella)(2Cups)
 - [produce] Onions (1-2)
 - [produce] Garlic (4-5)
-- [produce] Ginger (Optional)
-- Tomato Paste (3 Tablespoons) / 3 Tomatoes (Pureed)
-- Ghee / Vegetable Oil (4 Tablespoons)(Possibly More)
+- [produce] Green Chilies (1-2)
+- [produce] Carrots (Grated Or Whole)
+- Tomato Paste (3 Tablespoons) / Tomatoes (3)(Pureed) / Tomatoes (3)(Diced)
+- Ghee / Vegetable Oil (4-5 Tablespoons)
 - Cardamom Pods (8) / Ground Cardamom (1 Teaspoon)
 - 2-3 Cinnamon Sticks / Ground Cinnamon (½ Teaspoon)
 - 8 Cloves / Ground Cloves (¼ Teaspoon)
 - Black Pepper (1 Teaspoon)
 - Salt (To Taste)
-- Xawaash (1 Tablespoon)
-- Vegetable Seasoning (2-3 Tablespoons)(1-2 Vegetable Bouillon Cubes)
-- Water (12 Cups)(2 Cups Per Cup Of Rice)
-- Turmeric (Pinch)(Optional)
-- Cumin Seeds (Pinch)(Optional)
-- Cumin (Pinch)(Optional)
-- Ground Coriander (Pinch)(Optional)
+- Xawaash (1-2 Tablespoons)
+- Vegetable Seasoning (1-2 Tablespoons) / Vegetable Bouillon Cubes (1-2)
+- Water (1-2 Cups)
+- Turmeric (Pinch)
+- Cumin Seeds (Pinch)
+- Cumin (Pinch)
+- Ground Coriander (Pinch)
+- Raisins (Bunch)
 
 ### Garnish
 
@@ -50,45 +52,30 @@ format: legacy
 
 ### Optional
 
-- [produce] Potato
-- [produce] Carrot
 - [produce] Sweet Potatoes (Grated)
-- [produce] Lime Slices (Garnish)
-- [produce] Cilantro (Garnish)
-- Raisins
+- [produce] Peas
 
 ## Instructions
 
-1. Wash the rice.
-2. Soak for 2 hours.
-3. Cook onions (1-2) in oil.
-4. Add the cinnamon sticks (3).
-5. Add the garlic (4-5), cloves (8) and cardamom pods (8).
-6. Add the meat.
-7. Add the vegetable seasoning (3 tablespoons).
-8. Add the Xawaash (1 tablespoon).
-9. Add the tomato paste / tomato puree (3).
-10. Cook for 30 minutes (add water if too dry).
-11. Add 12 cups of boiling water (2 cups for each cup of rice).
-12. Cover and cook for 1 1/2 hour.
-13. Add the carrots and raisins here at some point?
+1. Wash the rice (2 cups) and soak it for 2 hours.
+2. Brown the goat cubes in oil (can be marinated prior with xawaash, black pepper and salt).
+3. Cook onions (1-2) in oil and a pinch of turmeric, ground coriander, cumin and cumin seeds.
+4. Add the cinnamon sticks (2-3).
+5. Add the garlic (4-5), cloves (8), cardamom pods (8) and green chilies (1-2).
+6. Add the tomato paste (3 tablespoons) / tomato puree (3 tomatoes) / tomatoes (3).
+7. Add the vegetable seasoning (1-2 tablespoons).
+8. Add the xawaash (1-2 tablespoons).
+9. Cook for 30 minutes (add water if too dry).
+10. Add 1-2 cups of boiling water (to be tested)(previously 12 but had more rice).
+11. Cover and cook for 1 1/2 hour.
+12. During the cooking process, add the carrots and sweet potatoes (if using).
+13. During the end of the cooking process, add the raisins.
 14. Drain the rice and add to the pot.
-15. Cook on low heat for 10 minutes.
+15. Cook on low heat for 15 minutes once the water has evaporated.
 
 ## Notes
 
-- 6 cups seems a lot, so I am trying with 4 cups of rice and 8 cups of water.
-- Grating carrots in the mix and raisins
-- Removed the third cinnamon stick.
-- 4 cups was still too much and it overflowed the pot.
-- 3 probably better.
-- Maybe add a bit of turmeric for colour.
-- Too much water.
-- Maybe more xawaash?
-- Cilantro is often thrown in.
-- Cooking chicken will not take too long.
-- Maybe add the raisins at the end and cook with the steam.
-- Basically, cook meat, remove, cook onions with spices, add tomatoes, add the rice.
+- Cook on low to avoid burning the bottom.
 
 ## Sources
 

@@ -12,7 +12,7 @@ tags:
 - Stew
 type: Dish
 meat: Pork
-complete: false
+complete: true
 photo: szegedin-goulash-dish.jpg
 format: current
 ---

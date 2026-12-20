@@ -15,6 +15,7 @@ cut: Any
 complete: false
 photo: chicken-tagine-with-onions-and-dried-fruits-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

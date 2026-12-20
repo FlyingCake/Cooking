@@ -30,10 +30,6 @@ format: legacy
 
 1. Mix all ingredients.
 
-## Notes
-
-- Used in Thai fried rice.
-
 ## Pictures
 
 ![](images/prik-nam-pla-1.jpg)

@@ -17,6 +17,7 @@ cut: Chuck
 complete: false
 photo: massaman-curry-dish.jpg
 format: current
+status: inactive
 ---
 
 ## Ingredients

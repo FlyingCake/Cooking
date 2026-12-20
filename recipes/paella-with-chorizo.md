@@ -14,7 +14,7 @@ type: Dish
 meat: Pork
 alternative: Chicken
 cut: Sausage / Thigh
-complete: true
+complete: false
 photo: paella-with-chorizo-dish.jpg
 format: legacy
 ---

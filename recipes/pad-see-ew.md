@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Beef
 cut: Any
-complete: false
+complete: true
 photo: pad-see-ew-photo.jpg
 format: legacy
 ---

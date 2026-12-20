@@ -73,5 +73,4 @@ format: legacy
 
 ## Pictures
 
-![](images/pad-see-ew-1.jpg)
 ![](images/pad-see-ew-2.jpg)

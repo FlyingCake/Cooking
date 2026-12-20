@@ -31,7 +31,6 @@ format: legacy
 ## Notes
 
 - Pretty spicy.
-- Used in pad see ew (ผัดซีอิ๊ว, Phàt Sii-Íw).
 
 ## Pictures
 

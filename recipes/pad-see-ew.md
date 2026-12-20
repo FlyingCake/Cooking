@@ -14,7 +14,7 @@ type: Dish
 meat: Beef
 cut: Any
 complete: false
-photo: pad-see-ew-dish.jpg
+photo: pad-see-ew-photo.jpg
 format: legacy
 ---
 
@@ -74,3 +74,5 @@ format: legacy
 ## Pictures
 
 ![](images/pad-see-ew-1.jpg)
+
+![](images/pad-see-ew-2.jpg)

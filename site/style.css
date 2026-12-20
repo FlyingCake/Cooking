@@ -67,8 +67,9 @@ table.dt .yes{font-weight:700;color:light-dark(#2e8b3e,#6fd07f)}
 .back{display:inline-block;margin:18px 0 0;font-weight:600;text-decoration:none;color:var(--accent);min-height:44px;line-height:44px}
 .rhead{border-bottom:3px solid var(--band);padding:6px 0 18px;margin-bottom:22px}
 .rhead.has-photo{display:flow-root}
-.rhead .rphoto{image-rendering:pixelated;float:right;width:200px;aspect-ratio:1;object-fit:cover;border-radius:12px;margin:0 0 0 24px}
+.rhead .rphoto{float:right;width:200px;aspect-ratio:1;object-fit:cover;border-radius:12px;margin:0 0 0 24px}
 @media (max-width:640px){.rhead .rphoto{display:none}}
+.rhead .rphoto[src$="-dish.jpg"],.rhead .rphoto[src$="-pixel.jpg"]{image-rendering:pixelated}  /* pixel art stays crisp; real photos are smoothed */
 .rhead h1{font-size:clamp(32px,5vw,48px);font-weight:800;margin:0 0 6px}
 .rhead h1 .native{display:block;font-weight:500;color:var(--soft);line-height:1.45;padding-top:.04em}  /* tall marks (Thai, Hindi, Arabic) need room above */
 .variants{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:2px 0 10px}

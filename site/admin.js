@@ -192,22 +192,26 @@ function afterRecipe(r) {
   const h = document.querySelector('#recipe .rhead h1'); if (!h || document.getElementById('ed-open')) return;
   h.insertAdjacentHTML('afterend', `<p class="ed-bar"><button class="btn primary" id="ed-open" data-slug="${esc(r.slug)}">Edit recipe</button>${r.updated ? ` <span class="ed-date">Last modified ${esc(r.updated)}</span>` : ''}${r.status === 'inactive' ? ' <span class="ed-inactive">Inactive: hidden from visitors</span>' : ''}</p>`);
   // admin-only Complete / Incomplete tag beside the method tags
-  const chip = `<span class="ed-complete ${r.complete ? 'yes' : 'no'}">${r.complete ? 'Complete' : 'Incomplete'}</span>`;
+  const chip = `<span class="ed-complete ${r.complete ? 'yes' : 'no'}" data-slug="${esc(r.slug)}" role="button" tabindex="0" title="Click to change">${r.complete ? 'Complete' : 'Incomplete'}</span>`;
   const tags = document.querySelector('#recipe .rhead .tags');
   if (tags) tags.insertAdjacentHTML('beforeend', chip); else document.querySelector('#recipe .ed-bar').insertAdjacentHTML('afterend', `<div class="tags">${chip}</div>`);
+}
+function paintChip(r) {
+  const c = document.querySelector(`#recipe .ed-complete[data-slug="${CSS.escape(r.slug)}"]`); if (!c) return;
+  c.className = `ed-complete ${r.complete ? 'yes' : 'no'}`; c.textContent = r.complete ? 'Complete' : 'Incomplete';
 }
 // click the Complete cell in the table (admin only) to flip Yes/No; each flip is saved as its own commit, one after another
 let saving = Promise.resolve();
 function toggleComplete(slug) {
   const r = RC.allRecipes.find(x => x.slug === slug); if (!r) return;
-  const val = !r.complete; r.complete = val; r._h = RC.haystack(r); RC.renderList();
+  const val = !r.complete; r.complete = val; r._h = RC.haystack(r); RC.renderList(); paintChip(r);
   status(`Saving ${r.title}…`);
   saving = saving.then(async () => {
     const { fm, body } = splitFile(await readFile(`recipes/${slug}.md`));
     const sha = await commitFiles([{ path: `recipes/${slug}.md`, content: `---\n${setMeta(fm, 'complete', val)}\n---\n${body}` }],
       `Mark ${r.title} as ${val ? 'complete' : 'incomplete'} (from the site)`);
     watchDeploy(sha);
-  }).catch(e => { r.complete = !val; RC.renderList(); status(`Not saved (${r.title}): ${e.message}`, 'err'); });
+  }).catch(e => { r.complete = !val; RC.renderList(); paintChip(r); status(`Not saved (${r.title}): ${e.message}`, 'err'); });
 }
 async function openEditor(slug) {
   const m = $('recipe'); m.innerHTML = '<p class="ed-msg">Loading the recipe file…</p>';
@@ -410,6 +414,7 @@ document.addEventListener('click', e => {
   if (e.target.id === 'admin-unlock') { unlock(); return; }
   if (e.target.id === 'ed-open') { location.hash = '#edit/' + e.target.dataset.slug; return; }
   const cc = e.target.closest('td[data-complete]'); if (cc && token()) { toggleComplete(cc.dataset.complete); return; }
+  const cp = e.target.closest('.ed-complete'); if (cp && token()) { toggleComplete(cp.dataset.slug); return; }
   const b = e.target.closest('[data-a]'); if (!b) return;
   const a = b.dataset.a;
   if (a === 'lock') { localStorage.removeItem(TOKEN_KEY); location.reload(); }
@@ -421,6 +426,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => {
   if (e.target.id === 'admin-token' && e.key === 'Enter') unlock();
+  if (e.target.classList?.contains('ed-complete') && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggleComplete(e.target.dataset.slug); }
   if (e.target.classList?.contains('ed-tagin') && e.key === 'Enter') { e.preventDefault(); edAction('tadd', e.target); }
 });
 document.addEventListener('input', e => {

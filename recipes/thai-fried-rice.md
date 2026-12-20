@@ -21,7 +21,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Protein (Chicken / Shrimp / Pork)
+- [protein] Chicken / Shrimp / Pork
 - [protein] Eggs (3-6)(Scrambled)
 - [carb] Cooked Jasmine Rice (Day Old)
 - [produce] Garlic (4-8)
@@ -31,20 +31,20 @@ format: legacy
 - Oil (2 Tablespoons)(Neutral)(Canola)
 - Salt & Pepper (To Taste)
 
-### Khao Pad Sauce 01
+### Khao Pad Sauce Alternative
 
 - Fish Sauce (3 Tablespoons)
 - Light Soy Sauce (3 Tablespoons)
 - Brown Sugar (2-3 Tablespoons)
 - Oyster Sauce (1 Tablespoon)
 
-### Khao Pad Sauce 02
+### Khao Pad Sauce
 
 - Golden Mountain (2-3 Tablespoons)
 - Fish Sauce (2 Tablespoon)
 - Light Soy Sauce (1 Tablespoons)
 - Brown Sugar (1 Tablespoon)
-- Oyster Sauce (1 Tablespoon)(Optional)
+- Oyster Sauce (1 Tablespoon)
 
 ### Garnish
 
@@ -58,7 +58,6 @@ format: legacy
 - [produce] Thai Basil
 - [produce] Red Bell Pepper
 - [produce] Tomatoes (Diced)
-- [produce] Gai Lan
 - Frozen Corn
 - Frozen Peas
 - Dark Soy Sauce (Splash)(For Colour)

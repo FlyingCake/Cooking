@@ -7,6 +7,8 @@ country: Cuba
 servings: 4-6
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Beef
 cut: Ground Beef

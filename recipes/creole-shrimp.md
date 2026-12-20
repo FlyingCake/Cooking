@@ -7,6 +7,8 @@ country: United States
 style: Creole
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Shrimp
 cut: Shrimp

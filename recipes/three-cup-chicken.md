@@ -7,6 +7,8 @@ region: East Asian
 country: Taiwan
 methods:
 - Stovetop
+tags:
+- Braise
 type: Dish
 meat: Chicken
 cut: Any

@@ -6,6 +6,8 @@ region: Southeast Asian
 country: Cambodia
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Pork
 alternative: Beef

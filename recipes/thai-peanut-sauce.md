@@ -16,7 +16,7 @@ format: legacy
 ## Ingredients
 
 - [produce] Garlic (2 Cloves)
-- Peanut Butter (½ Cup)(Creamy)
+- Peanut Butter (½ Cup)(Natural)(Creamy)
 - Hoisin Sauce (2 Tablespoons)
 - Rice Vinegar (2 Tablespoons)
 - Soy Sauce (2 Tablespoons)

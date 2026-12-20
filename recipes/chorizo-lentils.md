@@ -22,7 +22,7 @@ format: legacy
 
 - [protein] Chorizo (2-3)(Fresh)(225 g)
 - [protein] Green Lentils (1 Cup)
-- [carb] Plain Couscous
+- [carb] Couscous
 - [produce] Onions (2)
 - [produce] Carrots (2-3)(300 g)
 - [produce] Garlic (2 Cloves)

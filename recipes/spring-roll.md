@@ -7,7 +7,7 @@ region: Southeast Asian
 country: Thailand
 influences: [Vietnam]
 methods:
-- No-Cook
+- Stovetop
 type: Side
 meat: Shrimp
 cut: Shrimp

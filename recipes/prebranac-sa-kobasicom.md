@@ -14,7 +14,7 @@ type: Dish
 meat: Pork
 cut: Sausage
 highlight: false
-photo: prebranac-sa-kobasicom-pixel.jpg
+photo: prebranac-sa-kobasicom-dish.jpg
 format: legacy
 ---
 

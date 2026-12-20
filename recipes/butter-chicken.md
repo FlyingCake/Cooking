@@ -14,7 +14,7 @@ type: Dish
 meat: Chicken
 cut: Thigh
 highlight: true
-photo: butter-chicken-pixel.jpg
+photo: butter-chicken-dish.jpg
 format: current
 ---
 

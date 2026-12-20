@@ -14,7 +14,7 @@ meat: Beef
 alternative: Pork
 cut: Ground Beef
 highlight: true
-photo: thai-basil-stir-fry-pixel.jpg
+photo: thai-basil-stir-fry-dish.jpg
 format: legacy
 ---
 

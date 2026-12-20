@@ -12,7 +12,7 @@ type: Dish
 meat: Pork
 cut: Pepperoni
 highlight: true
-photo: pepperoni-pizza-pixel.jpg
+photo: pepperoni-pizza-dish.jpg
 format: legacy
 ---
 

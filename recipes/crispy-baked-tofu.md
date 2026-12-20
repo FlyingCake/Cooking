@@ -9,7 +9,7 @@ methods:
 type: Side
 meat: Tofu
 highlight: false
-photo: crispy-baked-tofu-pixel.jpg
+photo: crispy-baked-tofu-dish.jpg
 format: legacy
 ---
 

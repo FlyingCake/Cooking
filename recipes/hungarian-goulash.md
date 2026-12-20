@@ -13,7 +13,7 @@ type: Dish
 meat: Beef
 cut: Cubes
 highlight: false
-photo: hungarian-goulash-pixel.jpg
+photo: hungarian-goulash-dish.jpg
 format: legacy
 ---
 

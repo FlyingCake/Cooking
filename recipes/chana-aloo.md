@@ -12,7 +12,7 @@ tags:
 - Curry
 type: Side
 highlight: false
-photo: chana-aloo-pixel.jpg
+photo: chana-aloo-dish.jpg
 format: legacy
 ---
 

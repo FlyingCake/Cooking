@@ -12,7 +12,7 @@ tags:
 - Pasta
 type: Dish
 highlight: false
-photo: rosee-pasta-sauce-pixel.jpg
+photo: rosee-pasta-sauce-dish.jpg
 format: legacy
 ---
 

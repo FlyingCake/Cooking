@@ -9,7 +9,7 @@ style: Lombardy
 methods:
 - Stovetop
 tags:
-- Stew
+- Braise
 type: Dish
 meat: Pork
 cut: Pork Shank

@@ -11,6 +11,7 @@ methods:
 - Oven
 tags:
 - Stew
+- Braise
 type: Dish
 meat: Beef
 cut: Beef Cubes

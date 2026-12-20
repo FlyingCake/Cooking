@@ -8,7 +8,7 @@ country: South Korea
 methods:
 - Stovetop
 tags:
-- Stew
+- Braise
 type: Dish
 meat: Beef
 cut: Beef Short Ribs (English-Style)

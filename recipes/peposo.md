@@ -12,7 +12,7 @@ methods:
 - Stovetop
 - Oven
 tags:
-- Stew
+- Braise
 type: Dish
 meat: Beef
 cut: Bottom Blade Roast

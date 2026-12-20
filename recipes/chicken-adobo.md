@@ -8,7 +8,7 @@ servings: 4-6
 methods:
 - Stovetop
 tags:
-- Stew
+- Braise
 type: Dish
 meat: Chicken
 cut: Thigh

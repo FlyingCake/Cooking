@@ -9,7 +9,7 @@ methods:
 - Stovetop
 - Oven
 tags:
-- Stew
+- Braise
 type: Dish
 meat: Chicken
 cut: Thigh

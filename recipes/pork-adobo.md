@@ -8,7 +8,7 @@ country: Philippines
 methods:
 - Stovetop
 tags:
-- Stew
+- Braise
 type: Dish
 meat: Pork
 complete: false

@@ -8,7 +8,7 @@ country: China
 methods:
 - Slow Cooker
 tags:
-- Stew
+- Braise
 type: Dish
 meat: Chicken
 cut: Chicken Leg

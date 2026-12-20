@@ -38,8 +38,8 @@ add a new country there before using it. The checker reports a country that is m
 
 Title rule: the page shows `title (native)`, e.g. **Bibimbap (비빔밥)**, **Cuban Picadillo (Picadillo A La Cubana)**.
 Leave `native` out when the dish has no separate native name (Hamburger, Mie Goreng).
-When the title itself is a foreign name (Pad Kra Pao, Oi Muchim), the first line of `## Notes` gives the English
-translation: `- English Name: Thai Basil Stir-Fry`. Also put it in `also_known_as: [Thai Basil Stir-Fry]` so search finds it.
+When the title itself is a foreign name (Pad Kra Pao, Oi Muchim), put the English translation in
+`also_known_as: [Thai Basil Stir-Fry]` so search finds it. Do not add an `English Name:` line to `## Notes`.
 
 ## 2. Recipe body
 
@@ -63,7 +63,6 @@ translation: `- English Name: Thai Basil Stir-Fry`. Also put it in `also_known_a
 
 ## Notes
 
-- English Name: ... (only when the title is a foreign name)
 - Personal notes go here.
 
 ## Sources

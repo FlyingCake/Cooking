@@ -31,7 +31,6 @@ status: active
 
 ## Notes
 
-- English Name: (only if the title is a foreign name)
 - 
 
 ## Sources

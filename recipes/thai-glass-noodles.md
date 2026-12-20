@@ -56,7 +56,6 @@ format: legacy
 
 ## Notes
 
-- English Name: Thai Glass Noodles
 - You can marinade the chicken in soy sauce and fish sauce.
 - Remove seeds from tomatoes.
 - Possible splash of Golden Mountain or Maggi seasoning.

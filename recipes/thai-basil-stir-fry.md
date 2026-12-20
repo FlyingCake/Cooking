@@ -56,7 +56,6 @@ format: legacy
 
 ## Notes
 
-- English Name: Thai Basil Stir-Fry
 - Amounts were triple so take it with a grain of salt.
 - Can add more than 5 chili peppers.
 - Used 907 g of ground beef.

@@ -54,7 +54,6 @@ format: legacy
 
 ## Notes
 
-- English Name: Thai Drunken Noodles
 - Sauce is a bit much. I didn't use all of it last time. The recipe above was updated.
 - If anything, there should be a bit more light soy sauce (4/2)(to try).
 - Soaking the noodles works great (just don’t let them get soggy / soft).

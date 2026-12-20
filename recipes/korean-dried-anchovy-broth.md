@@ -43,5 +43,4 @@ format: legacy
 
 ## Notes
 
-- English Name: Korean Dried Anchovy Broth
 - Can be frozen.

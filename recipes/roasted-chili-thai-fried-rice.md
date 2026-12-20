@@ -62,7 +62,6 @@ format: legacy
 
 ## Notes
 
-- English Name: Roasted Chili Thai Fried Rice
 - Day old rice is better.
 - Mild but good. Tomatoes add to it.
 

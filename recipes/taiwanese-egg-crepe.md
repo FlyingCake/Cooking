@@ -58,5 +58,4 @@ format: legacy
 
 ## Notes
 
-- English Name: Taiwanese Egg Crepe
 - [Dan Bing | Taiwanese Egg Pancake | Street Food in Taiwan](https://www.youtube.com/watch?v=byOd-PR9JXU)

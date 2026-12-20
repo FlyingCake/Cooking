@@ -54,5 +54,4 @@ format: legacy
 
 ## Notes
 
-- English Name: Grilled Pork Vermicelli Bowl
 - [Nuoc Cham (Nước Chấm)](vietnamese-dipping-sauce.md)

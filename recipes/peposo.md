@@ -66,7 +66,6 @@ format: legacy
 
 ## Notes
 
-- English Name: Peposo
 - Water or bean liquid to be added to cover most of them.
 - The modern style includes tomatoes.
 - Dry beans most likely need to be soaked and cooked longer.

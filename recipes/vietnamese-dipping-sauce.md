@@ -28,7 +28,6 @@ format: legacy
 
 ## Notes
 
-- English Name: Vietnamese Dipping Sauce
 - 1 red thai chili makes it pretty spicy.
 
 ## Related Recipes

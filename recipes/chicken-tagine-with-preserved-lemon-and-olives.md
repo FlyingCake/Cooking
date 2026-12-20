@@ -54,14 +54,6 @@ format: legacy
 - Water (Optinal)(If Needed)
 - Dried Apricots (Optional)
 
-### Optional
-
-- [produce] Carrots
-- [produce] Potatoes
-- Bay Leaf
-- Cayenne
-- Saffron (Pinch)
-
 ## Instructions
 
 1. Make the marinade.

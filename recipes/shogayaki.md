@@ -11,7 +11,7 @@ type: Dish
 meat: Pork
 cut: Pork Loin
 highlight: false
-photo: shogayaki-pixel.jpg
+photo: shogayaki-dish.jpg
 format: legacy
 ---
 

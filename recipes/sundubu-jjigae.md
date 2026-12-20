@@ -15,7 +15,7 @@ meat: Pork
 alternative: Tofu
 cut: Any
 highlight: false
-photo: sundubu-jjigae-pixel.jpg
+photo: sundubu-jjigae-dish.jpg
 format: legacy
 ---
 

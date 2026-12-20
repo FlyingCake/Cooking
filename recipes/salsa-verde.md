@@ -10,7 +10,7 @@ methods:
 - Oven
 type: Condiment
 highlight: false
-photo: salsa-verde-pixel.jpg
+photo: salsa-verde-dish.jpg
 format: legacy
 ---
 

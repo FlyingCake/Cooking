@@ -11,7 +11,7 @@ tags:
 - Noodles
 type: Dish
 highlight: false
-photo: japchae-pixel.jpg
+photo: japchae-dish.jpg
 format: legacy
 ---
 

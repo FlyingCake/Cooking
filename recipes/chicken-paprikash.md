@@ -14,7 +14,7 @@ type: Dish
 meat: Chicken
 cut: Thigh
 highlight: true
-photo: chicken-paprikash-pixel.jpg
+photo: chicken-paprikash-dish.jpg
 format: legacy
 ---
 

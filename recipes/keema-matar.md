@@ -14,7 +14,7 @@ meat: Beef
 alternative: Lamb
 cut: Ground Beef / Ground Lamb
 highlight: false
-photo: keema-matar-pixel.jpg
+photo: keema-matar-dish.jpg
 format: current
 ---
 

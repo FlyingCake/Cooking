@@ -12,7 +12,7 @@ meat: Lamb
 alternative: Chicken
 cut: Sausage
 highlight: true
-photo: couscous-with-merguez-pixel.jpg
+photo: couscous-with-merguez-dish.jpg
 format: legacy
 ---
 

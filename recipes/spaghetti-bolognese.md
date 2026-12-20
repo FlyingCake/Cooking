@@ -14,7 +14,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: false
-photo: spaghetti-bolognese-pixel.jpg
+photo: spaghetti-bolognese-dish.jpg
 format: legacy
 ---
 

@@ -15,7 +15,7 @@ meat: Pork
 alternative: Chicken
 cut: Pork Belly
 highlight: false
-photo: kimchi-jjigae-pixel.jpg
+photo: kimchi-jjigae-dish.jpg
 format: legacy
 ---
 

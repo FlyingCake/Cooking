@@ -11,7 +11,7 @@ methods:
 - Oven
 type: Side
 highlight: false
-photo: gratin-dauphinois-pixel.jpg
+photo: gratin-dauphinois-dish.jpg
 format: legacy
 ---
 

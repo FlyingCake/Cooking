@@ -12,7 +12,7 @@ type: Dish
 meat: Pork
 cut: Shoulder
 highlight: true
-photo: sweet-and-sour-pork-pixel.jpg
+photo: sweet-and-sour-pork-dish.jpg
 format: legacy
 ---
 

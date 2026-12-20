@@ -15,7 +15,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: true
-photo: thai-drunken-noodles-pixel.jpg
+photo: thai-drunken-noodles-dish.jpg
 format: legacy
 ---
 

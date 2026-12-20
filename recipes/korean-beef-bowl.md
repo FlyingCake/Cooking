@@ -13,7 +13,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: false
-photo: korean-beef-bowl-pixel.jpg
+photo: korean-beef-bowl-dish.jpg
 format: current
 ---
 

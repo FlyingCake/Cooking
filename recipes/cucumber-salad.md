@@ -11,7 +11,7 @@ methods:
 - No-Cook
 type: Side
 highlight: false
-photo: cucumber-salad-pixel.jpg
+photo: cucumber-salad-dish.jpg
 format: legacy
 ---
 

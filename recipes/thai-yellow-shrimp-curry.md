@@ -13,7 +13,7 @@ type: Dish
 meat: Shrimp
 cut: Shrimp
 highlight: true
-photo: thai-yellow-shrimp-curry-pixel.jpg
+photo: thai-yellow-shrimp-curry-dish.jpg
 format: current
 ---
 

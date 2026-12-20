@@ -11,7 +11,7 @@ methods:
 type: Dish
 meat: Salmon
 highlight: false
-photo: salmon-saganaki-tomato-and-feta-pixel.jpg
+photo: salmon-saganaki-tomato-and-feta-dish.jpg
 format: legacy
 ---
 

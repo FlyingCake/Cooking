@@ -151,17 +151,49 @@ def link_bases(recipes):
                     if s['name'] == 'Ingredients' and i.get('link'):
                         i['t'] = re.sub(r'\[([^\]]+)\]\([a-z0-9-]+\.md\)', r'\1', i['t'])
 
+def recipe_body(text):
+    """The recipe itself: everything after the frontmatter (ingredients, instructions, notes and their headings)."""
+    parts = text.split('\n---', 1) if text.startswith('---') else ['', text]
+    return parts[-1].strip()
+
 def last_modified():
-    """Date (YYYY-MM-DD) of the newest commit that touched each recipe file; for a file changed once, its creation date."""
+    """Date (YYYY-MM-DD) each recipe's body last changed, from git history.
+
+    Only edits to the recipe itself count (ingredients, instructions, notes, headings inside the recipe).
+    Frontmatter edits (title, photo, tags, country...) and renames do not. Never changed after it was added: its creation date.
+    """
+    def git(*a, inp=None):
+        return subprocess.run(['git', *a], cwd=ROOT, capture_output=True, check=True, input=inp).stdout
     try:
-        log = subprocess.run(['git', 'log', '--format=@%cs', '--name-only', '--', 'recipes/*.md'], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+        log = git('log', '--reverse', '-M', '--format=@%H %cs', '--name-status', '--', 'recipes/*.md').decode()
     except Exception:
         return {}
-    dates, day = {}, None
+    changes = []  # (sha, date, status, old_path, new_path)
+    sha = day = None
     for line in log.splitlines():
-        if line.startswith('@'): day = line[1:]
-        elif line.strip(): dates.setdefault(os.path.basename(line.strip())[:-3], day)
-    return dates
+        if line.startswith('@'): sha, day = line[1:].split(); continue
+        if not line.strip(): continue
+        f = line.split('\t')
+        st = f[0][0]
+        if st == 'R': changes.append((sha, day, 'R', f[1], f[2]))
+        else: changes.append((sha, day, st, f[1], f[1]))
+    wanted = [(c[0], c[4]) for c in changes if c[2] != 'D']
+    req = ''.join(f'{s}:{p}\n' for s, p in wanted).encode()
+    out = git('cat-file', '--batch', inp=req)
+    bodies, pos = {}, 0
+    for s, p in wanted:
+        nl = out.index(b'\n', pos); head = out[pos:nl].split()
+        if len(head) < 3: pos = nl + 1; continue
+        size = int(head[2]); blob = out[nl + 1:nl + 1 + size]; pos = nl + 1 + size + 1
+        bodies[(s, p)] = hash(recipe_body(blob.decode('utf-8', 'replace')))
+    state = {}  # path -> [body_hash, date]
+    for s, d, st, old, new in changes:
+        if st == 'D': state.pop(old, None); continue
+        b = bodies.get((s, new))
+        prev = state.pop(old, None) if st == 'R' else state.get(new)
+        if prev is None: state[new] = [b, d]
+        else: state[new] = [b, d] if b != prev[0] else prev
+    return {os.path.basename(p)[:-3]: v[1] for p, v in state.items()}
 
 def main():
     dist = os.path.join(ROOT, 'dist')

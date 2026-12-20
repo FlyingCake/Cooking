@@ -13,7 +13,7 @@ type: Dish
 meat: Chicken
 cut: Whole Cooked Chicken /Thigh / Breast
 highlight: false
-photo: poulet-divan-moms-classic-pixel.jpg
+photo: poulet-divan-moms-classic-dish.jpg
 format: legacy
 ---
 

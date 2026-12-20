@@ -9,7 +9,7 @@ methods:
 - No-Cook
 type: Sauce
 highlight: false
-photo: tzatziki-pixel.jpg
+photo: tzatziki-dish.jpg
 format: legacy
 ---
 

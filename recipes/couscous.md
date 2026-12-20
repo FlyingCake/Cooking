@@ -9,7 +9,7 @@ methods:
 - Stovetop
 type: Side
 highlight: false
-photo: couscous-pixel.jpg
+photo: couscous-dish.jpg
 format: legacy
 ---
 

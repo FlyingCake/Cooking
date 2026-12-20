@@ -9,7 +9,7 @@ methods:
 - Oven
 type: Bread
 highlight: false
-photo: khobz-pixel.jpg
+photo: khobz-dish.jpg
 format: legacy
 ---
 

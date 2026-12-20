@@ -10,7 +10,7 @@ methods:
 type: Breakfast
 meat: Egg
 highlight: false
-photo: breakfast-hash-pixel.jpg
+photo: breakfast-hash-dish.jpg
 format: legacy
 ---
 

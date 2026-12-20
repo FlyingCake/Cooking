@@ -13,7 +13,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
-photo: three-cup-chicken-pixel.jpg
+photo: three-cup-chicken-dish.jpg
 format: legacy
 ---
 

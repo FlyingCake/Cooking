@@ -8,7 +8,7 @@ methods:
 - No-Cook
 type: Dressing
 highlight: false
-photo: creamy-salad-dressing-pixel.jpg
+photo: creamy-salad-dressing-dish.jpg
 format: legacy
 ---
 

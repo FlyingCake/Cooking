@@ -15,7 +15,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
-photo: hyderabadi-chicken-biryani-pixel.jpg
+photo: hyderabadi-chicken-biryani-dish.jpg
 format: legacy
 ---
 

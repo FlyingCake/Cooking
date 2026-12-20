@@ -8,7 +8,7 @@ methods:
 - Stovetop
 type: Dish
 highlight: false
-photo: moroccan-carrot-salad-pixel.jpg
+photo: moroccan-carrot-salad-dish.jpg
 format: legacy
 ---
 

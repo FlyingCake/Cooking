@@ -11,7 +11,7 @@ type: Base
 meat: Pork
 cut: Bacon / Ham / Lard
 highlight: false
-photo: puerto-rican-sofrito-pixel.jpg
+photo: puerto-rican-sofrito-dish.jpg
 format: current
 ---
 

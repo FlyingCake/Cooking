@@ -12,7 +12,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: true
-photo: kung-pao-chicken-pixel.jpg
+photo: kung-pao-chicken-dish.jpg
 format: legacy
 ---
 

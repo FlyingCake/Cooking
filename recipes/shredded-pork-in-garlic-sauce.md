@@ -12,7 +12,7 @@ type: Dish
 meat: Pork
 cut: Any
 highlight: false
-photo: shredded-pork-in-garlic-sauce-pixel.jpg
+photo: shredded-pork-in-garlic-sauce-dish.jpg
 format: legacy
 ---
 

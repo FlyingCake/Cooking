@@ -12,7 +12,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
-photo: chicken-a-la-king-pixel.jpg
+photo: chicken-a-la-king-dish.jpg
 format: legacy
 status: inactive
 ---

@@ -12,7 +12,7 @@ methods:
 type: Breakfast
 meat: Egg
 highlight: false
-photo: taiwanese-egg-crepe-pixel.jpg
+photo: taiwanese-egg-crepe-dish.jpg
 format: legacy
 ---
 

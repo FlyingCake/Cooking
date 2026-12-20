@@ -10,7 +10,7 @@ type: Dish
 meat: Pork
 cut: Ground Pork
 highlight: false
-photo: meatloaf-pixel.jpg
+photo: meatloaf-dish.jpg
 format: legacy
 ---
 

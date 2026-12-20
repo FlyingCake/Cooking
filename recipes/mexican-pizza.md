@@ -13,7 +13,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: true
-photo: mexican-pizza-pixel.jpg
+photo: mexican-pizza-dish.jpg
 format: legacy
 ---
 

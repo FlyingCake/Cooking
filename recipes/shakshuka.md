@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Egg
 highlight: false
-photo: shakshuka-pixel.jpg
+photo: shakshuka-dish.jpg
 format: legacy
 ---
 

@@ -14,7 +14,7 @@ type: Dish
 meat: Veal
 cut: Veal Shank
 highlight: true
-photo: ossobuco-alla-milanese-pixel.jpg
+photo: ossobuco-alla-milanese-dish.jpg
 format: legacy
 ---
 

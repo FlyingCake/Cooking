@@ -17,7 +17,7 @@ type: Dish
 meat: Beef
 cut: Bottom Blade Roast
 highlight: true
-photo: peposo-pixel.jpg
+photo: peposo-dish.jpg
 format: legacy
 ---
 

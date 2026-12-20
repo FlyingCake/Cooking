@@ -14,7 +14,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: false
-photo: taco-bowl-pixel.jpg
+photo: taco-bowl-dish.jpg
 format: legacy
 ---
 

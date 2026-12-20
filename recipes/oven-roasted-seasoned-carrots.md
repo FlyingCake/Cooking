@@ -8,7 +8,7 @@ methods:
 - Oven
 type: Side
 highlight: true
-photo: oven-roasted-seasoned-carrots-pixel.jpg
+photo: oven-roasted-seasoned-carrots-dish.jpg
 format: legacy
 ---
 

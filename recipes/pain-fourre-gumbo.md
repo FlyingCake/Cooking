@@ -12,7 +12,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: false
-photo: pain-fourre-gumbo-pixel.jpg
+photo: pain-fourre-gumbo-dish.jpg
 format: legacy
 ---
 

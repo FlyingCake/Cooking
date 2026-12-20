@@ -13,7 +13,7 @@ tags:
 - Curry
 type: Dish
 highlight: false
-photo: dal-makhani-pixel.jpg
+photo: dal-makhani-dish.jpg
 format: current
 ---
 

@@ -9,7 +9,7 @@ methods:
 - Stovetop
 type: Appetizer
 highlight: false
-photo: chickpea-fritters-with-a-lemon-tahini-sauce-pixel.jpg
+photo: chickpea-fritters-with-a-lemon-tahini-sauce-dish.jpg
 format: legacy
 ---
 

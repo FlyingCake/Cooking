@@ -11,7 +11,7 @@ type: Dish
 meat: Pork
 cut: Ham
 highlight: false
-photo: ham-and-cauliflower-casserole-pixel.jpg
+photo: ham-and-cauliflower-casserole-dish.jpg
 format: legacy
 ---
 

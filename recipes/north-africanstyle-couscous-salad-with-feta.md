@@ -10,7 +10,7 @@ methods:
 - Microwave
 type: Salad
 highlight: true
-photo: north-africanstyle-couscous-salad-with-feta-pixel.jpg
+photo: north-africanstyle-couscous-salad-with-feta-dish.jpg
 format: legacy
 ---
 

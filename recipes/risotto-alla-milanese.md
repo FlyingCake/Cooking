@@ -12,7 +12,7 @@ tags:
 - Rice Dish
 type: Side
 highlight: true
-photo: risotto-alla-milanese-pixel.jpg
+photo: risotto-alla-milanese-dish.jpg
 format: legacy
 ---
 

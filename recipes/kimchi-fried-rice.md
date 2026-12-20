@@ -11,7 +11,7 @@ tags:
 - Rice Dish
 type: Dish
 highlight: false
-photo: kimchi-fried-rice-pixel.jpg
+photo: kimchi-fried-rice-dish.jpg
 format: legacy
 ---
 

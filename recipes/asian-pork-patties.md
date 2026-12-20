@@ -11,7 +11,7 @@ type: Dish
 meat: Pork
 cut: Ground Pork
 highlight: false
-photo: asian-pork-patties-pixel.jpg
+photo: asian-pork-patties-dish.jpg
 format: legacy
 ---
 

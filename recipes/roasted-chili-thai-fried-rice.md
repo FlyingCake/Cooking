@@ -17,7 +17,7 @@ meat: Chicken
 alternative: Shrimp
 cut: Any
 highlight: false
-photo: roasted-chili-thai-fried-rice-pixel.jpg
+photo: roasted-chili-thai-fried-rice-dish.jpg
 format: legacy
 ---
 

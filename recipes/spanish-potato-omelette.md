@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Egg
 highlight: false
-photo: spanish-potato-omelette-pixel.jpg
+photo: spanish-potato-omelette-dish.jpg
 format: current
 ---
 

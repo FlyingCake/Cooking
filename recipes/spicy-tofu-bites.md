@@ -10,7 +10,7 @@ methods:
 type: Side
 meat: Tofu
 highlight: false
-photo: spicy-tofu-bites-pixel.jpg
+photo: spicy-tofu-bites-dish.jpg
 format: legacy
 ---
 

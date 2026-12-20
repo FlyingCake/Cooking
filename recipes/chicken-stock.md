@@ -9,7 +9,7 @@ methods:
 type: Broth
 meat: Chicken
 highlight: false
-photo: chicken-stock-pixel.jpg
+photo: chicken-stock-dish.jpg
 format: legacy
 ---
 

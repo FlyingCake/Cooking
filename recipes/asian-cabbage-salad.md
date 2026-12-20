@@ -9,7 +9,7 @@ methods:
 - No-Cook
 type: Salad
 highlight: false
-photo: asian-cabbage-salad-pixel.jpg
+photo: asian-cabbage-salad-dish.jpg
 format: legacy
 ---
 

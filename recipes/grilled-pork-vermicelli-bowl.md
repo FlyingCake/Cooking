@@ -15,7 +15,7 @@ type: Dish
 meat: Pork
 cut: Tenderloin / Loin
 highlight: true
-photo: grilled-pork-vermicelli-bowl-pixel.jpg
+photo: grilled-pork-vermicelli-bowl-dish.jpg
 format: legacy
 ---
 

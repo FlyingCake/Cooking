@@ -16,7 +16,7 @@ type: Dish
 meat: Multi
 cut: Sausage / Chicken / Shrimp
 highlight: true
-photo: jambalaya-creole-pixel.jpg
+photo: jambalaya-creole-dish.jpg
 format: legacy
 ---
 

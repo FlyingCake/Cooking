@@ -10,7 +10,7 @@ methods:
 - Stovetop
 type: Breakfast
 highlight: false
-photo: crepes-pixel.jpg
+photo: crepes-dish.jpg
 format: legacy
 ---
 

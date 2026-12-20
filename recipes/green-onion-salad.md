@@ -11,7 +11,7 @@ methods:
 - No-Cook
 type: Side
 highlight: false
-photo: green-onion-salad-pixel.jpg
+photo: green-onion-salad-dish.jpg
 format: legacy
 ---
 

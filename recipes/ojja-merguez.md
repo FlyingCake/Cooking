@@ -11,7 +11,7 @@ type: Dish
 meat: Multi
 cut: Merguez Sausage
 highlight: false
-photo: ojja-merguez-pixel.jpg
+photo: ojja-merguez-dish.jpg
 format: legacy
 ---
 

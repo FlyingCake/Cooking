@@ -9,7 +9,7 @@ methods:
 - No-Cook
 type: Condiment
 highlight: false
-photo: prik-nam-som-pixel.jpg
+photo: prik-nam-som-dish.jpg
 format: legacy
 ---
 

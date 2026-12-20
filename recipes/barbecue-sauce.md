@@ -8,7 +8,7 @@ methods:
 - No-Cook
 type: Sauce
 highlight: false
-photo: barbecue-sauce-pixel.jpg
+photo: barbecue-sauce-dish.jpg
 format: legacy
 ---
 

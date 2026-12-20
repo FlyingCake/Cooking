@@ -10,7 +10,7 @@ methods:
 type: Dish
 meat: Chicken
 highlight: false
-photo: chicken-burger-pixel.jpg
+photo: chicken-burger-dish.jpg
 format: legacy
 ---
 

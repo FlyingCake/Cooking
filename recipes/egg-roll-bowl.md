@@ -14,7 +14,7 @@ meat: Pork
 alternative: Beef
 cut: Ground Pork
 highlight: false
-photo: egg-roll-bowl-pixel.jpg
+photo: egg-roll-bowl-dish.jpg
 format: legacy
 ---
 

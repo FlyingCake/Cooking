@@ -14,7 +14,7 @@ type: Dish
 meat: Pork
 cut: Ground Pork
 highlight: false
-photo: ants-climbing-a-tree-pixel.jpg
+photo: ants-climbing-a-tree-dish.jpg
 format: legacy
 ---
 

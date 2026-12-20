@@ -11,7 +11,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
-photo: chicken-salad-croissant-pixel.jpg
+photo: chicken-salad-croissant-dish.jpg
 format: legacy
 ---
 

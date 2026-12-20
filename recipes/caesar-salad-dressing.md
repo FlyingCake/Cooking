@@ -9,7 +9,7 @@ methods:
 - No-Cook
 type: Dressing
 highlight: false
-photo: caesar-salad-dressing-pixel.jpg
+photo: caesar-salad-dressing-dish.jpg
 format: legacy
 ---
 

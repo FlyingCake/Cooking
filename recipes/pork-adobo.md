@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Pork
 highlight: true
-photo: pork-adobo-pixel.jpg
+photo: pork-adobo-dish.jpg
 format: legacy
 ---
 

@@ -13,7 +13,7 @@ type: Dish
 meat: Pork
 cut: Sausage
 highlight: false
-photo: italian-sausage-pasta-pixel.jpg
+photo: italian-sausage-pasta-dish.jpg
 format: legacy
 ---
 

@@ -13,7 +13,7 @@ meat: Pork / Tofu
 alternative: Beef
 cut: Ground Pork
 highlight: false
-photo: mapo-tofu-pixel.jpg
+photo: mapo-tofu-dish.jpg
 format: current
 ---
 

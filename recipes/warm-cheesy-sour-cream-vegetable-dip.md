@@ -8,7 +8,7 @@ methods:
 - Oven
 type: Dip
 highlight: false
-photo: warm-cheesy-sour-cream-vegetable-dip-pixel.jpg
+photo: warm-cheesy-sour-cream-vegetable-dip-dish.jpg
 format: legacy
 ---
 

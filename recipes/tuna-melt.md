@@ -9,7 +9,7 @@ methods:
 type: Dish
 meat: Tuna
 highlight: false
-photo: tuna-melt-pixel.jpg
+photo: tuna-melt-dish.jpg
 format: legacy
 ---
 

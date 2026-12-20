@@ -15,7 +15,7 @@ type: Dish
 meat: Multi
 cut: Any
 highlight: true
-photo: thai-fried-rice-pixel.jpg
+photo: thai-fried-rice-dish.jpg
 format: legacy
 ---
 

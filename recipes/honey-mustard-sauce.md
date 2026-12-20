@@ -8,7 +8,7 @@ methods:
 - No-Cook
 type: Sauce
 highlight: false
-photo: honey-mustard-sauce-pixel.jpg
+photo: honey-mustard-sauce-dish.jpg
 format: legacy
 ---
 

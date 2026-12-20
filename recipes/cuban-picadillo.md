@@ -13,7 +13,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: true
-photo: cuban-picadillo-pixel.jpg
+photo: cuban-picadillo-dish.jpg
 format: current
 ---
 

@@ -10,7 +10,7 @@ methods:
 type: Side
 meat: Egg
 highlight: false
-photo: braised-soy-eggs-pixel.jpg
+photo: braised-soy-eggs-dish.jpg
 format: legacy
 ---
 

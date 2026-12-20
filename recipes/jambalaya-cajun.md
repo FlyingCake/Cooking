@@ -16,7 +16,7 @@ type: Dish
 meat: Multi
 cut: Sausage / Chicken / Shrimp
 highlight: true
-photo: jambalaya-cajun-pixel.jpg
+photo: jambalaya-cajun-dish.jpg
 format: current
 ---
 

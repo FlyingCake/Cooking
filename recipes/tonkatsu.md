@@ -11,7 +11,7 @@ type: Dish
 meat: Pork
 cut: Loin
 highlight: false
-photo: tonkatsu-pixel.jpg
+photo: tonkatsu-dish.jpg
 format: legacy
 ---
 

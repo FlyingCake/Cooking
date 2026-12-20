@@ -12,7 +12,7 @@ type: Dish
 meat: Chicken
 cut: Thigh
 highlight: false
-photo: teriyaki-chicken-pan-fried-pixel.jpg
+photo: teriyaki-chicken-pan-fried-dish.jpg
 format: legacy
 ---
 

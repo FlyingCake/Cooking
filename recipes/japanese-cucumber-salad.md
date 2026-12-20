@@ -9,7 +9,7 @@ methods:
 - No-Cook
 type: Side
 highlight: false
-photo: japanese-cucumber-salad-pixel.jpg
+photo: japanese-cucumber-salad-dish.jpg
 format: legacy
 ---
 

@@ -13,7 +13,7 @@ type: Dish
 meat: Pork
 cut: Any
 highlight: false
-photo: korean-spicy-pork-pixel.jpg
+photo: korean-spicy-pork-dish.jpg
 format: legacy
 ---
 

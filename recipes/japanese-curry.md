@@ -15,7 +15,7 @@ meat: Beef
 alternative: Chicken
 cut: Any
 highlight: false
-photo: japanese-curry-pixel.jpg
+photo: japanese-curry-dish.jpg
 format: legacy
 ---
 

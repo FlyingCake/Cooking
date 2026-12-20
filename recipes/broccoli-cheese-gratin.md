@@ -10,7 +10,7 @@ methods:
 - Oven
 type: Side
 highlight: false
-photo: broccoli-cheese-gratin-pixel.jpg
+photo: broccoli-cheese-gratin-dish.jpg
 format: legacy
 ---
 

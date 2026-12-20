@@ -9,7 +9,7 @@ methods:
 type: Side
 meat: Egg
 highlight: false
-photo: soft-boiled-egg-pixel.jpg
+photo: soft-boiled-egg-dish.jpg
 format: legacy
 ---
 

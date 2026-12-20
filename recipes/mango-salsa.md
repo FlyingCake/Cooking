@@ -9,7 +9,7 @@ methods:
 - No-Cook
 type: Side
 highlight: false
-photo: mango-salsa-pixel.jpg
+photo: mango-salsa-dish.jpg
 format: legacy
 ---
 

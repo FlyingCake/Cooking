@@ -13,7 +13,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
-photo: chicken-burrito-bowl-pixel.jpg
+photo: chicken-burrito-bowl-dish.jpg
 format: legacy
 ---
 

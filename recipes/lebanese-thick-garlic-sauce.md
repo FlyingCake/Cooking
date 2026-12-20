@@ -9,7 +9,7 @@ methods:
 - No-Cook
 type: Sauce
 highlight: false
-photo: lebanese-thick-garlic-sauce-pixel.jpg
+photo: lebanese-thick-garlic-sauce-dish.jpg
 format: legacy
 ---
 

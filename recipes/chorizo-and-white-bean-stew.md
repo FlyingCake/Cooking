@@ -13,7 +13,7 @@ type: Dish
 meat: Pork
 cut: Sausage
 highlight: true
-photo: chorizo-and-white-bean-stew-pixel.jpg
+photo: chorizo-and-white-bean-stew-dish.jpg
 format: legacy
 ---
 

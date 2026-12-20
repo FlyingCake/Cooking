@@ -14,7 +14,7 @@ tags:
 type: Dish
 meat: Salmon
 highlight: false
-photo: poke-bowl-pixel.jpg
+photo: poke-bowl-dish.jpg
 format: legacy
 ---
 

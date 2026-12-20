@@ -13,7 +13,7 @@ type: Dish
 meat: Beef
 cut: Any
 highlight: false
-photo: niku-soba-pixel.jpg
+photo: niku-soba-dish.jpg
 format: legacy
 ---
 

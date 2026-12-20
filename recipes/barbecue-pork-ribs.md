@@ -10,7 +10,7 @@ type: Dish
 meat: Pork
 cut: Baby Back Ribs / Spare Ribs
 highlight: false
-photo: barbecue-pork-ribs-pixel.jpg
+photo: barbecue-pork-ribs-dish.jpg
 format: legacy
 ---
 

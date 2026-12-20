@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Multi
 highlight: false
-photo: thai-peanut-stir-fry-pixel.jpg
+photo: thai-peanut-stir-fry-dish.jpg
 format: legacy
 ---
 

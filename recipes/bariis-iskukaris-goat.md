@@ -15,7 +15,7 @@ type: Dish
 meat: Goat
 cut: Any
 highlight: false
-photo: bariis-iskukaris-goat-pixel.jpg
+photo: bariis-iskukaris-goat-dish.jpg
 format: legacy
 ---
 

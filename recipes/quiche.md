@@ -11,7 +11,7 @@ methods:
 type: Breakfast
 meat: Egg
 highlight: false
-photo: quiche-pixel.jpg
+photo: quiche-dish.jpg
 format: legacy
 ---
 

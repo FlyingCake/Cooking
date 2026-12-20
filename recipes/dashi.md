@@ -9,7 +9,7 @@ methods:
 - Stovetop
 type: Broth
 highlight: false
-photo: dashi-pixel.jpg
+photo: dashi-dish.jpg
 format: legacy
 ---
 

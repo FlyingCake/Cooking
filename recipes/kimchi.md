@@ -9,7 +9,7 @@ methods:
 - No-Cook
 type: Side
 highlight: false
-photo: kimchi-pixel.jpg
+photo: kimchi-dish.jpg
 format: legacy
 ---
 

@@ -9,7 +9,7 @@ methods:
 - No-Cook
 type: Side
 highlight: false
-photo: tabbouleh-pixel.jpg
+photo: tabbouleh-dish.jpg
 format: legacy
 ---
 

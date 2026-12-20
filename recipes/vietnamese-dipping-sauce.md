@@ -11,7 +11,7 @@ methods:
 - No-Cook
 type: Condiment
 highlight: false
-photo: vietnamese-dipping-sauce-pixel.jpg
+photo: vietnamese-dipping-sauce-dish.jpg
 format: legacy
 ---
 

@@ -7,7 +7,7 @@ region: Latin American
 country: Mexico
 type: Dip
 highlight: false
-photo: guacamole-pixel.jpg
+photo: guacamole-dish.jpg
 format: current
 status: active
 ---

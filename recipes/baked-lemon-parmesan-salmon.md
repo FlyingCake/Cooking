@@ -10,7 +10,7 @@ type: Dish
 meat: Salmon
 cut: Salmon
 highlight: false
-photo: baked-lemon-parmesan-salmon-pixel.jpg
+photo: baked-lemon-parmesan-salmon-dish.jpg
 format: legacy
 ---
 

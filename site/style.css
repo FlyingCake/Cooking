@@ -253,3 +253,4 @@ table.te tr.dirty td{background:light-dark(#fff7d6,#2b2614)}
 .todo-in:hover{border-color:var(--line)}.todo-in:focus{outline:none;border-color:var(--accent);background:var(--bg)}.todo-row.add .todo-in{background:var(--bg);border-color:var(--line)}
 @media (max-width:640px){body.in-recipe .top{display:none}}
 body:not(.is-admin) .admin-only{display:none}  /* Complete filter etc.: admin mode only */
+.chip:disabled{opacity:.35;cursor:default;filter:grayscale(1)}

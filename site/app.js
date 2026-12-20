@@ -137,20 +137,23 @@ function matches(r, skip) {
   return true;
 }
 
+// true: options with no matching recipe stay in place, greyed out and disabled, so the layout doesn't move.
+// false: those options are removed.
+const KEEP_CHIPS = true;
 function renderChips() {
   for (const f in FACETS) {
     const counts = {};
     recipes.filter(r => matches(r, ALL_OF.has(f) ? undefined : f)).forEach(r => FACETS[f](r).forEach(v => counts[v] = (counts[v] || 0) + 1));
     let all = [...new Set(recipes.flatMap(FACETS[f]))].sort((a, b) => a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b));
     // nested: countries only for the chosen regions, styles only for the chosen countries
-    if (f === 'country' && state.sel.region.length)
+    if (f === 'country' && state.sel.region.length && !KEEP_CHIPS)
       all = all.filter(v => state.sel.country.includes(v) || state.sel.region.includes(regionOfCountry[v]));
     if (f === 'style') {
       all = state.sel.country.length ? all.filter(v => state.sel.style.includes(v) || recipes.some(r => r.style === v && state.sel.country.includes(r.country))) : [];
     }
-    all = all.filter(v => counts[v] || state.sel[f].includes(v)); // hide options with no matching recipe
+    if (!KEEP_CHIPS) all = all.filter(v => counts[v] || state.sel[f].includes(v)); // hide options with no matching recipe
     $('f-' + f).closest('.frow').hidden = !all.length; // and the whole row when nothing is left
-    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}">${f === 'country' ? flag(v) : f === 'meat' || f === 'tags' || f === 'veg' ? picon(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
+    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}"${!counts[v] && !state.sel[f].includes(v) ? ' disabled' : ''}>${f === 'country' ? flag(v) : f === 'meat' || f === 'tags' || f === 'veg' ? picon(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
   }
   $('f-terms').innerHTML = state.terms.map(t => `<button class="chip term" data-term="${esc(t)}" aria-label="Remove ${esc(t)}">${esc(t)}<span class="x" aria-hidden="true">×</span></button>`).join('');
   $('f-terms').closest('.frow').hidden = !state.terms.length;

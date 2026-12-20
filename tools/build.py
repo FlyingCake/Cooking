@@ -159,10 +159,16 @@ def link_bases(recipes):
                         i['link'] = explicit[0]
                     if s['name'] == 'Ingredients':
                         name = re.sub(r'\([^)]*\)', ' ', i['t']).lower()
-                        for b, pats in bases:
-                            if b is not r and any(p.search(name) for p in pats):
-                                i.setdefault('link', b['slug'])
-                                if r['slug'] not in b.setdefault('used_in', []): b['used_in'].append(r['slug'])
+                        # each " / " option can be its own recipe: "Basbaas / Green Chutney" links to both
+                        for opt in top_split(re.sub(r'\([^)]*\)', ' ', re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', i['t']))):
+                            opt, first = opt.lower(), True
+                            for b, pats in bases:
+                                if b is not r and any(p.search(opt) for p in pats):
+                                    i.setdefault('link', b['slug'])
+                                    if first and b['slug'] not in i.setdefault('links', []): i['links'].append(b['slug'])
+                                    first = False  # one link per option; every matching base still lists it under "Used in"
+                                    if r['slug'] not in b.setdefault('used_in', []): b['used_in'].append(r['slug'])
+                        if len(i.get('links', [])) < 2: i.pop('links', None)
                     for m in re.finditer(r'\]\(([a-z0-9-]+)\.md\)', i['t']):
                         b = by_slug.get(m.group(1))
                         # a link to a base recipe anywhere counts as "used in"; a link to any other recipe only from the ingredients

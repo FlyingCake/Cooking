@@ -163,6 +163,12 @@ function renderList() {
   renderChips(); window.RCAdmin?.afterList();
 }
 
+// "recipe →" after an ingredient that is a recipe in the collection; one per option for "Basbaas / Green Chutney"
+function rlinks(i) {
+  const ls = (i.links || (i.link ? [i.link] : [])).filter(l => bySlug[l]);
+  if (ls.length === 1) return ` <a class="rlink" href="#${esc(ls[0])}" title="Open the ${esc(bySlug[ls[0]].title)} recipe">recipe →</a>`;
+  return ls.map(l => ` <a class="rlink" href="#${esc(l)}" title="Open the ${esc(bySlug[l].title)} recipe">${esc(bySlug[l].title.replace(/\s*\(.*\)$/, ''))} →</a>`).join('');
+}
 function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
@@ -177,7 +183,7 @@ function renderRecipe(r) {
       const lis = g.items.filter(i => i.k === 'li'), steps = g.items.filter(i => i.k === 'step');
       const ps = g.items.filter(i => i.k === 'p'), imgs = g.items.filter(i => i.k === 'img');
       let h = head;
-      if (s.name === 'Ingredients') h += `<ul class="ing">${lis.map(i => `<li class="c-${i.c || 'pantry'}">${inline(i.t)}${i.link && bySlug[i.link] ? ` <a class="rlink" href="#${esc(i.link)}" title="Open the ${esc(bySlug[i.link].title)} recipe">recipe →</a>` : ''}</li>`).join('')}</ul>`;
+      if (s.name === 'Ingredients') h += `<ul class="ing">${lis.map(i => `<li class="c-${i.c || 'pantry'}">${inline(i.t)}${rlinks(i)}</li>`).join('')}</ul>`;
       else if (lis.length) h += `<ul class="plain">${lis.map(i => `<li>${inline(i.t)}</li>`).join('')}</ul>`;
       if (steps.length) h += `<ol class="steps">${steps.map(i => `<li>${inline(i.t)}</li>`).join('')}</ol>`;
       h += ps.map(p => `<p>${inline(p.t)}</p>`).join('');

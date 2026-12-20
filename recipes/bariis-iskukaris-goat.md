@@ -42,21 +42,9 @@ format: legacy
 - Cumin (Pinch)(Optional)
 - Ground Coriander (Pinch)(Optional)
 
-### Basbaas (Blend)
+### Garnish
 
-- [produce] Green Chilies (6–8)(150 g)
-- [produce] Garlic (2 cloves)
-- [produce] Cilantro (1 Small Bunch)
-- [produce] Onion (A Bit)
-- [produce] Tomato (1)(Optional)
-- Olive Oil (1 Tablespoon)
-- Salt (½ Teaspoon)
-- Lemon Juice (2 Tablespoons) / Pulp Of A Lemon
-- Water (1–3 Tablespoons)(As Needed)
-- White Vinegar (¼ Cup)(Optional)(Maybe less)
-- Dates (2)(Optional)
-- Cumin (Pinch)(Optional)
-- Ground Coriander (Pinch)(Optional)
+- Basbaas / Green Chutney
 
 ### Optional
 

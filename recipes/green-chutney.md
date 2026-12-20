@@ -7,7 +7,7 @@ methods: [No-Cook]
 region: South Asian
 country: India
 type: Condiment
-complete: false
+complete: true
 format: current
 status: active
 ---

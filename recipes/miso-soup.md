@@ -9,6 +9,7 @@ methods:
 - Stovetop
 type: Side
 highlight: false
+photo: miso-soup-pixel.jpg
 format: legacy
 ---
 

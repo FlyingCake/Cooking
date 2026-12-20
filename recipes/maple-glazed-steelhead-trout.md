@@ -9,6 +9,7 @@ methods:
 type: Dish
 meat: Trout
 highlight: false
+photo: maple-glazed-steelhead-trout-pixel.jpg
 format: legacy
 ---
 

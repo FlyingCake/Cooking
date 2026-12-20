@@ -13,6 +13,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
+photo: mie-goreng-pixel.jpg
 format: legacy
 ---
 

@@ -11,6 +11,7 @@ tags:
 type: Dish
 meat: Tofu
 highlight: false
+photo: mango-coconut-tofu-bowl-pixel.jpg
 format: legacy
 ---
 

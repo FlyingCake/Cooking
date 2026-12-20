@@ -13,6 +13,7 @@ meat: Pork
 alternative: Beef
 cut: Ground Pork
 highlight: false
+photo: cambodian-pork-pixel.jpg
 format: legacy
 ---
 

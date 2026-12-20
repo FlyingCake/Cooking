@@ -13,6 +13,7 @@ type: Dish
 meat: Pork
 cut: Any
 highlight: false
+photo: lo-mein-pixel.jpg
 format: legacy
 ---
 

@@ -15,6 +15,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: false
+photo: chili-pixel.jpg
 format: legacy
 ---
 

@@ -11,6 +11,7 @@ type: Dish
 meat: Pork
 cut: Prosciutto
 highlight: false
+photo: panino-al-prosciutto-pixel.jpg
 format: legacy
 ---
 

@@ -11,6 +11,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: false
+photo: garlic-aioli-burger-pixel.jpg
 format: legacy
 ---
 

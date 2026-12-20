@@ -13,6 +13,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: true
+photo: chinese-fried-rice-pixel.jpg
 format: legacy
 ---
 

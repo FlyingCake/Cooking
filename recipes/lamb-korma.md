@@ -14,6 +14,7 @@ type: Dish
 meat: Lamb
 cut: Lamb Leg
 highlight: false
+photo: lamb-korma-pixel.jpg
 format: legacy
 ---
 

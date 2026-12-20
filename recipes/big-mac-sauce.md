@@ -8,6 +8,7 @@ methods:
 - No-Cook
 type: Condiment
 highlight: false
+photo: big-mac-sauce-pixel.jpg
 format: legacy
 ---
 

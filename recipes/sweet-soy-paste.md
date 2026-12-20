@@ -9,6 +9,7 @@ methods:
 - Stovetop
 type: Condiment
 highlight: false
+photo: sweet-soy-paste-pixel.jpg
 format: legacy
 ---
 

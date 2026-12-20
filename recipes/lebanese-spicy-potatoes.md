@@ -12,6 +12,7 @@ methods:
 - Oven
 type: Side
 highlight: false
+photo: lebanese-spicy-potatoes-pixel.jpg
 format: legacy
 ---
 

@@ -15,6 +15,7 @@ type: Dish
 meat: Duck
 cut: Any
 highlight: false
+photo: cassoulet-pixel.jpg
 format: legacy
 ---
 

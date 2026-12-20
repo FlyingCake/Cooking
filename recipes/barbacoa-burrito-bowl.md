@@ -12,6 +12,7 @@ tags:
 type: Dish
 meat: Beef
 highlight: false
+photo: barbacoa-burrito-bowl-pixel.jpg
 format: legacy
 ---
 

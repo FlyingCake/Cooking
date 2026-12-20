@@ -9,6 +9,7 @@ methods:
 - Oven
 type: Appetizer
 highlight: false
+photo: bruschetta-pixel.jpg
 format: legacy
 ---
 

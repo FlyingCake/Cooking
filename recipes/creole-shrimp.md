@@ -13,6 +13,7 @@ type: Dish
 meat: Shrimp
 cut: Shrimp
 highlight: false
+photo: creole-shrimp-pixel.jpg
 format: legacy
 ---
 

@@ -13,6 +13,7 @@ meat: Chicken
 alternative: Pork
 cut: Any / Sausage
 highlight: false
+photo: chaudree-de-poulet-mais-et-chorizo-pixel.jpg
 format: legacy
 ---
 

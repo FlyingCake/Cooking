@@ -12,6 +12,7 @@ type: Dish
 alternative: Chicken
 cut: Any
 highlight: false
+photo: spaghetti-with-broccoli-walnuts-and-ricotta-pixel.jpg
 format: legacy
 ---
 

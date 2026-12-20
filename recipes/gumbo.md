@@ -15,6 +15,7 @@ type: Dish
 meat: Multi
 cut: Sausage / Chicken
 highlight: true
+photo: gumbo-pixel.jpg
 format: legacy
 ---
 

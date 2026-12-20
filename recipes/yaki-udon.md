@@ -14,6 +14,7 @@ meat: Beef
 alternative: Chicken
 cut: Any
 highlight: true
+photo: yaki-udon-pixel.jpg
 format: legacy
 ---
 

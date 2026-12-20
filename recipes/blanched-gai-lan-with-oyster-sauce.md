@@ -10,6 +10,7 @@ methods:
 - Stovetop
 type: Side
 highlight: false
+photo: blanched-gai-lan-with-oyster-sauce-pixel.jpg
 format: legacy
 ---
 

@@ -12,6 +12,7 @@ type: Dish
 meat: Shrimp
 alternative: Fish
 highlight: true
+photo: blackened-shrimp-tacos-with-mango-salsa-pixel.jpg
 format: legacy
 ---
 

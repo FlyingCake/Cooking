@@ -12,6 +12,7 @@ type: Dish
 meat: Pork
 cut: Pork Belly
 highlight: false
+photo: twice-cooked-pork-pixel.jpg
 format: legacy
 ---
 

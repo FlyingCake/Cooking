@@ -8,6 +8,7 @@ methods:
 - Oven
 type: Dessert
 highlight: false
+photo: banana-carrot-apple-blueberry-pineapple-muffins-pixel.jpg
 format: legacy
 ---
 

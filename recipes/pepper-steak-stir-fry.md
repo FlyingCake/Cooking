@@ -11,6 +11,7 @@ type: Dish
 meat: Beef
 cut: Steak
 highlight: false
+photo: pepper-steak-stir-fry-pixel.jpg
 format: legacy
 ---
 

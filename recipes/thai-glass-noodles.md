@@ -15,6 +15,7 @@ type: Dish
 meat: Chicken
 cut: Thigh
 highlight: false
+photo: thai-glass-noodles-pixel.jpg
 format: legacy
 ---
 

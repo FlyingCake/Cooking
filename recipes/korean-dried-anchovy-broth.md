@@ -11,6 +11,7 @@ methods:
 - Stovetop
 type: Broth
 highlight: false
+photo: korean-dried-anchovy-broth-pixel.jpg
 format: legacy
 ---
 

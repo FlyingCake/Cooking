@@ -10,6 +10,7 @@ type: Dish
 meat: Pork
 cut: Sausage
 highlight: false
+photo: polish-sausage-potatoes-and-onions-pixel.jpg
 format: legacy
 ---
 

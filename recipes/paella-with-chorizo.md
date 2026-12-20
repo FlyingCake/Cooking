@@ -15,6 +15,7 @@ meat: Pork
 alternative: Chicken
 cut: Sausage / Thigh
 highlight: true
+photo: paella-with-chorizo-pixel.jpg
 format: legacy
 ---
 

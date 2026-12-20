@@ -9,6 +9,7 @@ methods:
 - No-Cook
 type: Side
 highlight: false
+photo: feta-salad-pixel.jpg
 format: legacy
 ---
 

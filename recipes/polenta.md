@@ -9,6 +9,7 @@ methods:
 - Stovetop
 type: Side
 highlight: false
+photo: polenta-pixel.jpg
 format: legacy
 ---
 

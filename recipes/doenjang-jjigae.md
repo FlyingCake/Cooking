@@ -12,6 +12,7 @@ tags:
 type: Dish
 meat: Tofu
 highlight: false
+photo: doenjang-jjigae-pixel.jpg
 format: legacy
 ---
 

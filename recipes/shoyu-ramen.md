@@ -14,6 +14,7 @@ tags:
 type: Dish
 meat: Pork
 highlight: false
+photo: shoyu-ramen-pixel.jpg
 format: legacy
 ---
 

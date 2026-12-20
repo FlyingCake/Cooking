@@ -14,6 +14,7 @@ type: Dish
 meat: Pork
 cut: Ground Pork
 highlight: false
+photo: dan-dan-noodles-pixel.jpg
 format: legacy
 ---
 

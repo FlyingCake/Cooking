@@ -13,6 +13,7 @@ tags:
 type: Dish
 meat: Pork
 highlight: false
+photo: szegedin-goulash-pixel.jpg
 format: current
 ---
 

@@ -10,6 +10,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
+photo: buffalo-chicken-wrap-pixel.jpg
 format: legacy
 ---
 

@@ -15,6 +15,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
+photo: coq-au-vin-pixel.jpg
 format: legacy
 ---
 

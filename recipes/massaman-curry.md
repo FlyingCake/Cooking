@@ -15,6 +15,7 @@ meat: Beef
 alternative: Chicken
 cut: Chuck
 highlight: false
+photo: massaman-curry-pixel.jpg
 format: current
 ---
 

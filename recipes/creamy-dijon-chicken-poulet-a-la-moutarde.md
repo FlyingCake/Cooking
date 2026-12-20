@@ -11,6 +11,7 @@ methods:
 type: Dish
 meat: Chicken
 highlight: false
+photo: creamy-dijon-chicken-poulet-a-la-moutarde-pixel.jpg
 format: current
 ---
 

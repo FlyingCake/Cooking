@@ -13,6 +13,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: true
+photo: jollof-rice-pixel.jpg
 format: legacy
 ---
 

@@ -10,6 +10,7 @@ methods:
 type: Dish
 meat: Salmon
 highlight: false
+photo: creamy-tuscan-salmon-pixel.jpg
 format: legacy
 ---
 

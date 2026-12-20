@@ -11,6 +11,7 @@ type: Dish
 meat: Chicken
 cut: Thigh
 highlight: false
+photo: fennel-chicken-burger-pixel.jpg
 format: legacy
 ---
 

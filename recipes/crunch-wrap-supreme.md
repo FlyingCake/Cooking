@@ -13,6 +13,7 @@ meat: Beef
 alternative: Egg
 cut: Ground Beef
 highlight: false
+photo: crunch-wrap-supreme-pixel.jpg
 format: legacy
 ---
 

@@ -9,6 +9,7 @@ methods:
 - No-Cook
 type: Sauce
 highlight: false
+photo: toum-pixel.jpg
 format: legacy
 ---
 

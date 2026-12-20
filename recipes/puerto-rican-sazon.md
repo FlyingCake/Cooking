@@ -9,6 +9,7 @@ methods:
 - No-Cook
 type: Spice Blend
 highlight: false
+photo: puerto-rican-sazon-pixel.jpg
 format: current
 ---
 

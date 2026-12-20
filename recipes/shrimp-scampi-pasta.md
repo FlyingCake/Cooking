@@ -12,6 +12,7 @@ tags:
 type: Dish
 meat: Shrimp
 highlight: false
+photo: shrimp-scampi-pasta-pixel.jpg
 format: legacy
 ---
 

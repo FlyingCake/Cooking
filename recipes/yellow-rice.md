@@ -10,6 +10,7 @@ tags:
 - Rice Dish
 type: Side
 highlight: false
+photo: yellow-rice-pixel.jpg
 format: legacy
 ---
 

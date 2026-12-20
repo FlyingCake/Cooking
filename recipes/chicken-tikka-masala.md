@@ -13,6 +13,7 @@ tags:
 type: Dish
 meat: Chicken
 highlight: true
+photo: chicken-tikka-masala-pixel.jpg
 format: legacy
 ---
 

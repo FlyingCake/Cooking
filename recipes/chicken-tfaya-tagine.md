@@ -14,6 +14,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
+photo: chicken-tfaya-tagine-pixel.jpg
 format: legacy
 ---
 

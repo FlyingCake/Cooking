@@ -10,6 +10,7 @@ methods:
 - Pickling
 type: Side
 highlight: false
+photo: pickled-red-onions-pixel.jpg
 format: legacy
 ---
 

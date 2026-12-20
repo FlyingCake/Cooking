@@ -13,6 +13,7 @@ meat: Chicken
 alternative: Beef
 cut: Any
 highlight: false
+photo: neuros-yellow-curry-slow-cooker-pixel.jpg
 format: legacy
 ---
 

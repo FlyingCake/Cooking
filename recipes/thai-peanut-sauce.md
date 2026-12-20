@@ -9,6 +9,7 @@ methods:
 - Stovetop
 type: Sauce
 highlight: false
+photo: thai-peanut-sauce-pixel.jpg
 format: legacy
 ---
 

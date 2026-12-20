@@ -14,6 +14,7 @@ type: Dish
 meat: Multi
 cut: Any
 highlight: false
+photo: bombay-biryani-shan-pixel.jpg
 format: legacy
 ---
 

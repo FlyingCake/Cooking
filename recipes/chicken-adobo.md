@@ -13,6 +13,7 @@ type: Dish
 meat: Chicken
 cut: Thigh
 highlight: false
+photo: chicken-adobo-pixel.jpg
 format: current
 ---
 

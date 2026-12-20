@@ -11,6 +11,7 @@ type: Dish
 meat: Pork
 cut: Pork Picnic Shoulder (Bone-in)
 highlight: false
+photo: pernil-pixel.jpg
 format: legacy
 ---
 

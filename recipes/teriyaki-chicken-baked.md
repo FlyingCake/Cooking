@@ -13,6 +13,7 @@ type: Dish
 meat: Chicken
 cut: Thigh
 highlight: false
+photo: teriyaki-chicken-baked-pixel.jpg
 format: legacy
 ---
 

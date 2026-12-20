@@ -11,6 +11,7 @@ type: Dish
 meat: Pork
 cut: Sausage
 highlight: false
+photo: hot-dog-pixel.jpg
 format: legacy
 ---
 

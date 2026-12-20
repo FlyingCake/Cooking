@@ -11,6 +11,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: true
+photo: chipotle-chicken-pixel.jpg
 format: legacy
 ---
 

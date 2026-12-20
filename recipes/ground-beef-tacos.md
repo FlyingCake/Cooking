@@ -12,6 +12,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: true
+photo: ground-beef-tacos-pixel.jpg
 format: legacy
 ---
 

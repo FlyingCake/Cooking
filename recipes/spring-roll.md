@@ -12,6 +12,7 @@ type: Side
 meat: Shrimp
 cut: Shrimp
 highlight: true
+photo: spring-roll-pixel.jpg
 format: legacy
 ---
 

@@ -11,6 +11,7 @@ type: Dish
 meat: Salmon
 cut: Salmon
 highlight: false
+photo: teriyaki-salmon-pixel.jpg
 format: legacy
 ---
 

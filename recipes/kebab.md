@@ -12,6 +12,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: false
+photo: kebab-pixel.jpg
 format: legacy
 ---
 

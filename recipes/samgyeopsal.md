@@ -12,6 +12,7 @@ type: Dish
 meat: Pork
 cut: Pork Belly
 highlight: true
+photo: samgyeopsal-pixel.jpg
 format: legacy
 ---
 

@@ -13,6 +13,7 @@ type: Dish
 meat: Chicken
 cut: Thigh
 highlight: true
+photo: thai-yellow-chicken-curry-pixel.jpg
 format: current
 ---
 

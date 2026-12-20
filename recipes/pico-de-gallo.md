@@ -9,6 +9,7 @@ methods:
 - No-Cook
 type: Side
 highlight: false
+photo: pico-de-gallo-pixel.jpg
 format: legacy
 ---
 

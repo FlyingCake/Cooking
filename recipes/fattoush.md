@@ -9,6 +9,7 @@ methods:
 - Oven
 type: Salad
 highlight: false
+photo: fattoush-pixel.jpg
 format: legacy
 ---
 

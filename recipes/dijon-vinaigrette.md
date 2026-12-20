@@ -8,6 +8,7 @@ methods:
 - No-Cook
 type: Dressing
 highlight: false
+photo: dijon-vinaigrette-pixel.jpg
 format: legacy
 ---
 

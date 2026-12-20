@@ -11,6 +11,7 @@ type: Dish
 meat: Beef
 cut: Cubes
 highlight: false
+photo: beef-stroganoff-pixel.jpg
 format: legacy
 ---
 

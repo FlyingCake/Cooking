@@ -9,6 +9,7 @@ methods:
 - No-Cook
 type: Salad
 highlight: false
+photo: black-bean-salad-pixel.jpg
 format: legacy
 ---
 

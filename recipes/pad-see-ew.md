@@ -13,6 +13,7 @@ type: Dish
 meat: Beef
 cut: Any
 highlight: true
+photo: pad-see-ew-pixel.jpg
 format: legacy
 ---
 

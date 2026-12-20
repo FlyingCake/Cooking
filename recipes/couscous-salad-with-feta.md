@@ -9,6 +9,7 @@ methods:
 - No-Cook
 type: Salad
 highlight: false
+photo: couscous-salad-with-feta-pixel.jpg
 format: legacy
 ---
 

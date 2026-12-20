@@ -10,6 +10,7 @@ methods:
 type: Dish
 meat: Salmon
 highlight: false
+photo: blackened-cajun-salmon-pixel.jpg
 format: legacy
 ---
 

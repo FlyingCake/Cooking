@@ -9,6 +9,7 @@ methods:
 - Stovetop
 type: Condiment
 highlight: false
+photo: salsa-roja-pixel.jpg
 format: legacy
 ---
 

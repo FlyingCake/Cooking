@@ -9,6 +9,7 @@ methods:
 - No-Cook
 type: Condiment
 highlight: false
+photo: chipotle-mayo-pixel.jpg
 format: legacy
 ---
 

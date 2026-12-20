@@ -9,6 +9,7 @@ methods:
 - Stovetop
 type: Dressing
 highlight: true
+photo: japanese-sesame-dressing-pixel.jpg
 format: legacy
 ---
 

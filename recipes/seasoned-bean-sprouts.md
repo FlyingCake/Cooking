@@ -11,6 +11,7 @@ methods:
 - Stovetop
 type: Side
 highlight: false
+photo: seasoned-bean-sprouts-pixel.jpg
 format: legacy
 ---
 

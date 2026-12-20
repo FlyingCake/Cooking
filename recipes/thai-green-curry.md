@@ -13,6 +13,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
+photo: thai-green-curry-pixel.jpg
 format: current
 ---
 

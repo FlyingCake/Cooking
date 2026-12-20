@@ -11,6 +11,7 @@ type: Dish
 meat: Lamb
 cut: Lamb Leg
 highlight: false
+photo: greek-lamb-roast-pixel.jpg
 format: legacy
 ---
 

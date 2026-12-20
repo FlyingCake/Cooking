@@ -15,6 +15,7 @@ meat: Pork
 alternative: Beef
 cut: Any
 highlight: false
+photo: shanghai-fried-noodles-pixel.jpg
 format: legacy
 ---
 

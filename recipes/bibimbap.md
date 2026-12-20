@@ -14,6 +14,7 @@ type: Dish
 meat: Beef
 cut: Any
 highlight: false
+photo: bibimbap-pixel.jpg
 format: legacy
 ---
 

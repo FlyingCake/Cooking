@@ -13,6 +13,7 @@ type: Dish
 meat: Chicken
 cut: Thigh / Breast
 highlight: false
+photo: chicken-shawarma-pixel.jpg
 format: legacy
 ---
 

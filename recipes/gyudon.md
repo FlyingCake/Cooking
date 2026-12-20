@@ -12,6 +12,7 @@ tags:
 type: Dish
 meat: Beef
 highlight: false
+photo: gyudon-pixel.jpg
 format: legacy
 ---
 

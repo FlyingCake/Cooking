@@ -13,6 +13,7 @@ type: Dish
 meat: Beef
 cut: Round
 highlight: false
+photo: sichuan-beef-stir-fry-pixel.jpg
 format: legacy
 ---
 

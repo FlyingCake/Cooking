@@ -11,6 +11,7 @@ methods:
 - No-Cook
 type: Side
 highlight: false
+photo: green-onion-salad-pixel.jpg
 format: legacy
 ---
 

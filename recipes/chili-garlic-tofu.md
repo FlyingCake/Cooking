@@ -10,6 +10,7 @@ methods:
 type: Dish
 meat: Tofu
 highlight: false
+photo: chili-garlic-tofu-pixel.jpg
 format: legacy
 ---
 

@@ -13,6 +13,7 @@ type: Dish
 meat: Beef
 cut: Any
 highlight: false
+photo: beef-tagine-with-vegetables-pixel.jpg
 format: legacy
 ---
 

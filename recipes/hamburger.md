@@ -11,6 +11,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: false
+photo: hamburger-pixel.jpg
 format: legacy
 ---
 

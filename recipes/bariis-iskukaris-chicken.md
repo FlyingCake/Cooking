@@ -15,6 +15,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
+photo: bariis-iskukaris-chicken-pixel.jpg
 format: legacy
 ---
 

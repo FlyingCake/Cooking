@@ -9,6 +9,7 @@ methods:
 - Stovetop
 type: Side
 highlight: false
+photo: scallion-pancakes-pixel.jpg
 format: legacy
 ---
 

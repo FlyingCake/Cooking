@@ -15,6 +15,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
+photo: lemper-ayam-pixel.jpg
 format: legacy
 ---
 

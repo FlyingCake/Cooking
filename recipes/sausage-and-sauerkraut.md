@@ -9,6 +9,7 @@ methods:
 type: Dish
 meat: Sausage
 highlight: false
+photo: sausage-and-sauerkraut-pixel.jpg
 format: legacy
 ---
 

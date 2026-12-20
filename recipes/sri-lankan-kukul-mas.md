@@ -13,6 +13,7 @@ type: Dish
 meat: Chicken
 cut: Thigh
 highlight: false
+photo: sri-lankan-kukul-mas-pixel.jpg
 format: current
 ---
 

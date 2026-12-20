@@ -14,6 +14,7 @@ meat: Chicken
 alternative: Shrimp
 cut: Thigh
 highlight: false
+photo: nasi-goreng-pixel.jpg
 format: legacy
 ---
 

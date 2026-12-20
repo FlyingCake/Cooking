@@ -14,6 +14,7 @@ type: Dish
 meat: Pork
 cut: Pork Shank
 highlight: true
+photo: ossobuco-di-maiale-pixel.jpg
 format: legacy
 ---
 

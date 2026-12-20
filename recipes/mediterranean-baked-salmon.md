@@ -11,6 +11,7 @@ type: Dish
 meat: Salmon
 cut: Salmon
 highlight: false
+photo: mediterranean-baked-salmon-pixel.jpg
 format: legacy
 ---
 

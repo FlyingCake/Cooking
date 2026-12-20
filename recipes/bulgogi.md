@@ -11,6 +11,7 @@ type: Dish
 meat: Beef
 cut: Any
 highlight: false
+photo: bulgogi-pixel.jpg
 format: legacy
 ---
 

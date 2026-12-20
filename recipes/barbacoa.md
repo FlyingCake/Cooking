@@ -10,6 +10,7 @@ methods:
 type: Dish
 meat: Beef
 highlight: false
+photo: barbacoa-pixel.jpg
 format: legacy
 ---
 

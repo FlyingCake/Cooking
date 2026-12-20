@@ -15,6 +15,7 @@ meat: Chicken
 alternative: Shrimp
 cut: Any
 highlight: true
+photo: pad-thai-western-pixel.jpg
 format: legacy
 ---
 

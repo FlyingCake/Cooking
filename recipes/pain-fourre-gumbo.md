@@ -49,15 +49,6 @@ format: legacy
 7. Spoon the hot gumbo filling into the buns.
 8. Bake at 350°F (175°C) for 10 minutes or so.
 
-### Ricardo
-
-- 900 g (2 lb) de boeuf haché mi-maigre
-- 1 oignon, haché
-- 2 branches de céleri, hachées
-- 60 ml (1/4 tasse) de ketchup
-- 60 ml (1/4 tasse) de moutarde jaune préparée
-- 1 boîte de 284 ml (10 oz) de soupe condensée au poulet et gombos (de type Campbell’s)
-- 30 ml (2 c. à soupe) de sauce Worcestershire
-- 24 pains à salade (de type dinner rolls)
-
 ## Sources
+
+- Alternative recipe: [Petits pains farcis au bœuf (pains gombos), Ricardo](https://www.ricardocuisine.com/recettes/9571-petits-pains-farcis-au-boeuf-pains-gombos)

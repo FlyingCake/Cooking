@@ -70,3 +70,7 @@ format: current
 - Parsley can be used as garnish.
 
 ## Sources
+
+## Pictures
+
+![](images/szegedin-goulash-1.jpg)

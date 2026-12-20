@@ -75,12 +75,7 @@ format: legacy
 ## Notes
 
 - Doenjang can be used instead of tao jiew.
-- Maybe add salt to rice if you are not using chicken broth.
-
-### Leftovers
-
-- Make ramen with the broth, shredded chicken, soy sauce, eggs, green onions, salt and chili crisp (don’t need much).
-- I microwaved the dry noodles with the broth.
+- Maybe add salt to the rice if you are not using chicken broth.
 
 ## Pictures
 

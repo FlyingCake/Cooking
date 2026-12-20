@@ -404,6 +404,52 @@ async function saveTable() {
   } catch (e) { status('Not saved: ' + e.message, 'err'); }
 }
 
+// ---------- To Do page: add, edit and remove entries in place ----------
+const TODO = 'to-do.md';
+let todo = null;  // { head: [lines before the list], items: [raw Markdown text], tail: [lines after] }
+function todoSplit(text) {
+  const lines = text.replace(/\n+$/, '').split('\n'), first = lines.findIndex(l => l.startsWith('- '));
+  if (first < 0) return { head: lines, items: [], tail: [] };
+  let last = first; while (last + 1 < lines.length && lines[last + 1].startsWith('- ')) last++;
+  return { head: lines.slice(0, first), items: lines.slice(first, last + 1).map(l => l.slice(2)), tail: lines.slice(last + 1) };
+}
+const todoText = t => [...t.head, ...t.items.map(i => '- ' + i), ...t.tail].join('\n') + '\n';
+function todoRender() {
+  const ul = document.querySelector('#page ul.plain, #page .todo-ed');
+  const html = `<div class="todo-ed">${todo.items.map((it, i) => `<div class="todo-row"><input class="todo-in" data-i="${i}" value="${esc(it)}" aria-label="To Do entry ${i + 1}">
+    <button class="ed-ic del" data-todo-del="${i}" title="Remove" aria-label="Remove">×</button></div>`).join('')}
+    <div class="todo-row add"><input class="todo-in" id="todo-new" placeholder="Add a dish…" aria-label="New entry"><button class="btn" data-todo-add>Add</button></div>
+    <p class="ed-note">Click an entry to change it; Enter or clicking away saves. Each change is saved to GitHub right away.</p></div>`;
+  if (ul) ul.outerHTML = html; else $('page').insertAdjacentHTML('beforeend', html);
+}
+async function todoOpen() {
+  try { todo = todoSplit(await readFile(TODO)); todoRender(); }
+  catch (e) { status('Could not load the To Do list: ' + e.message, 'err'); }
+}
+function todoSave(change, label) {
+  const before = todo.items.slice(); change(todo.items); todoRender(); status('Saving…');
+  saving = saving.then(async () => {
+    const fresh = todoSplit(await readFile(TODO));  // start from GitHub's copy, then apply the same change to it
+    change(fresh.items === undefined ? [] : fresh.items);
+    const sha = await commitFiles([{ path: TODO, content: todoText(fresh) }], `To Do: ${label} (from the site)`);
+    todo = fresh; todoRender(); watchDeploy(sha);
+  }).catch(e => { todo.items = before; todoRender(); status('Not saved: ' + e.message, 'err'); });
+}
+function todoEdit(el) {
+  const i = +el.dataset.i, old = todo.items[i], val = el.value.trim();
+  if (val === old) return;
+  if (!val) { el.value = old; return; }
+  todoSave(items => { const j = items.indexOf(old); if (j >= 0) items[j] = val; else items.push(val); }, `“${old}” → “${val}”`);
+}
+function todoAdd() {
+  const el = $('todo-new'), val = el.value.trim(); if (!val) return;
+  todoSave(items => items.push(val), `add “${val}”`);
+}
+function todoDel(i) {
+  const old = todo.items[i];
+  todoSave(items => { const j = items.indexOf(old); if (j >= 0) items.splice(j, 1); }, `remove “${old}”`);
+}
+
 // ---------- wiring ----------
 // pages owned by the admin: #admin (unlock), #new-recipe, #edit/<slug>. Called by app.js route().
 function adminRoute(slug) {
@@ -415,12 +461,15 @@ function adminRoute(slug) {
   else openEditor(slug.slice(5));
   return true;
 }
-window.RCAdmin = { editingTable: false, editTable, afterRecipe, route: adminRoute, afterList() { bar(); } };
+window.RCAdmin = { editingTable: false, editTable, afterRecipe, route: adminRoute, afterList() { bar(); },
+  afterPage(slug) { if (slug === 'to-do' && token()) todoOpen(); } };
 document.addEventListener('click', e => {
   if (e.target.id === 'admin-open') { e.preventDefault(); location.hash = '#admin'; return; }
   if (e.target.id === 'admin-unlock') { unlock(); return; }
   if (e.target.id === 'ed-open') { location.hash = '#edit/' + e.target.dataset.slug; return; }
   const cc = e.target.closest('td[data-complete]'); if (cc && token()) { toggleComplete(cc.dataset.complete); return; }
+  if (e.target.closest('[data-todo-add]')) { todoAdd(); return; }
+  const td = e.target.closest('[data-todo-del]'); if (td) { todoDel(+td.dataset.todoDel); return; }
   const cp = e.target.closest('.ed-complete'); if (cp && token()) { toggleComplete(cp.dataset.slug); return; }
   const b = e.target.closest('[data-a]'); if (!b) return;
   const a = b.dataset.a;
@@ -433,6 +482,8 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => {
   if (e.target.id === 'admin-token' && e.key === 'Enter') unlock();
+  if (e.target.id === 'todo-new' && e.key === 'Enter') { e.preventDefault(); todoAdd(); }
+  else if (e.target.classList?.contains('todo-in') && e.key === 'Enter') { e.preventDefault(); e.target.blur(); }
   if (e.target.classList?.contains('ed-complete') && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggleComplete(e.target.dataset.slug); }
   if (e.target.classList?.contains('ed-tagin') && e.key === 'Enter') { e.preventDefault(); edAction('tadd', e.target); }
 });
@@ -446,6 +497,7 @@ document.addEventListener('input', e => {
   else if (t.dataset.sn != null) { ed.sections[+t.dataset.sn].name = t.value; }
   else if (t.dataset.gn) { const [s, g] = at(t.dataset.gn); ed.sections[s].groups[g].name = t.value; }
 });
+document.addEventListener('focusout', e => { if (e.target.classList?.contains('todo-in') && e.target.dataset.i != null && todo) todoEdit(e.target); });
 document.addEventListener('change', e => { if (e.target.dataset.te && e.target.tagName === 'SELECT') tableInput(e.target); });
 addEventListener('hashchange', () => { if (ed && !/^#(new-recipe|edit\/)/.test(location.hash)) ed = null; });
 if (token()) setTimeout(bar, 0);

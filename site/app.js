@@ -202,6 +202,7 @@ function renderRecipe(r) {
 
 function route() {
   const slug = decodeURIComponent(location.hash.slice(1));
+  if (slug === 'to-try') { location.replace('#to-do'); return; }  // old name of the To Do page
   if (window.RCAdmin?.route(slug)) return;  // admin pages: #admin, #new-recipe, #edit/<slug>
   const r = bySlug[slug], pg = pages[slug], an = slug === 'analytics';
   $('home').hidden = !!(r || pg || an); $('recipe').hidden = !r; $('page').hidden = !pg; $('analytics').hidden = !an;
@@ -210,7 +211,7 @@ function route() {
   else if (pg) {
     // page HTML is generated at build time from our own Markdown files, with all text escaped
     $('page').innerHTML = `<a class="back" href="#">← All recipes</a><h1>${esc(pg.title)}</h1>${pg.html}`;
-    document.title = pg.title + ' · Recipe Collection'; scrollTo(0, 0);
+    document.title = pg.title + ' · Recipe Collection'; scrollTo(0, 0); window.RCAdmin?.afterPage?.(slug);
   } else { document.title = 'Recipe Collection'; }
 }
 

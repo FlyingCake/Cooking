@@ -59,7 +59,7 @@ def md_inline(t):
     return re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', t)
 
 def md_page(path):
-    """Small Markdown -> HTML for the extra pages (glossary, to-try, notes)."""
+    """Small Markdown -> HTML for the extra pages (glossary, to-do, notes)."""
     out, title, inlist = [], None, False
     for line in open(path, encoding='utf-8').read().splitlines():
         if line.startswith('- '):
@@ -211,7 +211,7 @@ def main():
     with open(os.path.join(dist, 'recipes.json'), 'w', encoding='utf-8') as fh:
         fh.write('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in out) + '\n]\n')
     pages = {}
-    for name in ('glossary', 'to-try'):
+    for name in ('glossary', 'to-do'):
         f = os.path.join(ROOT, f'{name}.md')
         if os.path.exists(f): pages[name] = md_page(f)
     notes = sorted(glob.glob(os.path.join(ROOT, 'notes', '*.md')))

@@ -28,12 +28,13 @@ status: active
 - [carb] Mashed Potatoes (1½ Cups)
 - [produce] Onion (7 Tablespoons)(Finely Chopped)
 - [produce] Garlic (2 Cloves)(Crushed And Chopped)
-- [produce] Parsley (3 Tablespoons)(Chopped)
 - Vegetable Oil (4 Tablespoons)
 - Butter (9 Tablespoons)
 - Ground Cloves (½ Teaspoon)
 - Ground Nutmeg (¼ Teaspoon)
 - Ground Cinnamon (¼ Teaspoon)
+- Dried Parsley (3 Tablespoons)
+- Dried Savory (A Pinch)
 - Salt (To Taste)
 - Black Pepper (To Taste)
 
@@ -46,9 +47,9 @@ status: active
 
 1. Heat the vegetable oil (4 tablespoons) in a large pot over medium-high heat.
 2. Brown the ground beef (680 g), pork (680 g) and veal (680 g), breaking it up, for 10–12 minutes.
-3. Lower the heat to medium and add the butter (9 tablespoons), onion (7 tablespoons), garlic (2 cloves) and parsley (3 tablespoons).
+3. Lower the heat to medium and add the butter (9 tablespoons), onion (7 tablespoons), garlic (2 cloves) and dried parsley (3 tablespoons).
 4. Season with the cloves (½ teaspoon), nutmeg (¼ teaspoon), cinnamon (¼ teaspoon), salt and black pepper.
-5. Stir in the mashed potatoes (1½ cups) and cook for 10 minutes, stirring often. Let the filling cool.
+5. Mix the dried savory (a pinch) into the mashed potatoes (1½ cups), then stir them in and cook for 10 minutes, stirring often. Let the filling cool.
 6. Preheat the oven to 400°F (200°C).
 7. Line three 9-inch pie plates with the bottom crusts (3) and fill with the meat.
 8. Cover with the top crusts (3), seal the edges and cut a few vents in the top.

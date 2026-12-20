@@ -57,7 +57,7 @@ format: legacy
 - Baked vegetables with olive oil, vegetable spices, salt and pepper.
 - Asparagus do not need more time to cook. I would just cook everything at once.
 - Salmon needed more colour and crispiness.
-- Maybe 425°F next time.
+- Maybe 425°F (220°C) next time.
 
 ## Sources
 

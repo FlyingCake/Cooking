@@ -38,9 +38,9 @@ format: legacy
 
 ## Notes
 
-- 120–125°F → Moist, tender, restaurant-style (recommended).
-- 130–135°F → Fully opaque, firmer texture.
-- Remove trout from heat at about 122–125°F.
+- 120–125°F (49–52°C) → Moist, tender, restaurant-style (recommended).
+- 130–135°F (54–57°C) → Fully opaque, firmer texture.
+- Remove trout from heat at about 122–125°F (50–52°C).
 - It burns quickly when the sauce is added (be careful with the heat).
 - Maybe quickly soak them (flesh down) before putting them on the pan?
 

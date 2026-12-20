@@ -50,7 +50,7 @@ format: legacy
 
 ## Notes
 
-- Aim for 125°F.
+- Aim for 125°F (52°C).
 
 ## Sources
 

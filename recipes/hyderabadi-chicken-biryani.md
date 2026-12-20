@@ -112,8 +112,8 @@ format: legacy
 ## Notes
 
 - It needs a lot of salt apparently.
-- Frying oil needs to be at 320°F (do not burn them).
-- You can cook it in the oven at 365°F for 45 minutes.
+- Frying oil needs to be at 320°F (160°C) (do not burn them).
+- You can cook it in the oven at 365°F (185°C) for 45 minutes.
 - A bit of liquid at the bottom. Maybe less milk and longer cooking time.
 
 ## Sources

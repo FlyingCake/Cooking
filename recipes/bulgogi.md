@@ -49,6 +49,6 @@ format: legacy
 ## Notes
 
 - You can blend the marinade ingredients and add more full onions when cooking.
-- Good with oven broil vegetables (400°F).
+- Good with oven broil vegetables at 400°F (200°C).
 - Can be paired with ssamjang and lettuce wraps.
 - More sugar for more taste?

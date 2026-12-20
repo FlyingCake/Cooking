@@ -42,4 +42,4 @@ format: legacy
 
 - I can never get the crispy. It just falls apart.
 - Maybe press for longer.
-- Baked them at 430 this time around before putting them in the pan. Seems better.
+- Baked them at 430°F (220°C) this time around before putting them in the pan. Seems better.

@@ -73,11 +73,11 @@ format: legacy
 
 ## Notes
 
-- I should probably heat up the oven at 450 to start off.
-- Pull the meat 5-8°F earlier and let it rest for 20-30 mins.
+- I should probably heat up the oven at 450°F (230°C) to start off.
+- Pull the meat 5–8°F (3–4°C) earlier and let it rest for 20-30 mins.
 - My first leg of lamb weighed 2.362 kg (5.2 pounds) and was cooked for 2 hours and 20 minutes. We can probably shave 5-10 minutes for medium.
 - Sauce stayed liquid and dark (no butter was used). Need to redo this.
-- My second leg of lamb weighed 2.62 kg (5.7 pounds) and was cooked for 2 hours. It was already at 130-140°F but came out nice.
+- My second leg of lamb weighed 2.62 kg (5.7 pounds) and was cooked for 2 hours. It was already at 130–140°F (54–60°C) but came out nice.
 - Added too much broth the second time around.
 - Maybe having it in the oven longer reduces the fat.
 

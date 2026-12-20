@@ -38,7 +38,7 @@ format: legacy
 
 ## Notes
 
-- Roast the bones at 400°F / 200°C for about 25 minutes before making the stock. This creates a deeper, richer flavour often used for darker soups and sauces.
+- Roast the bones at 400°F (200°C) for about 25 minutes before making the stock. This creates a deeper, richer flavour often used for darker soups and sauces.
 
 ## Used In
 

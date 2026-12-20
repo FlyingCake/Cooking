@@ -65,7 +65,7 @@ format: legacy
 ## Instructions
 
 1. Mix the sauce ingredients in a small bowl.
-2. Scramble the eggs and remove and set aside.
+2. Scramble the eggs, remove and set aside.
 3. Heat the oil and stir fry the shallots / onions and garlic for a few seconds until fragrant.
 4. Add the chicken and cook for 1-2 minutes.
 5. Add chillies and sprinkle salt and pepper to taste.

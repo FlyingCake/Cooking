@@ -12,7 +12,7 @@ tags:
 type: Dish
 meat: Beef
 highlight: false
-photo: beef-sirloin-in-cream-sauce-1.jpg
+photo: beef-sirloin-in-cream-sauce-pixel.jpg
 format: current
 status: active
 ---

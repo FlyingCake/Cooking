@@ -13,7 +13,7 @@ type: Dish
 meat: Beef
 cut: Any
 highlight: true
-photo: taiwanese-beef-noodle-soup-art.jpg
+photo: taiwanese-beef-noodle-soup-pixel.jpg
 format: current
 ---
 

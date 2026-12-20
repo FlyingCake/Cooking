@@ -50,6 +50,7 @@ format: legacy
 - Ground Ginger
 - Ras El Hanout
 - Salt & Black Pepper
+- Olive Oil
 - Water
 - Dried Apricots (Optional)
 

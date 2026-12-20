@@ -52,7 +52,8 @@ function renderTable(list = shown) {
     rows.map(r => `<tr${r.status === 'inactive' ? ' class="inactive" title="Inactive: hidden from visitors"' : ''}>${COLS.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
       : k === 'country' && r.country ? `<td>${flag(r.country)}${esc(r.country)}</td>`
       : k === 'meat' && (r.proteins || []).length ? `<td class="prot">${r.proteins.map(p => `<span>${picon(p)}${esc(p)}</span>`).join(', ')}</td>`
-      : `<td${k === 'complete' ? ` data-complete="${esc(r.slug)}"${r.complete ? ' class="yes"' : ''}` : ''}>${esc(f(r) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      : k === 'complete' ? `<td data-complete="${esc(r.slug)}"><span class="cpill ${r.complete ? 'yes' : 'no'}">${r.complete ? 'Complete' : 'Incomplete'}</span></td>`
+      : `<td>${esc(f(r) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 
 

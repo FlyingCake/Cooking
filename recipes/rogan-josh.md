@@ -14,6 +14,7 @@ type: Dish
 meat: Lamb
 cut: Lamb Shoulder
 highlight: false
+photo: rogan-josh-art.jpg
 format: current
 ---
 

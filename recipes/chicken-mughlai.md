@@ -13,6 +13,7 @@ tags:
 type: Dish
 meat: Chicken
 highlight: false
+photo: chicken-mughlai-art.jpg
 format: current
 ---
 

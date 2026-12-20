@@ -14,6 +14,7 @@ type: Dish
 meat: Chicken
 cut: Chicken
 highlight: false
+photo: kadai-chicken-art.jpg
 format: current
 ---
 

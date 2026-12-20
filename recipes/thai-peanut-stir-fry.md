@@ -29,7 +29,7 @@ status: inactive
 - [produce] Cabbage
 - [produce] Red Thai Chilies
 - [produce] Green Onions
-- Peanut Sauce
+- Thai Peanut Sauce
 - Coconut Milk
 - Thai Red Curry Paste
 - Shrimp Paste

@@ -22,7 +22,8 @@ const FACETS = {
 };
 const state = { q: '', sel: {region: [], country: [], style: [], type: [], tags: [], meat: []}, complete: false, terms: [] };
 try { localStorage.removeItem('recipe-filters-v2'); } catch (e) {}  // filters always start fresh on page load
-const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'complete'];
+const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'complete', 'status'];
+const isAdmin = () => { try { return !!localStorage.getItem('rc-admin-token'); } catch (e) { return false; } };
 if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
@@ -34,7 +35,9 @@ const COLS = [
   ['influences', 'Influences', r => (r.influences || []).join(', ')],
   ['type', 'Type', r => r.type || ''],
   ['complete', 'Complete', r => r.complete ? 'Yes' : 'No'],
+  ['status', 'Status', r => r.status === 'inactive' ? 'Inactive' : 'Active', 'admin'],  // admin mode only
 ];
+const cols = () => COLS.filter(c => c[3] !== 'admin' || isAdmin());
 // The page is as wide as the table of ALL recipes, so neither the table nor the filters
 // change width while filtering. Measured once off-screen.
 function measureTable() {
@@ -45,14 +48,15 @@ function measureTable() {
   $('home').style.setProperty('--tw', (w + 2 + 40) + 'px');
 }
 function renderTable(list = shown) {
-  const c = COLS.find(x => x[0] === state.sort.col) || COLS[0], d = state.sort.dir;
+  const C = cols(), c = C.find(x => x[0] === state.sort.col) || C[0], d = state.sort.dir;
   const rows = [...list].sort((a, b) => { const x = c[2](a), y = c[2](b); if (!x !== !y) return x ? -1 : 1; return (x.localeCompare(y) || a.title.localeCompare(b.title)) * d; });
-  return `<div class="tablewrap"><table class="dt"><thead><tr>${COLS.map(([k, l]) =>
+  return `<div class="tablewrap"><table class="dt"><thead><tr>${C.map(([k, l]) =>
     `<th data-sort="${k}" aria-sort="${k === c[0] ? (d > 0 ? 'ascending' : 'descending') : 'none'}" tabindex="0">${l}</th>`).join('')}</tr></thead><tbody>${
-    rows.map(r => `<tr${r.status === 'inactive' ? ' class="inactive" title="Inactive: hidden from visitors"' : ''}>${COLS.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
+    rows.map(r => `<tr${r.status === 'inactive' ? ' class="inactive" title="Inactive: hidden from visitors"' : ''}>${C.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
       : k === 'country' && r.country ? `<td>${flag(r.country)}${esc(r.country)}</td>`
       : k === 'meat' && (r.proteins || []).length ? `<td class="prot">${pgroups(r).map(g => g.map(p => `<span>${picon(p)}${esc(p)}</span>`).join(' / ')).join(', ')}</td>`
       : k === 'complete' ? `<td data-complete="${esc(r.slug)}"><span class="cpill ${r.complete ? 'yes' : 'no'}">${r.complete ? 'Complete' : 'Incomplete'}</span></td>`
+      : k === 'status' ? `<td data-status="${esc(r.slug)}"><span class="cpill ${r.status === 'inactive' ? 'no' : 'yes'}">${r.status === 'inactive' ? 'Inactive' : 'Active'}</span></td>`
       : `<td>${esc(f(r) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 

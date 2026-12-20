@@ -221,6 +221,19 @@ function toggleComplete(slug) {
     watchDeploy(sha);
   }).catch(e => { r.complete = !val; RC.renderList(); paintChip(r); status(`Not saved (${r.title}): ${e.message}`, 'err'); });
 }
+// click the Status cell in the table (admin only) to flip Active/Inactive, saved the same way
+function toggleStatus(slug) {
+  const r = RC.allRecipes.find(x => x.slug === slug); if (!r) return;
+  const old = r.status || 'active', val = old === 'inactive' ? 'active' : 'inactive';
+  r.status = val; RC.renderList();
+  status(`Saving ${r.title}…`);
+  saving = saving.then(async () => {
+    const { fm, body } = splitFile(await readFile(`recipes/${slug}.md`));
+    const sha = await commitFiles([{ path: `recipes/${slug}.md`, content: `---\n${setMeta(fm, 'status', val)}\n---\n${body}` }],
+      `Mark ${r.title} as ${val} (from the site)`);
+    watchDeploy(sha);
+  }).catch(e => { r.status = old; RC.renderList(); status(`Not saved (${r.title}): ${e.message}`, 'err'); });
+}
 async function openEditor(slug) {
   const m = $('recipe'); m.innerHTML = '<p class="ed-msg">Loading the recipe file…</p>';
   try {
@@ -469,6 +482,7 @@ document.addEventListener('click', e => {
   if (e.target.id === 'admin-unlock') { unlock(); return; }
   if (e.target.id === 'ed-open') { location.hash = '#edit/' + e.target.dataset.slug; return; }
   const cc = e.target.closest('td[data-complete]'); if (cc && token()) { toggleComplete(cc.dataset.complete); return; }
+  const cs = e.target.closest('td[data-status]'); if (cs && token()) { toggleStatus(cs.dataset.status); return; }
   if (e.target.closest('[data-todo-add]')) { todoAdd(); return; }
   const td = e.target.closest('[data-todo-del]'); if (td) { todoDel(+td.dataset.todoDel); return; }
   const cp = e.target.closest('.ed-complete'); if (cp && token()) { toggleComplete(cp.dataset.slug); return; }

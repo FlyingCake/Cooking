@@ -51,4 +51,4 @@ format: legacy
 
 ## Sources
 
-- Alternative recipe: [Petits pains farcis au bœuf (pains gombos), Ricardo](https://www.ricardocuisine.com/recettes/9571-petits-pains-farcis-au-boeuf-pains-gombos)
+- Alternative Recipe: [Petits pains farcis au bœuf (pains gombos), Ricardo](https://www.ricardocuisine.com/recettes/9571-petits-pains-farcis-au-boeuf-pains-gombos)

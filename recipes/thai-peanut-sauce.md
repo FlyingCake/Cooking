@@ -22,7 +22,7 @@ format: legacy
 - Soy Sauce (2 Tablespoons)
 - Honey (2 Tablespoons) / Sugar (1 Teaspoon)
 - Sesame Oil (1 Tablespoon)
-- Red Thai Curry Paste (TBD)
+- Red Thai Curry Paste (1–2 Tablespoons)
 - Coconut Milk (Half A Can)
 - Water (Texture)
 

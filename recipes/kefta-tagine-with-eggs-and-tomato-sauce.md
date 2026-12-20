@@ -13,7 +13,7 @@ type: Dish
 meat: Beef
 cut: Ground Beef
 highlight: true
-photo: kefta-tagine-with-eggs-and-tomato-sauce-pixel.jpg
+photo: kefta-tagine-with-eggs-and-tomato-sauce-dish.jpg
 format: legacy
 ---
 

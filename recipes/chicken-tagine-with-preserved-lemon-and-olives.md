@@ -13,7 +13,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: true
-photo: chicken-tagine-with-preserved-lemon-and-olives-pixel.jpg
+photo: chicken-tagine-with-preserved-lemon-and-olives-dish.jpg
 format: legacy
 ---
 

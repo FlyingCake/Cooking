@@ -13,7 +13,7 @@ type: Dish
 meat: Chicken
 cut: Any
 highlight: false
-photo: couscous-bidaoui-pixel.jpg
+photo: couscous-bidaoui-dish.jpg
 format: legacy
 ---
 

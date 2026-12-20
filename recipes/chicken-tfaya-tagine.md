@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Any
-complete: true
+complete: false
 photo: chicken-tfaya-tagine-dish.jpg
 format: legacy
 ---

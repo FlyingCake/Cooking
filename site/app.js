@@ -61,6 +61,8 @@ function renderTable(list = shown) {
 }
 
 
+function resetFilters() { for (const f in state.sel) state.sel[f] = []; state.sort = { col: 'title', dir: 1 }; state.terms = []; state.complete = false; $('q').value = state.q = ''; renderList(); }
+
 // ---- flag swatches for country tags (simplified flag colours as CSS backgrounds) ----
 const stripes = (dir, ...c) => `linear-gradient(${dir},${c.map((x, i) => `${x} ${i * 100 / c.length}% ${(i + 1) * 100 / c.length}%`).join(',')})`;
 const H = (...c) => stripes('to bottom', ...c), V = (...c) => stripes('to right', ...c);
@@ -241,7 +243,9 @@ document.addEventListener('click', e => {
   const th = e.target.closest('th[data-sort]');
   if (th) { const k = th.dataset.sort; state.sort = { col: k, dir: state.sort.col === k ? -state.sort.dir : 1 }; renderList(); return; }
   if (e.target.id === 'f-complete') { state.complete = !state.complete; renderList(); return; }
-  if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.terms = []; state.complete = false; $('q').value = state.q = ''; renderList(); return; }
+  if (e.target.id === 'f-clear') { resetFilters(); return; }
+  // the "Recipes" title in the top bar always goes back to a fresh list: no filters, no search, top of the page
+  if (e.target.closest('.top .brand')) { resetFilters(); window.scrollTo(0, 0); return; }
   const li = e.target.closest('ul.ing li');
   if (li && !e.target.closest('a')) { li.classList.toggle('done'); return; }
   if (e.target.id === 'copy-list') {

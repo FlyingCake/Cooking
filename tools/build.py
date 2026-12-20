@@ -221,7 +221,11 @@ def main():
     for r in recipes: r['updated'] = dates.get(r['slug'], '')  # stored for the admin view, not shown to visitors
     everything = recipes
     recipes = [r for r in recipes if r.get('status', 'active') != 'inactive']  # inactive recipes are not on the site
-    link_bases(recipes)
+    link_bases(everything)  # inactive recipes get their links too (admins still open them)
+    active = {r['slug'] for r in recipes}
+    for r in everything:  # visitors only see "Used in" entries for active recipes
+        if r.get('used_in'): r['used_in'] = [s for s in r['used_in'] if s in active] or None
+        if r.get('used_in') is None: r.pop('used_in', None)
     # inactive recipes are included (marked `status: inactive`) so the admin editor can list and reactivate them; visitors never see them
     out = sorted(recipes + [r for r in everything if r.get('status') == 'inactive'], key=lambda r: r['title'].lower())
     with open(os.path.join(dist, 'recipes.json'), 'w', encoding='utf-8') as fh:

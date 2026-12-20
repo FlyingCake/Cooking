@@ -51,7 +51,7 @@ format: legacy
 - Ras El Hanout
 - Salt & Black Pepper
 - Olive Oil
-- Water
+- Water (Optinal)(If Needed)
 - Dried Apricots (Optional)
 
 ### Optional

@@ -39,4 +39,7 @@ format: legacy
 ## Sources
 
 - [Easy Thai Peanut Sauce](http://shesimmers.com/2009/03/how-to-make-thai-peanut-sauce-my-moms.html)
-- Alternative recipe: [Peanut Sauce, Ricardo](https://www.ricardocuisine.com/en/recipes/7000-peanut-sauce)
+
+### Alternative Recipe
+
+- [Peanut Sauce, Ricardo](https://www.ricardocuisine.com/en/recipes/7000-peanut-sauce)

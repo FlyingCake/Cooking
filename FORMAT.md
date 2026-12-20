@@ -125,6 +125,7 @@ The Protein filter and column are built from the red lines: every alternative on
 
 - Notes: personal tips, what to change next time, serving ideas. Bulleted.
 - Sources: links to the videos or articles the recipe came from.
+  Another version worth trying goes under its own `### Alternative Recipe` subheading at the end of Sources.
 - Optional extra sections: `## Related Recipes` (other recipes in the collection to serve with it), `## Pictures`.
 - Link to another recipe in the collection with its file name: `[Oi Muchim (오이무침)](cucumber-salad.md)`.
 

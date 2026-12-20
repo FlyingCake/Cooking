@@ -49,6 +49,8 @@ format: legacy
 7. Spoon the hot gumbo filling into the buns.
 8. Bake at 350°F (175°C) for 10 minutes or so.
 
-## Alternative Recipe
+## Sources
+
+### Alternative Recipe
 
 - [Petits pains farcis au bœuf (pains gombos), Ricardo](https://www.ricardocuisine.com/recettes/9571-petits-pains-farcis-au-boeuf-pains-gombos)

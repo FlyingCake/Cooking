@@ -36,11 +36,6 @@ format: legacy
 
 1. Mix everything in a saucepan and briefly cook.
 
-## Related Recipes
-
-- [Spring Roll (ปอเปี๊ยะ)](spring-roll.md)
-- [Thai Peanut Stir-Fry](thai-peanut-stir-fry.md)
-
 ## Sources
 
 - [Easy Thai Peanut Sauce](http://shesimmers.com/2009/03/how-to-make-thai-peanut-sauce-my-moms.html)

@@ -21,10 +21,9 @@ const FACETS = {
   meat: r => r.proteins || [],  // from the red ingredient lines
 };
 const state = { q: '', sel: {region: [], country: [], style: [], type: [], tags: [], meat: []}, highlight: false, terms: [] };
-try { const saved = JSON.parse(localStorage.getItem('recipe-filters-v2') || '{}'); Object.assign(state, saved, { q: '', sel: { ...state.sel, ...(saved.sel || {}) } }); delete state.sel.ethnicity_group; delete state.sel.methods; state.sel.country = state.sel.country.slice(-1); if (!Array.isArray(state.terms)) state.terms = []; } catch (e) {}
+try { localStorage.removeItem('recipe-filters-v2'); } catch (e) {}  // filters always start fresh on page load
 const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'highlight'];
 if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
-const save = () => { try { localStorage.setItem('recipe-filters-v2', JSON.stringify({ sel: state.sel, highlight: state.highlight, terms: state.terms, sort: state.sort })); } catch (e) {} };
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
   ['native', 'Original', r => r.native || ''],
@@ -217,7 +216,7 @@ function route() {
 
 document.addEventListener('click', e => {
   const term = e.target.closest('[data-term]');
-  if (term) { state.terms = state.terms.filter(t => t !== term.dataset.term); save(); renderList(); return; }
+  if (term) { state.terms = state.terms.filter(t => t !== term.dataset.term); renderList(); return; }
   const chip = e.target.closest('[data-f]');
   if (chip) {
     const list = state.sel[chip.dataset.f], v = chip.dataset.v, i = list.indexOf(v);
@@ -227,12 +226,12 @@ document.addEventListener('click', e => {
     const sel = state.sel;
     if (sel.region.length) sel.country = sel.country.filter(c => sel.region.includes(regionOfCountry[c]));
     sel.style = sel.country.length ? sel.style.filter(st => recipes.some(r => r.style === st && sel.country.includes(r.country))) : [];
-    save(); renderList(); return;
+    renderList(); return;
   }
   const th = e.target.closest('th[data-sort]');
-  if (th) { const k = th.dataset.sort; state.sort = { col: k, dir: state.sort.col === k ? -state.sort.dir : 1 }; save(); renderList(); return; }
-  if (e.target.id === 'f-highlight') { state.highlight = !state.highlight; save(); renderList(); return; }
-  if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.terms = []; state.highlight = false; $('q').value = state.q = ''; save(); renderList(); return; }
+  if (th) { const k = th.dataset.sort; state.sort = { col: k, dir: state.sort.col === k ? -state.sort.dir : 1 }; renderList(); return; }
+  if (e.target.id === 'f-highlight') { state.highlight = !state.highlight; renderList(); return; }
+  if (e.target.id === 'f-clear') { for (const f in state.sel) state.sel[f] = []; state.terms = []; state.highlight = false; $('q').value = state.q = ''; renderList(); return; }
   const li = e.target.closest('ul.ing li');
   if (li && !e.target.closest('a')) { li.classList.toggle('done'); return; }
   if (e.target.id === 'copy-list') {
@@ -288,13 +287,13 @@ function pickSugg(s) {
   closeSugg();
   // start from a clean slate so the picked item is always shown
   for (const f in state.sel) state.sel[f] = []; state.highlight = false; $('q').value = state.q = '';
-  if (s.act.slug) { save(); renderList(); location.hash = s.act.slug; return; }
+  if (s.act.slug) { renderList(); location.hash = s.act.slug; return; }
   if (s.act.facet) {
     state.sel[s.act.facet] = [s.act.v];
     if (s.act.facet === 'style') { const r = recipes.find(r => r.style === s.act.v); if (r) state.sel.country = [r.country]; }
   }
   if (s.act.q && !state.terms.includes(s.act.q)) state.terms.push(s.act.q);  // shown as a removable tag in the Search row
-  save(); if (location.hash) location.hash = ''; renderList();
+  if (location.hash) location.hash = ''; renderList();
 }
 $('q').addEventListener('keydown', e => {
   if ($('sugg').hidden) return;

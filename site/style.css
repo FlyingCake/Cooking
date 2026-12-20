@@ -204,7 +204,7 @@ table.dt td .flag{margin-right:6px}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 .btn.ghost{background:none}.btn.small{min-height:30px;padding:3px 10px;font-size:12px}
 .btn:disabled{opacity:.5;cursor:default}
-.ed-bar{margin:0 0 10px}.ed-inactive{font-size:13px;color:var(--protein);margin-left:8px}
+.ed-bar{margin:0 0 10px}.ed-inactive{font-size:13px;color:var(--protein);margin-left:8px}.ed-date{font-size:13px;color:#5a6b85;margin-left:8px}
 tr.inactive td{opacity:.5}
 .ed{max-width:980px;padding-bottom:120px}
 .ed h1{font-size:clamp(28px,4vw,40px);font-weight:800;margin:6px 0 14px}

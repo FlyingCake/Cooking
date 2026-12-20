@@ -5,7 +5,7 @@ Usage: python tools/build.py
 """
 import os, re, json, glob, shutil
 import yaml, csv, html
-import sys
+import sys, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from taxonomy import COUNTRY_REGION
 
@@ -151,12 +151,26 @@ def link_bases(recipes):
                     if s['name'] == 'Ingredients' and i.get('link'):
                         i['t'] = re.sub(r'\[([^\]]+)\]\([a-z0-9-]+\.md\)', r'\1', i['t'])
 
+def last_modified():
+    """Date (YYYY-MM-DD) of the newest commit that touched each recipe file; for a file changed once, its creation date."""
+    try:
+        log = subprocess.run(['git', 'log', '--format=@%cs', '--name-only', '--', 'recipes/*.md'], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    except Exception:
+        return {}
+    dates, day = {}, None
+    for line in log.splitlines():
+        if line.startswith('@'): day = line[1:]
+        elif line.strip(): dates.setdefault(os.path.basename(line.strip())[:-3], day)
+    return dates
+
 def main():
     dist = os.path.join(ROOT, 'dist')
     shutil.rmtree(dist, ignore_errors=True)
     os.makedirs(dist)
     recipes = [parse(p) for p in sorted(glob.glob(os.path.join(ROOT, 'recipes', '*.md')))]
     recipes.sort(key=lambda r: r['title'].lower())
+    dates = last_modified()
+    for r in recipes: r['updated'] = dates.get(r['slug'], '')  # stored for the admin view, not shown to visitors
     everything = recipes
     recipes = [r for r in recipes if r.get('status', 'active') != 'inactive']  # inactive recipes are not on the site
     link_bases(recipes)

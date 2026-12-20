@@ -188,7 +188,7 @@ let ed = null;  // { slug, isNew, meta, sections, raw }
 function afterRecipe(r) {
   if (!token()) return;
   const h = document.querySelector('#recipe .rhead h1'); if (!h || document.getElementById('ed-open')) return;
-  h.insertAdjacentHTML('afterend', `<p class="ed-bar"><button class="btn primary" id="ed-open" data-slug="${esc(r.slug)}">Edit recipe</button>${r.status === 'inactive' ? ' <span class="ed-inactive">Inactive: hidden from visitors</span>' : ''}</p>`);
+  h.insertAdjacentHTML('afterend', `<p class="ed-bar"><button class="btn primary" id="ed-open" data-slug="${esc(r.slug)}">Edit recipe</button>${r.updated ? ` <span class="ed-date">Last modified ${esc(r.updated)}</span>` : ''}${r.status === 'inactive' ? ' <span class="ed-inactive">Inactive: hidden from visitors</span>' : ''}</p>`);
 }
 async function openEditor(slug) {
   const m = $('recipe'); m.innerHTML = '<p class="ed-msg">Loading the recipe file…</p>';

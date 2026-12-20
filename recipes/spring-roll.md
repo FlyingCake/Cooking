@@ -35,7 +35,11 @@ format: legacy
 
 ## Instructions
 
-1. Poach the shrimp for 1–2 minutes until pink, then halve them lengthwise so they lie flat.
-2. Cook and strain the vermicelli, then rinse it under cold water so it doesn't clump.
+1. Cook and strain the vermicelli.
+2. If your shrimps are raw, poach for 1–2 minutes until pink, then halve them lengthwise so they lie flat.
 3. Briefly dip the roll wrapper in warm water.
 4. Assemble the spring roll.
+
+## Notes
+
+- Vermicelli: rinse under cold water after straining so it doesn't clump.

@@ -20,8 +20,9 @@ async function gh(path, opts = {}) {
   return res.status === 204 ? null : res.json();
 }
 const b64decode = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, '')), c => c.charCodeAt(0)));
+let lastSha = null;  // our latest commit: read from it so quick successive saves never see a stale file
 async function readFile(path) {
-  const f = await gh(`/repos/${REPO}/contents/${path.split('/').map(encodeURIComponent).join('/')}?ref=${BRANCH}`);
+  const f = await gh(`/repos/${REPO}/contents/${path.split('/').map(encodeURIComponent).join('/')}?ref=${lastSha || BRANCH}`);
   return b64decode(f.content);
 }
 const fileExists = path => gh(`/repos/${REPO}/contents/${path}?ref=${BRANCH}`).then(() => true, e => (/404/.test(e.message) ? false : Promise.reject(e)));
@@ -33,6 +34,7 @@ async function commitFiles(files, message) {
     tree: files.map(f => ({ path: f.path, mode: '100644', type: 'blob', content: f.content })) }) });
   const commit = await gh(`/repos/${REPO}/git/commits`, { method: 'POST', body: JSON.stringify({ message, tree: tree.sha, parents: [head.sha] }) });
   await gh(`/repos/${REPO}/git/refs/heads/${BRANCH}`, { method: 'PATCH', body: JSON.stringify({ sha: commit.sha }) });
+  lastSha = commit.sha;
   return commit.sha;
 }
 // follow the site rebuild for a commit and report it in the admin bar
@@ -154,7 +156,7 @@ function bar() {
   b.innerHTML = `<strong>Admin</strong><button class="btn" data-a="new">New recipe</button>
     <button class="btn" data-a="table" aria-pressed="${!!RCAdmin.editingTable}">${RCAdmin.editingTable ? 'Stop editing table' : 'Edit table'}</button>
     <button class="btn" data-a="lock">Lock</button><span id="admin-status" class="admin-status" role="status"></span>`;
-  document.body.appendChild(b);
+  document.body.appendChild(b); document.body.classList.add('is-admin');
 }
 function unlockPanel() {
   const m = $('recipe');
@@ -189,6 +191,23 @@ function afterRecipe(r) {
   if (!token()) return;
   const h = document.querySelector('#recipe .rhead h1'); if (!h || document.getElementById('ed-open')) return;
   h.insertAdjacentHTML('afterend', `<p class="ed-bar"><button class="btn primary" id="ed-open" data-slug="${esc(r.slug)}">Edit recipe</button>${r.updated ? ` <span class="ed-date">Last modified ${esc(r.updated)}</span>` : ''}${r.status === 'inactive' ? ' <span class="ed-inactive">Inactive: hidden from visitors</span>' : ''}</p>`);
+  // admin-only Complete / Incomplete tag beside the method tags
+  const chip = `<span class="ed-complete ${r.complete ? 'yes' : 'no'}">${r.complete ? 'Complete' : 'Incomplete'}</span>`;
+  const tags = document.querySelector('#recipe .rhead .tags');
+  if (tags) tags.insertAdjacentHTML('beforeend', chip); else document.querySelector('#recipe .ed-bar').insertAdjacentHTML('afterend', `<div class="tags">${chip}</div>`);
+}
+// click the Complete cell in the table (admin only) to flip Yes/No; each flip is saved as its own commit, one after another
+let saving = Promise.resolve();
+function toggleComplete(slug) {
+  const r = RC.allRecipes.find(x => x.slug === slug); if (!r) return;
+  const val = !r.complete; r.complete = val; r._h = RC.haystack(r); RC.renderList();
+  status(`Saving ${r.title}…`);
+  saving = saving.then(async () => {
+    const { fm, body } = splitFile(await readFile(`recipes/${slug}.md`));
+    const sha = await commitFiles([{ path: `recipes/${slug}.md`, content: `---\n${setMeta(fm, 'complete', val)}\n---\n${body}` }],
+      `Mark ${r.title} as ${val ? 'complete' : 'incomplete'} (from the site)`);
+    watchDeploy(sha);
+  }).catch(e => { r.complete = !val; RC.renderList(); status(`Not saved (${r.title}): ${e.message}`, 'err'); });
 }
 async function openEditor(slug) {
   const m = $('recipe'); m.innerHTML = '<p class="ed-msg">Loading the recipe file…</p>';
@@ -390,6 +409,7 @@ document.addEventListener('click', e => {
   if (e.target.id === 'admin-open') { e.preventDefault(); location.hash = '#admin'; return; }
   if (e.target.id === 'admin-unlock') { unlock(); return; }
   if (e.target.id === 'ed-open') { location.hash = '#edit/' + e.target.dataset.slug; return; }
+  const cc = e.target.closest('td[data-complete]'); if (cc && token()) { toggleComplete(cc.dataset.complete); return; }
   const b = e.target.closest('[data-a]'); if (!b) return;
   const a = b.dataset.a;
   if (a === 'lock') { localStorage.removeItem(TOKEN_KEY); location.reload(); }

@@ -242,3 +242,5 @@ tr.inactive td{opacity:.5}
 table.te td{padding:3px 4px;vertical-align:middle}table.te td.ro{color:var(--soft);white-space:nowrap}
 table.te input,table.te select{min-height:32px;padding:4px 6px;font-size:13px}
 table.te tr.dirty td{background:light-dark(#fff7d6,#2b2614)}
+.is-admin table.dt td[data-complete]{cursor:pointer;user-select:none}.is-admin table.dt td[data-complete]:hover{background:#e6eefb;text-decoration:underline}
+.tags span.ed-complete{color:#fff}.tags span.ed-complete.yes{background:#2e8b3e;border-color:#2e8b3e}.tags span.ed-complete.no{background:#c0392b;border-color:#c0392b}

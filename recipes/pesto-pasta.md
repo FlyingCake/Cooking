@@ -8,6 +8,8 @@ country: Italy
 style: Ligurian
 methods:
 - Stovetop
+tags:
+- Pasta
 type: Dish
 meat: Chicken
 cut: Thigh / Breast

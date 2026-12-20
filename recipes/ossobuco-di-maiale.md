@@ -8,6 +8,8 @@ country: Italy
 style: Lombardy
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Pork
 cut: Pork Shank

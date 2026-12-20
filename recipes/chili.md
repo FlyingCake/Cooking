@@ -9,6 +9,8 @@ style: Tex-Mex
 influences: [Mexico]
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Beef
 cut: Ground Beef

@@ -7,6 +7,8 @@ country: United States
 influences: [Mexico]
 methods:
 - No-Cook
+tags:
+- Rice Dish
 type: Dish
 meat: Beef
 highlight: false

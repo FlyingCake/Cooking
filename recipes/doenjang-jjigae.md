@@ -7,6 +7,8 @@ region: East Asian
 country: South Korea
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Tofu
 highlight: false

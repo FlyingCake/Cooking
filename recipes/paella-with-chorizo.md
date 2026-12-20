@@ -8,6 +8,8 @@ country: Spain
 style: Valencian
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Pork
 alternative: Chicken

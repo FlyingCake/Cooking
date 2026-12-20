@@ -7,6 +7,8 @@ region: East Asian
 country: China
 methods:
 - Slow Cooker
+tags:
+- Stew
 type: Dish
 meat: Chicken
 cut: Chicken Leg

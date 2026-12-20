@@ -8,6 +8,8 @@ country: Hungary
 methods:
 - Stovetop
 - Oven
+tags:
+- Stew
 type: Dish
 meat: Chicken
 cut: Thigh

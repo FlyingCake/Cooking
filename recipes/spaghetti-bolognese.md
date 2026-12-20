@@ -8,6 +8,8 @@ country: Italy
 style: Emilian
 methods:
 - Stovetop
+tags:
+- Pasta
 type: Dish
 meat: Beef
 cut: Ground Beef

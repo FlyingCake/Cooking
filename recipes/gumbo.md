@@ -9,6 +9,8 @@ style: Cajun
 methods:
 - Stovetop
 - Oven
+tags:
+- Stew
 type: Dish
 meat: Multi
 cut: Sausage / Chicken

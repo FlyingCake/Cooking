@@ -9,6 +9,8 @@ style: Languedoc
 methods:
 - Stovetop
 - Oven
+tags:
+- Stew
 type: Dish
 meat: Duck
 cut: Any

@@ -7,6 +7,8 @@ region: European
 country: Spain
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Pork
 cut: Sausage

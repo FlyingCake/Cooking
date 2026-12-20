@@ -7,6 +7,8 @@ country: Puerto Rico
 servings: 4-6
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Pork
 cut: Ham / Bacon

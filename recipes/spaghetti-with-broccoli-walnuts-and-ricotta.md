@@ -6,6 +6,8 @@ region: European
 country: Italy
 methods:
 - Stovetop
+tags:
+- Pasta
 type: Dish
 alternative: Chicken
 cut: Any

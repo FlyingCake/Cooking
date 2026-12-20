@@ -9,6 +9,8 @@ style: Burgundy
 methods:
 - Stovetop
 - Oven
+tags:
+- Stew
 type: Dish
 meat: Beef
 cut: Beef Cubes

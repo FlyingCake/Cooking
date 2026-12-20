@@ -7,6 +7,8 @@ region: East Asian
 country: Japan
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Beef
 highlight: false

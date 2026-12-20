@@ -8,6 +8,8 @@ style: Québécois
 influences: [Italy]
 methods:
 - Stovetop
+tags:
+- Pasta
 type: Dish
 highlight: false
 format: legacy

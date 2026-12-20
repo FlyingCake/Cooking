@@ -8,6 +8,8 @@ country: Italy
 style: Lombardy
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Side
 highlight: true
 format: legacy

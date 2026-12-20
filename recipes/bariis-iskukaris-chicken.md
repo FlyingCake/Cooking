@@ -9,6 +9,8 @@ country: Somalia
 methods:
 - Stovetop
 - Oven
+tags:
+- Rice Dish
 type: Dish
 meat: Chicken
 cut: Any

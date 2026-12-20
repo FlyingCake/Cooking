@@ -7,6 +7,8 @@ region: Caribbean
 country: Puerto Rico
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Side
 meat: Pork
 cut: Bacon

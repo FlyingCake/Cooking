@@ -7,6 +7,8 @@ region: Southeast Asian
 country: Philippines
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Pork
 highlight: true

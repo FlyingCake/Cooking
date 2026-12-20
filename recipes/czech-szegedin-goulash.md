@@ -8,6 +8,8 @@ influences: [Hungary]
 servings: 6-8
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Pork
 highlight: false

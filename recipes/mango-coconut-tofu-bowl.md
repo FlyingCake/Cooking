@@ -6,6 +6,8 @@ region: North American
 country: United States
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Tofu
 highlight: false

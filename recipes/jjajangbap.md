@@ -8,6 +8,8 @@ country: South Korea
 influences: [China]
 methods:
 - Stovetop
+tags:
+- Rice Dish
 type: Dish
 meat: Pork
 cut: Pork Belly

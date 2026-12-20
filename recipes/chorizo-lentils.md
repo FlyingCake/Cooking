@@ -8,6 +8,8 @@ country: Spain
 methods:
 - Stovetop
 - Oven
+tags:
+- Stew
 type: Dish
 meat: Pork
 cut: Sausage

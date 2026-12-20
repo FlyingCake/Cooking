@@ -8,6 +8,8 @@ country: Italy
 style: Lombardy
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Veal
 cut: Veal Shank

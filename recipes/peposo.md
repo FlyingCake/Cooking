@@ -11,6 +11,8 @@ style: Tuscan
 methods:
 - Stovetop
 - Oven
+tags:
+- Stew
 type: Dish
 meat: Beef
 cut: Bottom Blade Roast

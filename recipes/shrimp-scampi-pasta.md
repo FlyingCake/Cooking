@@ -7,6 +7,8 @@ country: United States
 influences: [Italy]
 methods:
 - Stovetop
+tags:
+- Pasta
 type: Dish
 meat: Shrimp
 highlight: false

@@ -8,6 +8,8 @@ country: South Korea
 methods:
 - Stovetop
 - Ttukbaegi
+tags:
+- Stew
 type: Dish
 meat: Pork
 alternative: Chicken

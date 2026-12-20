@@ -8,6 +8,8 @@ country: South Korea
 methods:
 - Stovetop
 - Oven
+tags:
+- Rice Dish
 type: Dish
 meat: Beef
 cut: Any

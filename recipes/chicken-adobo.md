@@ -7,6 +7,8 @@ country: Philippines
 servings: 4-6
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Chicken
 cut: Thigh

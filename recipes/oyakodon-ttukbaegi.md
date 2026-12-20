@@ -5,7 +5,6 @@ variant: Ttukbaegi
 description: Japanese Chicken And Egg Rice Bowl
 region: East Asian
 country: Japan
-influences: [South Korea]
 yield: Single Serving
 methods:
 - Stovetop

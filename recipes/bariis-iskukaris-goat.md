@@ -21,11 +21,10 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Goat (1 kg) / Chicken
-- [carb] Basmati Rice (Sella)(6 Cups)
+- [protein] Goat (1 kg)
+- [carb] Basmati Rice (Sella)(2Cups)
 - [produce] Onions (1-2)
 - [produce] Garlic (4-5)
-- [produce] Banana
 - [produce] Ginger (Optional)
 - Tomato Paste (3 Tablespoons) / 3 Tomatoes (Pureed)
 - Ghee / Vegetable Oil (4 Tablespoons)(Possibly More)
@@ -44,6 +43,8 @@ format: legacy
 
 ### Garnish
 
+- [produce] Banana
+- [produce] Cilantro
 - Basbaas
 - Green Chutney
 

@@ -32,11 +32,11 @@ format: legacy
 - Thai Dark Soy Sauce (1 Tablespoons)
 - Thai Thin Soy Sauce (2 Tablespoons)
 - Thai Sweet Soy Sauce (2 Tablespoons)
-- Thai Oyster Sauce (2 Tablespoons)
+- Thai Oyster Sauce (1 Tablespoons)
 - Fish Sauce (2 Teaspoons)
 - White Vinegar (1 Tablespoon)(Optional)
 - Water (1-2 Tablespoons)
-- Golden Mountain (Optional)(1 Tablespoon)(Replaces 1 Tablespoon Of Oyster Sauce)
+- Golden Mountain (1 Tablespoon)
 
 ### Condiment
 
@@ -74,5 +74,4 @@ format: legacy
 ## Pictures
 
 ![](images/pad-see-ew-1.jpg)
-
 ![](images/pad-see-ew-2.jpg)

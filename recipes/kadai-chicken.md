@@ -91,5 +91,6 @@ format: current
 - Also called chicken karahi.
 - Pat dry the chicken if possible.
 - It doesn’t seem like all variations have bell peppers.
+- Pretty solid overall.
 
 ## Sources

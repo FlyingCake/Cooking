@@ -27,9 +27,9 @@ format: legacy
 - [produce] Cilantro
 - [produce] Parsley
 - [produce] Green Olives (Some)(1 Cup)
-- [produce] Hot Pepper (Optional)
-- [produce] Lemon Slice (Optional)
-- Preserved Lemons (1)(Quartered)(Possibly Remove The Skin)
+- [produce] Hot Peppers (Optional)
+- [produce] Lemon Slices (Optional)
+- Preserved Lemons (1)(Quartered)(Skin & Flesh Seperated)
 - Paprika
 - Turmeric
 - Cumin
@@ -51,7 +51,7 @@ format: legacy
 - Olive Oil
 - Saffron Water (Optional)
 
-### Others
+### Optional
 
 - [produce] Carrots
 - [produce] Potatoes

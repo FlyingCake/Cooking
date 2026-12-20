@@ -60,7 +60,7 @@ format: legacy
 
 ### Saffron Milk
 
-- Milk (1 Cup? / Maybe Less)
+- Milk (1 Cup)
 - Saffron (Pinch)
 
 ### Dahi Chutney (Blend)
@@ -93,7 +93,7 @@ format: legacy
 3. Wash and soak the rice (40 minutes).
 4. Boil water with aromatics.
 5. Cook rice for 4–5 minutes max once it simmers again.
-6. Cook chicken on high to start and stir.
+6. Cook chicken (1 kg) on high to start and stir.
 7. Take out half the chicken to start layering.
 8. Add melted ghee (half).
 9. Add salt.
@@ -102,7 +102,7 @@ format: legacy
 12. Add some onions.
 13. Add cilantro and mint.
 14. Add a third layer of rice
-15. Add onions, cilantro, mint, ghee and saffron milk.
+15. Add onions, cilantro, mint, ghee and saffron milk (1 cup).
 16. Seal with foil and cook.
 17. Cook high for 10 minutes.
 18. Cook lower for 30 minutes.

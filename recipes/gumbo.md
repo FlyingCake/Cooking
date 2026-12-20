@@ -52,7 +52,7 @@ format: legacy
 2. Stir in the flour (½ cup) and whisk constantly for 15–30 minutes until it turns a dark chocolate brown (not burnt!). Patience is key — don’t walk away!
 3. Once the roux is ready, add the onion, bell pepper (1), and celery.
 4. Sauté for 5–7 minutes until soft.
-5. Add garlic and stir for another minute.
+5. Add garlic (4) and stir for another minute.
 6. In a separate pan (or before making the roux), brown the chopped andouille sausage (3+) and chicken pieces. Add them to the pot.
 7. Slowly stir in the chicken stock (6 cups), scraping up the bits from the bottom.
 8. Add bay leaves, paprika (1 teaspoon), cayenne, thyme (1 teaspoon), white pepper, salt, black pepper, and Worcestershire.

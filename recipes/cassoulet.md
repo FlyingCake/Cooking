@@ -60,7 +60,7 @@ status: inactive
 4. Brown the sausages (2) and set aside.
 5. If using raw duck legs, sear them as well (skip if already confit).
 6. In the same pot, cook onion and garlic until soft.
-7. Add tomato paste and cook for 1–2 min.
+7. Add tomato paste (1 tablespoons) and cook for 1–2 min.
 8. Deglaze with white wine (1 cup), scraping up any brown bits.
 9. Return beans and meats to the pot in layers (beans → meat → beans → sausage).
 10. Add herbs, season with salt and pepper, and pour in enough stock to barely cover.

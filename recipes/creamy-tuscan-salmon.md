@@ -40,7 +40,7 @@ format: legacy
 2. Season both sides with salt and pepper.
 3. In olive oil, sear the salmon 3–4 minutes on each side.
 4. Remove salmon.
-5. Add onions, sun-dried tomatoes, cherry tomatoes and garlic (2–6).
+5. Add onions (1–2), sun-dried tomatoes, cherry tomatoes and garlic (2–6).
 6. Add the heavy cream (1 cup), paprika (1–2 teaspoons), Italian seasoning (1–2 teaspoons) and parmesan (½ cup).
 7. Add the spinach (1 cup).
 8. Add the salmon and cook for a few more minutes.

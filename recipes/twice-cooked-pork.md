@@ -50,8 +50,8 @@ format: legacy
 1. Boil pork in water, Shaoxing wine, green onion, ginger and sichuan peppercorns (simmer for 20–30 mins).
 2. Slice the pork in thin slices once cooled.
 3. Fry the pork and set aside (possibly without oil).
-4. Add doubanjiang, then ginger, garlic and green onions.
-5. Add douchi.
+4. Add doubanjiang (1–2 tablespoons), then ginger, garlic and green onions.
+5. Add douchi (1 teaspoon).
 6. Return the pork.
 7. Add the peppers
 8. Add sugar (1–2 teaspoons), Shaoxing wine (splash) and light soy sauce (1 tablespoon).

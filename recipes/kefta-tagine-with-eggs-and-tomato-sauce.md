@@ -53,7 +53,7 @@ format: legacy
 
 1. In a bowl, mix ground meat with the ingredients from the Marinade / Meatball Mixture section until well combined.
 2. Form the mixture into small meatballs, about 1 inch in diameter.
-3. Heat olive oil in a large skillet or tagine pot over medium heat.
+3. Heat olive oil (2 tablespoons) in a large skillet or tagine pot over medium heat.
 4. Brown the meatballs lightly on all sides (they don’t need to be fully cooked). Remove and set aside.
 5. In the same pan, add crushed tomatoes (1 can), tomato paste (1 tablespoon), and water. Stir and simmer for 5 minutes.
 6. Gently return the meatballs to the sauce. Cover and cook on low heat for 15–20 minutes, until meatballs are cooked through and sauce thickens.

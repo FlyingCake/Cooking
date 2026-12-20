@@ -74,11 +74,11 @@ format: legacy
 1. Cook the noodles (600 g).
 2. Cook the meat in oil and remove.
 3. Sauté the garlic and onions.
-4. Add carrots and cabbage.
+4. Add carrots (1–2) and cabbage.
 5. Return meat to the pan.
 6. Add udon noodles.
 7. Pour in the sauce.
-8. Add green onions.
+8. Add green onions (2).
 
 ## Notes
 

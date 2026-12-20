@@ -85,7 +85,7 @@ format: legacy
 1. In the oven, bake (char) the rice paste ingredients with oil (except ginger) then blend.
 2. In a sauce pot, boil, then simmer to reduce.
 3. In the main pan, add oil, red onion, garlic and salt and brown..
-4. Add Tomato paste.
+4. Add tomato paste (170 g).
 5. Add salt (1 ¾ teaspoons)
 6. Add the salt, thyme, curry powder, chicken bouillon (4 blocs) and paprika.
 7. Add the rice paste.

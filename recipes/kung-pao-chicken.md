@@ -51,7 +51,7 @@ format: legacy
 1. Mix the chicken (500 g) with the marinade and let it rest for 15 minutes.
 2. In a small bowl, mix the sauce ingredients and set aside.
 3. Heat oil in a wok over medium-high heat. Add Sichuan peppercorns (1 teaspoon) and dried chilies, stir-fry until fragrant (10–15 seconds, do not burn).
-4. Add garlic and ginger, then immediately add the marinated chicken. Stir-fry until the chicken is mostly cooked through.
+4. Add garlic (4) and ginger, then immediately add the marinated chicken. Stir-fry until the chicken is mostly cooked through.
 5. Add the green onions (2) and peanuts, stir well.
 6. Pour in the sauce, toss quickly and cook for another 1–2 minutes until the sauce thickens and glazes the chicken.
 7. Serve immediately with steamed white rice.

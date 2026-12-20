@@ -50,7 +50,7 @@ format: current
 - Cinnamon Stick (1)
 - Cardamom Pods (5) / Ground Cardamom (½ Teaspoon)
 - Water (1 Cup)(As Needed)
-- Salt (½ Teaspoon Maybe)(To Taste)
+- Salt (½ Teaspoon)(To Taste)
 
 ### Finish
 

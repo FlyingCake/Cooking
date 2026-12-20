@@ -33,7 +33,7 @@ format: legacy
 
 1. Cut the potatoes (700 g) into small cubes.
 2. In a large skillet over medium-high heat, add vegetable oil and potatoes.
-3. Add paprika, salt, and pepper.
+3. Add paprika (1 teaspoon), salt, and pepper.
 4. Cook for 12–15 minutes, until the potatoes are golden and almost fully cooked.
 5. Remove the potatoes from the skillet and set aside.
 6. Cut the Polish garlic sausage (500 g) into thick slices.

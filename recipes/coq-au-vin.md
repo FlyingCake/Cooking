@@ -38,7 +38,7 @@ format: legacy
 
 ### Marinade
 
-- [protein] Chicken (Thighs & Drumsticks)(4/4)
+- [protein] Chicken (Thighs & Drumsticks)(4 Each)
 - [produce] Thyme (Fresh)
 - [produce] Onions (Pearl or Pickling)(Chunks)
 - Pinot Noir (3 Cups)
@@ -57,16 +57,16 @@ format: legacy
 ## Instructions
 
 1. Use bone-in, skin-on chicken thighs and drumsticks (or a whole chicken cut into parts).
-2. Marinate chicken in red wine (Pinot Noir or any medium-bodied red), thyme, bay leaves, and onions for 12–24 hours in a glass or ceramic bowl.
+2. Marinate chicken (4 each) in red wine (Pinot Noir or any medium-bodied red), thyme, bay leaves, and onions for 12–24 hours in a glass or ceramic bowl.
 3. Strain and reduce the red wine by half over medium heat.
 4. Separate chicken from marinade, pat it dry with paper towels for better browning.
 5. Sear chicken in a heavy pot until dark golden on both sides. Set aside.
 6. In the same pot, cook thick-cut bacon (lardons) until golden. Remove and set aside.
 7. Sauté mushrooms in bacon fat until lightly golden. Remove and set aside.
 8. Sauté onions in remaining fat until golden patches form.
-9. Add butter, then garlic (3); cook for 1 minute until fragrant.
+9. Add butter (4 tablespoons), then garlic (3); cook for 1 minute until fragrant.
 10. Stir in tomato paste (2 tablespoons) and cook for 2 minutes to mellow and concentrate flavour.
-11. Add flour and cook for another 2 minutes to eliminate raw flour taste.
+11. Add flour (7 tablespoons) and cook for another 2 minutes to eliminate raw flour taste.
 12. Gradually pour in beef stock while stirring to prevent lumps.
 13. Add the reduced wine, chicken, mushrooms, bacon, and reserved herbs to the pot.
 14. Stir well and bring to a simmer.

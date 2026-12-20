@@ -33,9 +33,9 @@ format: legacy
 
 1. Press the tofu for 15–20 minutes to remove excess water, then cut into bite-sized cubes.
 2. Toss the tofu cubes in cornstarch (3 tablespoons) until evenly coated.
-3. Heat neutral oil in a skillet over medium-high heat. Pan-fry the tofu until all sides are golden and crispy, about 6–8 minutes. Remove and drain on paper towel.
+3. Heat neutral oil (3 tablespoons) in a skillet over medium-high heat. Pan-fry the tofu until all sides are golden and crispy, about 6–8 minutes. Remove and drain on paper towel.
 4. In a clean pan or wok, add the chili oil (2 tablespoons) and soy sauce (1 tablespoon). Toss in the crispy tofu until coated.
-5. Add peanuts, scallions, and sesame seeds (1 teaspoon). Stir quickly and remove from heat.
+5. Add peanuts (¼ cup), scallions, and sesame seeds (1 teaspoon). Stir quickly and remove from heat.
 6. Taste and adjust salt if needed. Serve warm as a snack or side.
 
 ## Notes

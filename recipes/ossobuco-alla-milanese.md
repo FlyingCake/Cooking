@@ -51,8 +51,8 @@ format: legacy
 
 1. Season the pork shanks (4–6) with salt and pepper.
 2. Cover them in flour.
-3. Heat olive oil and brown the shanks and remove.
-4. Add onion, carrot (2 medium), celery and garlic.
+3. Heat olive oil (3 tablespoons) and brown the shanks and remove.
+4. Add onion (1 large), carrot (2 medium), celery and garlic.
 5. Stir in tomato paste (if using).
 6. Deglaze the pot with white wine (1 cup) and let it reduce by half.
 7. Return the pork shanks to the pot.

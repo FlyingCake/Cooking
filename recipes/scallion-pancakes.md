@@ -18,7 +18,7 @@ format: legacy
 ### Dough
 
 - [produce] Green Onions (7)
-- Flour (2.5 Cups)
+- Flour (2½ Cups)
 - Water (1 Cup)
 - Salt (1 Teaspoon)
 - Vegetable Oil (Splash)
@@ -26,8 +26,8 @@ format: legacy
 ### Scallion Oil Paste
 
 - [produce] Green Onions (7)
-- Flour (0.5 Cups)
-- Vegetable Oil (0.5 Cups)
+- Flour (½ Cup)
+- Vegetable Oil (½ Cup)
 - White Pepper (Large Pinch)
 
 ### Dipping Sauce - Spicy (1)

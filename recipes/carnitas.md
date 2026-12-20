@@ -48,7 +48,7 @@ format: legacy
 ## Instructions
 
 1. Place the seasoned pork chunks into the slow cooker.
-2. Add garlic, onion, bay leaves (3), orange juice, rinds, lime juice, jalapeño (1).
+2. Add garlic (6–8), onion, bay leaves (3), orange juice, rinds, lime juice, jalapeño (1).
 3. Pour in water or stock.
 4. Cook on low for 8–10 hours or high for 5–6 hours until pork is fall-apart tender.
 5. Remove pork from the liquid, discard bay leaves and orange rinds

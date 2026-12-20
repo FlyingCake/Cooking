@@ -79,7 +79,7 @@ format: legacy
 ### - Broth
 
 9. Bring 4 cups chicken stock to a gentle simmer.
-10. Add garlic, ginger, sesame oil (½ teaspoon) and simmer for 10 minutes.
+10. Add garlic (2), ginger, sesame oil (½ teaspoon) and simmer for 10 minutes.
 
 ### - Noodles
 

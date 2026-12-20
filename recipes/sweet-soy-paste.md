@@ -29,7 +29,7 @@ format: legacy
 2. In a separate bowl, mix the starch with the remaining 1/4 Cup of water to form a slurry.
 3. Once the soy mixture begins to bubble, slowly pour in the slurry while stirring constantly.
 4. Keep stirring gently as the sauce thickens, about 2–3 minutes.
-5. Add rice vinegar, white pepper (⅛ teaspoon) and sesame oil (1 teaspoon) if using. Stir and taste — adjust sweetness or saltiness to your preference.
+5. Add rice vinegar (1 teaspoon), white pepper (⅛ teaspoon) and sesame oil (1 teaspoon) if using. Stir and taste — adjust sweetness or saltiness to your preference.
 6. Once thick and glossy (like maple syrup), remove from heat. Let cool.
 7. Store in a clean jar in the refrigerator for up to 2 weeks.
 

@@ -25,7 +25,7 @@ format: legacy
 ### Chicken & Chicken Broth
 
 - [protein] Chicken (Preferably Whole In Pieces With Bones)(Can Use Anything)
-- [produce] Garlic (1 Whole Thing)
+- [produce] Garlic (1 Head)
 - [produce] Ginger (Slices)
 - [produce] Pandan Leaves
 - Salt (1 Tablespoon)

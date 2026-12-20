@@ -17,6 +17,7 @@ cut: Any
 highlight: false
 photo: cassoulet-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

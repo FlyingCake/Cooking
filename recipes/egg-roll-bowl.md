@@ -16,6 +16,7 @@ cut: Ground Pork
 highlight: false
 photo: egg-roll-bowl-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

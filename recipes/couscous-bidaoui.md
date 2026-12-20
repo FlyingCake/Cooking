@@ -15,6 +15,7 @@ cut: Any
 highlight: false
 photo: couscous-bidaoui-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

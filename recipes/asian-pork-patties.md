@@ -13,6 +13,7 @@ cut: Ground Pork
 highlight: false
 photo: asian-pork-patties-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

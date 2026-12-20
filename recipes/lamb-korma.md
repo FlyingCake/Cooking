@@ -16,6 +16,7 @@ cut: Lamb Leg
 highlight: false
 photo: lamb-korma-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

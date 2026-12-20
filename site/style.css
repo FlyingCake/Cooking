@@ -59,7 +59,7 @@ table.dt tr:hover td{background:var(--chip)}
 #home.wide .tablewrap{width:100%}
 #home.wide table.dt{width:100%}
 table.dt td a{font-weight:600;text-decoration:none;color:var(--accent)}
-table.dt .yes{font-weight:700;color:#2e8b3e}
+table.dt .yes{font-weight:700;color:light-dark(#2e8b3e,#6fd07f)}
 .empty{padding:40px 0;color:var(--soft)}
 
 /* recipe page */
@@ -242,9 +242,9 @@ tr.inactive td{opacity:.5}
 table.te td{padding:3px 4px;vertical-align:middle}table.te td.ro{color:var(--soft);white-space:nowrap}
 table.te input,table.te select{min-height:32px;padding:4px 6px;font-size:13px}
 table.te tr.dirty td{background:light-dark(#fff7d6,#2b2614)}
-.is-admin table.dt td[data-complete]{cursor:pointer;user-select:none}.is-admin table.dt td[data-complete]:hover{background:#e6eefb;text-decoration:underline}
+.is-admin table.dt td[data-complete]{cursor:pointer;user-select:none}.is-admin table.dt td[data-complete]:hover{background:var(--chip);text-decoration:underline}
 .tags span.ed-complete{color:#fff}.tags span.ed-complete.yes{background:#2e8b3e;border-color:#2e8b3e}.tags span.ed-complete.no{background:#c0392b;border-color:#c0392b}
 .tags span.ed-complete{cursor:pointer;user-select:none}.tags span.ed-complete:hover{filter:brightness(1.12)}
 .todo-ed{max-width:640px;margin:8px 0}.todo-row{display:flex;gap:8px;align-items:center;margin:0 0 6px}
-.todo-in{flex:1;font:inherit;padding:7px 10px;border:1.5px solid transparent;border-radius:8px;background:#f2f6fc}
-.todo-in:hover{border-color:#c9d8ee}.todo-in:focus{outline:none;border-color:var(--accent);background:#fff}.todo-row.add .todo-in{background:#fff;border-color:#c9d8ee}
+.todo-in{flex:1;font:inherit;padding:7px 10px;border:1.5px solid transparent;border-radius:8px;background:var(--chip);color:var(--ink)}.todo-in::placeholder{color:var(--soft)}
+.todo-in:hover{border-color:var(--line)}.todo-in:focus{outline:none;border-color:var(--accent);background:var(--bg)}.todo-row.add .todo-in{background:var(--bg);border-color:var(--line)}

@@ -58,13 +58,13 @@ format: current
 - Cardamom Pods (6)
 - Cloves (5)
 
-### Sides / Garnishes
+### Sides & Garnishes
 
 - [carb] Basmati Rice
 - [carb] Naan
-- [produce] Cilantro (Garnish)
-- Kasuri Methi (Garnish)
-- Heavy Cream (Garnish)
+- [produce] Cilantro
+- Kasuri Methi
+- Heavy Cream
 - Green Chutney
 
 ## Instructions

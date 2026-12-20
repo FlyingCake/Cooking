@@ -28,12 +28,8 @@ format: legacy
 - [produce] Shallots (2-4) / Small Onion (1-2)
 - [produce] Thai Red Chilies (4-12)(Thinly Sliced)
 - [produce] Green Onions (2-3)
-- [produce] Cilantro (Garnish)
-- [produce] Lime Wedges (Garnish)
-- [produce] Cucumber Slices (Garnish)
 - Oil (2 Tablespoons)(Neutral)(Canola)
 - Salt & Pepper (To Taste)
-- Prik Nam Pla (Condiment)
 
 ### Khao Pad Sauce 01
 
@@ -49,6 +45,13 @@ format: legacy
 - Light Soy Sauce (1 Tablespoons)
 - Brown Sugar (1 Tablespoon)
 - Oyster Sauce (1 Tablespoon)(Optional)
+
+### Garnish
+
+- [produce] Cilantro
+- [produce] Lime Wedges
+- [produce] Cucumber Slices
+- Prik Nam Pla
 
 ### Optional
 

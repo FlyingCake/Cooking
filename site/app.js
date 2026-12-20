@@ -158,7 +158,7 @@ function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
     r.influences && r.influences.length && `Influences: ${r.influences.join(', ')}`,
-    r.type, (r.proteins || []).join(', ')].filter(Boolean);
+    r.type, (r.proteins || []).join(', '), (r.tags || []).join(', ')].filter(Boolean);
   const sec = s => {
     const body = s.groups.map(g => {
       const head = g.name ? `<h3>${inline(g.name)}</h3>` : '';

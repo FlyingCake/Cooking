@@ -19,6 +19,8 @@ status: active
 
 ## Ingredients
 
+### Beef
+
 - [protein] Beef (Top Blade)(Whole)(3 lb / 1.4 kg)
 - [protein] Pork (Fatback Bacon)(140 g)(Cut Into Strips)
 - Lard (1½ Tablespoons)

@@ -18,23 +18,17 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Shrimps
-- [protein] Tofu
+- [protein] Shrimps (Cooked)
 - [carb] Spring Roll Wrappers
 - [carb] Rice Vermicelli
-- [produce] Cucumber
-- [produce] Lettuce
+- [produce] Cucumber (Thin Slices)
+- [produce] Lettuce (Chopped)
 - [produce] Bean Sprouts
-- [produce] Carrots
+- [produce] Carrots (Julienned)
 - [produce] Mint
 - [produce] Thai Basil
 - [produce] Cilantro
-- [produce] Lime
 
 ### Side
 
 - Thai Peanut Sauce
-
-## Related Recipes
-
-- [Thai Peanut Sauce (น้ำจิ้มถั่วลิสง)](thai-peanut-sauce.md)

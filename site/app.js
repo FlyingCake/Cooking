@@ -168,7 +168,7 @@ function renderList() {
 const SHOW_HEADER_PHOTO = false;
 function rlinks(i) {
   const ls = (i.links || (i.link ? [i.link] : [])).filter(l => bySlug[l]);
-  if (ls.length === 1) return ` <a class="rlink" href="#${esc(ls[0])}" title="Open the ${esc(bySlug[ls[0]].title)} recipe">recipe →</a>`;
+  if (ls.length === 1) return ` <a class="rlink" href="#${esc(ls[0])}" title="Open the ${esc(bySlug[ls[0]].title)} recipe">Recipe →</a>`;
   return ls.map(l => ` <a class="rlink" href="#${esc(l)}" title="Open the ${esc(bySlug[l].title)} recipe">${esc(bySlug[l].title.replace(/\s*\(.*\)$/, ''))} →</a>`).join('');
 }
 function renderRecipe(r) {

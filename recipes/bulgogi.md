@@ -17,18 +17,6 @@ format: legacy
 
 ## Ingredients
 
-- [produce] Onions (1-2)(Sliced)
-- [produce] Green Onions (3-7)
-- Sesame Seeds (Garnish)
-
-### Optional
-
-- [produce] Ginger (Grated)
-- [produce] Carrots (Grated)
-- Gochujang
-- Gochugaru
-- Ground Ginger
-
 ### Marinade
 
 - [protein] Beef (2 Pounds)(907 g)
@@ -41,8 +29,23 @@ format: legacy
 - Mirin (Dash)
 - Black Pepper
 
+### Ingredients
+
+- [produce] Onions (1-2)(Sliced)
+- [produce] Green Onions (3-7)
+- Sesame Seeds (Garnish)
+
+### Optional
+
+- [produce] Ginger (Grated)
+- [produce] Carrots (Grated)
+- Gochujang
+- Gochugaru
+- Ground Ginger
+
 ### Sides & Garnishes
 
+- [carb] Rice (Short Grain)
 - Ssamjang
 
 ## Instructions

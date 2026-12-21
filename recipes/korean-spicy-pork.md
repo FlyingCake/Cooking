@@ -37,6 +37,6 @@ format: legacy
 
 ## Notes
 
-- Dwaejigogi Bokkeum (돼지고기볶음, dwae-ji-go-gi-bok-kkeum) appears to be Korean soy sauce pork ttir-fry (non-spicy version).
+- Dwaejigogi bokkeum (돼지고기볶음, dwae-ji-go-gi-bok-kkeum) is interchangeable (for the most part).
 
 ## Pictures

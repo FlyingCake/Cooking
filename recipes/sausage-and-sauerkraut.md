@@ -54,3 +54,7 @@ format: legacy
 ## Sources
 
 - [Sausage and Sauerkraut](https://www.justapinch.com/recipes/side/potatoes/german-sauerkraut-bratwurst-bacon-onion.html)
+
+## Picture
+
+![](images/sausage-and-sauerkraut-1.jpg)

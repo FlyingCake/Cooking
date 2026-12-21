@@ -29,7 +29,7 @@ format: current
 - Sugar (1½ Tablespoons)
 - Sesame Oil (1½ Tablespoons)
 - Gochugaru (2 Tablespoons)
-- Honey (1½ Tablespoons)
+- Honey (1 Tablespoons)
 - Mirin (2 Tablespoons)
 - Black Pepper (½ Teaspoon)
 

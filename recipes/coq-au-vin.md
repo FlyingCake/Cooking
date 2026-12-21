@@ -49,7 +49,7 @@ format: legacy
 - [produce] Carrots
 - [produce] Potatoes
 
-### Side
+### Sides
 
 - Mashed Potatoes
 - Tagliatelle

@@ -51,7 +51,7 @@ format: legacy
 - Sugar (1 Tablespoon)
 - Chicken Broth (1-2 Tablespoons)(From The Pot)
 
-### Garnish / Side
+### Sides & Garnishes
 
 - [protein] Egg (Fried)
 - [produce] Cucumbers (Sliced)

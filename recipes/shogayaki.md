@@ -32,7 +32,7 @@ format: legacy
 - Sake (2 Tablespoons)
 - Sugar (1 Tablespoon)
 
-### Side
+### Sides
 
 - [produce] Cabbage (Green)(Shredded)
 - [produce] Tomato Slices

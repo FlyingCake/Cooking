@@ -48,7 +48,7 @@ format: legacy
 - Chili Powder (1 Teaspoon)(Kashmiri)
 - Tikka Paste (Remaining Paste)
 
-### Sides / Garnish
+### Sides & Garnishes
 
 - [carb] Basmati Rice (With 3 Cardamom Pods)
 - [carb] Naan (Toasted)

@@ -29,7 +29,7 @@ format: legacy
 - [produce] Thai Basil
 - [produce] Cilantro
 
-### Side
+### Sides
 
 - Thai Peanut Sauce
 

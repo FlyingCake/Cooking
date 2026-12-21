@@ -96,10 +96,10 @@ status: active
 22. Slice the beef and serve with the sauce and bread dumplings.
 23. Top each plate with a lemon slice, whipped cream and cranberry jam.
 
-## Notes
-
-- Traditional variations: many families marinate the beef and vegetables in the vinegar for 1-3 days before cooking. Beef sirloin or round is also common. The sauce is better the next day; thin with a little water when reheating.
-
 ## Sources
 
 - [Svíčková na smetaně (Cook Like Czechs)](https://www.cooklikeczechs.com/svickova-na-smetane/)
+
+## Pictures
+
+![](images/beef-sirloin-in-cream-sauce-1.jpg)

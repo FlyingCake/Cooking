@@ -65,3 +65,7 @@ format: legacy
 ## Sources
 
 - [Chickpea Curry with Potato (Chana Aloo Curry)](https://www.recipetineats.com/easy-chickpea-potato-curry-chana-aloo-curry/)
+
+## Pictures
+
+![](images/chana-aloo-1.jpg)

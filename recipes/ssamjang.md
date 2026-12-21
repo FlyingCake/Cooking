@@ -33,3 +33,7 @@ status: active
 2. If using, stir in the honey (2 teaspoons), green chili and a splash of water to thin it.
 3. Put a small dab on each lettuce wrap, since it's salty.
 
+
+## Picture
+
+![](images/ssamjang-1.jpg)

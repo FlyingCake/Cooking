@@ -165,6 +165,12 @@ def proteins_of(r):
             if tag not in found: found.append(tag)
     return found
 
+# (recipe, base recipe) pairs that must not be auto-linked: the line means the raw product, not the recipe
+# e.g. store-bought ssamjang cooked into a stew is not the Ssamjang dipping sauce
+NO_LINK = {
+    ('kimchi-jjigae', 'ssamjang'), ('korean-beef-bowl', 'ssamjang'), ('sundubu-jjigae', 'ssamjang'),
+}
+
 def link_bases(recipes):
     """Find which recipes use a base recipe (Dashi, Chicken Stock, Kimchi...) as an ingredient.
     Adds `link` to matching ingredient lines and `used_in` (list of slugs) to the base recipe."""
@@ -193,7 +199,7 @@ def link_bases(recipes):
                         for opt in top_split(re.sub(r'\([^)]*\)', ' ', re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', i['t']))):
                             opt, first = opt.lower(), True
                             for b, pats in bases:
-                                if b is not r and any(p.search(opt) for p in pats):
+                                if b is not r and (r['slug'], b['slug']) not in NO_LINK and any(p.search(opt) for p in pats):
                                     i.setdefault('link', b['slug'])
                                     if first and b['slug'] not in i.setdefault('links', []): i['links'].append(b['slug'])
                                     first = False  # one link per option; every matching base still lists it under "Used in"

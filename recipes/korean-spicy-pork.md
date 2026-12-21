@@ -24,14 +24,16 @@ format: current
 - [protein] Pork (2 lb / 900 g)(Thinly Sliced)
 - [produce] Onion (1 Large)(Sliced)
 - [produce] Garlic (7 Cloves)(Minced)
+- [produce] Green Onions (2)(2-inch Pieces)
 - Gochujang (⅓ Cup)
 - Soy Sauce (3 Tablespoons)
 - Sugar (1½ Tablespoons)
 - Sesame Oil (1½ Tablespoons)
 - Gochugaru (2 Tablespoons)
-- Honey (1 Tablespoons)
+- Honey (1 Tablespoon)
 - Mirin (2 Tablespoons)
 - Black Pepper (½ Teaspoon)
+- Sesame Oil (Light Coat)(For The Pan)
 
 ### Sides & Garnishes
 
@@ -41,11 +43,12 @@ format: current
 
 ## Instructions
 
-1. Mix the gochujang (⅓ cup), gochugaru (2 tablespoons), soy sauce (3 tablespoons), sugar (1½ tablespoons), honey (1½ tablespoons), mirin (2 tablespoons), black pepper (½ teaspoon), garlic (7 cloves) and sesame oil (1½ tablespoons).
+1. Mix the gochujang (⅓ cup), gochugaru (2 tablespoons), soy sauce (3 tablespoons), sugar (1½ tablespoons), honey (1 tablespoon), mirin (2 tablespoons), black pepper (½ teaspoon), garlic (7 cloves) and sesame oil (1½ tablespoons).
 2. Add the pork (2 lb / 900 g) and onion (1 large), mix well and marinate for 30 minutes (or up to overnight).
 3. Cook the rice (2 cups).
-4. Heat a large pan or wok over medium-high heat and stir-fry the pork in batches for 6–8 minutes, until cooked through and lightly charred.
-5. Garnish with the green onions (4) and sesame seeds (2 teaspoons) and serve with the rice.
+4. Lightly coat a large pan or wok with sesame oil, heat it over medium-high heat and stir-fry the pork in batches for 6–8 minutes, until cooked through and lightly charred.
+5. Stir in the green onion pieces (2) for the last minute.
+6. Garnish with the chopped green onions (4) and sesame seeds (2 teaspoons) and serve with the rice.
 
 ## Notes
 

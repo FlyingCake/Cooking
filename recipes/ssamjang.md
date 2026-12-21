@@ -8,7 +8,7 @@ methods: [No-Cook]
 region: East Asian
 country: South Korea
 type: Sauce
-complete: false
+complete: true
 format: current
 status: active
 ---

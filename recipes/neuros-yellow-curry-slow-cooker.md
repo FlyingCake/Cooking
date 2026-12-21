@@ -15,6 +15,7 @@ cut: Any
 complete: false
 photo: neuros-yellow-curry-slow-cooker-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

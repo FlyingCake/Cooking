@@ -33,7 +33,7 @@ format: current
 - Mirin (2 Tablespoons)
 - Black Pepper (½ Teaspoon)
 
-### Side & Garnish
+### Sides & Garnishes
 
 - [carb] Rice (2 Cups)
 - [produce] Green Onions (4)(Chopped)

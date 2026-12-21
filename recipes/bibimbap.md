@@ -64,3 +64,7 @@ format: legacy
 
 - If using Korean pots, apply a thin coat of sesame oil to get the rice crispy.
 - The ttukbaegi pots can be pre-heated in the oven.
+
+## Picture
+
+![](images/bibimbap-1.jpg)

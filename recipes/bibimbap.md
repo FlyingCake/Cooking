@@ -20,7 +20,7 @@ format: current
 
 ## Ingredients
 
-- [protein] [Bulgogi (Korean BBQ Beef)](bulgogi.md)(1 Batch)
+- [protein] [Bulgogi (Korean BBQ Beef)](bulgogi.md)
 - [protein] Eggs (4–6)(1 Per Person)
 - [carb] Rice (Short Grain)(3 Cups)(Day Old)
 

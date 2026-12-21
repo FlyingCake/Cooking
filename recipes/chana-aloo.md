@@ -23,7 +23,7 @@ format: legacy
 - [produce] Potatoes (1½ Cups)(Small Cubes)
 - [produce] Green Onions (2)(Sliced)
 - [produce] Parsley (2 Tablespoons)
-- Chickpeas (2 Cans)(400 g X 2?)(Drained)
+- Chickpeas (2 Cans)(Drained)
 - Crushed Tomatoes (1-2 Cups)(About)
 - Diced Tomatoes (Optional)(Can Or Fresh)
 - Chicken Stock / Vegetable Stock (2 Cups)
@@ -43,8 +43,8 @@ format: legacy
 
 ### Garnish
 
-- [produce] Cilantro (Garnish)
-- Yogurt (Plain)(Full Fat)(Garnish)
+- [produce] Cilantro
+- Yogurt (Plain)(Full Fat)
 
 ## Instructions
 

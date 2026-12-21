@@ -16,7 +16,7 @@ meat: Pork
 cut: Loin
 complete: false
 format: current
-status: active
+status: inactive
 ---
 
 ## Ingredients

@@ -6,3 +6,4 @@ Recipes on the to-do list. Not written up yet.
 - Burrito
 - Swedish Meatballs
 - Rösti
+- Zürcher Geschnetzeltes

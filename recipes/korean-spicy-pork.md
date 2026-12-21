@@ -40,3 +40,5 @@ format: legacy
 - Dwaejigogi bokkeum (돼지고기볶음, dwae-ji-go-gi-bok-kkeum) is interchangeable (for the most part).
 
 ## Pictures
+
+![](images/korean-spicy-pork-1.jpg)

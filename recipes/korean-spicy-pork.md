@@ -45,6 +45,7 @@ format: current
 
 - [carb] Rice (2 Cups)
 - [produce] Lettuce (Wraps)
+- [produce] Kimchi
 - [produce] Green Onions (4)(Chopped)
 - Sesame Seeds (2 Teaspoons)
 - Ssamjang
@@ -61,7 +62,7 @@ format: current
 3. Cook the rice (2 cups).
 4. Lightly coat a large pan or wok with sesame oil, heat it over medium-high heat and stir-fry the pork in batches for 6–8 minutes, until cooked through and lightly charred.
 5. Stir in the green onion pieces (2) for the last minute.
-6. Garnish with the chopped green onions (4) and sesame seeds (2 teaspoons) and serve with the rice.
+6. Garnish with the chopped green onions (4) and sesame seeds (2 teaspoons) and serve with the rice, lettuce wraps, ssamjang and kimchi.
 
 ## Notes
 

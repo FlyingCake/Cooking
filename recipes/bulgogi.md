@@ -48,6 +48,7 @@ format: legacy
 
 - [carb] Rice (Short Grain)
 - [produce] Lettuce (Wraps)
+- [produce] Kimchi
 - Ssamjang
 
 ## Instructions
@@ -64,7 +65,7 @@ format: legacy
 5. Cook the rice.
 6. Cook the beef in batches at somewhat high heat (pan or grill) until brown and slightly caramelized, 3–5 minutes per batch.
 7. Add the green onions (3–7) for the last minute.
-8. Garnish with sesame seeds and serve with the rice, lettuce wraps and ssamjang.
+8. Garnish with sesame seeds and serve with the rice, lettuce wraps, ssamjang and kimchi.
 
 ## Notes
 

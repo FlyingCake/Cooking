@@ -22,7 +22,6 @@ format: current
 ## Ingredients
 
 - [protein] Pork (2 lb / 900 g)(Thinly Sliced)
-- [carb] Rice (2 Cups)
 - [produce] Onion (1 Large)(Sliced)
 - [produce] Garlic (7 Cloves)(Minced)
 - Gochujang (⅓ Cup)
@@ -34,8 +33,9 @@ format: current
 - Mirin (2 Tablespoons)
 - Black Pepper (½ Teaspoon)
 
-### Garnish
+### Side & Garnish
 
+- [carb] Rice (2 Cups)
 - [produce] Green Onions (4)(Chopped)
 - Sesame Seeds (2 Teaspoons)
 

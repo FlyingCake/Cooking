@@ -44,6 +44,7 @@ format: current
 ### Sides & Garnishes
 
 - [carb] Rice (2 Cups)
+- [produce] Lettuce (Wraps)
 - [produce] Green Onions (4)(Chopped)
 - Sesame Seeds (2 Teaspoons)
 - Ssamjang

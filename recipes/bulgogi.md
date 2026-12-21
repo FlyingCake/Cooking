@@ -7,6 +7,7 @@ region: East Asian
 country: South Korea
 methods:
 - Stovetop
+- Grill
 type: Dish
 meat: Beef
 cut: Any
@@ -46,6 +47,7 @@ format: legacy
 ### Sides & Garnishes
 
 - [carb] Rice (Short Grain)
+- [produce] Lettuce (Wraps)
 - Ssamjang
 
 ## Instructions

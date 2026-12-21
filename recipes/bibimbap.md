@@ -42,9 +42,12 @@ format: legacy
 ## Instructions
 
 1. Make the bulgogi.
-2. Make the sauce by mixing the ingredients and slowly adding water to desired consistency.
-3. Individually blanch the vegetables with sesame oil and garlic.
-4. Assemble all the ingredients.
+2. Make the gochujang sauce: mix the gochujang, soya sauce (splash) and sesame oil (splash), then slowly add water until it reaches the desired consistency.
+3. Warm the rice.
+4. Blanch the spinach and bean sprouts separately for about 1 minute, drain well and season each with a little sesame oil and garlic.
+5. Cook the carrots (2–3), zucchini (2–3) and mushrooms separately in a little sesame oil and garlic for 2–3 minutes each.
+6. Fry the eggs (1 per person) sunny side up.
+7. Put the rice in bowls, arrange the vegetables and bulgogi on top, add the egg, sprinkle with sesame seeds and serve with the gochujang sauce.
 
 ## Notes
 

@@ -18,7 +18,7 @@ format: legacy
 - [protein] Bratwurst (4–6) / Kielbasa (4–6)
 - [produce] Onion (1)(Sliced)
 - [produce] Apple (1)(Peeled)(Grated)
-- [produce] Potatoes
+- [produce] Potatoes (3-5)(Small)
 - Sauerkraut (500 g)(Drained)
 - Caraway Seeds (1 Teaspoon)
 - Bay Leaf (1)

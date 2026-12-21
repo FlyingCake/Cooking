@@ -58,7 +58,7 @@ window.renderAnalytics = function () {
   const ingCount = {}; for (const k in byKey) ingCount[ranked(spell[k])[0][0]] = byKey[k];
   const avgIng = ingLists.reduce((a, l) => a + l.length, 0) / N;
   const hl = R.filter(r => r.complete).length;
-  const admin = !!localStorage.getItem('rc-admin-token');  // Complete is for the owner only
+  const admin = !!localStorage.getItem('rc-admin-token') && !sessionStorage.getItem('rc-view-visitor');  // Complete is for the owner only
   const withInfl = R.filter(r => (r.influences || []).length).length;
 
   // ---- KPI row

@@ -24,7 +24,8 @@ const FACETS = {
 const state = { q: '', sel: {region: [], country: [], style: [], type: [], tags: [], meat: [], veg: []}, complete: false, terms: [] };
 try { localStorage.removeItem('recipe-filters-v2'); } catch (e) {}  // filters always start fresh on page load
 const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'complete', 'status'];
-const isAdmin = () => { try { return !!localStorage.getItem('rc-admin-token'); } catch (e) { return false; } };
+// "View As Visitor" (admin bar): the page shows what a visitor sees, the admin bar stays (this tab only)
+const isAdmin = () => { try { return !!localStorage.getItem('rc-admin-token') && !sessionStorage.getItem('rc-view-visitor'); } catch (e) { return false; } };
 if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
@@ -352,7 +353,7 @@ fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { p
 fetch('recipes.json', { cache: 'no-cache' }).then(res => res.json()).then(data => {
   allRecipes = data;
   // inactive recipes are hidden; admin mode shows them (greyed) so they can be edited and reactivated
-  recipes = data.filter(r => r.status !== 'inactive' || localStorage.getItem('rc-admin-token'));
+  recipes = data.filter(r => r.status !== 'inactive' || isAdmin());
   recipes.forEach(r => { r._h = haystack(r); bySlug[r.slug] = r; });
   buildSuggestions();
   renderList(); route();

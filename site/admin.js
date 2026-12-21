@@ -6,6 +6,7 @@
 const { esc, $ } = window.RC;
 const REPO = 'FlyingCake/Cooking', BRANCH = 'main', API = 'https://api.github.com';
 const TOKEN_KEY = 'rc-admin-token';
+const VIEW_KEY = 'rc-view-visitor';  // sessionStorage: see the site as a visitor, keep the admin bar
 const TYPES = ['Dish', 'Side', 'Salad', 'Sauce', 'Condiment', 'Dressing', 'Broth', 'Base', 'Spice Blend', 'Bread', 'Breakfast', 'Appetizer', 'Dessert', 'Dip'];
 const COLOURS = [['protein', 'Protein (red)'], ['carb', 'Carb (orange)'], ['produce', 'Produce (green)'], ['', 'Pantry (purple)']];
 const KEY_ORDER = ['title', 'native', 'also_known_as', 'variant', 'description', 'servings', 'yield', 'methods', 'region', 'country', 'style',
@@ -165,10 +166,11 @@ function bar() {
   // on a recipe page the bar also holds Edit Recipe, the last modified date and the inactive notice
   const r = barRecipe && RC.allRecipes.find(x => x.slug === barRecipe);
   const rec = r ? `<button class="btn primary" id="ed-open" data-slug="${esc(r.slug)}">Edit Recipe</button>${r.updated ? `<span class="ed-date">Last Modified ${esc(r.updated)}</span>` : ''}${r.status === 'inactive' ? '<span class="ed-inactive">Inactive: Hidden From Visitors</span>' : ''}` : '';
-  b.innerHTML = `<strong>Admin</strong>${rec}<button class="btn" data-a="new">New Recipe</button>
+  const visitor = !!sessionStorage.getItem(VIEW_KEY);
+  b.innerHTML = `<strong>Admin</strong>${rec}<button class="btn" data-a="visitor" aria-pressed="${visitor}">${visitor ? 'Back To Admin View' : 'View As Visitor'}</button>${visitor ? '<span class="ed-inactive">Viewing As Visitor</span>' : ''}<button class="btn" data-a="new">New Recipe</button>
     <button class="btn" data-a="table" aria-pressed="${!!RCAdmin.editingTable}">${RCAdmin.editingTable ? 'Stop Editing Table' : 'Edit Table'}</button>
     <button class="btn" data-a="lock">Lock</button><span id="admin-status" class="admin-status" role="status"></span>`;
-  document.body.appendChild(b); document.body.classList.add('is-admin');
+  document.body.appendChild(b); document.body.classList.toggle('is-admin', !visitor);
 }
 function unlockPanel() {
   const m = $('recipe');
@@ -493,7 +495,8 @@ document.addEventListener('click', e => {
   const cp = e.target.closest('.ed-complete'); if (cp && token()) { toggleComplete(cp.dataset.slug); return; }
   const b = e.target.closest('[data-a]'); if (!b) return;
   const a = b.dataset.a;
-  if (a === 'lock') { localStorage.removeItem(TOKEN_KEY); location.reload(); }
+  if (a === 'lock') { localStorage.removeItem(TOKEN_KEY); sessionStorage.removeItem(VIEW_KEY); location.reload(); }
+  if (a === 'visitor') { if (sessionStorage.getItem(VIEW_KEY)) sessionStorage.removeItem(VIEW_KEY); else sessionStorage.setItem(VIEW_KEY, '1'); location.reload(); }
   else if (a === 'new') location.hash = '#new-recipe';
   else if (a === 'table') { RCAdmin.editingTable = !RCAdmin.editingTable; location.hash = ''; RC.route(); RC.renderList(); }
   else if (a === 'te-save') saveTable();

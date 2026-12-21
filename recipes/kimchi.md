@@ -21,7 +21,7 @@ format: legacy
 - [produce] Ginger (Grated)
 - Salt (½ Cup)
 
-### Sauce
+### Paste
 
 - Gochugaru (½ Cup)
 - Fish Sauce (2 Tablespoons)

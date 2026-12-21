@@ -35,7 +35,7 @@ format: legacy
 
 ## Instructions
 
-1. Boil the potatoes.
+1. Boil the potatoes (3-5).
 2. Cook the onions (1) in the butter (1 tablespoon).
 3. Add the grated apple (1).
 4. Add the sauerkraut (500 g), caraway seeds (1 teaspoon), bay leaf (1), white wine (½ cup) and chicken stock.

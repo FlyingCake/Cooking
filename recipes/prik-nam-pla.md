@@ -30,6 +30,6 @@ format: legacy
 
 1. Mix all ingredients.
 
-## Pictures
+## Picture
 
 ![](images/prik-nam-pla-1.jpg)

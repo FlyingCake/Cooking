@@ -72,6 +72,6 @@ format: legacy
 
 - [Pad See Ew (Thai Stir Fried Noodles)](https://www.recipetineats.com/thai-stir-fried-noodles-pad-see-ew/)
 
-## Pictures
+## Picture
 
 ![](images/pad-see-ew-2.jpg)

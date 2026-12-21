@@ -16,7 +16,7 @@ UNITS = r'cups?|tablespoons?|teaspoons?|cloves?|cans?|pinch(?:es)?|stalks?|sprig
 ABBREV = r'\b(tbsp|tsp|tbs|c\.|oz)\b'
 REQUIRED = ['title', 'description', 'region', 'country', 'type']
 SECTIONS_REQUIRED = ['Ingredients', 'Instructions']
-ORDER = ['Ingredients', 'Instructions', 'Notes', 'Related Recipes', 'Used In', 'Sources', 'Pictures']
+ORDER = ['Ingredients', 'Instructions', 'Notes', 'Related Recipes', 'Used In', 'Sources', 'Picture']
 
 def check(path):
     errs, warns = [], []

@@ -81,11 +81,11 @@ format: legacy
 - Doenjang can be used instead of tao jiew.
 - Maybe add salt to the rice if you are not using chicken broth.
 
-## Pictures
+## Picture
 
 ![](images/thai-chicken-rice-3.jpg)
 
-### Ingredient Pictures
+### Ingredient Picture
 
 ![](images/thai-chicken-rice-1.jpg)
 ![](images/thai-chicken-rice-2.jpg)

@@ -58,6 +58,6 @@ format: legacy
 12. Remove the bay leaves.
 13. Serve on couscous or rice.
 
-## Pictures
+## Picture
 
 ![](images/chorizo-lentils-1.jpg)

@@ -70,6 +70,6 @@ format: current
 
 ## Sources
 
-## Pictures
+## Picture
 
 ![](images/szegedin-goulash-1.jpg)

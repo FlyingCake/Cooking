@@ -78,6 +78,6 @@ format: current
 - [Taiwanese Beef Noodle Soup](https://kwokspots.com/taiwanese-beef-noodle-soup/)
 - [Taiwanese Beef Noodle Soup: In an Instant Pot or On the Stove](https://thewoksoflife.com/taiwanese-beef-noodle-soup-instant-pot/)
 
-## Pictures
+## Picture
 
 ![](images/taiwanese-beef-noodle-soup-1.jpg)

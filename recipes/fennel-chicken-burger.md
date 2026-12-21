@@ -62,6 +62,6 @@ format: legacy
 
 - [Grilled Chicken Sandwich With Caesar-ish Dressing](https://www.bonappetit.com/recipe/grilled-chicken-sandwich-with-mustard-mayo)
 
-## Pictures
+## Picture
 
 ![](images/fennel-chicken-burger-1.jpg)

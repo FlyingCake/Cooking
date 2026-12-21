@@ -13,6 +13,6 @@ description: Bring an older recipe (format legacy) up to the current house forma
    - Meat as `Animal (Cut)(Details)(lb / kg)(Preparation)`: `Chicken Thighs (2 lb / 900 g)` becomes `Chicken (Thigh)(2 lb / 900 g)`. Grams under 1 kg.
    - Missing quantities: suggest them in your reply, do not silently invent them. List any you added in your reply.
    - Instruction amounts in lowercase; shorten wordy steps.
-   - Sections in order: Ingredients, Instructions, Notes, Related Recipes, Sources, Pictures.
+   - Sections in order: Ingredients, Instructions, Notes, Related Recipes, Sources, Picture.
 4. Set `format: current` once `python tools/check.py <file>` shows no ERROR.
 5. Show the owner a short summary of what changed.

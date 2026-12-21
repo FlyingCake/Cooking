@@ -50,4 +50,4 @@ format: legacy
 
 - GPT recipe is to be tried.
 
-## Pictures
+## Picture

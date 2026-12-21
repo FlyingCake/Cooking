@@ -97,6 +97,6 @@ status: active
 
 - [Svíčková na smetaně (Cook Like Czechs)](https://www.cooklikeczechs.com/svickova-na-smetane/)
 
-## Pictures
+## Picture
 
 ![](images/beef-sirloin-in-cream-sauce-1.jpg)

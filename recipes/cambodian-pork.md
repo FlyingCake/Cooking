@@ -38,6 +38,6 @@ format: legacy
 - Cornstarch (1 Tablespoon)
 - Lime Juice
 
-## Pictures
+## Picture
 
 ![](images/cambodian-pork-1.jpg)

@@ -43,6 +43,6 @@ format: legacy
 
 - [CAJUN SALMON RECIPE](https://carlsbadcravings.com/blackened-salmon/)
 
-## Pictures
+## Picture
 
 ![](images/blackened-cajun-salmon-1.jpg)

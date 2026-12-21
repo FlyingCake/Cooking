@@ -66,6 +66,6 @@ format: legacy
 - Pork – Pad Kee Mao Moo (ผัดขี้เมาหมู, Phàt Khîi Mao Mǔu)
 - Shrimp – Pad Kee Mao Goong (ผัดขี้เมากุ้ง, Phàt Khîi Mao Gûng).
 
-## Pictures
+## Picture
 
 ![](images/thai-drunken-noodles-1.jpg)

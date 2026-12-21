@@ -79,6 +79,6 @@ format: legacy
 - Day old rice is better (cook it 1 day in advance).
 - I would marinate the chicken in soy sauce and sugar prior to cooking.
 
-## Pictures
+## Picture
 
 ![](images/thai-fried-rice-1.jpg)

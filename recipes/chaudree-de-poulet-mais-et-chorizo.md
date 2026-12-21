@@ -41,6 +41,6 @@ format: legacy
 4. Cook for 15 minutes.
 5. Add the spinach.
 
-## Pictures
+## Picture
 
 ![](images/chaudree-de-poulet-mais-et-chorizo-1.jpg)

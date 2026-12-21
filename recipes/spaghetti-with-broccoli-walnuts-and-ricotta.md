@@ -36,6 +36,6 @@ format: legacy
 - [produce] Spinach
 - Pesto
 
-## Pictures
+## Picture
 
 ![](images/spaghetti-with-broccoli-walnuts-and-ricotta-1.jpg)

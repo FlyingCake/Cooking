@@ -115,7 +115,7 @@ def parse_versions(path, slug, imgdir):
             continue
         if t and size(p) == 16 and t.lower() in ('pictures', 'picture'):
             if cur is not None:
-                cur['blocks'].append(('h', 'Pictures', None))
+                cur['blocks'].append(('h', 'Picture', None))
             continue
         if t and cur is not None and size(p) == 16 and not cur['blocks'] and cur['description'] is None:
             # second title line before any content (e.g. "Pressure Cooker" or a native-name line)
@@ -172,7 +172,7 @@ def to_markdown(v):
             if low in ('sources', 'source'):
                 section = 'sources'; lines += ['## Sources', '']; continue
             if low in ('pictures', 'picture'):
-                section = 'pictures'; lines += ['## Pictures', '']; continue
+                section = 'pictures'; lines += ['## Picture', '']; continue
             if low in ('recipes', 'recipe', 'additional recipes', 'used in'):
                 section = 'related'; lines += [f'## {"Related Recipes" if low != "used in" else "Used In"}', '']; continue
             if section == 'ingredients':

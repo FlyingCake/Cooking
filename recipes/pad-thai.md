@@ -80,6 +80,6 @@ format: legacy
 
 - [Easy Authentic Pad Thai At Home](https://www.youtube.com/watch?v=b7YnoRFuZ9o&t=22s)
 
-## Pictures
+## Picture
 
 ![](images/pad-thai-1.jpg)

@@ -32,6 +32,6 @@ format: legacy
 
 - It's pretty spicy.
 
-## Pictures
+## Picture
 
 ![](images/prik-nam-som-1.jpg)

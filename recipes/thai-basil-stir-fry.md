@@ -69,6 +69,6 @@ format: legacy
 - Tofu - Pad Kra Pao Tofu (ผัดกะเพราเต้าหู้, Phàt Kà-Prāo Tâo-Hùu)
 - Seafood - Pad Kra Pao Talay (ผัดกะเพราทะเล, Phàt Kà-Prāo Tá-Lay)
 
-## Pictures
+## Picture
 
 ![](images/thai-basil-stir-fry-1.jpg)

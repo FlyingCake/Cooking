@@ -64,11 +64,6 @@ format: current
 9. Arrange the vegetables and bulgogi in sections on top of the rice, add an egg to each bowl and sprinkle with the sesame seeds (1 tablespoon).
 10. Serve with the gochujang sauce and mix everything together before eating.
 
-## Notes
-
-- If using Korean pots, apply a thin coat of sesame oil to get the rice crispy.
-- The ttukbaegi pots can be pre-heated in the oven.
-
 ## Picture
 
 ![](images/bibimbap-1.jpg)

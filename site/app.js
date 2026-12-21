@@ -176,6 +176,7 @@ function renderList() {
 // "recipe →" after an ingredient that is a recipe in the collection; one per option for "Basbaas / Green Chutney"
 // Header thumbnails on recipe pages are turned off for now; set to true to bring them back (files and photo fields are kept)
 const SHOW_HEADER_PHOTO = false;
+const SHOW_SHOPPING_LIST = false;  // "Copy shopping list" button on recipe pages (turned off for now)
 function rlinks(i) {
   const ls = (i.links || (i.link ? [i.link] : [])).filter(l => bySlug[l]);
   if (ls.length === 1) return ` <a class="rlink" href="#${esc(ls[0])}" title="Open the ${esc(bySlug[ls[0]].title)} recipe">Recipe →</a>`;
@@ -189,7 +190,7 @@ function renderRecipe(r) {
   const sec = s => {
     // a section that starts straight with a named group shows no section title of its own
     const noTitle = !!s.groups[0]?.name;
-    const btn = s.name === 'Ingredients' ? '<button class="btn" id="copy-list">Copy shopping list</button>' : '';
+    const btn = s.name === 'Ingredients' && SHOW_SHOPPING_LIST ? '<button class="btn" id="copy-list">Copy shopping list</button>' : '';
     const body = s.groups.map((g, gi) => {
       const head = g.name ? `<h3>${inline(g.name)}${noTitle && gi === 0 ? btn : ''}</h3>` : '';
       const lis = g.items.filter(i => i.k === 'li'), steps = g.items.filter(i => i.k === 'step');

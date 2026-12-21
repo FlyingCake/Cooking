@@ -71,3 +71,7 @@ format: legacy
 - You can blend the marinade ingredients and add more sliced onions when cooking the beef.
 - Good with oven broil vegetables at 400°F (200°C).
 - Can be paired with ssamjang and lettuce wraps.
+
+## Picture
+
+![](images/bulgogi-1.jpg)

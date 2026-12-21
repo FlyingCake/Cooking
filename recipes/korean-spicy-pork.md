@@ -14,7 +14,7 @@ tags:
 type: Dish
 meat: Pork
 cut: Any
-complete: false
+complete: true
 photo: korean-spicy-pork-dish.jpg
 format: current
 ---

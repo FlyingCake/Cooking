@@ -41,7 +41,7 @@ format: legacy
 - Oyster Sauce (1 Tablespoon)
 - White Pepper (1 Teaspoon)
 
-### Garnish
+### Sides & Garnishes
 
 - [produce] Cucumber (Slices)
 - [produce] Tomatoes (Slices)

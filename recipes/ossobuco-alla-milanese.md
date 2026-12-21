@@ -41,7 +41,7 @@ format: legacy
 - [produce] Lemon Zest
 - [produce] Garlic (1)
 
-### Served With
+### Sides & Garnishes
 
 - [Risotto Alla Milanese](risotto-alla-milanese.md)
 - Mashed Potatoes

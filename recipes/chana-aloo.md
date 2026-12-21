@@ -41,7 +41,7 @@ format: legacy
 - Pepper (1 Teaspoon)
 - Cayenne Pepper (¾ Teaspoon)(Optional)
 
-### Garnish
+### Sides & Garnishes
 
 - [produce] Cilantro
 - Yogurt (Plain)(Full Fat)

@@ -54,15 +54,12 @@ status: active
 - Lemon Juice (To Taste)
 - Salt (To Taste)
 
-### Garnish
+### Sides & Garnishes
 
+- [carb] Czech Bread Dumplings (Houskové Knedlíky)
 - [produce] Lemon Slices
 - Whipped Cream
 - Cranberry Jam
-
-### Served With
-
-- [carb] Czech Bread Dumplings (Houskové Knedlíky)
 
 ## Instructions
 

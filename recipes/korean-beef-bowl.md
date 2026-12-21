@@ -35,7 +35,7 @@ format: current
 - Gochujang (1 Tablespoon)(Optional)
 - Ssamjang (1 Tablespoon)(Optional)
 
-### Garnish
+### Sides & Garnishes
 
 - [protein] Fried Egg
 - [produce] Green Onions (2)

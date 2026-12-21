@@ -43,7 +43,7 @@ format: legacy
 - Ground Coriander (Pinch)
 - Raisins (Bunch)
 
-### Garnish
+### Sides & Garnishes
 
 - [produce] Banana
 - [produce] Cilantro

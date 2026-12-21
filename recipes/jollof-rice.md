@@ -65,7 +65,7 @@ format: legacy
 - Bay Leaf (2)
 - Butter
 
-### Sides
+### Sides & Garnishes
 
 - [produce] Plantain (Sliced)(Fried)
 - [produce] Tomatoes (Slices)

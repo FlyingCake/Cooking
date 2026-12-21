@@ -46,7 +46,7 @@ format: legacy
 - Brown Sugar (2-3 Tablespoons)
 - Oyster Sauce (1 Tablespoon)
 
-### Garnish
+### Sides & Garnishes
 
 - [produce] Cilantro
 - [produce] Lime Wedges

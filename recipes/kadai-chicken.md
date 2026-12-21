@@ -56,7 +56,7 @@ format: current
 - Dried Fenugreek Leaves / Kasuri Methi (1 Tablespoon)
 - Lemon Juice (1 Tablespoon)(Optional)
 
-### Garnish
+### Sides & Garnishes
 
 - [produce] Ginger (2 Tablespoons)(Julienned)
 

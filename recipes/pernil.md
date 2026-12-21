@@ -35,7 +35,7 @@ format: legacy
 - White Vinegar / Apple Cider Vinegar (2 Tablespoons)
 - Sazón (1 Packet)(Optional)
 
-### Served With
+### Sides & Garnishes
 
 - [carb] Arroz Con Gandules (Rice With Pigeon Peas)
 - Tostones (Twice-fried Green Plantains)

@@ -47,7 +47,7 @@ format: legacy
 - Olive Oil (1-3 Tablespoons)
 - Butter (1 Tablespoon)
 
-### Garnish
+### Sides & Garnishes
 
 - Sesame Seeds
 - Almonds (½ Cup)(Toasted)

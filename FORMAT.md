@@ -97,8 +97,8 @@ The Protein filter and column are built from the red lines: every alternative on
   Write `Plain X` when the basic product is meant, not the recipe: `Plain Couscous` is not linked.
 - Mark optional or non-traditional items: `(Optional)`, `(Not Traditional)`.
 - **Order inside every group: protein (red) first, then carbs (orange), then fresh produce (green), then pantry (purple).**
-- Group with `###` subheadings when it helps: Marinade, Sauce, Spices, Garnish, Sides, Sides & Garnishes, Toppings, Served With...
-  Sides are always plural (`### Sides`, never `### Side`); a group holding both sides and garnishes is always `### Sides & Garnishes`.
+- Group with `###` subheadings when it helps: Marinade, Sauce, Spices, Toppings, Sides & Garnishes...
+  Garnishes, sides and anything served with the dish always go in one group named `### Sides & Garnishes` (never Garnish, Side, Sides or Served With).
 - No blank lines between ingredients inside a group.
 - Fresh vs dried: the plain name means fresh (`Thyme (3 Sprigs)`, `Ginger (1 Tablespoon)(Grated)`); dried is always
   written `Dried X` (`Dried Oregano (1 Teaspoon)`, `Dried White Beans (500 g)`).

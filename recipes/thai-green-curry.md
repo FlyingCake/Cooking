@@ -43,7 +43,7 @@ format: current
 - Lime Juice (Optional)
 - Chicken Stock (Optional)
 
-### To Serve
+### Sides & Garnishes
 
 - [carb] Jasmine Rice
 - [produce] Thai Basil (Extra For Garnish)

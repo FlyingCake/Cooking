@@ -60,17 +60,14 @@ format: current
 - Kasuri Methi (1-2 Teaspoons)(Crushed)
 - Garam Masala (1½ Teaspoons)
 
-### Garnish
+### Sides & Garnishes
 
+- [carb] Rice (Basmati)
+- [carb] Roti / Naan
 - [produce] Cilantro
 - Heavy Cream (Drizzle)
 - Sliced Almonds
 - Fried Onions
-
-### Sides
-
-- [carb] Rice (Basmati)
-- [carb] Roti / Naan
 
 ## Instructions
 

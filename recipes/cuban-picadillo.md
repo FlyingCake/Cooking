@@ -40,7 +40,7 @@ format: current
 - Water (If Needed)
 - Sazón (1 Packet)(Optional)(To Try)
 
-### Served With
+### Sides & Garnishes
 
 - [carb] White Rice (Long Grain)
 - [produce] Avocados (Optional)

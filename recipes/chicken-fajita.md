@@ -49,7 +49,7 @@ status: inactive
 - Salsa (1 Cup)
 - Cheese (2 Cups)(Shredded)(Monterey Jack / Cheddar)
 
-### Served With
+### Sides & Garnishes
 
 - [carb] Mexican Rice
 - Black Beans

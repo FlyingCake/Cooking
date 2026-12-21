@@ -48,7 +48,7 @@ format: legacy
 - Cornstarch (2-4 Teaspoons)
 - Thai Sweet Soya Sauce (2-4 Teaspoons)
 
-### Garnish
+### Sides & Garnishes
 
 - [produce] Cilantro
 - [produce] Lime Wedges

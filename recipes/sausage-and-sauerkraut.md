@@ -28,7 +28,7 @@ format: legacy
 - Salt and Black Pepper
 - Sugar (Brown)(1-2 Tablespoons)(Optional)
 
-### Sides
+### Sides & Garnishes
 
 - [carb] Dark Brown Bread
 - Dark Brown Mustard

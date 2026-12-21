@@ -22,14 +22,11 @@ status: active
 - [produce] Lime Juice (1 Tablespoon)(Optional)
 - Salt (1 Teaspoon)
 
-### Garnish
-
-- [produce] White Onion (1 Tablespoon)(Finely Chopped)
-- [produce] Cilantro (1 Tablespoon)(Finely Chopped)
-
-### Served With
+### Sides & Garnishes
 
 - [carb] Totopos (Corn Tortilla Chips)
+- [produce] White Onion (1 Tablespoon)(Finely Chopped)
+- [produce] Cilantro (1 Tablespoon)(Finely Chopped)
 
 ## Instructions
 

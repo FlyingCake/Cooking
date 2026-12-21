@@ -40,7 +40,7 @@ format: current
 - Tomato Paste (1 Tablespoon)(Creole Variation)
 - Salt & Pepper
 
-### Garnish
+### Sides & Garnishes
 
 - [produce] Green Onions
 - [produce] Parsley

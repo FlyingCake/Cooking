@@ -33,7 +33,7 @@ format: legacy
 - Garlic (3)(Minced)
 - Ginger (1 Tablespoon)(Grated)
 
-### Garnish
+### Sides & Garnishes
 
 - [produce] Green Onions (2)(Sliced)(Garnish)
 - Sesame Seeds (1 Tablespoon)(Garnish)

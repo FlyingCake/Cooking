@@ -47,7 +47,7 @@ format: legacy
 
 - Barbecue Sauce
 
-### Sides
+### Sides & Garnishes
 
 - Corn
 - Baked Beans

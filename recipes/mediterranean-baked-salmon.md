@@ -34,7 +34,7 @@ format: legacy
 - Garlic Powder (Optional)
 - Onion Powder (Optional)
 
-### Sides
+### Sides & Garnishes
 
 - [produce] Cherry Tomatoes
 - [produce] Red Onion

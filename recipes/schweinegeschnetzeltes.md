@@ -1,12 +1,14 @@
 ---
-title: Schweinegeschnetzeltes (Swiss Pork In Mushroom Cream Sauce)
+title: Schweinegeschnetzeltes (Pork In Mushroom Cream Sauce)
 also_known_as:
-- Swiss Pork In Mushroom Cream Sauce
+- Pork In Mushroom Cream Sauce
 - Geschnetzeltes
 description: Thin Pork Strips And Mushrooms In A White Wine Cream Sauce
 servings: 4-6
 region: European
-country: Switzerland
+country: Germany
+influences:
+- Switzerland
 methods:
 - Stovetop
 type: Dish

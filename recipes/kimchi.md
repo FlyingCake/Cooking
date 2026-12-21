@@ -31,7 +31,7 @@ format: legacy
 ## Instructions
 
 1. Cut the napa cabbage (about 1) into bite-sized pieces.
-2. Dissolve the salt (½ cup) in a large bowl of cold water and soak the cabbage for 1–2 hours, turning it every 30 minutes, until the thick white parts bend without snapping.
+2. Dissolve the salt (½ cup) in a large bowl of cold water and soak the cabbage for 1–2 hours, turning it every 30 minutes.
 3. Rinse the cabbage 2–3 times in cold water and drain well for 20–30 minutes.
 4. Mix the gochugaru (½ cup), fish sauce (2 tablespoons), sugar (2 tablespoons), miso paste (1 tablespoon) and ginger into a paste.
 5. Add the cabbage, green onions and carrots and mix well (wearing gloves) until every piece is coated.
@@ -40,8 +40,8 @@ format: legacy
 
 ## Notes
 
-- After 1 day, store some in mason jars and leave the other half in the pot.
-- 1-2 days max.
+- After 1 day, store and refrigerate half of it in mason jars and leave rest in the pot to ferment for another day or so.
+- Ferment for 1-3 days max.
 
 ## Picture
 

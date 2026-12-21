@@ -1,5 +1,5 @@
 ---
-title: Bariis Iskukaris
+title: Bariis Iskukaris (Somali Spiced Rice)
 native: Bariis Iskukaris
 variant: Goat
 description: Somali Spiced Rice With Meat

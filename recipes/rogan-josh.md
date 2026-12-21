@@ -1,5 +1,5 @@
 ---
-title: Rogan Josh
+title: Rogan Josh (Kashmiri Lamb Curry)
 native: रोगन जोश
 description: Kashmiri Lamb Curry With Aromatic Whole Spices
 region: South Asian

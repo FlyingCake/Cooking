@@ -1,5 +1,5 @@
 ---
-title: Kimchi Jjigae
+title: Kimchi Jjigae (Kimchi Stew)
 native: 김치찌개
 description: Spicy Kimchi Stew
 servings: 4-6

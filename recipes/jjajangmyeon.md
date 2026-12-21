@@ -1,5 +1,5 @@
 ---
-title: Jjajangmyeon
+title: Jjajangmyeon (Black Bean Noodles)
 native: 짜장면
 description: Korean Black Bean Sauce With Noodles
 servings: 4-6

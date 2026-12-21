@@ -1,5 +1,5 @@
 ---
-title: Barbacoa
+title: Barbacoa (Slow-Cooked Shredded Beef)
 native: Barbacoa
 description: Slow-Cooked Mexican Shredded Beef
 servings: 8-10

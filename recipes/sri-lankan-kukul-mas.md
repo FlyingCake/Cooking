@@ -1,5 +1,5 @@
 ---
-title: Sri Lankan Kukul Mas
+title: Sri Lankan Kukul Mas (Chicken Curry)
 native: කුකුල් මස්
 description: Spicy Sri Lankan Chicken Curry With Roasted Spices, Coconut & Aromatics
 region: South Asian

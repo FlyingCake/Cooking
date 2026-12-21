@@ -1,5 +1,5 @@
 ---
-title: Oi Muchim
+title: Oi Muchim (Spicy Cucumber Salad)
 native: 오이무침
 also_known_as:
 - Cucumber Salad

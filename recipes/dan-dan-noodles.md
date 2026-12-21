@@ -1,5 +1,5 @@
 ---
-title: Dan Dan Noodles
+title: Dan Dan Noodles (Sichuan Spicy Noodles)
 native: 担担面
 description: Sichuan Noodle Dish With a Spicy Savory Sauce
 servings: 2-4

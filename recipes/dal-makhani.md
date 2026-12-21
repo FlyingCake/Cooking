@@ -1,5 +1,5 @@
 ---
-title: Dal Makhani
+title: Dal Makhani (Buttery Black Lentils)
 native: दाल मखनी
 description: Creamy North Indian Black Lentil And Kidney Bean Dal With Butter And Cream
 region: South Asian

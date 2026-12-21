@@ -1,5 +1,5 @@
 ---
-title: Khobz
+title: Khobz (Moroccan Bread)
 native: خبز
 description: Traditional Moroccan Round Bread
 servings: 8

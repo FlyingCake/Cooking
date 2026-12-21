@@ -1,5 +1,5 @@
 ---
-title: Peposo Alla Fornacina
+title: Peposo Alla Fornacina (Tuscan Peppered Beef Stew)
 native: Peposo alla Fornacina
 also_known_as:
 - Peposo

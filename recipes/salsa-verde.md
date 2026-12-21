@@ -1,5 +1,5 @@
 ---
-title: Salsa Verde
+title: Salsa Verde (Green Salsa)
 native: Salsa Verde
 description: Bright And Tangy Mexican Green Salsa
 yield: About 2 Tablespoons

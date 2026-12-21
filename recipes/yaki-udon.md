@@ -1,5 +1,5 @@
 ---
-title: Yaki Udon
+title: Yaki Udon (Stir-Fried Udon)
 native: 焼きうどん
 description: Japanese Stir-Fried Udon Noodles
 servings: 2-4

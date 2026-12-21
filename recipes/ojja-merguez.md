@@ -1,5 +1,5 @@
 ---
-title: Ojja Merguez
+title: Ojja Merguez (Tomato And Egg Stew With Merguez)
 native: عجة مرقاز
 description: Spicy Tunisian Tomato And Egg Skillet With Merguez Sausage
 servings: 2-4

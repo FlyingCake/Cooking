@@ -1,5 +1,5 @@
 ---
-title: Nasi Goreng
+title: Nasi Goreng (Indonesian Fried Rice)
 native: Nasi Goreng
 description: Classic Indonesian Fried Rice
 servings: 2-4

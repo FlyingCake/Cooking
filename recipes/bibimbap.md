@@ -1,5 +1,5 @@
 ---
-title: Bibimbap
+title: Bibimbap (Mixed Rice Bowl)
 native: 비빔밥
 description: Korean Mixed Rice With Vegetables And Meat
 servings: 4-6

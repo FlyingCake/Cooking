@@ -1,5 +1,5 @@
 ---
-title: Kongnamul Muchim
+title: Kongnamul Muchim (Seasoned Bean Sprouts)
 native: 콩나물무침
 also_known_as:
 - Seasoned Bean Sprouts

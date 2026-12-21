@@ -1,5 +1,5 @@
 ---
-title: Jeyuk Bokkeum
+title: Jeyuk Bokkeum (Korean Spicy Pork)
 native: 제육볶음
 also_known_as:
 - Korean Spicy Pork
@@ -49,8 +49,13 @@ format: current
 
 ## Instructions
 
+### Marinade
+
 1. Mix the gochujang (⅓ cup), gochugaru (2 tablespoons), soy sauce (3 tablespoons), sugar (1½ tablespoons), honey (1 tablespoon), mirin (2 tablespoons), black pepper (½ teaspoon), garlic (7 cloves), ginger (1 teaspoon) and sesame oil (1½ tablespoons).
 2. Add the pork (2 lb / 900 g) and onion (1 large), mix well and marinate for 30 minutes (or up to overnight).
+
+### Instructions
+
 3. Cook the rice (2 cups).
 4. Lightly coat a large pan or wok with sesame oil, heat it over medium-high heat and stir-fry the pork in batches for 6–8 minutes, until cooked through and lightly charred.
 5. Stir in the green onion pieces (2) for the last minute.

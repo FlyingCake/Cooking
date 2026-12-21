@@ -1,5 +1,5 @@
 ---
-title: Kadai Chicken
+title: Kadai Chicken (Chicken And Bell Pepper Curry)
 native: कड़ाई चिकन
 description: North Indian-Style Chicken Curry With Tomatoes And Bell Peppers
 region: South Asian

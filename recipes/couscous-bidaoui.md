@@ -1,5 +1,5 @@
 ---
-title: Couscous Bidaoui
+title: Couscous Bidaoui (Seven-Vegetable Couscous)
 native: كسكس بيضاوي
 description: Classic Moroccan Couscous with Seven Vegetables
 servings: 4-6

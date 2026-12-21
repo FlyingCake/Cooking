@@ -1,5 +1,5 @@
 ---
-title: Dan Bing
+title: Dan Bing (Taiwanese Egg Crepe)
 native: 蛋餅
 also_known_as:
 - Taiwanese Egg Crepe

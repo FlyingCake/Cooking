@@ -1,5 +1,5 @@
 ---
-title: Prebranac Sa Kobasicom
+title: Prebranac Sa Kobasicom (Serbian Baked Beans With Sausage)
 native: Пребранац са кобасицом
 description: Serbian Baked Beans With Sausage
 servings: 2-4

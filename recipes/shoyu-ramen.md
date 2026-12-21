@@ -1,5 +1,5 @@
 ---
-title: Shoyu Ramen
+title: Shoyu Ramen (Soy Sauce Ramen)
 native: 醤油ラーメン
 description: Japanese Soy Sauce Chicken Ramen With Braised Pork Slices
 servings: 2-4

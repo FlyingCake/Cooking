@@ -1,5 +1,5 @@
 ---
-title: Nuoc Cham
+title: Nuoc Cham (Vietnamese Dipping Sauce)
 native: Nước Chấm
 also_known_as:
 - Vietnamese Dipping Sauce

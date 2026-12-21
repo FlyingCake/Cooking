@@ -1,5 +1,5 @@
 ---
-title: Batata Harra
+title: Batata Harra (Lebanese Spicy Potatoes)
 native: بطاطا حرّة
 also_known_as:
 - Lebanese Spicy Potatoes

@@ -1,5 +1,5 @@
 ---
-title: Fattoush
+title: Fattoush (Toasted Pita Salad)
 native: فتوش
 description: Lebanese Toasted Pita Salad with Sumac and Lemon Dressing
 servings: 4-6

@@ -1,5 +1,5 @@
 ---
-title: Sundubu Jjigae
+title: Sundubu Jjigae (Soft Tofu Stew)
 native: 순두부찌개
 description: Spicy Soft Tofu Stew
 servings: 4-6

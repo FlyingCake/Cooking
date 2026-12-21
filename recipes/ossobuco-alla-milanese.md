@@ -1,5 +1,5 @@
 ---
-title: Ossobuco Alla Milanese
+title: Ossobuco Alla Milanese (Milan-Style Braised Veal Shanks)
 native: Ossobuco alla Milanese
 description: Braised Veal Shanks With White Wine And Gremolata
 servings: 4-6

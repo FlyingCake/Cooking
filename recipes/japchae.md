@@ -1,5 +1,5 @@
 ---
-title: Japchae
+title: Japchae (Stir-Fried Glass Noodles)
 native: 잡채
 description: Korean Stir-Fried Glass Noodles
 servings: 4-6

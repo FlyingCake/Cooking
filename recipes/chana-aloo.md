@@ -1,5 +1,5 @@
 ---
-title: Chana Aloo
+title: Chana Aloo (Chickpea And Potato Curry)
 native: चना आलू
 description: Chickpeas and Potatoes In A Spiced Tomato Masala
 servings: 4-6

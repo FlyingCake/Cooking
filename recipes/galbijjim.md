@@ -1,5 +1,5 @@
 ---
-title: Galbijjim
+title: Galbijjim (Braised Short Ribs)
 native: 갈비찜
 description: Korean Braised Beef Short Ribs With Carrots And Potatoes
 servings: 6-8

@@ -1,5 +1,5 @@
 ---
-title: Samgyeopsal
+title: Samgyeopsal (Grilled Pork Belly)
 native: 삼겹살
 description: Fresh Korean Grilled Pork Belly
 servings: 4-6

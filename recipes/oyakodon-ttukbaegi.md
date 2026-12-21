@@ -1,5 +1,5 @@
 ---
-title: Oyakodon
+title: Oyakodon (Chicken And Egg Rice Bowl)
 native: 親子丼
 variant: Ttukbaegi
 description: Japanese Chicken And Egg Rice Bowl

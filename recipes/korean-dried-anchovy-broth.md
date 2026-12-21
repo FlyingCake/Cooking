@@ -1,5 +1,5 @@
 ---
-title: Myeolchi Yuksu
+title: Myeolchi Yuksu (Korean Dried Anchovy Broth)
 native: 멸치육수
 also_known_as:
 - Korean Dried Anchovy Broth

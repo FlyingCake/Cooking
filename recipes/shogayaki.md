@@ -1,5 +1,5 @@
 ---
-title: Shogayaki
+title: Shogayaki (Ginger Pork)
 native: 生姜焼き
 description: Japanese Ginger Pork
 servings: 4-6

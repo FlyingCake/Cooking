@@ -1,5 +1,5 @@
 ---
-title: Bulgogi Jeongol
+title: Bulgogi Jeongol (Bulgogi Hot Pot)
 native: 불고기 전골
 description: Korean Hot Pot with Marinated Beef and Sweet Potato Glass Noodles
 servings: 2-4

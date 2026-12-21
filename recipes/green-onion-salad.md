@@ -1,5 +1,5 @@
 ---
-title: Pajeori
+title: Pajeori (Green Onion Salad)
 native: 파절이
 also_known_as:
 - Green Onion Salad

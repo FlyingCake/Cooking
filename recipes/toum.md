@@ -1,5 +1,5 @@
 ---
-title: Toum
+title: Toum (Lebanese Garlic Sauce)
 native: توم
 description: Lebanese Garlic Sauce
 yield: About 4½ Cups

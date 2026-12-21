@@ -1,5 +1,5 @@
 ---
-title: Jjajangbap
+title: Jjajangbap (Black Bean Sauce Rice)
 native: 짜장밥
 description: Korean Black Bean Sauce with Rice
 servings: 4-6

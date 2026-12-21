@@ -1,5 +1,5 @@
 ---
-title: Mapo Tofu
+title: Mapo Tofu (Spicy Tofu With Pork)
 native: 麻婆豆腐
 description: Sichuan Tofu With Pork, Fermented Chili Bean Paste, Sichuan Peppercorns
 region: East Asian

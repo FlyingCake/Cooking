@@ -1,5 +1,5 @@
 ---
-title: Bun Thit Nuong
+title: Bun Thit Nuong (Grilled Pork Vermicelli Bowl)
 native: Bún Thịt Nướng
 also_known_as:
 - Grilled Pork Vermicelli Bowl

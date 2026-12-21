@@ -1,5 +1,5 @@
 ---
-title: Gyudon
+title: Gyudon (Beef Rice Bowl)
 native: 牛丼
 description: Japanese Beef And Onion Rice Bowl
 servings: 2-4

@@ -1,5 +1,5 @@
 ---
-title: Dashi
+title: Dashi (Japanese Soup Stock)
 native: 出汁
 description: Japanese Umami-Rich Soup Stock
 yield: About 3½ Cups

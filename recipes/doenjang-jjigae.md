@@ -1,5 +1,5 @@
 ---
-title: Doenjang Jjigae
+title: Doenjang Jjigae (Soybean Paste Stew)
 native: 된장찌개
 description: Korean Fermented Soybean Paste Stew With Vegetables And Tofu
 servings: 4-6

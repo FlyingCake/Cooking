@@ -1,5 +1,5 @@
 ---
-title: Tabbouleh
+title: Tabbouleh (Parsley And Bulgur Salad)
 native: تبولة
 description: Lebanese Parsley Salad With Bulgur, Tomatoes, Mint And Lemon
 servings: 4-6

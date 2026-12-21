@@ -1,5 +1,5 @@
 ---
-title: Bulgogi
+title: Bulgogi (Korean BBQ Beef)
 native: 불고기
 description: Korean BBQ Beef (Marinated And Grilled)
 servings: 4-6

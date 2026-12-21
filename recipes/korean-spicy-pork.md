@@ -21,11 +21,12 @@ format: current
 
 ## Ingredients
 
+### Marinade
+
 - [protein] Pork (2 lb / 900 g)(Thinly Sliced)
 - [produce] Onion (1 Large)(Sliced)
 - [produce] Garlic (7 Cloves)(Minced)
 - [produce] Ginger (1 Teaspoon)(Grated)
-- [produce] Green Onions (2)(2-inch Pieces)
 - Gochujang (⅓ Cup)
 - Soy Sauce (3 Tablespoons)
 - Sugar (1½ Tablespoons)
@@ -34,6 +35,10 @@ format: current
 - Honey (1 Tablespoon)
 - Mirin (2 Tablespoons)
 - Black Pepper (½ Teaspoon)
+
+### Ingredients
+
+- [produce] Green Onions (2)(2-inch Pieces)
 - Sesame Oil (Light Coat)(For The Pan)
 
 ### Sides & Garnishes

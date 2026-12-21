@@ -67,7 +67,7 @@ format: legacy
 8. Add the xawaash (1–2 tablespoons).
 9. Add the chicken (1 kg) back in.
 10. Add the carrots and sweet potatoes (if using).
-11. Add a splash bit of water and cook for 20–30 minutes.
+11. Add a splash of water and cook for 20–30 minutes.
 12. Add 1–2 cups of boiling water (stick to the lower end).
 13. Drain the rice and add to the pot.
 14. Add the raisins.

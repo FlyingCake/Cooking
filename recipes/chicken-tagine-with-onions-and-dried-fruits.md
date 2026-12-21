@@ -23,7 +23,7 @@ status: inactive
 - [protein] Chicken
 - [carb] Couscous
 - [carb] Bread
-- [produce] Red Onions (A Lot)
+- [produce] Red Onions (Generous Amount)
 - [produce] Tomatoes (3-4 Slices)
 - [produce] Garlic (3-4)
 - [produce] Cilantro

@@ -49,7 +49,7 @@ format: legacy
 ## Instructions
 
 1. In a large Dutch oven or heavy pot, heat oil (½ cup) over medium heat.
-2. Stir in the flour (½ cup) and whisk constantly for 15–30 minutes until it turns a dark chocolate brown (not burnt!). Patience is key — don’t walk away!
+2. Stir in the flour (½ cup) and whisk constantly for 15–30 minutes until it turns a dark chocolate brown (not burnt). Keep whisking the whole time.
 3. Once the roux is ready, add the onion, bell pepper (1), and celery.
 4. Sauté for 5–7 minutes until soft.
 5. Add garlic (4) and stir for another minute.

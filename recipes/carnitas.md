@@ -53,7 +53,7 @@ format: legacy
 4. Cook on low for 8–10 hours or high for 5–6 hours until pork is fall-apart tender.
 5. Remove pork from the liquid, discard bay leaves and orange rinds
 6. Shred with forks.
-7. Spread shredded pork (3–4 lb / 1.5–2 kg) on a baking sheet, drizzle with a bit of the cooking liquid and broil in the oven for 5–7 minutes until crispy edges form.
+7. Spread shredded pork (3–4 lb / 1.5–2 kg) on a baking sheet, drizzle with a little of the cooking liquid and broil in the oven for 5–7 minutes until crispy edges form.
 8. Toss and broil another few minutes if you want more crisp.
 9. For the tortilla, throw on the cast iron skillet for 45 seconds per side.
 

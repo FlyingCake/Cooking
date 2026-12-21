@@ -70,7 +70,7 @@ format: legacy
 2. Simmer gently for 45–60 min until the chicken is cooked through. Skim any scum from the surface.
 3. Once cooked, remove the chicken and let it rest. Reserve the broth.
 4. In a pot or pan, cook chicken fat to release oil.
-5. Once you have a lot of oil, remove the chicken fat and sauté minced garlic until golden. Crispy skin can be chopped and added back in.
+5. Once plenty of fat has rendered, remove the chicken fat and sauté minced garlic until golden. Crispy skin can be chopped and added back in.
 6. In a port or rice cooker, add rinsed rice. Cook with chicken broth, chicken fat oil, garlic, ginger slices and pandan leaves.
 7. For the sauce, mix all sauce ingredients in a small bowl.
 8. Slice the chicken and serve it over rice with cucumber and cilantro.

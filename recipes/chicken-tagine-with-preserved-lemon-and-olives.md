@@ -36,7 +36,7 @@ format: legacy
 
 - [carb] Couscous
 - [carb] Bread
-- [produce] Red Onions (A Lot)
+- [produce] Red Onions (Generous Amount)
 - [produce] Garlic (3-4)
 - [produce] Cilantro
 - [produce] Parsley

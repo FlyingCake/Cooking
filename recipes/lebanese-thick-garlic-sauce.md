@@ -15,7 +15,7 @@ format: legacy
 
 ## Ingredients
 
-- [produce] Garlic (Quite A Bit)(To Preference)
+- [produce] Garlic (Generous Amount)(To Preference)
 - Mayonnaise (50%)
 - Sour Cream (50%)
 - Lemon Juice (Splash)

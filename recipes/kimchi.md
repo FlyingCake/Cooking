@@ -15,7 +15,7 @@ format: legacy
 
 ## Ingredients
 
-- [produce] Napa Cabbage (1 ish)
+- [produce] Napa Cabbage (About 1)
 - [produce] Green Onions (Chopped)
 - [produce] Carrots (Grated)
 - [produce] Ginger (Grated)
@@ -39,3 +39,7 @@ format: legacy
 
 - After 1 day, store some in mason jars and leave the other half in the pot.
 - 1-2 days max.
+
+## Picture
+
+![](images/kimchi-1.jpg)

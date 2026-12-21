@@ -60,7 +60,7 @@ format: legacy
 
 1. Marinade the meat.
 2. Make the sauce.
-3. Cook the meat with a bit of oil and remove.
+3. Cook the meat with a little oil and remove.
 4. Cook the garlic (4), ginger, carrots and cabbage.
 5. Add any other vegetables.
 6. Add the noodles.

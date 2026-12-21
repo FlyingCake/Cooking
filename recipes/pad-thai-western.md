@@ -52,7 +52,7 @@ format: legacy
 ## Instructions
 
 1. Cook the chicken and onions.
-2. Add a tiny bit of soy sauce and fish sauce to the cooking chicken.
+2. Add a little soy sauce and fish sauce to the cooking chicken.
 3. Add the sambal oelek.
 4. Add part of the sauce.
 5. Add the cooked noodles.

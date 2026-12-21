@@ -21,7 +21,7 @@ format: legacy
 - [produce] Jalapeño / Serrano (1)
 - [produce] Garlic (2-3)
 - [produce] Cilantro
-- [produce] Lime Juice (A Bit)
+- [produce] Lime Juice (Splash)
 - [produce] Salt (1-2 Teaspoon)
 - Chile Arbol (5)
 - Water (If Needed)
@@ -30,7 +30,7 @@ format: legacy
 
 1. Broil all vegetables.
 2. Flip them then broil again.
-3. Boil the chiles a bit.
+3. Boil the chiles for a few minutes.
 4. Blend everything.
 
 ## Notes

@@ -41,7 +41,7 @@ format: legacy
 ## Instructions
 
 1. Season the chicken (900 g) with salt (1½ teaspoons) and pepper (you can also add flour).
-2. Melt the butter (2 tablespoons) in a Dutch oven or large skillet and add a bit of oil.
+2. Melt the butter (2 tablespoons) in a Dutch oven or large skillet and add a little oil.
 3. Sear the chicken skin side down and remove.
 4. Add the onion (2) and cook for 8–10 minutes.
 5. Stir in the garlic (4 cloves) and bell pepper (1).

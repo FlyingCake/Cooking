@@ -19,7 +19,7 @@ format: current
 
 ## Ingredients
 
-- [protein] Ham (1½ Cups)(Diced) / Bacon (A Bit Less) / Lard (Even Less) / Pork Belly
+- [protein] Ham (1½ Cups)(Diced) / Bacon (Slightly Less) / Lard (Even Less) / Pork Belly
 - [carb] White Rice (Long Grain)
 - [produce] Sofrito (⅔ Cup)
 - [produce] Garlic (3 Cloves)(Minced)

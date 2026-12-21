@@ -21,7 +21,7 @@ format: current
 
 ### Chicken
 
-- [protein] Chicken Thighs (2 lb / 900 g)(Boneless)(Skinless-ish)(Bite-Sized Pieces)
+- [protein] Chicken Thighs (2 lb / 900 g)(Boneless)(Mostly Skinless)(Bite-Sized Pieces)
 - [produce] Garlic (4 Cloves)(Minced)
 - [produce] Ginger (2 Teaspoons)(Grated)
 - Plain Yogurt (1 Cup)(Full-Fat)(Probably Less)

@@ -22,7 +22,7 @@ format: legacy
 - [protein] Beef (Chuck Roast) / Boneless Bottom Blade Roast / Goat / Lamb
 - [carb] Couscous
 - [carb] Bread
-- [produce] Red Onions (A Lot)
+- [produce] Red Onions (Generous Amount)
 - [produce] Garlic (1-2)
 - [produce] Cilantro
 - [produce] Parsley
@@ -55,7 +55,7 @@ format: legacy
 
 1. Add onions, olive oil, black pepper, paprika and turmeric.
 2. Add the meat with cilantro and parsley.
-3. Cook for a bit.
+3. Cook for a few minutes.
 4. Add onions.
 5. Add carrots and potatoes.
 6. Add onions.

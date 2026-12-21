@@ -49,12 +49,12 @@ format: legacy
 3. Cook the chorizo sausages (2–3) for 15–20 minutes in the oven at 375°F (190°C) (flipping them over halfway) until cooked.
 4. Drain the excess fat into the pot as the sausages cook.
 5. Cut the sausages in small slices.
-6. In a somewhat big pot, on medium-high heat add a bit of butter, olive oil, onions and salt and pepper.
+6. In a large pot, on medium-high heat add a little butter, olive oil, onions and salt and pepper.
 7. After a couple minutes add the carrots. Cook for a couple minutes.
 8. Add the lentils (1 cup), minced garlic (2 cloves), paprika (2 teaspoons) and the bay leaves (2). Cook for a min or 2.
 9. Add the sausages.
 10. After a couple of minutes add the beef broth (1 carton) and tomato paste (1 can).
-11. Cover, bring to a boil and then lower the heat and let it simmer for 40 mins - 1 hr (this will give time for the lentils to absorb the liquid)(green lentils take a bit of time to cook)(red lentils take much less time to cook)
+11. Cover, bring to a boil and then lower the heat and let it simmer for 40 minutes–1 hour (this will give time for the lentils to absorb the liquid)(green lentils take longer to cook)(red lentils take much less time to cook)
 12. Remove the bay leaves.
 13. Serve on couscous or rice.
 

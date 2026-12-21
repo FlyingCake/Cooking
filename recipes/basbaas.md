@@ -18,7 +18,7 @@ status: active
 - [produce] Green Chilies (6–8)(150 g)
 - [produce] Garlic (2 Cloves)
 - [produce] Cilantro (1 Small Bunch)
-- [produce] Onion (A Bit)
+- [produce] Onion (Small Piece)
 - Olive Oil (1 Tablespoon)
 - Salt (½ Teaspoon)
 - Lemon Juice (2 Tablespoons) / Pulp Of A Lemon
@@ -34,6 +34,6 @@ status: active
 
 ## Instructions
 
-1. Blend the green chilies (6–8), garlic (2 cloves), cilantro (1 small bunch), onion (a bit), olive oil (1 tablespoon), salt (½ teaspoon) and lemon juice (2 tablespoons) until smooth.
+1. Blend the green chilies (6–8), garlic (2 cloves), cilantro (1 small bunch), onion (small piece), olive oil (1 tablespoon), salt (½ teaspoon) and lemon juice (2 tablespoons) until smooth.
 2. Add the water (1–3 tablespoons) a little at a time until it reaches the consistency you like.
 3. If using, blend in the tomato (1), white vinegar (¼ cup or less), dates (2), cumin (pinch) and ground coriander (pinch).

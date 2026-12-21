@@ -26,7 +26,7 @@ format: legacy
 
 ## Instructions
 
-1. Mix the wet stuff.
+1. Mix the wet ingredients.
 2. Mix the solids.
 3. Mix everything together.
 4. Medium heat greased pan (oil or butter).

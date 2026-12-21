@@ -56,7 +56,7 @@ format: legacy
 ### Fried Onions
 
 - [produce] Onions (3 Large)
-- Vegetable Oil (A Lot)
+- Vegetable Oil (Generous Amount)
 
 ### Saffron Milk
 

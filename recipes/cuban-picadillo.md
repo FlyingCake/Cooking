@@ -50,7 +50,7 @@ format: current
 
 ## Instructions
 
-1. If the beef isn’t lean, cook it a bit and drain excess fat and then remove from the pan.
+1. If the beef isn’t lean, cook it briefly and drain excess fat and then remove from the pan.
 2. Add the onions (1–2 medium), bell peppers (1) and salt (½ teaspoon).
 3. Add the garlic (6–8).
 4. Add the beef (900 g).

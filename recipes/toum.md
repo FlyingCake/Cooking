@@ -24,7 +24,7 @@ format: legacy
 ## Instructions
 
 1. Blend the garlic (1 cup) and sauce.
-2. Start with a bit of oil at a time.
+2. Add the oil a little at a time.
 3. Alternate between lemon juice (¼ cup), water and oil.
 
 ## Notes

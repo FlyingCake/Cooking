@@ -52,7 +52,7 @@ format: legacy
 4. Blanch the spinach in boiling water for 30 seconds.
 5. Rinse with cold water, squeeze out excess water and season with a pinch of salt, sesame oil (splash) and minced garlic (½ teaspoon). Set aside.
 6. Marinate the beef.
-7. Heat a pan over medium heat and lightly sauté the carrot in a bit of oil until soft. Set aside.
+7. Heat a pan over medium heat and lightly sauté the carrot in a little oil until soft. Set aside.
 8. Sauté the onion until translucent, then the shiitake mushrooms until tender, seasoning lightly with soy sauce if desired. Set aside.
 9. Separately cook the eggs.
 10. In the same pan, cook the marinated beef until browned and cooked through. Set aside.

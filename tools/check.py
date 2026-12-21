@@ -126,6 +126,11 @@ def check(path):
                 noqty.append(item)
                 if tag and tag.group(1) == 'protein':
                     warns.append(f'protein without a weight: {item}')
+        # casual wording in ingredients and steps (Notes are the owner's own words and are not checked)
+        if section in ('Ingredients', 'Instructions') and (line.startswith('- ') or re.match(r'^\d+\. ', line)):
+            m = CASUAL.search(line)
+            if m:
+                warns.append(f'casual wording "{m.group(0).strip()}": {line[:80]}')
         if section == 'Instructions' and re.match(r'^\d+\. ', line):
             step = line.split('. ', 1)[1]
             for m in re.finditer(r'\((?:[\d½¼¾⅓⅔⅛.\-– ]+)\s*(Cups?|Tablespoons?|Teaspoons?|Cloves?)\b', step):
@@ -136,6 +141,8 @@ def check(path):
     if n_ing and len(noqty) > 0.3 * n_ing:
         warns.append(f'{len(noqty)} of {n_ing} ingredients have no quantity')
     return errs, warns
+
+CASUAL = re.compile(r"\bish\b|-ish\b|\ba (tiny |little )?bit\b|\bquite a bit\b|\ba lot\b|\bstuff\b|\bkinda\b|\bsorta\b|\bgonna\b|\bwanna\b|\betc\.\.|\?|!", re.I)
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]

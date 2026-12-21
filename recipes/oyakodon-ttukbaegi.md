@@ -30,7 +30,7 @@ format: current
 
 ### Broth
 
-- Dashi (100 ml)(½ Cup Ish)
+- Dashi (100 ml)(About ½ Cup)
 - Sugar (1 Tablespoon)
 - Soy Sauce (2 Tablespoons)
 - Mirin (3 Tablespoons)

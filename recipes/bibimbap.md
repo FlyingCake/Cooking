@@ -53,7 +53,7 @@ format: legacy
 
 ## Instructions
 
-1. Cook the bulgogi (easier to just throw everything in the pan).
+1. Cook the bulgogi (all the ingredients can go in the pan together).
 2. Drain the excess fat.
 3. Make the sauce by mixing the ingredients and slowly adding water to desired consistency.
 4. Individually blanch the vegetables with sesame oil and garlic.

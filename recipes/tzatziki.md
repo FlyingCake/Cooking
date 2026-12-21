@@ -20,7 +20,7 @@ format: legacy
 - Greek Yogurt (2%)(2 Cups)
 - Olive Oil (1 Tablespoon)
 - Salt (½ Teaspoon)
-- Splash Of Lemon Juice
+- Lemon Juice (Splash)
 
 ### Optional
 

@@ -20,7 +20,7 @@ format: legacy
 - [produce] Mint (Minced)
 - Butter
 - Turmeric
-- Any Spices (Cumin, Curry, Garam Masala, Etc..)
+- Spices (Cumin, Curry, Garam Masala Or Others)
 
 ## Instructions
 

@@ -61,7 +61,7 @@ format: legacy
 4. Stir in diced tomatoes (with juice), rice, chicken broth, and bay leaves. Return sausage and chicken to the pot. Stir well.
 5. Bring to a boil, then reduce to a simmer. Cover and cook for about 25 minutes, or until rice is tender and liquid is absorbed.
 6. Stir in shrimp during the last 5 minutes of cooking until pink and cooked through.
-7. Remove bay leaves. Top with chopped green onions and parsley. Add a dash of hot sauce for an extra kick!
+7. Remove bay leaves. Top with chopped green onions and parsley. Add a dash of hot sauce for extra heat.
 
 ## Notes
 

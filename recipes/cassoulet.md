@@ -56,7 +56,7 @@ status: inactive
 
 1. Soak the beans overnight.
 2. Drain, then simmer beans (400 g) with halved onion, garlic, bay leaf (1), and water until tender but not falling apart (1 hr). Drain and set aside.
-3. In a large Dutch oven, sauté pork shoulder (300 g) and pancetta (150 g) in a bit of duck fat or oil until browned. Remove.
+3. In a large Dutch oven, sauté pork shoulder (300 g) and pancetta (150 g) in a little duck fat or oil until browned. Remove.
 4. Brown the sausages (2) and set aside.
 5. If using raw duck legs, sear them as well (skip if already confit).
 6. In the same pot, cook onion and garlic until soft.

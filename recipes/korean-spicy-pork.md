@@ -46,6 +46,7 @@ format: current
 - [carb] Rice (2 Cups)
 - [produce] Green Onions (4)(Chopped)
 - Sesame Seeds (2 Teaspoons)
+- Ssamjang
 
 ## Instructions
 

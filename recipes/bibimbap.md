@@ -45,7 +45,7 @@ format: current
 
 ## Instructions
 
-### Prep
+### Preparation
 
 1. Make the bulgogi (1 batch).
 2. Cook the rice (3 cups), ideally the day before.

@@ -8,7 +8,7 @@ methods:
 - Stovetop
 type: Dish
 meat: Sausage
-complete: false
+complete: true
 photo: sausage-and-sauerkraut-dish.jpg
 format: legacy
 ---

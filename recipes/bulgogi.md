@@ -41,6 +41,10 @@ format: legacy
 - Mirin (Dash)
 - Black Pepper
 
+### Sides & Garnishes
+
+- Ssamjang
+
 ## Instructions
 
 1. Marinade the beef (2 pounds).

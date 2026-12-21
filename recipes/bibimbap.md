@@ -20,6 +20,7 @@ format: legacy
 
 ## Ingredients
 
+- [protein] [Bulgogi (Korean BBQ Beef)](bulgogi.md)
 - [protein] Egg (1 Per Person)
 - [carb] Rice (Short Grain)(Day Old)
 - [produce] Carrots (2-3)(Julienned Or Grated)
@@ -31,19 +32,6 @@ format: legacy
 - Sesame Oil
 - Sesame Seeds
 
-### Bulgogi
-
-- [protein] Beef (Ground Beef / Bulgogi)
-- [produce] Garlic (3-6)
-- [produce] Onions / Green Onions
-- Soya Sauce
-- Sugar
-- Sesame Oil
-- Ground Ginger
-- Sesame Seeds
-- Gochugaru
-- Mirin (Optional)
-
 ### Gochujang Sauce
 
 - Gochujang
@@ -53,12 +41,10 @@ format: legacy
 
 ## Instructions
 
-1. Cook the bulgogi (all the ingredients can go in the pan together).
-2. Drain the excess fat.
-3. Make the sauce by mixing the ingredients and slowly adding water to desired consistency.
-4. Individually blanch the vegetables with sesame oil and garlic.
-5. Cook the bulgogi.
-6. Assemble all the ingredients.
+1. Make the bulgogi.
+2. Make the sauce by mixing the ingredients and slowly adding water to desired consistency.
+3. Individually blanch the vegetables with sesame oil and garlic.
+4. Assemble all the ingredients.
 
 ## Notes
 

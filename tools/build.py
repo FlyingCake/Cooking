@@ -119,6 +119,9 @@ def protein_groups(r):
                         m = re.search(r'\(([^)]*)\)', part); names = m.group(1).split('/') if m else []
                     else:
                         names = [name]
+                        # a linked dish like "Bulgogi (Korean BBQ Beef)": the protein is named in the brackets
+                        if not any(re.search(pat, name.lower()) for _, pat in PROTEIN_WORDS):
+                            names += re.findall(r'\(([^)]*)\)', part)
                     for n in names:
                         for tag, pat in PROTEIN_WORDS:
                             if re.search(pat, n.lower()):

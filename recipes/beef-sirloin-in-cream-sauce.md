@@ -40,7 +40,7 @@ status: active
 - White Vinegar (⅓ Cup)(5%)
 - Salt (1 Teaspoon)
 - Bay Leaves (6)
-- Allspice Berries (10)
+- Allspice Berries (10) / Ground Allspice (½ Teapsoon)
 - Black Peppercorns (10)
 
 ### Roux

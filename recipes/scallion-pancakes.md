@@ -58,7 +58,7 @@ format: legacy
 
 ## Instructions
 
-1. Mix together the all-purpose flour and salt (1 teaspoon). Then slowly stream in the hot water while mixing. Once all the hot water is added, knead the dough in the bowl for just 2–3 minutes until the dough just comes together (do not over-knead). Brush the top of the dough with a little bit of vegetable oil (prevents drying) and let it rest in the refrigerator for at least 1 hour, preferably overnight to extend the autolyse.
+1. Mix together the all-purpose flour and salt (1 teaspoon). Then slowly stream in the hot water while mixing. Once all the hot water is added, knead the dough in the bowl for just 2–3 minutes until the dough just comes together (do not over-knead). Brush the top of the dough with a little vegetable oil (prevents drying) and let it rest in the refrigerator for at least 1 hour, preferably overnight to extend the autolyse.
 2. Combine the all-purpose flour, and white pepper in a heat-safe bowl. In a small sauce-pan or shallow pan, heat up the vegetable oil until just shimmering. Stir to form a smooth paste.
 3. Divide in 4 pieces and roll it out. Spread the oil and scallions and roll into a log. Roll it up like a cinnamon bun and roll it to flatten.
 4. Cook the pancakes in oil

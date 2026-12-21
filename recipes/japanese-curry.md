@@ -17,6 +17,7 @@ cut: Any
 complete: false
 photo: japanese-curry-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

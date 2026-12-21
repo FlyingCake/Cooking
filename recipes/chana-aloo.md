@@ -11,7 +11,7 @@ methods:
 tags:
 - Curry
 type: Side
-complete: false
+complete: true
 photo: chana-aloo-dish.jpg
 format: legacy
 ---

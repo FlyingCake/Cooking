@@ -16,7 +16,7 @@ alternative: Chicken
 cut: Chuck
 complete: false
 photo: massaman-curry-dish.jpg
-header: massaman-curry-1.jpg 50% 50%
+header: massaman-curry-1.jpg 50% 45%
 format: current
 status: inactive
 ---
@@ -65,5 +65,3 @@ status: inactive
 ## Picture
 
 ![](images/massaman-curry-1.jpg)
-
-Photo by [Vee Satayamas](https://commons.wikimedia.org/wiki/File:Massaman_curry,_Bang_Kapi,_Bangkok.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

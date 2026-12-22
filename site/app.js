@@ -217,7 +217,8 @@ const usedInLinks = rs => `<span>Used in ${rs.length} recipe${rs.length > 1 ? 's
   .map(x => `<a href="#${esc(x.slug)}">${esc(fullTitle(x))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}`;
 // "(Optional)" on an ingredient is shown as a small tag after its name and amount; the recipe files keep the plain text
 const OPTIONAL = /\(optional\)/i;
-const ingredientText = t => inline(t.replace(OPTIONAL, '').trim()) + glossaryLinks(t) + (OPTIONAL.test(t) ? ' <span class="opt">Optional</span>' : '');
+// marks always come in the same order: book icon, recipe tag, Optional tag
+const ingredientText = i => inline(i.t.replace(OPTIONAL, '').trim()) + glossaryLinks(i.t) + rlinks(i) + (OPTIONAL.test(i.t) ? ' <span class="opt">Optional</span>' : '');
 // marks an ingredient that has a glossary entry; to change the look, swap this icon (and .gloss in style.css)
 const GLOSSARY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.9 7 4.2 3 4.5v14c4-.3 7 .4 9 2 2-1.6 5-2.3 9-2v-14c-4-.3-7 .4-9 2zm0 0v14"/></svg>';
 const glossaryLinks = t => entriesFor([t]).map(e =>
@@ -236,7 +237,7 @@ function renderRecipe(r) {
       const lis = g.items.filter(i => i.k === 'li'), steps = g.items.filter(i => i.k === 'step');
       const ps = g.items.filter(i => i.k === 'p'), imgs = g.items.filter(i => i.k === 'img');
       let h = head;
-      if (s.name === 'Ingredients') h += `<ul class="ing">${lis.map(i => `<li class="c-${i.c || 'pantry'}">${ingredientText(i.t)}${rlinks(i)}</li>`).join('')}</ul>`;
+      if (s.name === 'Ingredients') h += `<ul class="ing">${lis.map(i => `<li class="c-${i.c || 'pantry'}">${ingredientText(i)}</li>`).join('')}</ul>`;
       else if (lis.length) h += `<ul class="plain">${lis.map(i => `<li>${inline(i.t)}</li>`).join('')}</ul>`;
       if (steps.length) h += `<ol class="steps">${steps.map(i => `<li>${inline(i.t)}</li>`).join('')}</ol>`;
       const text = ps.map(p => `<p>${inline(p.t)}</p>`).join('');

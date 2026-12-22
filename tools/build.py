@@ -197,8 +197,12 @@ def vegetables_of(r):
 HERB_WORDS = [
     ('Basil', r'(?<!thai )(?<!holy )\bbasil\b'),
     ('Cilantro', r'\bcilantro\b'),
+    ('Culantro', r'\bculantro\b'),
+    ('Lemongrass', r'\blemongrass\b'),
+    ('Makrut Lime Leaves', r'\bmakrut lime lea(f|ves)\b'),
     ('Mint', r'\bmint\b'),
     ('Parsley', r'\bparsley\b'),
+    ('Rosemary', r'\brosemary\b'),
     ('Sage', r'\bsage\b'),
     ('Thai Basil', r'\bthai basil\b'),
     ('Thyme', r'\bthyme\b'),

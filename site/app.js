@@ -108,7 +108,7 @@ const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb
 const pgroups = r => r.protein_groups || (r.proteins || []).map(p => [p]);
 const ptext = r => pgroups(r).map(g => g.join(' / ')).join(', ');
 const VEG_ICONS = ['Onion', 'Carrot', 'Bell Pepper', 'Tomato', 'Cucumber', 'Jalapeño', 'Lettuce', 'Celery', 'Mushroom', 'Avocado', 'Bean Sprouts', 'Zucchini', 'Sweet Potatoes'];
-const HERB_ICONS = ['Basil', 'Cilantro', 'Mint', 'Parsley', 'Sage', 'Thai Basil', 'Thyme'];
+const HERB_ICONS = ['Basil', 'Cilantro', 'Culantro', 'Lemongrass', 'Makrut Lime Leaves', 'Mint', 'Parsley', 'Rosemary', 'Sage', 'Thai Basil', 'Thyme'];
 const picon = p => [PROTEIN_ICONS, VEG_ICONS, HERB_ICONS].some(l => l.includes(p)) ? `<img class="picon" src="icons/${p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ /g, '-')}.svg" alt="" aria-hidden="true">` : '';
 const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" aria-hidden="true"></i>` : '';
 

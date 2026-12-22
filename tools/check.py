@@ -72,6 +72,12 @@ def check(path):
         if old in meta: errs.append(f'metadata: `{old}` was replaced by region / country / style')
     if meta.get('status', 'active') not in ('active', 'inactive'):
         errs.append('metadata: `status` must be active or inactive')
+    if meta.get('header'):
+        m = re.fullmatch(r'([\w.-]+)(?: \d+% \d+%)?', str(meta['header']))
+        if not m:
+            errs.append(f'metadata: `header` should read like bibimbap-1.jpg 50% 45%: "{meta["header"]}"')
+        elif not os.path.exists(os.path.join(ROOT, 'recipes', 'images', m.group(1))):
+            errs.append(f'metadata: header photo `{m.group(1)}` is not in recipes/images/')
     if not meta.get('methods'):
         warns.append('metadata: `methods` missing (Stovetop, Oven, No-Cook...)')
     if not meta.get('servings') and not meta.get('yield'):

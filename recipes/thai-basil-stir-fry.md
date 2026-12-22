@@ -17,6 +17,7 @@ alternative: Pork
 cut: Ground Beef
 complete: false
 photo: thai-basil-stir-fry-dish.jpg
+header: thai-basil-stir-fry-1.jpg 60% 62%
 format: legacy
 ---
 

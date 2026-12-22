@@ -24,6 +24,7 @@ alternative: Goat                 # optional: alternative protein
 cut: Lamb Shoulder                # optional: cut used
 complete: false                   # true = reviewed, complete recipe (shown as a green Yes)
 # photo: <slug>-1.jpg           # optional: header photo from recipes/images/
+# header: <slug>-1.jpg 50% 45%  # optional: real photo blurred behind the page header; the two numbers pick the part to show (across, down)
 format: current                   # current = follows this guide; legacy = older recipe still to update
 status: active                    # active (shown on the site, the default) or inactive (hidden: incomplete or not in use)
 variant: Mom's Classic            # optional: when the same dish has several versions (Cajun / Creole, Ttukbaegi / Pan)

@@ -32,6 +32,19 @@ Ingredients and products, what they are and where they come from.
 - Storage: Refrigerate once opened and use a clean spoon
 - Pictured: Juan Cheng Pixian Doubanjiang In Red Oil (鹃城牌红油郫县豆瓣)(500 g jar)
 
+## Chili Paste
+
+### Thai Chili Paste (Nam Prik Pao)(น้ำพริกเผา)
+
+- Also called: Chili Paste With Soya Bean Oil, Thai Chili Jam, Thai Roasted Chili Paste
+- What it is: Paste of roasted dried chilies, shallots and garlic cooked in oil, usually with dried shrimp, tamarind and palm sugar
+- Origin: Thailand
+- Texture: Thick, oily, jam-like paste, sold in a jar
+- Flavour: Smoky, sweet, savoury, mildly spicy
+- How to use: Stir into fried rice, noodles, stir-fries and tom yum
+- Storage: Refrigerate once opened and use a clean spoon
+- To buy: Pantai Chili Paste With Soya Bean Oil
+
 ## Chili Peppers
 
 ### Chipotle Peppers In Adobo Sauce
@@ -106,6 +119,22 @@ Ingredients and products, what they are and where they come from.
 - Substitute: Chinese oyster sauce
 - Storage: Refrigerate once opened
 - Pictured: Maekrua Oyster Sauce (300 ml bottle)
+
+## Seasoning Sauce
+
+### Golden Mountain Seasoning Sauce (ซอสปรุงรสภูเขาทอง)
+
+![](recipes/images/product-golden-mountain-seasoning-sauce.jpg)
+
+- Also called: Golden Mountain, Golden Mountain Sauce
+- What it is: Thai seasoning sauce made from fermented soybeans, used like soy sauce
+- Origin: Thailand
+- Texture: Thin, dark sauce, sold in a bottle
+- Flavour: Salty, savoury, slightly sweet
+- How to use: Season fried rice, noodles, stir-fries, eggs and marinades; it is salty, so add it gradually
+- Substitute: Maggi seasoning, or light soy sauce with a pinch of sugar
+- Storage: Keep in a cool, dark place; refrigerate once opened to keep it longer
+- Pictured: Golden Mountain Seasoning Sauce (20 fl oz / 600 ml bottle)
 
 ## Herbs & Leaves
 

@@ -33,7 +33,7 @@ status: inactive
 - Coconut Milk
 - Thai Red Curry Paste
 - Shrimp Paste
-- Thai Chili Paste / Nam Prik Pao
+- Thai Chili Paste (Nam Prik Pao)
 - Sugar
 - Lime Juice
 - Canola Oil

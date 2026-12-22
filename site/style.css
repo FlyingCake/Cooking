@@ -107,6 +107,8 @@ ul.ing li{padding:5px 0 5px 30px;position:relative;cursor:pointer;border-bottom:
 ul.ing li::before{content:"";position:absolute;left:2px;top:9px;width:16px;height:16px;border:1.5px solid currentColor;border-radius:4px;opacity:.7}
 ul.ing .gloss{display:inline-block;padding:4px;margin:-4px;vertical-align:-2px;line-height:0;color:var(--accent)}
 ul.ing .gloss svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+ul.ing .iname{margin-right:6px}  /* space before the first mark; on the name, so marks that wrap start at the left edge */
+ul.ing .iname+.gloss{margin-left:-5px}  /* the drawing has its own blank edge: keeps the visible space equal to the tags' */
 ul.ing .gloss:hover{color:var(--ink)}
 ul.ing .opt,ul.ing .rlink{display:inline-block;padding:0 7px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:11px;font-weight:600;line-height:16px;vertical-align:1px;white-space:nowrap}
 ul.ing .rlink{text-decoration:none}ul.ing .rlink:hover{background:var(--chip)}

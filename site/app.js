@@ -218,7 +218,11 @@ const usedInLinks = rs => `<span>Used in ${rs.length} recipe${rs.length > 1 ? 's
 // "(Optional)" on an ingredient is shown as a small tag after its name and amount; the recipe files keep the plain text
 const OPTIONAL = /\(optional\)/i;
 // marks always come in the same order: book icon, recipe tag, Optional tag
-const ingredientText = i => inline(i.t.replace(OPTIONAL, '').trim()) + glossaryLinks(i.t) + rlinks(i) + (OPTIONAL.test(i.t) ? ' <span class="opt">Optional</span>' : '');
+const ingredientText = i => {
+  const name = inline(i.t.replace(OPTIONAL, '').trim());
+  const marks = glossaryLinks(i.t) + rlinks(i) + (OPTIONAL.test(i.t) ? ' <span class="opt">Optional</span>' : '');
+  return marks ? `<span class="iname">${name}</span>${marks}` : name;
+};
 // marks an ingredient that has a glossary entry; to change the look, swap this icon (and .gloss in style.css)
 const GLOSSARY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.9 7 4.2 3 4.5v14c4-.3 7 .4 9 2 2-1.6 5-2.3 9-2v-14c-4-.3-7 .4-9 2zm0 0v14"/></svg>';
 const glossaryLinks = t => entriesFor([t]).map(e =>

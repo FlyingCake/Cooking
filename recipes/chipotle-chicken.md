@@ -15,6 +15,7 @@ meat: Chicken
 cut: Any
 complete: false
 photo: chipotle-chicken-dish.jpg
+header: chipotle-chicken-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -61,3 +62,7 @@ format: legacy
 - [Pico De Gallo](pico-de-gallo.md)
 
 ## Sources
+
+## Picture
+
+![](images/chipotle-chicken-1.jpg)

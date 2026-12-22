@@ -78,3 +78,7 @@ format: legacy
 ## Sources
 
 - [3-Chili Thai Basil Fried Rice Recipe](https://hot-thai-kitchen.com/3-chili-fried-rice/)
+
+## Picture
+
+![](images/roasted-chili-thai-fried-rice-1.jpg)

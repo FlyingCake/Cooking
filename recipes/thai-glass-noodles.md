@@ -32,7 +32,7 @@ format: legacy
 - [produce] Tomatoes (1 Cup)(Wedges)
 - [produce] Cilantro (Garnish)
 - Light Soy Sauce (3 Tablespoons)
-- Oyster Sauce (2 Tablespoons)
+- Thai Oyster Sauce (2 Tablespoons)
 - Fish Sauce (1 Tablespoon)
 - Sugar (1 Tablespoon)
 - White Pepper (½ Teaspoon)
@@ -50,7 +50,7 @@ format: legacy
 7. Add the eggs back in.
 8. Add the onion (1 medium), carrot (1 cup) and cabbage (2 cups).
 9. Add the soaked glass noodles and pour in the chicken stock / water (½ cup).
-10. Season with the light soy sauce (3 tablespoons), oyster sauce (2 tablespoons), fish sauce (1 tablespoon), sugar (1 tablespoon) and white pepper (½ teaspoon).
+10. Season with the light soy sauce (3 tablespoons), Thai oyster sauce (2 tablespoons), fish sauce (1 tablespoon), sugar (1 tablespoon) and white pepper (½ teaspoon).
 11. Stir-fry until the noodles absorb the sauce and become tender.
 12. Add the tomatoes (1 cup) and green onions (3 stalks).
 

@@ -92,7 +92,9 @@ def glossary_entries(path):
 def md_page(path):
     """Small Markdown -> HTML for the extra pages (glossary, to-do, notes)."""
     out, title, inlist, heading = [], None, False, ''
+    used_in = ''  # placeholder waiting for its place: under the entry's picture, or under its title when it has none
     for line in open(path, encoding='utf-8').read().splitlines():
+        if used_in and line.strip() and not IMG_LINE.match(line): out.append(used_in); used_in = ''
         if line.startswith('- '):
             if not inlist: out.append('<ul class="plain">'); inlist = True
             out.append(f'<li>{md_inline(line[2:])}</li>'); continue
@@ -101,11 +103,14 @@ def md_page(path):
         if m:
             if len(m.group(1)) == 1 and title is None: title = m.group(2); continue
             heading = m.group(2)
-            out.append(f'<h{len(m.group(1))} id="{anchor(heading)}">{md_inline(heading)}</h{len(m.group(1))}>'); continue
+            eid = f' id="{anchor(heading)}"' if len(m.group(1)) == 3 else ''  # entries only: a section can have the same name as its entry
+            out.append(f'<h{len(m.group(1))}{eid}>{md_inline(heading)}</h{len(m.group(1))}>')
+            # app.js fills in the recipes that use the product
+            if len(m.group(1)) == 3 and os.path.basename(path) == 'glossary.md': used_in = f'<p class="usedin" data-product="{anchor(heading)}" hidden></p>'
+            continue
         m = IMG_LINE.match(line)
         if m:
-            # app.js fills in the recipes that use the product
-            out.append(f'<img class="product" src="images/{html.escape(m.group(1))}" alt="{html.escape(heading)}"><p class="usedin" data-product="{anchor(heading)}" hidden></p>'); continue
+            out.append(f'<img class="product" src="images/{html.escape(m.group(1))}" alt="{html.escape(heading)}">'); continue
         if line.strip(): out.append(f'<p>{md_inline(line)}</p>')
     if inlist: out.append('</ul>')
     return {'title': title or os.path.basename(path), 'html': '\n'.join(out)}

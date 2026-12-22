@@ -25,7 +25,7 @@ format: legacy
 
 ### Sauce
 
-- Chili Oil (2 Tablespoons) / Nam Prik Pao (2 Tablespoons)
+- Chili Oil (2 Tablespoons) / Thai Chili Paste (Nam Prik Pao)(2 Tablespoons)
 - Soy Sauce (1 Tablespoon)
 - Lime Juice (Splash)
 

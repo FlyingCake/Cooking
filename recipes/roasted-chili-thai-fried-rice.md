@@ -41,7 +41,7 @@ format: legacy
 - [produce] Thai Basil (2 Cups)
 - [produce] Tomatoes (2)
 - [produce] Green Onions (4)
-- Thai Chili Paste / Nam Prik Pao (3 Tablespoons)
+- Thai Chili Paste (Nam Prik Pao)(3 Tablespoons)
 - Fish Sauce (4–6 Teaspoons)
 - Light Soy Sauce (1 Tablespoon)
 - Sugar (1 Teaspoon)

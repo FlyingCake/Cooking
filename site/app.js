@@ -292,7 +292,7 @@ function route() {
     $('page').innerHTML = `<a class="back" href="#">← All recipes</a><h1>${esc(pg.title)}</h1>${pg.html}`;
     document.title = pg.title + ' · Recipe Collection'; scrollTo(0, 0); window.RCAdmin?.afterPage?.(slug);
     document.querySelectorAll('#page [data-product]').forEach(el => {
-      const p = entries.find(x => x.id === el.dataset.product), rs = p ? recipes.filter(x => picturesFor(x).includes(p)) : [];
+      const p = entries.find(x => x.id === el.dataset.product), rs = p ? recipes.filter(x => entriesFor(ingredientLines(x)).includes(p)) : [];
       if (rs.length) { el.innerHTML = usedInLinks(rs); el.hidden = false; }
     });
     if (entry) document.getElementById(entry)?.scrollIntoView();

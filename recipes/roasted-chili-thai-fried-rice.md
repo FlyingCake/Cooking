@@ -16,7 +16,7 @@ type: Dish
 meat: Chicken
 alternative: Shrimp
 cut: Any
-complete: false
+complete: true
 photo: roasted-chili-thai-fried-rice-dish.jpg
 header: roasted-chili-thai-fried-rice-1.jpg 40% 42%
 format: legacy

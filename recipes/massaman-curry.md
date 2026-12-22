@@ -18,7 +18,7 @@ complete: false
 photo: massaman-curry-dish.jpg
 header: massaman-curry-1.jpg 50% 45%
 format: current
-status: inactive
+status: active
 ---
 
 ## Ingredients

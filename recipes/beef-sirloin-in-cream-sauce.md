@@ -13,6 +13,7 @@ type: Dish
 meat: Beef
 complete: false
 photo: beef-sirloin-in-cream-sauce-pixel.jpg
+header: beef-sirloin-in-cream-sauce-1.jpg 50% 50%
 format: current
 status: active
 ---

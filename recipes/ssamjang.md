@@ -9,6 +9,7 @@ region: East Asian
 country: South Korea
 type: Sauce
 complete: true
+header: ssamjang-1.jpg 50% 49%
 format: current
 status: active
 ---

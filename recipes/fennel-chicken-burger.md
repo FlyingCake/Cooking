@@ -12,6 +12,7 @@ meat: Chicken
 cut: Thigh
 complete: false
 photo: fennel-chicken-burger-dish.jpg
+header: fennel-chicken-burger-1.jpg 50% 46%
 format: legacy
 ---
 

@@ -14,6 +14,7 @@ meat: Beef
 cut: Any
 complete: false
 photo: taiwanese-beef-noodle-soup-pixel.jpg
+header: taiwanese-beef-noodle-soup-1.jpg 50% 53%
 format: current
 ---
 

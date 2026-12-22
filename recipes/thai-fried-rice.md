@@ -16,6 +16,7 @@ meat: Multi
 cut: Any
 complete: true
 photo: thai-fried-rice-dish.jpg
+header: thai-fried-rice-1.jpg 50% 50%
 format: legacy
 ---
 

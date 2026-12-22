@@ -14,6 +14,7 @@ type: Dish
 meat: Pork
 complete: true
 photo: szegedin-goulash-dish.jpg
+header: szegedin-goulash-1.jpg 50% 65%
 format: current
 ---
 

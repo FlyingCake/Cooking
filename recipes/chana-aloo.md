@@ -13,6 +13,7 @@ tags:
 type: Side
 complete: true
 photo: chana-aloo-dish.jpg
+header: chana-aloo-1.jpg 50% 50%
 format: legacy
 ---
 

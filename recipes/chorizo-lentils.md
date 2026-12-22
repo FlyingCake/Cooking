@@ -15,6 +15,7 @@ meat: Pork
 cut: Sausage
 complete: true
 photo: chorizo-lentils-dish.jpg
+header: chorizo-lentils-1.jpg 33% 32%
 format: legacy
 ---
 

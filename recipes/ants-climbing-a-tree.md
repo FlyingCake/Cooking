@@ -15,6 +15,7 @@ meat: Pork
 cut: Ground Pork
 complete: false
 photo: ants-climbing-a-tree-dish.jpg
+header: ants-climbing-a-tree-1.jpg 50% 49%
 format: legacy
 ---
 
@@ -49,3 +50,7 @@ format: legacy
 10. Drizzle with chili oil (if using), garnish with the green scallion tops, and serve hot.
 
 ## Notes
+
+## Picture
+
+![](images/ants-climbing-a-tree-1.jpg)

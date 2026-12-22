@@ -211,6 +211,9 @@ function ingredientPictures(r) {
 }
 const usedInLinks = rs => `<span>Used in ${rs.length} recipe${rs.length > 1 ? 's' : ''}</span>${rs.sort((a, b) => a.title.localeCompare(b.title))
   .map(x => `<a href="#${esc(x.slug)}">${esc(fullTitle(x))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}`;
+// "(Optional)" on an ingredient is shown as a small tag after its name and amount; the recipe files keep the plain text
+const OPTIONAL = /\(optional\)/i;
+const ingredientText = t => OPTIONAL.test(t) ? `${inline(t.replace(OPTIONAL, '').trim())} <span class="opt">Optional</span>` : inline(t);
 function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
@@ -225,7 +228,7 @@ function renderRecipe(r) {
       const lis = g.items.filter(i => i.k === 'li'), steps = g.items.filter(i => i.k === 'step');
       const ps = g.items.filter(i => i.k === 'p'), imgs = g.items.filter(i => i.k === 'img');
       let h = head;
-      if (s.name === 'Ingredients') h += `<ul class="ing">${lis.map(i => `<li class="c-${i.c || 'pantry'}">${inline(i.t)}${rlinks(i)}</li>`).join('')}</ul>`;
+      if (s.name === 'Ingredients') h += `<ul class="ing">${lis.map(i => `<li class="c-${i.c || 'pantry'}">${ingredientText(i.t)}${rlinks(i)}</li>`).join('')}</ul>`;
       else if (lis.length) h += `<ul class="plain">${lis.map(i => `<li>${inline(i.t)}</li>`).join('')}</ul>`;
       if (steps.length) h += `<ol class="steps">${steps.map(i => `<li>${inline(i.t)}</li>`).join('')}</ol>`;
       h += ps.map(p => `<p>${inline(p.t)}</p>`).join('');

@@ -217,16 +217,16 @@ const usedInLinks = rs => `<span>Used in ${rs.length} recipe${rs.length > 1 ? 's
   .map(x => `<a href="#${esc(x.slug)}">${esc(fullTitle(x))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}`;
 // "(Optional)" on an ingredient is shown as a small tag after its name and amount; the recipe files keep the plain text
 const OPTIONAL = /\(optional\)/i;
-// marks always come in the same order: book icon, recipe tag, Optional tag
+// marks always come in the same order: recipe tag, Optional tag, book icon
 const ingredientText = i => {
   const name = inline(i.t.replace(OPTIONAL, '').trim());
-  const marks = glossaryLinks(i.t) + rlinks(i) + (OPTIONAL.test(i.t) ? ' <span class="opt">Optional</span>' : '');
+  const marks = rlinks(i) + (OPTIONAL.test(i.t) ? ' <span class="opt">Optional</span>' : '') + glossaryLinks(i.t);
   return marks ? `<span class="iname">${name}</span>${marks}` : name;
 };
 // marks an ingredient that has a glossary entry; to change the look, swap this icon (and .gloss in style.css)
 const GLOSSARY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.9 7 4.2 3 4.5v14c4-.3 7 .4 9 2 2-1.6 5-2.3 9-2v-14c-4-.3-7 .4-9 2zm0 0v14"/></svg>';
 const glossaryLinks = t => entriesFor([t]).map(e =>
-  `\u00a0<a class="gloss" href="#glossary/${esc(e.id)}" aria-label="${esc(e.title)}: open the glossary entry">${GLOSSARY_ICON}</a>`).join('');
+  ` <a class="gloss" href="#glossary/${esc(e.id)}" aria-label="${esc(e.title)}: open the glossary entry">${GLOSSARY_ICON}</a>`).join('');
 function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
@@ -421,7 +421,7 @@ function showGloss(icon) {
 // under the icon, else above it, else beside it, whichever shows the whole entry; always inside the window
 function placeGloss() {
   gcard.style.maxHeight = '';
-  const r = gIcon.getBoundingClientRect(), gap = -5, edge = 10, W = document.documentElement.clientWidth, H = innerHeight;  // the negative gap makes the card overlap the icon's edge, so the pointer can cross over
+  const r = gIcon.getBoundingClientRect(), gap = -1, edge = 10, W = document.documentElement.clientWidth, H = innerHeight;  // the negative gap makes the card overlap the tag's outline, so the pointer can cross over
   const w = gcard.offsetWidth, h = gcard.offsetHeight, below = H - r.bottom - gap - edge, above = r.top - gap - edge;
   let left = r.left - 24, top, max;
   if (h > below && h > above && W - r.right - gap - edge >= w) {

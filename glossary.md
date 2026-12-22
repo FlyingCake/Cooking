@@ -228,6 +228,22 @@ Ingredients and products, what they are and where they come from.
 - Storage: Keep the block well wrapped in the fridge, where it lasts for months. The strained paste keeps up to 2 weeks in the fridge, or freeze it in small portions
 - Pictured: Dragon 88 Brand Tamarind Seedless (14 oz / 400 g block)
 
+## Wine
+
+### Burgundy Wine (Bourgogne)
+
+![](recipes/images/product-burgundy-wine.jpg)
+
+- Also called: Red Burgundy, Red Burgundy Wine, Bourgogne Rouge, Burgundy
+- What it is: Dry red wine from Burgundy, made from Pinot Noir grapes. White Burgundy also exists (Chardonnay), but recipes that braise with Burgundy mean the red
+- Origin: France (Burgundy)
+- Texture: Light to medium-bodied, with soft tannins
+- Flavour: Red cherry and raspberry, earthy, with bright acidity
+- How to use: Marinate and braise beef or chicken with it, and let it simmer long enough to lose its raw alcohol taste. A simple bottle labelled Bourgogne is enough for cooking
+- Substitute: Pinot Noir from elsewhere, or another dry, medium-bodied red such as Gamay (Beaujolais) or Côtes du Rhône. Avoid sweet wines and salted "cooking wine"
+- Storage: Once opened, close it and keep it in the fridge for 3–5 days, or freeze leftovers in small portions for cooking
+- Pictured: M&S Classics No. 19 Red Burgundy, Pinot Noir
+
 ## Noodles
 
 ### Flat Rice Noodles (เส้นใหญ่)

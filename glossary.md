@@ -47,6 +47,34 @@ Ingredients and products, what they are and where they come from.
 - Storage: Once opened, move to a sealed container and refrigerate, or freeze in small portions
 - Pictured: La Costeña (186 ml can)
 
+### Thai Red Chilies (พริกขี้หนูแดง)
+
+![](recipes/images/product-thai-red-chilies.jpg)
+
+- Also called: Red Thai Chilies, Red Bird's Eye Chilies, Thai Red Bird's Eye Chilies
+- What it is: Small, slim, very hot chilies, picked fully ripe
+- Origin: Grown across Southeast Asia (chilies first came from the Americas)
+- Texture: Thin-skinned and crisp, with many seeds
+- Flavour: Very hot, fruity, slightly sweeter than the green ones
+- How to use: Slice or pound for stir-fries, curry pastes and dipping sauces; use fewer or remove the seeds for less heat
+- Substitute: Fresno or serrano chilies (milder)
+- Storage: Refrigerate for 1–2 weeks, or freeze whole
+- Pictured: Fresh red chilies
+
+### Thai Green Chilies (พริกขี้หนูเขียว)
+
+![](recipes/images/product-thai-green-chilies.jpg)
+
+- Also called: Green Thai Chilies, Green Bird's Eye Chilies, Thai Green Bird's Eye Chilies
+- What it is: The same small, hot chilies as the red ones, picked before they ripen
+- Origin: Grown across Southeast Asia (chilies first came from the Americas)
+- Texture: Thin-skinned and crisp, with many seeds
+- Flavour: Very hot, fresh, grassy
+- How to use: Slice or pound for green curry, dipping sauces and chutneys; use fewer or remove the seeds for less heat
+- Substitute: Serrano chilies (milder)
+- Storage: Refrigerate for 1–2 weeks, or freeze whole
+- Pictured: Fresh green chilies
+
 ## Soybean Paste
 
 ### Tao Jiew (เต้าเจี้ยว)

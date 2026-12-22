@@ -194,17 +194,17 @@ function headerPhoto(r) {
 }
 // ---- pictures of specialised ingredients ----
 // Worked out from the ingredient list each time a page is shown and never written to the recipe file.
-// A product matches when an ingredient contains its glossary title, or is exactly one of its "Also called" names;
+// A product matches when an ingredient is its glossary title, with or without words before it (a brand, but not "Dried"), or is exactly one of its "Also called" names;
 // a one-word title must be the whole ingredient ("Sambal Terasi" is not Terasi). Capitals, accents and plurals don't matter,
 // and each " / " option counts.
-const plainName = t => simple(t).split(' ').map(w => w.replace(/s$/, '')).join(' ');
+const plainName = t => simple(t).split(' ').map(w => w.replace(/^chill?(ie?|e|y)s?$/, 'chili').replace(/s$/, '')).join(' ');
 const ingredientLines = r => (r.sections || []).filter(s => s.name === 'Ingredients').flatMap(s => s.groups.flatMap(g => g.items.filter(i => i.k === 'li').map(i => i.t)));
 const picturesFor = r => entriesFor(ingredientLines(r)).filter(e => e.image);
 function entriesFor(lines) {
   const names = lines.flatMap(t => t.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\([^)]*\)/g, ' ').split(/\s+\/\s+/).map(plainName));
   return entries.filter(p => {
     const [title, ...also] = p.names.map(plainName);
-    return names.some(n => n && (n === title || (title.includes(' ') && ` ${n} `.includes(` ${title} `)) || also.includes(n)));
+    return names.some(n => n && (n === title || (title.includes(' ') && n.endsWith(' ' + title) && !n.startsWith('dried ')) || also.includes(n)));
   });
 }
 function ingredientPictures(r) {

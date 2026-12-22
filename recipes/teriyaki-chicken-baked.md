@@ -16,6 +16,7 @@ meat: Chicken
 cut: Thigh
 complete: false
 photo: teriyaki-chicken-baked-dish.jpg
+header: teriyaki-chicken-pan-fried-1.jpg 50% 44%
 format: legacy
 ---
 
@@ -58,3 +59,7 @@ format: legacy
 - I haven’t tried it yet.
 
 ## Sources
+
+## Picture
+
+![](images/teriyaki-chicken-pan-fried-1.jpg)

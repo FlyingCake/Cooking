@@ -40,7 +40,7 @@ format: legacy
 - Fish Sauce (1.5 Tablespoons)
 - Sugar (1.5 Tablespoons)(Palm Sugar)
 - Water (2–3 Tablespoons)
-- Thai Chili Paste / Nam Prik Pao (1–2 Tablespoons)(Recommended)(Optional)
+- Thai Chili Paste / Nam Prik Pao (1–2 Tablespoons)(Optional)
 
 ## Instructions
 

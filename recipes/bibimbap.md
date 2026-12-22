@@ -31,7 +31,7 @@ format: current
 - [produce] Carrots (2–3)(Julienned)
 - [produce] Zucchini (2–3)(Julienned)
 - [produce] Mushrooms (200 g)(Sliced)
-- [produce] Garlic (4 Cloves)(Minced)
+- [produce] Garlic (6 Cloves)(Minced)
 - Sesame Oil (3 Tablespoons)
 - Salt (To Taste)
 - Sesame Seeds (1 Tablespoon)
@@ -53,7 +53,7 @@ format: current
 
 ### Vegetables
 
-4. Blanch the spinach (300 g) for 30 seconds, rinse in cold water and squeeze dry. Season with a little sesame oil, some of the garlic (4 cloves in total) and salt.
+4. Blanch the spinach (300 g) for 30 seconds, rinse in cold water and squeeze dry. Season with a little sesame oil, some of the garlic (6 cloves in total) and salt.
 5. Blanch the bean sprouts (300 g) for 2–3 minutes, drain and season the same way.
 6. Cook the carrots (2–3), zucchini (2–3) and mushrooms (200 g) separately in a little sesame oil with a pinch of salt and the remaining garlic, 2–3 minutes each.
 

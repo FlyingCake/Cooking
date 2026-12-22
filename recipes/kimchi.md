@@ -2,7 +2,7 @@
 title: Kimchi
 native: 김치
 description: Fermented Spicy Napa Cabbage
-servings: 4-6
+servings: 8-12
 region: East Asian
 country: South Korea
 methods:

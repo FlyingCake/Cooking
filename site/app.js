@@ -254,8 +254,17 @@ const OPTIONAL = /\(optional\)/i;
 // marks always come in the same order: recipe tag, Optional tag, book icon
 const ingredientText = i => {
   const name = inline(i.t.replace(OPTIONAL, '').trim());
-  const marks = rlinks(i) + (OPTIONAL.test(i.t) ? ' <span class="opt">Optional</span>' : '') + glossaryLinks(i.t);
-  return marks ? `<span class="iname">${name}</span>${marks}` : name;
+  const marks = rlinks(i) + (OPTIONAL.test(i.t) ? ' <span class="opt">Optional</span>' : '');
+  const book = glossaryLinks(i.t);
+  return book ? withMarks(name, marks + book) : marks ? `<span class="iname">${name}</span>${marks}` : name;
+};
+// The book icon never stands alone on a line: it stays with the last word, and the last bracket moves down with them when there is no room.
+// "Chipotle Peppers In Adobo Sauce (Adobo Sauce)(2–3 Tablespoons) [book]" breaks before "(2–3 Tablespoons)".
+const NAME_END = /(?:<n-b>.*<\/n-b>|<(a|strong)\b[^>]*>[^<]*<\/\1>|\([^()<>]*\)|[^\s<>]+)$/;
+const withMarks = (name, marks) => {
+  const at = name.search(NAME_END), end = at < 0 ? name : name.slice(at);
+  const cut = /[<>]/.test(end) ? 0 : end.search(/\S+$/);  // where the last word starts; a name in tags is kept whole
+  return `${at < 0 ? '' : name.slice(0, at)}<n-b>${end.slice(0, cut)}<n-w><span class="iname">${end.slice(cut)}</span>${marks}</n-w></n-b>`;
 };
 // marks an ingredient that has a glossary entry; to change the look, swap this icon (and .gloss in style.css)
 const GLOSSARY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.9 7 4.2 3 4.5v14c4-.3 7 .4 9 2 2-1.6 5-2.3 9-2v-14c-4-.3-7 .4-9 2zm0 0v14"/></svg>';

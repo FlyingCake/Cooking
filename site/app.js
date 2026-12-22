@@ -254,11 +254,10 @@ const OPTIONAL = /\(optional\)/i;
 // marks always come in the same order: recipe tag, Optional tag, book icon
 const ingredientText = i => {
   const name = inline(i.t.replace(OPTIONAL, '').trim());
-  const marks = rlinks(i) + (OPTIONAL.test(i.t) ? ' <span class="opt">Optional</span>' : '');
-  const book = glossaryLinks(i.t);
-  return book ? withMarks(name, marks + book) : marks ? `<span class="iname">${name}</span>${marks}` : name;
+  const marks = rlinks(i) + (OPTIONAL.test(i.t) ? ' <span class="opt">Optional</span>' : '') + glossaryLinks(i.t);
+  return marks ? withMarks(name, marks) : name;
 };
-// The book icon never stands alone on a line: it stays with the last word, and the last bracket moves down with them when there is no room.
+// Marks never stand alone on a line: they stay with the last word, and the last bracket moves down with them when there is no room.
 // "Chipotle Peppers In Adobo Sauce (Adobo Sauce)(2–3 Tablespoons) [book]" breaks before "(2–3 Tablespoons)".
 const NAME_END = /(?:<n-b>.*<\/n-b>|<(a|strong)\b[^>]*>[^<]*<\/\1>|\([^()<>]*\)|[^\s<>]+)$/;
 const withMarks = (name, marks) => {

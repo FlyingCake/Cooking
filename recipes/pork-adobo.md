@@ -28,7 +28,7 @@ format: legacy
 - Light Soy Sauce (4 Tablespoons)
 - Dark Soy Sauce (4 Tablespoons)
 - Vinegar (½ Cup / 5 Tablespoons)(White or Cane Vinegar)
-- Black Peppercorns (Whole)(1 Teaspoon)
+- Black Peppercorns (Whole)(Crushed)(1 Teaspoon)
 - Brown Sugar (1 Tablespoon)(Optional)
 
 ### Ingredients

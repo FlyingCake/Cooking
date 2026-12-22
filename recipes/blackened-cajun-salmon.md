@@ -11,7 +11,7 @@ type: Dish
 meat: Salmon
 complete: false
 photo: blackened-cajun-salmon-dish.jpg
-header: blackened-cajun-salmon-1.jpg 50% 76%
+header: blackened-cajun-salmon-2.jpg 50% 46%
 format: legacy
 ---
 
@@ -46,4 +46,4 @@ format: legacy
 
 ## Picture
 
-![](images/blackened-cajun-salmon-1.jpg)
+![](images/blackened-cajun-salmon-2.jpg)

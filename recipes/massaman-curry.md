@@ -42,7 +42,7 @@ status: inactive
 
 ### Seasoning
 
-- Tamarind Paste (3 Tablespoons)(Strained)(From 25 g Of Block)
+- Tamarind Paste (25 g)
 - Palm Sugar (3 Tablespoons)(Chopped)
 - Fish Sauce (3 Tablespoons)
 
@@ -50,7 +50,7 @@ status: inactive
 
 ### Tamarind Preparation
 
-1. Put the block tamarind paste (1½ tablespoons / 25 g) in a small bowl and pour the boiling water (3 tablespoons) over it.
+1. Put the block tamarind paste (25 g) in a small bowl and pour the boiling water (3 tablespoons) over it.
 2. Soak for 20 minutes (until soft).
 3. Mash with a fork or your fingers until the water turns thick and brown.
 4. Press through a fine sieve, scraping the paste off the underside, and discard the fibres (makes about 3 tablespoons).

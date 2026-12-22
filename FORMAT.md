@@ -125,8 +125,10 @@ The Protein filter and column are built from the red lines: every alternative on
 - Thai recipes name fresh chilies `Thai Red Chilies` or `Thai Green Chilies` (`Thai Red Chili (1)` for one), never plain `Red Chili`,
   `Red Thai Chilies` or a chili without its colour. Dried chilies, flakes, powder and pastes keep their own names.
   `tools/check.py` reports both Thai rules as errors.
-- Tamarind is `Tamarind Paste`, the pressed block. The recipe starts its instructions with a `### Tamarind Preparation` group (soak, mash, strain), and the main
-  steps only add the prepared paste. Ratio: 1 tablespoon (15 g) of block and 2 tablespoons of boiling water make about 2 tablespoons of paste.
+- Tamarind is listed the same way in every recipe: the weight of pressed block to use, plus `(Optional)` when it is, and nothing else:
+  `Tamarind Paste (57 g)`, `Tamarind Paste (15 g)(Optional)`. The water, straining and yield go in a `### Tamarind Preparation` group that opens
+  the instructions and starts with the same weight; the main steps only add the prepared paste.
+  Ratio: 15 g of block and 2 tablespoons of boiling water make about 2 tablespoons of paste. `tools/check.py` reports a different format as an error.
 - Ingredients and products that need explaining go in `glossary.md`.
 
 ### Ingredient pictures (automatic)

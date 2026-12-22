@@ -155,6 +155,7 @@ def check(path):
                 warns.append(f'unit should be lowercase in instructions: "{m.group(0)}" in step {line.split(".")[0]}')
             if re.search(ABBREV, step, re.I):
                 warns.append(f'abbreviated unit in step {line.split(".")[0]}')
+    errs.extend(tamarind_errors(body))
     n_ing = len(re.findall(r'^- ', body.split('## Instructions')[0], re.M))
     if n_ing and len(noqty) > 0.3 * n_ing:
         warns.append(f'{len(noqty)} of {n_ing} ingredients have no quantity')
@@ -172,6 +173,24 @@ def thai_name_errors(item):
             out.append(f'Thai recipes use "Thai Red Chilies" or "Thai Green Chilies": {item}')
         if name.lower() == 'oyster sauce':
             out.append(f'Thai recipes use "Thai Oyster Sauce": {item}')
+    return out
+
+
+def tamarind_errors(body):
+    """Tamarind is listed as the weight of block, and prepared in its own group with that same weight."""
+    ings, _, steps = body.partition('## Instructions')
+    lines = [re.sub(r'^- (\[\w+\] )?', '', l) for l in ings.splitlines() if re.match(r'^- (\[\w+\] )?[^(]*\btamarind\b', l, re.I)]
+    out = []
+    for item in lines:
+        m = re.fullmatch(r'Tamarind Paste \((\d+ g)\)(\(Optional\))?', item.strip())
+        if not m:
+            out.append(f'tamarind should read like "Tamarind Paste (57 g)" or "Tamarind Paste (15 g)(Optional)": {item}')
+            continue
+        prep = re.search(r'^### Tamarind Preparation.*?(?=^##|\Z)', steps, re.M | re.S)
+        if not prep:
+            out.append('tamarind is listed but the instructions have no `### Tamarind Preparation` group')
+        elif f'({m.group(1)})' not in prep.group(0):
+            out.append(f'`### Tamarind Preparation` should use the listed weight ({m.group(1)})')
     return out
 
 

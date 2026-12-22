@@ -35,7 +35,7 @@ format: current
 - Palm Sugar / Brown Sugar (1–2 Tablespoons)
 - Vegetable Oil (1 Tablespoon)
 - Water / Chicken Stock (½–1 Cup)(As Needed)
-- Tamarind Paste (Optional)(To Try)
+- Tamarind Paste (15 g)(Optional)
 
 ### Toppings
 
@@ -47,7 +47,7 @@ format: current
 
 ### Tamarind Preparation (Optional)
 
-1. Put the block tamarind paste (1 tablespoon / 15 g) in a small bowl and pour the boiling water (2 tablespoons) over it.
+1. Put the block tamarind paste (15 g) in a small bowl and pour the boiling water (2 tablespoons) over it.
 2. Soak for 20 minutes (until soft).
 3. Mash with a fork or your fingers until the water turns thick and brown.
 4. Press through a fine sieve, scraping the paste off the underside, and discard the fibres (makes about 2 tablespoons).
@@ -57,7 +57,7 @@ format: current
 5. Heat the oil in a large pot over medium heat.
 6. Add the yellow curry paste (3–4 tablespoons) and fry for 1–2 minutes.
 7. Add the thick coconut cream from the top of the can and cook for 2–3 minutes.
-8. Add the prepared tamarind paste (1–2 tablespoons), if using.
+8. Add the prepared tamarind paste (2 tablespoons), if using.
 9. Add the chicken (1½ lb / 680 g) and onion (1 large).
 10. Add the remaining coconut milk and enough water or stock to create a moderately thin curry.
 11. Add the potatoes (3 medium / 450 g), carrots (if using), fish sauce (1½ tablespoons), makrut lime leaves (3–4) and palm sugar.

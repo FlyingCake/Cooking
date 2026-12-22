@@ -421,7 +421,7 @@ function showGloss(icon) {
 // under the icon, else above it, else beside it, whichever shows the whole entry; always inside the window
 function placeGloss() {
   gcard.style.maxHeight = '';
-  const r = gIcon.getBoundingClientRect(), gap = 6, edge = 10, W = document.documentElement.clientWidth, H = innerHeight;
+  const r = gIcon.getBoundingClientRect(), gap = -5, edge = 10, W = document.documentElement.clientWidth, H = innerHeight;  // the negative gap makes the card overlap the icon's edge, so the pointer can cross over
   const w = gcard.offsetWidth, h = gcard.offsetHeight, below = H - r.bottom - gap - edge, above = r.top - gap - edge;
   let left = r.left - 24, top, max;
   if (h > below && h > above && W - r.right - gap - edge >= w) {
@@ -442,7 +442,7 @@ document.addEventListener('pointerover', e => {
   const icon = e.target.closest?.('.gloss');
   if (icon) { clearTimeout(gTimer); gTimer = setTimeout(() => { if (icon.isConnected) showGloss(icon); }, 120); }
   else if (gcard.contains(e.target)) clearTimeout(gTimer);
-  else { clearTimeout(gTimer); if (gIcon) gTimer = setTimeout(hideGloss, 250); }  // time to move onto the card
+  else hideGloss();  // closes at once
 });
 document.documentElement.addEventListener('pointerleave', hideGloss);
 document.addEventListener('focusin', e => { if (e.target.matches('.gloss:focus-visible')) showGloss(e.target); });

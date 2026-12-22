@@ -19,12 +19,6 @@ format: legacy
 
 ## Ingredients
 
-- [carb] Rice (Jasmine)
-- [produce] Green Onions (Garnish)
-- Water (1-2 Cups)
-- Cooking Oil (1 Tablespoon)
-- Salt & Pepper
-
 ### Marinade
 
 - [protein] Pork Shoulder / Pork Belly (800 g-1200 g)(Cut Into Bite-Sized Chunks)
@@ -36,6 +30,14 @@ format: legacy
 - Vinegar (½ Cup / 5 Tablespoons)(White or Cane Vinegar)
 - Black Peppercorns (Whole)(1 Teaspoon)
 - Brown Sugar (1 Tablespoon)(Optional)
+
+### Ingredients
+
+- [carb] Rice (Jasmine)
+- [produce] Green Onions (Garnish)
+- Water (1-2 Cups)
+- Cooking Oil (1 Tablespoon)
+- Salt & Pepper
 
 ## Instructions
 

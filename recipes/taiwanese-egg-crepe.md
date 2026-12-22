@@ -33,10 +33,10 @@ format: legacy
 
 ### Optional Fillings
 
-- [protein] Ham Or Bacon (1/2 Cup)(Cooked And Chopped)
-- Shredded Cheese (1/2 Cup)
-- Corn Kernels (1/3 Cup)(Cooked)
-- Sautéed Mushrooms (1/3 Cup)
+- [protein] Ham Or Bacon (½ Cup)(Cooked And Chopped)
+- Shredded Cheese (½ Cup)
+- Corn Kernels (⅓ Cup)(Cooked)
+- Sautéed Mushrooms (⅓ Cup)
 
 ### Sauce
 

@@ -15,15 +15,15 @@ format: legacy
 ## Ingredients
 
 - Ketchup (1 Cup)
-- Brown Sugar (1/4 Cup)
+- Brown Sugar (¼ Cup)
 - Honey (2 Tablespoons)
 - Apple Cider Vinegar (2 Tablespoons)
 - Worcestershire Sauce (1 Tablespoon)
 - Smoked Paprika (1 Teaspoon)
 - Garlic Powder (1 Teaspoon)
 - Onion Powder (1 Teaspoon)
-- Black Pepper (1/2 Teaspoon)
-- Salt (1/2 Teaspoon)
+- Black Pepper (½ Teaspoon)
+- Salt (½ Teaspoon)
 
 ## Instructions
 

@@ -14,12 +14,12 @@ format: legacy
 
 ## Ingredients
 
-- 1/2 cup mayonnaise
+- ½ cup mayonnaise
 - 2 Tablespoons sweet pickle relish
 - 1 Tablespoon grated yellow onion (with juices)
 - 2 teaspoons yellow mustard
-- 1/2 teaspoon paprika
-- 1/2 teaspoon onion powder
-- 1/4 teaspoon fine sea salt
-- 1/4 teaspoon garlic powder
-- 1/2 teaspoon white vinegar (optional)
+- ½ teaspoon paprika
+- ½ teaspoon onion powder
+- ¼ teaspoon fine sea salt
+- ¼ teaspoon garlic powder
+- ½ teaspoon white vinegar (optional)

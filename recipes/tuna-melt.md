@@ -17,13 +17,13 @@ format: legacy
 
 - [protein] Tuna (2 Cans)(Drained)
 - [carb] Bread (8 Slices) / Tortillas
-- [produce] Celery (1/2 Cup)(Finely Chopped)
-- [produce] Yellow Onion (1/4 Cup)(Finely Chopped)
-- Mayonnaise (1/2 Cup)
+- [produce] Celery (½ Cup)(Finely Chopped)
+- [produce] Yellow Onion (¼ Cup)(Finely Chopped)
+- Mayonnaise (½ Cup)
 - American Or Cheddar Cheese (8 Slices)
 - Lemon Juice (1 Teaspoon)
-- Salt (1/2 Teaspoon)
-- Black Pepper (1/2 Teaspoon)
+- Salt (½ Teaspoon)
+- Black Pepper (½ Teaspoon)
 - Butter (3–4 Tablespoons)
 
 ## Instructions

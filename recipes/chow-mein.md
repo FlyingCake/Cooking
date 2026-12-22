@@ -43,7 +43,7 @@ format: legacy
 
 - Soy Sauce (1 Tablespoon)
 - Cornstarch (1 Teaspoon)
-- Sesame Oil (1/2 Teaspoon)
+- Sesame Oil (½ Teaspoon)
 - Shaoxing Wine (1 Teaspoon)
 
 ### Optional

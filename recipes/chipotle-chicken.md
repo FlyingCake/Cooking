@@ -27,8 +27,8 @@ format: legacy
 - Olive Oil (6 Tablespoons)
 - Honey (2 Tablespoons)
 - Cumin (½ Teaspoon)
-- Salt (1/2 Teaspoon)
-- Black Pepper (1/2 Teaspoon)
+- Salt (½ Teaspoon)
+- Black Pepper (½ Teaspoon)
 
 ### Chicken Burrito Bowl
 

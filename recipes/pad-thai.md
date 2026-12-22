@@ -38,7 +38,7 @@ format: legacy
 - Fish Sauce (3 Tablespoons)
 - Dark Soy Sauce (1 Tablespoon)(Max)(Less Common)
 - Water (2 Tablespoons)(If Needed)
-- Thai Chili Flakes (1/2 Teaspoon)(Optional)
+- Thai Chili Flakes (½ Teaspoon)(Optional)
 - Chili Paste With Soya Bean Oil (Nam Prik Pao )(Splash)(Optional)
 
 ### Marinade

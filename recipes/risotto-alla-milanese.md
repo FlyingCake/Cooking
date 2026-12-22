@@ -22,7 +22,7 @@ format: legacy
 - [produce] Onion (1 Small)
 - Unsalted Butter (4 Tablespoons)
 - Beef / Chicken Stock (6 Cups)
-- Dry White Wine (1/2 Cup)
+- Dry White Wine (½ Cup)
 - Saffron Threads (Pinch)(15-30 Threads)
 - Parmesan Cheese (1 Cup)
 - Salt & Pepper

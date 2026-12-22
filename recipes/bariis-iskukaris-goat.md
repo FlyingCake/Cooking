@@ -67,7 +67,7 @@ format: legacy
 8. Add the xawaash (1–2 tablespoons).
 9. Cook for 30 minutes (add water if too dry).
 10. Add 1–2 cups of boiling water (to be tested)(previously 12 but had more rice).
-11. Cover and cook for 1 1/2 hour.
+11. Cover and cook for 1½ hour.
 12. During the cooking process, add the carrots and sweet potatoes (if using).
 13. During the end of the cooking process, add the raisins.
 14. Drain the rice and add to the pot.

@@ -44,7 +44,7 @@ status: inactive
 
 1. Place all of the ingredients for the fritters, except for the olive oil, into the bowl of a food processor.
 2. Process all of the ingredients together.
-3. Heat approximately 1/2 inch of olive oil in a non-stick pan.
+3. Heat approximately ½ inch of olive oil in a non-stick pan.
 4. Scoop 1 tablespoon of the chickpea mixture and use your hands to make a ball which you will then flatten into a disc using the palms of your hands.
 5. As you shape each fritter, transfer it carefully into the hot oil, being careful not to overcrowd the pan.
 6. Cook for approximately 2–3 minutes and then carefully flip the chickpea fritters over to cook for another 2–3 minutes on the opposite side.

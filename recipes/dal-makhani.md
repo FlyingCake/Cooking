@@ -39,7 +39,7 @@ format: current
 - Kashmiri Chili Powder (1 Teaspoon)
 - Ground Cumin (1 Teaspoon)
 - Ground Coriander (1 Teaspoon)
-- Turmeric (1/2 Teaspoon)
+- Turmeric (½ Teaspoon)
 - Garam Masala (1 Teaspoon)
 - Kasuri Methi (1 Teaspoon)(Crushed)
 

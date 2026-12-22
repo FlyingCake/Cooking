@@ -26,7 +26,7 @@ format: legacy
 - [produce] Avocados
 - [produce] Cilantro
 - Chicken Broth (1 Cup)
-- Frozen Corn Kernels (1 1/2 Cup)
+- Frozen Corn Kernels (1½ Cup)
 - Salsa (1 Cup)
 - Black Beans
 - Chili Powder (1 Tablespoon)

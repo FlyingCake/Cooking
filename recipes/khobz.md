@@ -17,7 +17,7 @@ format: legacy
 
 - [carb] Bread Flour / All-Purpose Flour (400–450 g)
 - [carb] Fine Semolina Flour (100–150 g)
-- Water (1 1/2 Cup)(As Needed)
+- Water (1½ Cup)(As Needed)
 - Salt (2 Teaspoons)
 - Sugar (1 Teaspoon)
 - Instant Yeast (2 Teaspoons)

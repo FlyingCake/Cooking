@@ -40,7 +40,7 @@ format: legacy
 ### Sauce
 
 - Light Soy Sauce (1 Tablespoon)
-- Dark Soy Sauce (1/2 Tablespoon)
+- Dark Soy Sauce (½ Tablespoon)
 - Chinkiang Vinegar (1.5 Tablespoons)
 - Sugar (2 Tablespoons)
 - Water (2 Tablespoons)

@@ -26,7 +26,7 @@ format: legacy
 ## Instructions
 
 1. In a saucepan, combine the soy sauce (½ cup), brown sugar (⅓ cup), and half the water (¼ cup). Stir and bring to a low simmer over medium heat.
-2. In a separate bowl, mix the starch with the remaining 1/4 Cup of water to form a slurry.
+2. In a separate bowl, mix the starch with the remaining ¼ Cup of water to form a slurry.
 3. Once the soy mixture begins to bubble, slowly pour in the slurry while stirring constantly.
 4. Keep stirring gently as the sauce thickens, about 2–3 minutes.
 5. Add rice vinegar (1 teaspoon), white pepper (⅛ teaspoon) and sesame oil (1 teaspoon) if using. Stir and taste — adjust sweetness or saltiness to your preference.

@@ -30,7 +30,7 @@ format: legacy
 
 ### Buffalo Sauce
 
-- Buffalo Sauce (1/2 Cup)
+- Buffalo Sauce (½ Cup)
 - Butter (2 Tablespoons)
 
 ## Instructions

@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Chicken
 cut: Any
-complete: false
+complete: true
 photo: chipotle-chicken-dish.jpg
 header: chipotle-chicken-1.jpg 50% 50%
 format: legacy

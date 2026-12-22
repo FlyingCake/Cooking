@@ -136,6 +136,21 @@ Ingredients and products, what they are and where they come from.
 - Storage: Keep in a cool, dark place; refrigerate once opened to keep it longer
 - Pictured: Golden Mountain Seasoning Sauce (20 fl oz / 600 ml bottle)
 
+## Noodles
+
+### Flat Rice Noodles (เส้นใหญ่)
+
+![](recipes/images/product-flat-rice-noodles.jpg)
+
+- Also called: Wide Rice Noodles, Sen Yai, Ho Fun, Shahe Fen
+- What it is: Wide, flat noodles made from rice flour and water, sold dried or fresh
+- Origin: China (Guangdong); used across Southeast Asia
+- Texture: Soft, silky and slightly chewy when cooked
+- Flavour: Mild and neutral; takes on the sauce
+- How to use: Soak dried noodles in warm water until pliable but still firm, then finish in the pan; for pad see ew, pad kee mao and soups
+- Storage: Keep dried noodles in a cool, dry place; use fresh ones within a few days
+- Pictured: Erawan Brand Rice Stick, size XL (375 g package)
+
 ## Herbs & Leaves
 
 ### Pandan Leaves (ใบเตย)

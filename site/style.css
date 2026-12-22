@@ -67,10 +67,11 @@ table.dt .yes{font-weight:700;color:light-dark(#2e8b3e,#6fd07f)}
 body.in-recipe .top .wrap{max-width:1340px}
 .back{display:inline-block;margin:18px 0 0;font-weight:600;text-decoration:none;color:var(--accent);min-height:44px;line-height:44px}
 .rhead{border-bottom:3px solid var(--band);padding:6px 0 18px;margin-bottom:22px}
-/* blurred photo behind the recipe header, edge to edge: only lightens the dark page (or darkens the light one), so it stays faint */
+/* blurred photo behind the recipe header, as wide as the line under it (edge to edge on phones): only lightens the dark page (or darkens the light one), so it stays faint */
 .rtop{position:relative}
-.rbg{position:absolute;inset:0 calc(50% - 50vw);z-index:-1;overflow:hidden;pointer-events:none;opacity:.16;mix-blend-mode:darken}
+.rbg{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:.16;mix-blend-mode:darken}
 .rbg img{position:absolute;left:-16px;top:-16px;width:calc(100% + 32px);height:calc(100% + 32px);object-fit:cover;filter:blur(5px)}
+@media (max-width:640px){.rbg{inset:0 calc(50% - 50vw)}}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .rbg{opacity:.2;mix-blend-mode:lighten}}
 :root[data-theme=dark] .rbg{opacity:.2;mix-blend-mode:lighten}
 .rhead.has-photo{display:flow-root}

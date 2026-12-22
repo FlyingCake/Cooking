@@ -117,13 +117,14 @@ const FLAGS = {
   'Haiti': H('#00209F', '#D21034'), 'Trinidad and Tobago': `linear-gradient(to bottom right,transparent 40%,#fff 40% 45%,#000 45% 55%,#fff 55% 60%,transparent 60%),#CE1126`,
   'Australia': canton('#012169', '#012169'), 'New Zealand': '#012169',
 };
-const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb', 'Salmon', 'Trout', 'Tuna', 'Duck', 'Goat', 'Veal', 'Lentils', 'Curry', 'Noodles', 'Tagine', 'Pasta', 'Rice Dish', 'Stew', 'Braise', 'Stir-Fry', 'Pie'];
+const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb', 'Salmon', 'Trout', 'Tuna', 'Duck', 'Goat', 'Veal', 'Lentils', 'Curry', 'Noodles', 'Tagine', 'Pasta', 'Rice Dish', 'Stew', 'Braise', 'Stir-Fry', 'Pie',
+  'Skillet', 'BBQ & Grill', 'Egg Dish', 'Fried', 'Bake', 'Roast', 'Handheld'];
 // " / " on an ingredient line means OR: one group per line, options joined with " / ", lines with ", "
 const pgroups = r => r.protein_groups || (r.proteins || []).map(p => [p]);
 const ptext = r => pgroups(r).map(g => g.join(' / ')).join(', ');
 const VEG_ICONS = ['Onion', 'Carrot', 'Bell Pepper', 'Tomato', 'Cucumber', 'Jalapeño', 'Lettuce', 'Celery', 'Mushroom', 'Avocado', 'Bean Sprouts', 'Zucchini', 'Sweet Potatoes'];
 const HERB_ICONS = ['Basil', 'Cilantro', 'Culantro', 'Lemongrass', 'Makrut Lime Leaves', 'Mint', 'Parsley', 'Rosemary', 'Sage', 'Thai Basil', 'Thyme'];
-const picon = p => [PROTEIN_ICONS, VEG_ICONS, HERB_ICONS].some(l => l.includes(p)) ? `<img class="picon" src="icons/${p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ /g, '-')}.svg" alt="" aria-hidden="true">` : '';
+const picon = p => [PROTEIN_ICONS, VEG_ICONS, HERB_ICONS].some(l => l.includes(p)) ? `<img class="picon" src="icons/${p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-')}.svg" alt="" aria-hidden="true">` : '';
 const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" aria-hidden="true"></i>` : '';
 
 let recipes = [], allRecipes = [];

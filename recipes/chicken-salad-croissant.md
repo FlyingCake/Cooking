@@ -7,6 +7,8 @@ country: United States
 influences: [France]
 methods:
 - No-Cook
+tags:
+- Handheld
 type: Dish
 meat: Chicken
 cut: Any

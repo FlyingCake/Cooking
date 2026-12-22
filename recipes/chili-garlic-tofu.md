@@ -7,6 +7,8 @@ country: United States
 influences: [Indonesia]
 methods:
 - Stovetop
+tags:
+- Skillet
 type: Dish
 meat: Tofu
 complete: false

@@ -7,6 +7,8 @@ region: European
 country: Greece
 methods:
 - Oven
+tags:
+- Roast
 type: Dish
 meat: Lamb
 cut: Lamb Leg

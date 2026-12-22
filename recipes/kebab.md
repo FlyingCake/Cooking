@@ -8,6 +8,8 @@ country: Lebanon
 methods:
 - Stovetop
 - Oven
+tags:
+- BBQ & Grill
 type: Dish
 meat: Beef
 cut: Ground Beef

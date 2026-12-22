@@ -7,6 +7,8 @@ country: United States
 influences: [Mexico]
 methods:
 - Oven
+tags:
+- BBQ & Grill
 type: Dish
 meat: Chicken
 cut: Any

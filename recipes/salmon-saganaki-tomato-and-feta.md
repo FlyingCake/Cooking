@@ -8,6 +8,8 @@ country: Greece
 methods:
 - Stovetop
 - Oven
+tags:
+- Bake
 type: Dish
 meat: Salmon
 complete: false

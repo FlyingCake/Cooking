@@ -8,6 +8,8 @@ style: Sichuan
 servings: 4–6
 methods:
 - Stovetop
+tags:
+- Stir-Fry
 type: Dish
 meat: Pork / Tofu
 alternative: Beef

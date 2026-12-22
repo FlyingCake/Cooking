@@ -7,6 +7,8 @@ region: Latin American
 country: Mexico
 methods:
 - Slow Cooker
+tags:
+- Roast
 type: Dish
 meat: Beef
 complete: false

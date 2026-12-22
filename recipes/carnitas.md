@@ -8,6 +8,8 @@ country: Mexico
 style: Michoacán
 methods:
 - Slow Cooker
+tags:
+- Roast
 type: Dish
 meat: Pork
 cut: Pork Picnic Shoulder

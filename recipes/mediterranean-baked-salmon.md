@@ -7,6 +7,8 @@ country: United States
 influences: [Greece]
 methods:
 - Oven
+tags:
+- Bake
 type: Dish
 meat: Salmon
 cut: Salmon

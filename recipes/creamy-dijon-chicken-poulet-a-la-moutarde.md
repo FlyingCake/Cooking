@@ -8,6 +8,8 @@ style: Burgundy
 servings: 4–6
 methods:
 - Stovetop
+tags:
+- Skillet
 type: Dish
 meat: Chicken
 complete: false

@@ -8,6 +8,8 @@ style: Tex-Mex
 influences: [Mexico]
 methods:
 - Stovetop
+tags:
+- Handheld
 type: Dish
 meat: Beef
 cut: Ground Beef

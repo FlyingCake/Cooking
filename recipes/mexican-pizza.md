@@ -9,6 +9,8 @@ influences: [Mexico]
 methods:
 - Stovetop
 - Oven
+tags:
+- Handheld
 type: Dish
 meat: Beef
 cut: Ground Beef

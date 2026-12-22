@@ -8,6 +8,8 @@ style: Québécois
 influences: [Mexico]
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Chicken
 alternative: Pork

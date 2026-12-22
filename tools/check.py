@@ -9,7 +9,7 @@ Exit code 1 when a checked file has errors.
 import sys, os, re, glob, unicodedata
 import yaml
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from taxonomy import COUNTRY_REGION
+from taxonomy import COUNTRY_REGION, DISH_TAGS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UNITS = r'cups?|tablespoons?|teaspoons?|cloves?|cans?|pinch(?:es)?|stalks?|sprigs?|slices?|bunch(?:es)?|pieces?|handfuls?'
@@ -62,6 +62,9 @@ def check(path):
         errs.append(f'metadata: region should be `{COUNTRY_REGION[c]}` for {c}')
     if not isinstance(meta.get('tags') or [], list):
         errs.append('metadata: `tags` must be a list, e.g. [Curry]')
+    else:
+        for t in meta.get('tags') or []:
+            if t not in DISH_TAGS: warns.append(f'metadata: tag `{t}` is not in DISH_TAGS in tools/taxonomy.py')
     infl = meta.get('influences') or []
     if not isinstance(infl, list):
         errs.append('metadata: `influences` must be a list, e.g. [India]')

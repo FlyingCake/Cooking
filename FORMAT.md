@@ -17,7 +17,7 @@ region: South Asian               # broad region, set by the country (see tools/
 country: India                    # country most associated with the dish (where it was created)
 style: Kashmiri                   # optional: regional style, only where it matters (Sichuan, Cantonese, Punjabi, Cajun, Lombardy)
 # influences: [India]            # optional, hybrid dishes only: countries of the cuisines it draws on
-# tags: [Curry]                  # optional: dish families for the site's Tags filter (Curry)
+# tags: [Curry]                  # main dishes: dish family, shown on the page and in the Tags filter (list below)
 type: Dish                        # Dish, Side, Salad, Sauce, Condiment, Dressing, Broth, Base, Spice Blend, Bread, Breakfast, Appetizer, Dessert, Dip
 meat: Lamb                        # no longer shown: the site's Protein tags come from the red [protein] ingredient lines
 alternative: Goat                 # optional: alternative protein
@@ -30,6 +30,10 @@ status: active                    # active (shown on the site, the default) or i
 variant: Mom's Classic            # optional: when the same dish has several versions (Cajun / Creole, Ttukbaegi / Pan)
 ---
 ```
+
+Dish tags (`tags`): one of these for a main dish, two only when both really fit (Boeuf Bourguignon: Stew, Braise). Sides, salads and sauces need none.
+Bake, BBQ & Grill, Braise, Curry, Egg Dish, Fried, Handheld (burgers, sandwiches, tacos, wraps, pizza), Noodles, Pasta, Pie, Rice Dish, Roast (roasts and pulled meat),
+Skillet, Stew, Stir-Fry, Tagine. The list is `DISH_TAGS` in `tools/taxonomy.py`; a new tag also needs an icon in `site/icons/`.
 
 Classification rule: `region` > `country` > `style`. Every recipe gets a real country, never "Multiethnic" or "N/A".
 A hybrid dish takes the country where it was created and lists its source cuisines in `influences`

@@ -8,6 +8,8 @@ style: Cajun
 influences: [Mexico]
 methods:
 - Stovetop
+tags:
+- Handheld
 type: Dish
 meat: Shrimp
 alternative: Fish

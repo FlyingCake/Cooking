@@ -7,6 +7,8 @@ region: East Asian
 country: Japan
 methods:
 - Stovetop
+tags:
+- Stir-Fry
 type: Dish
 meat: Pork
 cut: Pork Loin

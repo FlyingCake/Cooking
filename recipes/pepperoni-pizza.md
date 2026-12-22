@@ -8,6 +8,8 @@ influences: [Italy]
 methods:
 - Stovetop
 - Oven
+tags:
+- Handheld
 type: Dish
 meat: Pork
 cut: Pepperoni

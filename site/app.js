@@ -218,7 +218,8 @@ function renderRecipe(r) {
       ${r.photo && SHOW_HEADER_PHOTO ? `<img class="rphoto" src="images/${esc(r.photo)}" alt="${esc(r.title)}">` : ''}
       <h1>${esc(r.title)}${nativeShown(r) ? ` <span class="native">(${esc(nativeShown(r))})</span>` : ''}</h1>
       ${(() => {
-        const sib = recipes.filter(x => x.title === r.title && (x.native || '') === (r.native || ''));
+        const sib = recipes.filter(x => x.title === r.title && (x.native || '') === (r.native || ''))
+          .sort((a, b) => (a.variant ? 1 : 0) - (b.variant ? 1 : 0) || (a.variant || '').localeCompare(b.variant || ''));  // Main (no variant) first
         if (sib.length < 2) return r.variant ? `<p class="variant">Variation: ${esc(r.variant)}</p>` : '';
         return `<nav class="variants" aria-label="Variations"><span>Variations</span>${sib.map(x =>
           `<a href="#${esc(x.slug)}"${x === r ? ' aria-current="page"' : ''}>${esc(x.variant || 'Main')}</a>`).join('')}</nav>`;

@@ -5,7 +5,7 @@ Usage: python tools/build.py
 """
 import os, re, json, glob, shutil
 import yaml, csv, html
-import sys, subprocess
+import sys, subprocess, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from taxonomy import COUNTRY_REGION
 
@@ -60,9 +60,35 @@ def md_inline(t):
     t = re.sub(r'\[([^\]]+)\]\(([a-z0-9-]+)\.md\)', r'<a href="#\2">\1</a>', t)
     return re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', t)
 
+IMG_LINE = re.compile(r'^!\[[^\]]*\]\((?:recipes/)?images/([^)]+)\)')
+
+def anchor(name):
+    """Heading text -> id, used by links like #glossary/chipotle-peppers-in-adobo-sauce."""
+    t = unicodedata.normalize('NFD', re.sub(r'\s*\([^)]*\)', '', name)).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', t).strip('-')
+
+def glossary_products(path):
+    """Glossary entries (###) that have a picture. The site shows that picture on every recipe listing the product
+    (see picturesFor in app.js). `names`: the entry's title, then everything on its "Also called" line."""
+    out, cur = [], None
+    for line in open(path, encoding='utf-8').read().splitlines():
+        if line.startswith('#'):
+            cur = None
+            if line.startswith('### '):
+                title = line[4:].strip()
+                cur = {'id': anchor(title), 'title': title, 'names': [re.sub(r'\s*\([^)]*\)', '', title)]}
+        elif cur is None: continue
+        elif (m := IMG_LINE.match(line)) and 'image' not in cur:
+            if not os.path.exists(os.path.join(ROOT, 'recipes', 'images', m.group(1))):
+                sys.exit(f'glossary.md: picture {m.group(1)} of "{cur["title"]}" is not in recipes/images/')
+            cur['image'] = m.group(1); out.append(cur)
+        elif line.startswith('- Also called:'):
+            cur['names'] += [n.strip() for n in line.split(':', 1)[1].split(',') if n.strip()]
+    return out
+
 def md_page(path):
     """Small Markdown -> HTML for the extra pages (glossary, to-do, notes)."""
-    out, title, inlist = [], None, False
+    out, title, inlist, heading = [], None, False, ''
     for line in open(path, encoding='utf-8').read().splitlines():
         if line.startswith('- '):
             if not inlist: out.append('<ul class="plain">'); inlist = True
@@ -71,14 +97,19 @@ def md_page(path):
         m = re.match(r'^(#{1,3}) (.*)$', line)
         if m:
             if len(m.group(1)) == 1 and title is None: title = m.group(2); continue
-            out.append(f'<h{len(m.group(1))}>{md_inline(m.group(2))}</h{len(m.group(1))}>'); continue
+            heading = m.group(2)
+            out.append(f'<h{len(m.group(1))} id="{anchor(heading)}">{md_inline(heading)}</h{len(m.group(1))}>'); continue
+        m = IMG_LINE.match(line)
+        if m:
+            # app.js fills in the recipes that use the product
+            out.append(f'<img class="product" src="images/{html.escape(m.group(1))}" alt="{html.escape(heading)}"><p class="usedin" data-product="{anchor(heading)}" hidden></p>'); continue
         if line.strip(): out.append(f'<p>{md_inline(line)}</p>')
     if inlist: out.append('</ul>')
     return {'title': title or os.path.basename(path), 'html': '\n'.join(out)}
 
-# Glossary and Kitchen Notes pages are turned off for now (their files are kept). Set to True to bring them back,
-# and put their links back in site/index.html (<nav class="nav">).
-SHOW_GLOSSARY = False
+# The Kitchen Notes pages are turned off for now (their files are kept). Set to True to bring them back,
+# and put their link back in site/index.html (<nav class="nav">).
+SHOW_GLOSSARY = True
 SHOW_KITCHEN_NOTES = False
 
 BASE_TYPES = {'Broth', 'Base', 'Sauce', 'Condiment', 'Dressing', 'Spice Blend', 'Dip', 'Bread', 'Side'}
@@ -294,6 +325,8 @@ def main():
         json.dump(COUNTRY_REGION, fh, ensure_ascii=False)
     with open(os.path.join(dist, 'pages.json'), 'w', encoding='utf-8') as fh:
         json.dump(pages, fh, ensure_ascii=False)
+    with open(os.path.join(dist, 'products.json'), 'w', encoding='utf-8') as fh:
+        json.dump(glossary_products(os.path.join(ROOT, 'glossary.md')), fh, ensure_ascii=False)
     # spreadsheet-style index (replaces the hand-kept Dish Summary)
     cols = ['title', 'native', 'methods', 'proteins', 'meat', 'alternative', 'cut', 'region', 'country', 'style', 'influences', 'tags', 'type', 'complete', 'status']
     with open(os.path.join(dist, 'dish-summary.csv'), 'w', newline='', encoding='utf-8') as fh:

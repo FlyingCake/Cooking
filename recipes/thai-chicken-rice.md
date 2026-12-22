@@ -85,8 +85,3 @@ format: legacy
 ## Picture
 
 ![](images/thai-chicken-rice-3.jpg)
-
-### Ingredient Pictures
-
-![](images/thai-chicken-rice-1.jpg)
-![](images/thai-chicken-rice-2.jpg)

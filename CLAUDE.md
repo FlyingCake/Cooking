@@ -10,5 +10,6 @@ Personal recipe collection. One Markdown file per recipe in `recipes/`; the webs
 - Never invent personal notes. Notes the owner wrote are kept word for word (spelling fixes only).
 - Images live in `recipes/images/` (JPEG, max 1400 px).
 - Not recipes: `glossary.md` (ingredient and product definitions), `to-do.md` (the To Do page: dishes still to write up),
-  `notes/` (kitchen notes such as the cast iron seasoning log). They show as their own pages on the site.
+  `notes/` (kitchen notes such as the cast iron seasoning log, hidden on the site for now).
+- A glossary entry with a picture is shown automatically on every recipe that lists it ("Ingredient Picture", see `FORMAT.md`). Never write that section in a recipe.
 - Several versions of one dish are separate files with a `variant:` label (e.g. jambalaya-cajun / jambalaya-creole).

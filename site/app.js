@@ -479,7 +479,7 @@ addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => 
 
 // shared with analytics.js
 window.RC = { get recipes() { return recipes; }, get allRecipes() { return allRecipes; }, get regionOfCountry() { return regionOfCountry; },
-  bySlug, esc, flag, picon, $, renderList: () => renderList(), route: () => route(), haystack: r => haystack(r) };
+  bySlug, esc, flag, picon, $, isAdmin, renderList: () => renderList(), route: () => route(), haystack: r => haystack(r) };
 fetch('regions.json', { cache: 'no-cache' }).then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
 fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { for (const k in p) p[k].html = keepBrackets(p[k].html); pages = p; route(); }).catch(() => {});
 // a missing glossary.json only means no book icons or ingredient pictures: the recipes still load

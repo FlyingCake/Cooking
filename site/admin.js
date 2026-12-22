@@ -3,10 +3,10 @@
 // kept only in this browser's localStorage. Saving commits the Markdown file(s) to GitHub; the site then
 // rebuilds and redeploys itself (about 1–2 minutes).
 {
-const { esc, $ } = window.RC;
+const { esc, $, isAdmin } = window.RC;  // isAdmin(): unlocked and not viewing as a visitor. Everything that edits checks this; token() alone only decides if the bar shows
 const REPO = 'FlyingCake/Cooking', BRANCH = 'main', API = 'https://api.github.com';
 const TOKEN_KEY = 'rc-admin-token';
-const VIEW_KEY = 'rc-view-visitor';  // sessionStorage: see the site as a visitor, keep the admin bar
+const VIEW_KEY = 'rc-view-visitor';  // sessionStorage: see the site as a visitor; the admin bar stays, with only the way back and Lock
 const TYPES = ['Dish', 'Side', 'Salad', 'Sauce', 'Condiment', 'Dressing', 'Broth', 'Base', 'Spice Blend', 'Bread', 'Breakfast', 'Appetizer', 'Dessert', 'Dip'];
 const COLOURS = [['protein', 'Protein (red)'], ['carb', 'Carb (orange)'], ['produce', 'Produce (green)'], ['', 'Pantry (purple)']];
 const KEY_ORDER = ['title', 'native', 'also_known_as', 'variant', 'description', 'servings', 'yield', 'methods', 'region', 'country', 'style',
@@ -188,8 +188,8 @@ function bar() {
   const r = barRecipe && RC.allRecipes.find(x => x.slug === barRecipe);
   const rec = r ? `<button class="btn primary" id="ed-open" data-slug="${esc(r.slug)}">Edit Recipe</button>${r.updated ? `<span class="ed-date">Last Modified ${esc(r.updated)}</span>` : ''}${r.status === 'inactive' ? '<span class="ed-inactive">Inactive: Hidden From Visitors</span>' : ''}` : '';
   const visitor = !!sessionStorage.getItem(VIEW_KEY);
-  b.innerHTML = `<strong>Admin</strong>${rec}<button class="btn" data-a="visitor" aria-pressed="${visitor}">${visitor ? 'Back To Admin View' : 'View As Visitor'}</button>${visitor ? '<span class="ed-inactive">Viewing As Visitor</span>' : ''}<button class="btn" data-a="new">New Recipe</button>
-    <button class="btn" data-a="table" aria-pressed="${!!RCAdmin.editingTable}">${RCAdmin.editingTable ? 'Stop Editing Table' : 'Edit Table'}</button>
+  b.innerHTML = `<strong>Admin</strong>${rec}<button class="btn" data-a="visitor" aria-pressed="${visitor}">${visitor ? 'Back To Admin View' : 'View As Visitor'}</button>${visitor ? '<span class="ed-inactive">Viewing As Visitor</span>' : `<button class="btn" data-a="new">New Recipe</button>
+    <button class="btn" data-a="table" aria-pressed="${!!RCAdmin.editingTable}">${RCAdmin.editingTable ? 'Stop Editing Table' : 'Edit Table'}</button>`}
     <button class="btn" data-a="lock">Lock</button><span id="admin-status" class="admin-status" role="status"></span>`;
   document.body.appendChild(b); document.body.classList.toggle('is-admin', !visitor);
 }
@@ -223,7 +223,7 @@ async function unlock() {
 // ---------- recipe editor ----------
 let ed = null;  // { slug, isNew, meta, sections, raw }
 function afterRecipe(r) {
-  if (!token()) return;
+  if (!isAdmin()) return;
   const h = document.querySelector('#recipe .rhead h1'); if (!h || document.querySelector('#recipe .ed-complete')) return;
   barRecipe = r.slug; bar();
   // admin-only Complete / Incomplete tag beside the method tags
@@ -505,22 +505,23 @@ function adminRoute(slug) {
   if (slug !== 'admin' && slug !== 'new-recipe' && !slug.startsWith('edit/')) return false;
   $('home').hidden = $('page').hidden = $('analytics').hidden = true; $('recipe').hidden = false; scrollTo(0, 0);
   if (!token()) unlockPanel();
+  else if (!isAdmin()) { $('recipe').innerHTML = '<a class="back" href="#">← All recipes</a><div class="ed"><h1>Admin access</h1><p>You are viewing the site as a visitor. Use "Back To Admin View" in the admin bar to edit.</p></div>'; }
   else if (slug === 'admin') { $('recipe').innerHTML = '<a class="back" href="#">← All recipes</a><div class="ed"><h1>Admin access</h1><p>Admin mode is on in this browser. Use "Lock" in the admin bar to turn it off.</p></div>'; }
   else if (slug === 'new-recipe') newRecipe();
   else openEditor(slug.slice(5));
   return true;
 }
 window.RCAdmin = { editingTable: false, editTable, afterRecipe, route: adminRoute, afterList() { bar(); },
-  afterPage(slug) { if (slug === 'to-do' && token()) todoOpen(); } };
+  afterPage(slug) { if (slug === 'to-do' && isAdmin()) todoOpen(); } };
 document.addEventListener('click', e => {
   if (e.target.id === 'admin-open') { e.preventDefault(); location.hash = '#admin'; return; }
   if (e.target.id === 'admin-unlock') { unlock(); return; }
   if (e.target.id === 'ed-open') { location.hash = '#edit/' + e.target.dataset.slug; return; }
-  const cc = e.target.closest('td[data-complete]'); if (cc && token()) { toggleComplete(cc.dataset.complete); return; }
-  const cs = e.target.closest('td[data-status]'); if (cs && token()) { toggleStatus(cs.dataset.status); return; }
+  const cc = e.target.closest('td[data-complete]'); if (cc && isAdmin()) { toggleComplete(cc.dataset.complete); return; }
+  const cs = e.target.closest('td[data-status]'); if (cs && isAdmin()) { toggleStatus(cs.dataset.status); return; }
   if (e.target.closest('[data-todo-add]')) { todoAdd(); return; }
   const td = e.target.closest('[data-todo-del]'); if (td) { todoDel(+td.dataset.todoDel); return; }
-  const cp = e.target.closest('.ed-complete'); if (cp && token()) { toggleComplete(cp.dataset.slug); return; }
+  const cp = e.target.closest('.ed-complete'); if (cp && isAdmin()) { toggleComplete(cp.dataset.slug); return; }
   const b = e.target.closest('[data-a]'); if (!b) return;
   const a = b.dataset.a;
   if (a === 'lock') { localStorage.removeItem(TOKEN_KEY); sessionStorage.removeItem(VIEW_KEY); location.reload(); }

@@ -1,7 +1,7 @@
 ---
 title: Crunch Wrap Supreme
 description: Folded Tortilla With Seasoned Beef, Crunchy Tostada, Cheese And Fresh Toppings
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 style: Tex-Mex

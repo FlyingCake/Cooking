@@ -2,7 +2,7 @@
 title: Dan Dan Noodles (Sichuan Spicy Noodles)
 native: 担担面
 description: Sichuan Noodle Dish With a Spicy Savory Sauce
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: China
 style: Sichuan

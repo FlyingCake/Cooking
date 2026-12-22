@@ -2,7 +2,7 @@
 title: Japchae (Stir-Fried Glass Noodles)
 native: 잡채
 description: Korean Stir-Fried Glass Noodles
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: South Korea
 methods:
@@ -33,7 +33,7 @@ format: legacy
 ### Marinade
 
 - [protein] Beef
-- [produce] Garlic (1-2)
+- [produce] Garlic (1–2)
 - Soya Sauce (1 Tablespoon)
 - Sugar (½ Tablespoon)
 - Sesame Oil (½ Tablespoon)

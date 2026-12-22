@@ -2,7 +2,7 @@
 title: Hungarian Goulash
 native: Gulyás
 description: Hungarian Stew with Paprika
-servings: 2-4
+servings: 2–4
 region: European
 country: Hungary
 methods:
@@ -51,7 +51,7 @@ format: legacy
 
 ## Notes
 
-- Pretty liquid. Can probably only add 3-4 cups.
+- Pretty liquid. Can probably only add 3–4 cups.
 - Should probably simmer at the end to reduce.
 - Maybe more tomato paste?
 - Red wine vinegar splash at the end.

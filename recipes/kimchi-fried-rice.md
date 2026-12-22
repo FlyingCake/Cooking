@@ -2,7 +2,7 @@
 title: Kimchi Fried Rice
 native: 김치볶음밥
 description: Spicy, Savory Korean Fried Rice With Fermented Kimchi
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: South Korea
 methods:
@@ -23,7 +23,7 @@ format: legacy
 - [produce] Onions (1)(Sliced)
 - [produce] Green Onions (3)(Garnish)
 - [produce] Garlic (4)
-- Kimchi (2.5-3 Cups)
+- Kimchi (2.5–3 Cups)
 - Sugar (½ Teaspoon)
 - Gochujang (1 Tablespoon)
 - Soy Sauce (1 Tablespoon)

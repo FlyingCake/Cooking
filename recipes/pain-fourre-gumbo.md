@@ -1,7 +1,7 @@
 ---
 title: Pain Fourré Gumbo
 description: Québec-style Stuffed Bread Made With Canned Gumbo Soup
-servings: 2-4
+servings: 2–4
 region: North American
 country: Canada
 style: Québécois
@@ -19,9 +19,9 @@ format: legacy
 ## Ingredients
 
 - [protein] Ground Beef (500 g)
-- [carb] Hot Dog Buns (6-9)
+- [carb] Hot Dog Buns (6–9)
 - [produce] Onion (1 small)(Finely Chopped)
-- [produce] Celery (1-2 Stalks)(Finely Chopped)
+- [produce] Celery (1–2 Stalks)(Finely Chopped)
 - [produce] Garlic (2 Cloves)(Minced)
 - Canned Gumbo Soup (1 Cans)(Campbell’s)
 - Worcestershire Sauce (1 Tablespoon)

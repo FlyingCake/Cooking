@@ -1,7 +1,7 @@
 ---
 title: Baked Lemon Parmesan Salmon
 description: Salmon And Asparagus Baked In Foil With Garlic Lemon Butter And Parmesan
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 methods:
@@ -20,7 +20,7 @@ status: inactive
 - [protein] Salmon
 - [carb] Rice
 - [produce] Asparagus
-- [produce] Garlic (2-3)
+- [produce] Garlic (2–3)
 - Butter (½ Cup)
 - Grated Parmesan (½ Cup)
 - Lemon Juice (1)

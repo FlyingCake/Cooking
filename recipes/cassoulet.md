@@ -2,7 +2,7 @@
 title: Cassoulet
 native: Cassoulet
 description: Slow-cooked White Bean Casserole with Duck, Sausage and Pork
-servings: 2-4
+servings: 2–4
 region: European
 country: France
 style: Languedoc
@@ -25,13 +25,13 @@ status: inactive
 ### Beans
 
 - [produce] Small Onion (Halved)
-- [produce] Garlic (2-3)(Smashed)
+- [produce] Garlic (2–3)(Smashed)
 - White Beans (400 g)(Dry)(Tarbais / Cannellini / Great Northern)
 - Bay Leaf (1)
 
 ### Meats
 
-- [protein] Duck Leg Confit (2-3)
+- [protein] Duck Leg Confit (2–3)
 - [protein] Pork Shoulder (300 g)(Chunks)
 - [protein] Toulouse Sausages (2)
 - [protein] Pancetta (150 g)
@@ -39,11 +39,11 @@ status: inactive
 ### Dish
 
 - [produce] Onion (Diced)
-- [produce] Garlic (3-4)
+- [produce] Garlic (3–4)
 - Tomato Paste (1 Tablespoons)
 - Herbes De Provence (½ Teaspoon)(Thyme And Rosemary)
 - Dry White Wine (1 Cup)
-- Chicken Stock (2-3 Cups)
+- Chicken Stock (2–3 Cups)
 - Salt
 - Pepper
 

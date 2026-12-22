@@ -2,7 +2,7 @@
 title: Kung Pao Chicken
 native: 宫保鸡丁
 description: Sichuan Stir-Fried Chicken with Peanuts and Chili Peppers
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: China
 style: Sichuan
@@ -26,7 +26,7 @@ format: legacy
 - [produce] Ginger
 - [produce] Green Onions (2)
 - [produce] Bell Pepper
-- Dried Chili Peppers (8-15)
+- Dried Chili Peppers (8–15)
 - Peanuts (½ Cup)
 - Sichuan Peppercorns (1 Teaspoon)
 

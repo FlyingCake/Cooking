@@ -4,7 +4,7 @@ native: 제육볶음
 also_known_as:
 - Korean Spicy Pork
 description: Spicy Stir-fried Pork
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: South Korea
 methods:

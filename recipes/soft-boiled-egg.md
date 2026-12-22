@@ -1,7 +1,7 @@
 ---
 title: Soft-Boiled Egg
 description: Tender Whites With Creamy, Jammy Yolks
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 methods:
@@ -15,7 +15,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Egg (4-6)
+- [protein] Egg (4–6)
 - Water
 - Ice
 - Salt (1 Teaspoon)

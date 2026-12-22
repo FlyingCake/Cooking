@@ -1,7 +1,7 @@
 ---
 title: Oven Roasted Seasoned Carrots
 description: Crispy Savory Caramelized Carrots
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 methods:

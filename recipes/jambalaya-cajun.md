@@ -6,7 +6,7 @@ description: Spicy One-Pot Rice Dish With Chicken, Sausage And Shrimp
 region: North American
 country: United States
 style: Cajun
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 - Oven
@@ -24,19 +24,19 @@ format: current
 
 - [protein] Chicken (1 lb / 450 g)(Chopped)
 - [protein] Shrimp (1 lb / 450 g)(For Creole Variation)
-- [protein] Andouille Sausage / Chorizo (2-3)
+- [protein] Andouille Sausage / Chorizo (2–3)
 - [carb] Rice (Long Grain)(2 Cups)(American)
 - [produce] Celery (Some)
-- [produce] Onions (2-3)
+- [produce] Onions (2–3)
 - [produce] Green Bell Peppers (1)
-- [produce] Garlic (3-5)
-- [produce] Tomatoes (1-2)(Diced)(Creole Variation)
+- [produce] Garlic (3–5)
+- [produce] Tomatoes (1–2)(Diced)(Creole Variation)
 - [produce] Jalapeño (My Addition)
-- Bay Leaves (1-2)
-- Worcestershire Sauce (1-2 Teaspoons)(Optional)
-- Hot Sauce (1-2 Teaspoons)(Optional)
+- Bay Leaves (1–2)
+- Worcestershire Sauce (1–2 Teaspoons)(Optional)
+- Hot Sauce (1–2 Teaspoons)(Optional)
 - Creole / Cajun Seasoning
-- Chicken Stock (2-3 Cups)
+- Chicken Stock (2–3 Cups)
 - Tomato Paste (1 Tablespoon)(Creole Variation)
 - Salt & Pepper
 

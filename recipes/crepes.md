@@ -2,7 +2,7 @@
 title: Crêpes
 native: Crêpes
 description: Thin Delicate Pancakes
-servings: 2-4
+servings: 2–4
 region: European
 country: France
 style: Breton

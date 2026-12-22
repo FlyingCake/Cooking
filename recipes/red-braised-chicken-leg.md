@@ -2,7 +2,7 @@
 title: Red-Braised Chicken Leg
 native: 红烧鸡腿
 description: Slow Cooked Chicken Legs Braised In A Savory-Sweet Soy Sauce
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: China
 methods:
@@ -19,22 +19,22 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chicken Legs (6-7)
+- [protein] Chicken Legs (6–7)
 - [produce] Green Onions
-- [produce] Garlic (2-4)(Optional)
-- [produce] Ginger (Slices)(4-8)
+- [produce] Garlic (2–4)(Optional)
+- [produce] Ginger (Slices)(4–8)
 - [produce] Cilantro (Garnish)
-- Chicken Stock (2-3 Cup)
-- Star Anise (1-2)
+- Chicken Stock (2–3 Cup)
+- Star Anise (1–2)
 - Cinnamon Stick (1)
-- Dried Red Chilies (2-3)
+- Dried Red Chilies (2–3)
 
 ### Sauce
 
-- Dark Soy Sauce (5-6 Tablespoons)
-- Light Soy Sauce (2-3 Tablespoons)
+- Dark Soy Sauce (5–6 Tablespoons)
+- Light Soy Sauce (2–3 Tablespoons)
 - Sugar (2 Tablespoons)(Rock Sugar)
-- Shaoxing Wine (3-4 Tablespoons)
+- Shaoxing Wine (3–4 Tablespoons)
 
 ### Vegetables
 

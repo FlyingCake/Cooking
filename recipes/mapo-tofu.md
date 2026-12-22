@@ -5,7 +5,7 @@ description: Sichuan Tofu With Pork, Fermented Chili Bean Paste, Sichuan Pepperc
 region: East Asian
 country: China
 style: Sichuan
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 type: Dish

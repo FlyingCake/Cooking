@@ -2,7 +2,7 @@
 title: Kimchi Jjigae (Kimchi Stew)
 native: 김치찌개
 description: Spicy Kimchi Stew
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: South Korea
 methods:
@@ -25,7 +25,7 @@ format: legacy
 - [protein] Tofu (Firm)(Few Slices)
 - [produce] Onions (Sliced)
 - [produce] Green Onions (Garnish)
-- [produce] Garlic (2-3)
+- [produce] Garlic (2–3)
 - Kimchi (About 1 Cup)
 - Sugar (½ Teaspoon)
 - Gochujang (1 Tablespoon)

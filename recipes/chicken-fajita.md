@@ -6,7 +6,7 @@ region: North American
 country: United States
 style: Tex-Mex
 influences: [Mexico]
-servings: 6-8
+servings: 6–8
 methods:
 - Stovetop
 type: Dish

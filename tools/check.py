@@ -137,6 +137,14 @@ def check(path):
             m = CASUAL.search(line)
             if m:
                 warns.append(f'casual wording "{m.group(0).strip()}": {line[:80]}')
+        if line.startswith('- ') or re.match(r'^\d+\. ', line):
+            plain = re.sub(r'https?://\S+|\]\([^)]*\)|\d{4}-\d{2}-\d{2}', '', line)
+            m = re.search(r'(?<![\d-])[\d½¼¾⅓⅔⅛.]+-[\d½¼¾⅓⅔⅛]', plain)
+            if m:
+                warns.append(f'range should use an en dash (2–3), not a hyphen: "{m.group(0)}"')
+            m = re.search(r'(?<![\d/.])\b(?:1/[2348]|2/3|3/[48]|[57]/8)\b(?![\d/])', plain)
+            if m:
+                warns.append(f'typed fraction, use the fraction character (½ ¼ ¾ ⅓): "{m.group(0)}"')
         if section == 'Instructions' and re.match(r'^\d+\. ', line):
             step = line.split('. ', 1)[1]
             for m in re.finditer(r'\((?:[\d½¼¾⅓⅔⅛.\-– ]+)\s*(Cups?|Tablespoons?|Teaspoons?|Cloves?)\b', step):

@@ -2,7 +2,7 @@
 title: Twice-Cooked Pork
 native: 回锅肉
 description: Sichuan Stir-Fried Pork Belly With Chili Bean Paste
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: China
 style: Sichuan
@@ -29,9 +29,9 @@ format: legacy
 - [produce] Onions (Optional)
 - [produce] Red Chili Peppers (Optional)
 - [produce] Leeks (Optional)
-- Doubanjiang (Chili Bean Paste)(1-2 Tablespoons)
+- Doubanjiang (Chili Bean Paste)(1–2 Tablespoons)
 - Douchi (1 Teaspoon)(Optional)
-- Sugar (Pinch)(1-2 Teaspoons)
+- Sugar (Pinch)(1–2 Teaspoons)
 - Light Soy Sauce / Dark Soy Sauce (1 Tablespoon)
 - Shaoxing Wine (Splash)
 - Oil (Canola)
@@ -39,7 +39,7 @@ format: legacy
 
 ### Boiled Pork
 
-- [protein] Pork Belly / Tenderloin (1-2 lb)
+- [protein] Pork Belly / Tenderloin (1–2 lb)
 - [produce] Green Onion (1)
 - [produce] Ginger
 - Shaoxing Wine

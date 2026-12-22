@@ -2,7 +2,7 @@
 title: Lamb Tagine With Prunes And Almonds
 native: طاجين باللحم والبرقوق
 description: Lamb in a Sweet And Savory Sauce With Prunes, Almonds And Warm Spices
-servings: 4-6
+servings: 4–6
 region: North African
 country: Morocco
 methods:
@@ -22,12 +22,12 @@ format: legacy
 - [protein] Lamb (700 g-1 kg)
 - [carb] Couscous
 - [carb] Bread
-- [produce] Onions (1-2)(Yellow)
-- [produce] Garlic (2-4)
+- [produce] Onions (1–2)(Yellow)
+- [produce] Garlic (2–4)
 - [produce] Cilantro
 - [produce] Parsley
 - Stock / Water (1 Cup)(If needed)
-- Honey (1-2 Tablespoons)
+- Honey (1–2 Tablespoons)
 - Cinnamon (Splash)
 
 ### Saffron
@@ -37,14 +37,14 @@ format: legacy
 
 ### Spices & Marinade
 
-- Ras El Hanout (1-2 Tablespoons)(Depending On Meat Weight)
+- Ras El Hanout (1–2 Tablespoons)(Depending On Meat Weight)
 - Cinnamon (½ Teaspoon) / Cinnamon Stick
 - Ground Ginger (½ Teaspoon)
 - Turmeric (½ Teaspoon)
 - Black Pepper (1 Teaspoon)
 - Salt (1 Teaspoon)
 - Honey (2 Tablespoons)
-- Olive Oil (1-3 Tablespoons)
+- Olive Oil (1–3 Tablespoons)
 - Butter (1 Tablespoon)
 
 ### Sides & Garnishes

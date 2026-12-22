@@ -4,7 +4,7 @@ native: 蛋餅
 also_known_as:
 - Taiwanese Egg Crepe
 description: Taiwanese Egg Crepe With Chewy Scallion Batter
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: Taiwan
 methods:

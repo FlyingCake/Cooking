@@ -5,7 +5,7 @@ description: Creamy North Indian Black Lentil And Kidney Bean Dal With Butter An
 region: South Asian
 country: India
 style: Punjabi
-servings: 4-6
+servings: 4–6
 methods:
 - Pressure Cooker
 - Stovetop
@@ -29,7 +29,7 @@ format: current
 ### Dal Base
 
 - [produce] Onion (1 Medium)(Finely Chopped)
-- [produce] Garlic (5-6 Cloves)(Minced)
+- [produce] Garlic (5–6 Cloves)(Minced)
 - [produce] Ginger (1 Tablespoon)(Grated)
 - [produce] Green Chili (1)(Finely Chopped)
 - Butter (3 Tablespoons)

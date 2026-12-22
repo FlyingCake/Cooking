@@ -2,7 +2,7 @@
 title: Chicken Tfaya Tagine
 native: طاجين الدجاج بالتفاية
 description: Moroccan Chicken Tagine with Sweet Caramelized Onion and Raisin Sauce
-servings: 4-6
+servings: 4–6
 region: North African
 country: Morocco
 methods:

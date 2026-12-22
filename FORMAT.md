@@ -11,7 +11,7 @@ recipe itself. The website, the index and the checker all read these files, so t
 title: Rogan Josh                 # English / common name
 native: रोगन जोश                   # name in the dish's own language and script. No romanization.
 description: Kashmiri Lamb Curry With Aromatic Whole Spices   # Title Case, one line
-servings: 6-8                     # always present for dishes (use `yield:` instead for sauces, spice blends)
+servings: 6–8                     # always present for dishes (use `yield:` instead for sauces, spice blends)
 methods: [Stovetop]               # Stovetop, Oven, Pressure Cooker, Slow Cooker, Tagine, Grill, Air Fryer, No-Cook
 region: South Asian               # broad region, set by the country (see tools/taxonomy.py)
 country: India                    # country most associated with the dish (where it was created)
@@ -91,7 +91,9 @@ The Protein filter and column are built from the red lines: every alternative on
 - Everything is Capitalized (Title Case), including units.
 - Volumes and counts are spelled out in full: `(1 Cup)`, `(2 Tablespoons)`, `(½ Teaspoon)`, `(6 Cloves)`, `(1 Can / 400 ml)`.
 - Weights always give pounds then metric, abbreviated: `(3 lb / 1.4 kg)`. Under 1 kg use grams: `(1.5 lb / 680 g)`.
-- Use fractions characters: ½ ⅓ ⅔ ¼ ¾ ⅛. Ranges use an en dash: `(2–3 Cups)`.
+- Use fractions characters: ½ ⅓ ⅔ ¼ ¾ ⅛, never typed `1/2` or `1 1/2` (write `1½`).
+- Every range uses an en dash `–` with no spaces, never a hyphen `-`: `(2–3 Cups)`, `(1.5–2 kg)`, `20–35 minutes`, `servings: 6–8`.
+  The hyphen is only for joining words: `Bite-Sized`, `2-inch pieces`.
 - Alternatives on the same line with ` / ` (it always means OR): `Lamb Stock (2–3 Cups) / Water (2–3 Cups)`.
   Separate lines mean AND.
 - An ingredient named like a recipe in the collection (Couscous, Dashi, Chicken Stock) links to that recipe.

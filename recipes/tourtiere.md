@@ -3,7 +3,7 @@ title: Tourtière (Grand-Maman Lalonde)
 also_known_as:
 - French Canadian Meat Pie
 description: Québécois Spiced Meat Pie With Beef, Pork, Veal And Mashed Potato
-servings: 18-24
+servings: 18–24
 region: North American
 country: Canada
 style: Québécois

@@ -2,7 +2,7 @@
 title: Spiced Apricot & Chickpea Couscous
 native: كسكس
 description: Couscous With Sweet Apricots, Onions, Spices And Almonds
-servings: 4-6
+servings: 4–6
 region: North African
 country: Morocco
 methods:

@@ -1,7 +1,7 @@
 ---
 title: Shrimp Scampi Pasta
 description: Garlic Butter Lemon Shrimp Tossed With Pasta
-servings: 2-4
+servings: 2–4
 region: North American
 country: United States
 influences: [Italy]
@@ -53,7 +53,7 @@ format: legacy
 
 ## Notes
 
-- 8-10 minutes in boiling water for spaghetti.
+- 8–10 minutes in boiling water for spaghetti.
 - Don’t add too much lemon juice.
 - Use fresh garlic.
 

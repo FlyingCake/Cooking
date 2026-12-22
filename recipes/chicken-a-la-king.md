@@ -1,7 +1,7 @@
 ---
 title: Chicken À La King
 description: Chicken In A Creamy Sauce With Mushrooms And Peppers
-servings: 2-4
+servings: 2–4
 region: North American
 country: United States
 methods:
@@ -51,7 +51,7 @@ status: inactive
 
 ## Notes
 
-- Pretty liquid. Can probably only add 3-4 cups.
+- Pretty liquid. Can probably only add 3–4 cups.
 - Should probably simmer at the end to reduce.
 - Maybe more tomato paste?
 - Red wine vinegar splash at the end.

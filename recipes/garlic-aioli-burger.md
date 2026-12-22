@@ -1,7 +1,7 @@
 ---
 title: Garlic Aioli Burger
 description: Juicy Beef Burger With Creamy Lemon-Garlic Sauce
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 methods:
@@ -27,7 +27,7 @@ format: legacy
 
 ### Garlic Aioli
 
-- [produce] Garlic (1-3)
+- [produce] Garlic (1–3)
 - Mayonnaise (1 Cup)
 - Lemon Juice (2 Tablespoons)
 - Olive Oil (1 Tablespoon)

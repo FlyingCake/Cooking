@@ -2,7 +2,7 @@
 title: Scallion Pancakes
 native: 蔥油餅
 description: Flaky and Chewy Taiwanese Pan-Fried Scallion Flatbreads
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: China
 methods:
@@ -34,7 +34,7 @@ format: legacy
 
 - [produce] Garlic (1)
 - Soy Sauce (2 Tablespoons)
-- Chili Oil (1-2 Teaspoon)(Lao Gan Ma)
+- Chili Oil (1–2 Teaspoon)(Lao Gan Ma)
 - Rice Vinegar (1 Tablespoon)
 - Sugar (¼ Teaspoon)
 

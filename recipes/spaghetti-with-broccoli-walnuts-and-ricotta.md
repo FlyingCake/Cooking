@@ -1,7 +1,7 @@
 ---
 title: Spaghetti With Broccoli, Walnuts And Ricotta
 description: Spaghetti Tossed With Broccoli, Toasted Walnuts, Lemon And Creamy Ricotta
-servings: 4-6
+servings: 4–6
 region: European
 country: Italy
 methods:

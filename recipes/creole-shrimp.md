@@ -1,7 +1,7 @@
 ---
 title: Creole Shrimp
 description: Shrimp Cooked in a Rich Spiced Tomato-Based Sauce With Bell Peppers
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 style: Creole

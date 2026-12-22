@@ -4,7 +4,7 @@ native: ผัดขี้เมา
 also_known_as:
 - Thai Drunken Noodles
 description: Spicy Thai Stir-Fried Rice Noodles With Basil And Vegetables
-servings: 4-6
+servings: 4–6
 region: Southeast Asian
 country: Thailand
 methods:
@@ -25,22 +25,22 @@ format: legacy
 - [protein] Chicken / Pork (More Common In Thailand)
 - [carb] Wide Rice Noodles
 - [produce] Thai Holy Basil / Thai Basil / Basil (The More The Better)
-- [produce] Garlic (2-5)(Finely Chopped)
-- [produce] Red Thai Chilies (3-7)(Thinly Sliced)
+- [produce] Garlic (2–5)(Finely Chopped)
+- [produce] Red Thai Chilies (3–7)(Thinly Sliced)
 - [produce] Bell Pepper (1)
-- [produce] Small Onion (1-2) / Shallots (2-3)(Finely Diced)
-- [produce] Green Onions (3-5)
+- [produce] Small Onion (1–2) / Shallots (2–3)(Finely Diced)
+- [produce] Green Onions (3–5)
 - Oil (Neutral)(Canola)
 
 ### Sauce
 
-- Thai Oyster Sauce (5-6 Tablespoons)
-- Thai Dark Soy Sauce (2-3 Tablespoons)
-- Thai Light Soy Sauce (2-3 Tablespoons)
+- Thai Oyster Sauce (5–6 Tablespoons)
+- Thai Dark Soy Sauce (2–3 Tablespoons)
+- Thai Light Soy Sauce (2–3 Tablespoons)
 - Fish Sauce (1.5 Tablespoons)
 - Sugar (1.5 Tablespoons)(Palm Sugar)
-- Water (2-3 Tablespoons)
-- Thai Chili Paste / Nam Prik Pao (1-2 Tablespoons)(Recommended)(Optional)
+- Water (2–3 Tablespoons)
+- Thai Chili Paste / Nam Prik Pao (1–2 Tablespoons)(Recommended)(Optional)
 
 ## Instructions
 

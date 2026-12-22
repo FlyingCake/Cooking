@@ -2,7 +2,7 @@
 title: Lamb Korma
 native: लैम्ब कोरमा
 description: North Indian Braised Lamb in Creamy Spiced Curry
-servings: 4-6
+servings: 4–6
 region: South Asian
 country: India
 style: Mughlai

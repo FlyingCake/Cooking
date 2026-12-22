@@ -318,7 +318,7 @@ function renderEditor() {
       ${field('Title', 'title', M.title)}${field('Original name', 'native', M.native, { ph: 'Native script, optional' })}
       ${field('Description', 'description', M.description, { wide: true })}
       ${field('Also known as', 'also_known_as', M.also_known_as, { ph: 'Comma-separated' })}${field('Variation', 'variant', M.variant, { ph: 'Optional' })}
-      ${field('Servings', 'servings', M.servings, { ph: '6-8' })}${field('Yield (sauces)', 'yield', M.yield, { ph: 'About 2 Cups' })}
+      ${field('Servings', 'servings', M.servings, { ph: '6–8' })}${field('Yield (sauces)', 'yield', M.yield, { ph: 'About 2 Cups' })}
       ${field('Type', 'type', M.type, { select: ['', ...TYPES] })}${field('Status', 'status', M.status, { select: ['active', 'inactive'] })}
       ${field('Country', 'country', M.country, { list: 'ed-countries' })}
       <label class="ed-f"><span>Region</span><input value="${esc(RC.regionOfCountry[M.country] || '')}" disabled id="ed-region"></label>

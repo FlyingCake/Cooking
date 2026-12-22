@@ -16,7 +16,7 @@ format: legacy
 ## Ingredients
 
 - [produce] Cucumber (Peeled & Seeded)(½ Cup)
-- [produce] Garlic (1-3 Cloves)
+- [produce] Garlic (1–3 Cloves)
 - Greek Yogurt (2%)(2 Cups)
 - Olive Oil (1 Tablespoon)
 - Salt (½ Teaspoon)

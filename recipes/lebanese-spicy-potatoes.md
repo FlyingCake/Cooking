@@ -4,7 +4,7 @@ native: بطاطا حرّة
 also_known_as:
 - Lebanese Spicy Potatoes
 description: Spicy Garlic Cilantro Potatoes
-servings: 4-6
+servings: 4–6
 region: Middle Eastern
 country: Lebanon
 methods:

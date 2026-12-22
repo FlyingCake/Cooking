@@ -4,7 +4,7 @@ native: कीमा मटर
 description: Indian Spiced Minced Meat And Green Peas Curry
 region: South Asian
 country: India
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 tags:
@@ -27,7 +27,7 @@ format: current
 - [produce] Tomatoes (3)(Finely Chopped) / Tomato Puree (5 Tablespoons)
 - [produce] Garlic (6)(Minced)
 - [produce] Ginger (1½ Tablespoons)(Grated) / Ginger Paste (2 Teaspoons)
-- [produce] Green Chilies (2-3)(Minced)
+- [produce] Green Chilies (2–3)(Minced)
 - Yogurt (Plain)(Full Fat)(4 Tablespoons)
 - Green Peas (1½ Cups)
 - Coriander Powder (1 Tablespoon)

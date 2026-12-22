@@ -2,7 +2,7 @@
 title: Poke Bowl
 native: Poke
 description: Hawaiian Marinated Salmon Bowl
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 style: Hawaiian

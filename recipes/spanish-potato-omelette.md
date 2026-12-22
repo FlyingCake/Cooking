@@ -4,7 +4,7 @@ native: Tortilla Española
 description: Classic Spanish Potato And Onion Omelette
 region: European
 country: Spain
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 type: Dish

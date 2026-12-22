@@ -2,7 +2,7 @@
 title: Lemper Ayam (Chicken Sticky Rice Rolls)
 native: Lemper Ayam
 description: Indonesian Chicken Sticky Rice
-servings: 2-4
+servings: 2–4
 region: Southeast Asian
 country: Indonesia
 style: Javanese
@@ -27,7 +27,7 @@ status: inactive
 - [protein] Chicken (500 g)(Breast Or Thighs)
 - [produce] White Onions (2) / Shallots (100 g)
 - [produce] Lemongrass Stalk (1)(Chopped)
-- [produce] Garlic (2-4)
+- [produce] Garlic (2–4)
 - [produce] Makrut Lime Leaves (4)
 - Candlenuts (4)(Kemiri Nuts)
 - Trassi (1 Teaspoon)(Indonesian Shrimp Paste)
@@ -45,7 +45,7 @@ status: inactive
 
 - [carb] Ketan Rice (500 g)(Soak Overnight)(1 to one rice to coconut milk ratio)
 - [produce] Pandan Leaves (2)
-- [produce] Makrut Lime Leaves (6-8)
+- [produce] Makrut Lime Leaves (6–8)
 - [produce] Lemongrass Stalk (1)(Bruised)
 - Santen (250 g) / Coconut Milk (225 ml to 550 ml)
 - Salt

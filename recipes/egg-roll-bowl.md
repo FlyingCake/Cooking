@@ -1,7 +1,7 @@
 ---
 title: Egg Roll Bowl
 description: Stir-Fried Ground Pork and Cabbage with Asian Seasoning
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 influences: [China]

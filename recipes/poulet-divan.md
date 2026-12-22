@@ -1,7 +1,7 @@
 ---
 title: Poulet Divan
 description: Creamy Chicken And Broccoli Casserole With Breadcrumbs
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 influences: [France]
@@ -19,7 +19,7 @@ format: legacy
 ## Ingredients
 
 - [protein] Chicken (4 Breasts)
-- [produce] Broccoli (2 X 10 oz)(6-8 Cups?)
+- [produce] Broccoli (2 X 10 oz)(6–8 Cups?)
 - Cheese (1 Cup)(Cheddar)
 - Breadcrumbs (¾ Cup)
 - Butter (Melted)(2 Tablespoons)

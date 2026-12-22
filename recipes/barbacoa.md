@@ -2,7 +2,7 @@
 title: Barbacoa (Slow-Cooked Shredded Beef)
 native: Barbacoa
 description: Slow-Cooked Mexican Shredded Beef
-servings: 8-10
+servings: 8–10
 region: Latin American
 country: Mexico
 methods:

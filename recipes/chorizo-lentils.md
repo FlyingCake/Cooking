@@ -2,7 +2,7 @@
 title: Chorizo Lentils
 native: Lentejas Con Chorizo
 description: Spanish-Spiced Lentils With Chorizo Sausage
-servings: 4-6
+servings: 4–6
 region: European
 country: Spain
 methods:
@@ -21,11 +21,11 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chorizo (2-3)(Fresh)(225 g)
+- [protein] Chorizo (2–3)(Fresh)(225 g)
 - [protein] Green Lentils (1 Cup)
 - [carb] Couscous
 - [produce] Onions (2)
-- [produce] Carrots (2-3)(300 g)
+- [produce] Carrots (2–3)(300 g)
 - [produce] Garlic (2 Cloves)
 - Butter
 - Olive Oil

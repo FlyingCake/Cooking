@@ -1,7 +1,7 @@
 ---
 title: Asian Cabbage Salad
 description: Crunchy Asian Inspired Salad
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 influences: [China]
@@ -41,7 +41,7 @@ format: legacy
 - Soy Sauce (1 Teaspoon)
 - Honey (1 ½ Tablespoons)
 - Hoisin Sauce (2 Tablespoons)
-- Sesame Seeds (1-2 Teaspoons)
+- Sesame Seeds (1–2 Teaspoons)
 
 ## Instructions
 

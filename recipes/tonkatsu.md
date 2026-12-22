@@ -2,7 +2,7 @@
 title: Tonkatsu (Breaded Pork Cutlet)
 native: とんかつ
 description: Japanese Deep-Fried Breaded Pork Cutlet
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: Japan
 methods:

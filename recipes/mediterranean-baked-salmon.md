@@ -1,7 +1,7 @@
 ---
 title: Mediterranean Baked Salmon
 description: Baked Salmon With Feta, Sun-Dried Tomatoes And Mediterranean Herbs
-servings: 6-8
+servings: 6–8
 region: North American
 country: United States
 influences: [Greece]
@@ -23,11 +23,11 @@ format: legacy
 
 ### Mixture
 
-- [produce] Garlic, Minced (3-4 Cloves)
+- [produce] Garlic, Minced (3–4 Cloves)
 - Feta Cheese, Crumbled (1½ Cups)
 - Sun-Dried Tomatoes (Chopped)(¾ Cup)
-- Olive Oil (2-3 Tablespoons)
-- Dried Oregano (1-2 Teaspoons)
+- Olive Oil (2–3 Tablespoons)
+- Dried Oregano (1–2 Teaspoons)
 - Dried Thyme (1 Teaspoon)
 - Salt & Pepper (Pinch)
 - Paprika (Optional)

@@ -4,7 +4,7 @@ native: ข้าวมันไก่
 also_known_as:
 - Thai Chicken Rice
 description: Thai-Style Poached Chicken with Fragrant Rice
-servings: 4-6
+servings: 4–6
 region: Southeast Asian
 country: Thailand
 influences: [China]
@@ -44,13 +44,13 @@ format: legacy
 
 - [produce] Ginger (1 Tablespoon)
 - [produce] Garlic (2)
-- [produce] Thai Chilies (1-2)
+- [produce] Thai Chilies (1–2)
 - Tao Jiew (2 Tablespoons)
 - Light Soy Sauce (1 Tablespoon)
 - Dark Soy Sauce (1 Tablespoon)
 - Vinegar (1 Tablespoon)
 - Sugar (1 Tablespoon)
-- Chicken Broth (1-2 Tablespoons)(From The Pot)
+- Chicken Broth (1–2 Tablespoons)(From The Pot)
 
 ### Sides & Garnishes
 

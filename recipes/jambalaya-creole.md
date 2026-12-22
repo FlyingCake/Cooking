@@ -3,7 +3,7 @@ title: Jambalaya
 native: Jambalaya
 variant: Creole
 description: Spicy One-Pot Rice Dish with Chicken, Sausage, and Shrimp
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 style: Creole
@@ -30,7 +30,7 @@ format: legacy
 - [produce] Onions
 - [produce] Bell Peppers (Green)
 - [produce] Green Onions
-- [produce] Garlic (2-5)
+- [produce] Garlic (2–5)
 - [produce] Tomatoes
 - [produce] Jalapeño (My Addition)
 - Hot Sauce
@@ -38,7 +38,7 @@ format: legacy
 - Tomato Paste (Creole)
 - Crushed Tomatoes (Creole)
 - Creole / Cajun Seasoning (From Creole Shrimp)
-- Chicken Stock (2-3 Cups)
+- Chicken Stock (2–3 Cups)
 - Salt
 - Pepper
 

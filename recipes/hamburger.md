@@ -1,7 +1,7 @@
 ---
 title: Hamburger
 description: Classic Grilled Beef Patty Sandwich
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 methods:

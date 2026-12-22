@@ -26,7 +26,7 @@ format: current
 - [produce] Garlic (3 Cloves)(Minced)
 - [produce] Ginger (1 Tablespoon)(Grated)
 - [produce] Makrut Lime Leaves (4–6)(Torn)
-- [produce] Potatoes (1-3)(Small)(Small Diced)(My Addition / Preference)
+- [produce] Potatoes (1–3)(Small)(Small Diced)(My Addition / Preference)
 - [produce] Thai Eggplant (1 Cup)(Quartered)(Optional)
 - [produce] Green Beans (½ Cup)(Cut Into 2-inch Pieces)(Optional)
 - Coconut Milk (1 Can / 400 mL)

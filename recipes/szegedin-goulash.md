@@ -5,7 +5,7 @@ description: Pork And Sauerkraut Goulash With Sweet Paprika, Caraway And Sour Cr
 region: European
 country: Czechia
 influences: [Hungary]
-servings: 6-8
+servings: 6–8
 methods:
 - Stovetop
 tags:

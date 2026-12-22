@@ -4,7 +4,7 @@ native: කුකුල් මස්
 description: Spicy Sri Lankan Chicken Curry With Roasted Spices, Coconut & Aromatics
 region: South Asian
 country: Sri Lanka
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 tags:
@@ -19,7 +19,7 @@ format: current
 
 ## Ingredients
 
-- [protein] Chicken Thighs (6-8)(Bone-In)(Skin-On)
+- [protein] Chicken Thighs (6–8)(Bone-In)(Skin-On)
 - [carb] Rice (Long Grain)(Basmati)
 - [carb] Roti / Flatbread / Naan
 - [produce] Yellow Onion (1 Large)(Thinly Sliced)
@@ -33,7 +33,7 @@ format: current
 - Vegetable Oil (2 Tablespoons)
 - Salt (1½ Teaspoons + Chicken Seasoning)
 - Black Pepper (Chicken Seasoning)
-- Water (1½-2 Cups)
+- Water (1½–2 Cups)
 - Coconut Milk (½ Cup)(Add More For A Smoother Curry)
 
 ### Spices

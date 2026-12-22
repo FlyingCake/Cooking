@@ -1,7 +1,7 @@
 ---
 title: Neuro's Yellow Curry
 description: Vegetable Coconut Curry
-servings: 4-6
+servings: 4–6
 region: South Asian
 country: India
 methods:

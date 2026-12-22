@@ -2,7 +2,7 @@
 title: Kimchi
 native: 김치
 description: Fermented Spicy Napa Cabbage
-servings: 8-12
+servings: 8–12
 region: East Asian
 country: South Korea
 methods:
@@ -43,7 +43,7 @@ format: legacy
 ## Notes
 
 - After 1 day, store and refrigerate half of it in mason jars and leave rest in the pot to ferment for another day or so.
-- Ferment for 1-3 days max.
+- Ferment for 1–3 days max.
 
 ## Picture
 

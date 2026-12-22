@@ -2,7 +2,7 @@
 title: Three-Cup Chicken
 native: 三杯鸡
 description: Taiwanese Chicken Braised with Soy Sauce, Sesame Oil, and Rice Wine
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: Taiwan
 methods:
@@ -21,9 +21,9 @@ format: legacy
 
 - [protein] Chicken (907 g)(2 lb)
 - [carb] Rice (Short Grain)
-- [produce] Garlic (10-15)(Halved)
+- [produce] Garlic (10–15)(Halved)
 - [produce] Ginger (12 Slices)
-- [produce] Thai Basil (1-2 Cups)
+- [produce] Thai Basil (1–2 Cups)
 - [produce] Red Chili (1)(Optional)
 - Sesame Oil (⅓ Cup)
 - Light Soy Sauce (⅓ Cup)

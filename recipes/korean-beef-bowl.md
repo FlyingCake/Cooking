@@ -4,7 +4,7 @@ description: Savory-Sweet Korean Beef Over Steamed Rice
 region: North American
 country: United States
 influences: [South Korea]
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 tags:
@@ -20,7 +20,7 @@ format: current
 ## Ingredients
 
 - [protein] Ground Beef (2 lb / 900 g)
-- [produce] Garlic (5-7)
+- [produce] Garlic (5–7)
 - [produce] Onion (1)(Medium)
 
 ### Sauce

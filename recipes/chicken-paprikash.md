@@ -2,7 +2,7 @@
 title: Chicken Paprikash
 native: Csirkepaprikás
 description: Hungarian Braised Chicken In A Creamy Paprika Sauce
-servings: 4-6
+servings: 4–6
 region: European
 country: Hungary
 methods:
@@ -27,7 +27,7 @@ format: legacy
 - [produce] Parsley (2 Tablespoons)(Chopped)
 - [produce] Red Bell Pepper (1)(Diced)(Finely)
 - Tomato Paste (2 Tablespoons)
-- Sweet Hungarian Paprika (2-3 Tablespoons)
+- Sweet Hungarian Paprika (2–3 Tablespoons)
 - Smoked Paprika (1 Teaspoon)(Optional)
 - Chicken Stock (2 Cups)
 - Sour Cream (1 Cup)

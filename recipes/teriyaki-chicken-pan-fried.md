@@ -3,7 +3,7 @@ title: Teriyaki Chicken
 native: 照り焼きチキン
 variant: Pan-fried
 description: Sweet Savory Japanese Soy Glazed Chicken
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: Japan
 methods:
@@ -20,8 +20,8 @@ format: legacy
 
 - [protein] Chicken (Thighs)(600 g)
 - [carb] Rice (Short Grain)
-- [produce] Green Onions (1-2)(Thick Slices)(Pan-Fried)
-- Olive Oil (1-2 Tablespoon)(To Cover The Pan)
+- [produce] Green Onions (1–2)(Thick Slices)(Pan-Fried)
+- Olive Oil (1–2 Tablespoon)(To Cover The Pan)
 - Cornstarch (To Lightly Coat The Chicken)
 - Salt
 - Pepper

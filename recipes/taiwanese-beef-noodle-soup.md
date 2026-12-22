@@ -4,7 +4,7 @@ native: 台湾牛肉面
 description: Taiwanese Braised Beef Noodle Soup
 region: East Asian
 country: Taiwan
-servings: 4-6
+servings: 4–6
 methods:
 - Pressure Cooker
 tags:
@@ -20,7 +20,7 @@ format: current
 
 ## Ingredients
 
-- [protein] Beef (Beef Shank)(Beef Cubes)(1-1.2 kg)
+- [protein] Beef (Beef Shank)(Beef Cubes)(1–1.2 kg)
 - [carb] Shanghai Noodles (450 g X 1)(Fresh)
 - [produce] Bok Choy / Leafy Greens
 - [produce] Cilantro (Garnish)
@@ -30,7 +30,7 @@ format: current
 ### Pan Mixture
 
 - [produce] Onion (1)
-- [produce] Green Onions (2-4)
+- [produce] Green Onions (2–4)
 - [produce] Ginger (2 Pieces)
 - [produce] Garlic (6 Cloves)
 - Dried Red Chillies (3)
@@ -47,7 +47,7 @@ format: current
 - Star Anise (2)
 - Bay Leaves (2)
 - Cinnamon Stick (1)
-- Dried Orange / Tangerine Peel (1-2 Pieces)
+- Dried Orange / Tangerine Peel (1–2 Pieces)
 - Sichuan Peppercorns (Crushed)(Optional)
 
 ### Alternatives
@@ -68,7 +68,7 @@ format: current
 
 ## Notes
 
-- 1 pack of noodles seems okay for 4-5 portions.
+- 1 pack of noodles seems okay for 4–5 portions.
 
 ## Instructions
 

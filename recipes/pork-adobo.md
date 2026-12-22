@@ -2,7 +2,7 @@
 title: Pork Adobo
 native: Adobong Baboy
 description: Filipino Braised Pork In Soy Sauce, Vinegar And Garlic
-servings: 4-6
+servings: 4–6
 region: Southeast Asian
 country: Philippines
 methods:
@@ -22,9 +22,9 @@ format: legacy
 ### Marinade
 
 - [protein] Pork Shoulder / Pork Belly (800 g-1200 g)(Cut Into Bite-Sized Chunks)
-- [produce] Garlic (6-8 Cloves)(Crushed)
+- [produce] Garlic (6–8 Cloves)(Crushed)
 - [produce] Onion (1 Medium)(Sliced)(Optional)
-- Bay Leaves (3-4)
+- Bay Leaves (3–4)
 - Light Soy Sauce (4 Tablespoons)
 - Dark Soy Sauce (4 Tablespoons)
 - Vinegar (½ Cup / 5 Tablespoons)(White or Cane Vinegar)
@@ -35,7 +35,7 @@ format: legacy
 
 - [carb] Rice (Jasmine)
 - [produce] Green Onions (Garnish)
-- Water (1-2 Cups)
+- Water (1–2 Cups)
 - Cooking Oil (1 Tablespoon)
 - Salt & Pepper
 

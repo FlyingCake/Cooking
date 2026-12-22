@@ -1,7 +1,7 @@
 ---
 title: Ham And Cauliflower Casserole
 description: Creamy Cheesy Cauliflower And Ham Bake
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 methods:
@@ -29,7 +29,7 @@ format: legacy
 - Sour Cream (½ Cup)
 - Cream Of Mushroom (1 Can) / Milk (2 Cups) With Sliced Mushrooms (1 Can)(4½ Ounces)
 - Milk (Splash)(Optional)
-- Dijon Mustard (1-2 Teaspoons)(Optional)
+- Dijon Mustard (1–2 Teaspoons)(Optional)
 
 ### Topping
 

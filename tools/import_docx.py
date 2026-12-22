@@ -277,7 +277,7 @@ def main():
         for t in tags:
             s = SERV.search(t)
             if s and servings is None and not re.search(r'cup', t, re.I):
-                servings = re.sub(r'\s', '', s.group(1)).replace('–', '-')
+                servings = re.sub(r'\s', '', s.group(1)).replace('-', '–')
             elif re.search(r'makes|serves|single|cup', t, re.I):
                 yield_ = 'Single Serving' if t.strip().lower() == 'single' else re.sub(r'^Serves\s+', 'Makes ', t.strip())
             elif t.strip():

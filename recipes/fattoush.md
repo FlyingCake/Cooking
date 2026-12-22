@@ -2,7 +2,7 @@
 title: Fattoush (Toasted Pita Salad)
 native: فتوش
 description: Lebanese Toasted Pita Salad with Sumac and Lemon Dressing
-servings: 4-6
+servings: 4–6
 region: Middle Eastern
 country: Lebanon
 methods:
@@ -23,7 +23,7 @@ format: legacy
 - [produce] Romaine Lettuce (1)
 - [produce] Red Onion (1)
 - [produce] Bell Pepper (1)
-- [produce] Radishes (2-3)
+- [produce] Radishes (2–3)
 - [produce] Parsley
 - [produce] Mint
 
@@ -33,7 +33,7 @@ format: legacy
 - Olive Oil (⅓ Cup)
 - Lemon Juice (3 Tablespoons)
 - Red Wine Vinegar (1 Tablespoon)
-- Sumac (1-2 Teaspoons)
+- Sumac (1–2 Teaspoons)
 - Salt & Pepper
 
 ### Optional

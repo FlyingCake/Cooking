@@ -3,7 +3,7 @@ title: Bariis Iskukaris (Somali Spiced Rice)
 native: Bariis Iskukaris
 variant: Chicken
 description: Somali Spiced Rice With Meat
-servings: 4-6
+servings: 4–6
 region: Sub-Saharan African
 country: Somalia
 methods:
@@ -23,20 +23,20 @@ format: legacy
 
 - [protein] Chicken (1 kg)
 - [carb] Basmati Rice (Sella)(2 Cups)
-- [produce] Onions (1-2)
-- [produce] Garlic (4-5)
-- [produce] Green Chilies (1-2)
+- [produce] Onions (1–2)
+- [produce] Garlic (4–5)
+- [produce] Green Chilies (1–2)
 - [produce] Carrots (Grated Or Whole)
 - Tomato Paste (3 Tablespoons) / Tomatoes (3)(Pureed) / Tomatoes (3)(Diced)
-- Ghee / Vegetable Oil (4-5 Tablespoons)
+- Ghee / Vegetable Oil (4–5 Tablespoons)
 - Cardamom Pods (6) / Ground Cardamom (1 Teaspoon)
-- Cinnamon Sticks (1-2) / Ground Cinnamon (½ Teaspoon)
-- Cloves (5-6) / Ground Cloves (¼ Teaspoon)
+- Cinnamon Sticks (1–2) / Ground Cinnamon (½ Teaspoon)
+- Cloves (5–6) / Ground Cloves (¼ Teaspoon)
 - Black Pepper (1 Teaspoon)
 - Salt (To Taste)
-- Xawaash (1-2 Tablespoons)
-- Vegetable Seasoning (1-2 Tablespoons) / Vegetable Bouillon Cubes (1-2)
-- Water (1-2 Cups)
+- Xawaash (1–2 Tablespoons)
+- Vegetable Seasoning (1–2 Tablespoons) / Vegetable Bouillon Cubes (1–2)
+- Water (1–2 Cups)
 - Turmeric (Pinch)
 - Cumin Seeds (Pinch)
 - Cumin (Pinch)

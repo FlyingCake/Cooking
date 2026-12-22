@@ -2,7 +2,7 @@
 title: Galbijjim (Braised Short Ribs)
 native: 갈비찜
 description: Korean Braised Beef Short Ribs With Carrots And Potatoes
-servings: 6-8
+servings: 6–8
 region: East Asian
 country: South Korea
 methods:
@@ -19,7 +19,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Beef Short Ribs (Bone-in)(1.5 kg) / Beef Brisket (1-2 Inch Cubes)
+- [protein] Beef Short Ribs (Bone-in)(1.5 kg) / Beef Brisket (1–2 Inch Cubes)
 - [carb] Rice (Short Grain)
 - [produce] Korean Radish / Daikon (200 g)(Large Chunks)
 - [produce] Carrots (2)(Large Chunks)
@@ -32,13 +32,13 @@ format: legacy
 ### Braising Sauce
 
 - [produce] Asian Pear (½)(Grated)
-- [produce] Garlic (6-10 Cloves)(Minced)
+- [produce] Garlic (6–10 Cloves)(Minced)
 - [produce] Ginger (1 Tablespoon)(Grated)
 - Light Soy Sauce (½ Cup)
 - Brown Sugar (3 Tablespoons)
-- Mirin / Rice Wine (2-8 Tablespoons)(Maybe More)
+- Mirin / Rice Wine (2–8 Tablespoons)(Maybe More)
 - Sesame Oil (1 Tablespoon)
-- Water (1-2 Cups)(Maybe More)
+- Water (1–2 Cups)(Maybe More)
 - Black Pepper (½ Teaspoon)
 - Rice Syrup (Korean)(2 Tablespoons)(Optional)
 - Gochujang (2 Tablespoons)(Optional)

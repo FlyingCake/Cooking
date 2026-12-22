@@ -2,7 +2,7 @@
 title: Beef Tagine With Vegetables
 native: طاجين اللحم بالخضر
 description: Moroccan Beef Tagine with Mixed Vegetables
-servings: 4-6
+servings: 4–6
 region: North African
 country: Morocco
 methods:
@@ -23,7 +23,7 @@ format: legacy
 - [carb] Couscous
 - [carb] Bread
 - [produce] Red Onions (Generous Amount)
-- [produce] Garlic (1-2)
+- [produce] Garlic (1–2)
 - [produce] Cilantro
 - [produce] Parsley
 - [produce] Carrots (Large Cut)

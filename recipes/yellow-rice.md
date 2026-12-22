@@ -1,7 +1,7 @@
 ---
 title: Yellow Rice
 description: Turmeric Spiced Basmati Rice With Butter And Fresh Mint
-servings: 4-6
+servings: 4–6
 region: South Asian
 country: India
 methods:

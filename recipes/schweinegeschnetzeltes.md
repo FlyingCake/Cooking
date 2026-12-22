@@ -4,7 +4,7 @@ also_known_as:
 - Pork In Mushroom Cream Sauce
 - Geschnetzeltes
 description: Thin Pork Strips And Mushrooms In A White Wine Cream Sauce
-servings: 4-6
+servings: 4–6
 region: European
 country: Germany
 influences:

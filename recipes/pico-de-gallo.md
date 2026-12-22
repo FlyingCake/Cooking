@@ -2,7 +2,7 @@
 title: Pico De Gallo (Fresh Tomato Salsa)
 native: Pico de Gallo
 description: Fresh Mexican Tomato Salsa
-servings: 4-6
+servings: 4–6
 region: Latin American
 country: Mexico
 methods:
@@ -15,12 +15,12 @@ format: legacy
 
 ## Ingredients
 
-- [produce] Tomatoes (4-8)
+- [produce] Tomatoes (4–8)
 - [produce] Onions (1)
 - [produce] Jalapeño (1)
 - [produce] Cilantro (½ Cup)
 - [produce] Lime Juice (¼ Cup)
-- [produce] Garlic (1-2)(Optional)
+- [produce] Garlic (1–2)(Optional)
 - Salt (½ Teaspoon)
 
 ## Instructions

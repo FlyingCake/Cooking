@@ -2,7 +2,7 @@
 title: Dish Name
 native: Native Name
 description: Short Title Case Description Of The Dish
-servings: 6-8
+servings: 6–8
 methods: [Stovetop]
 region: Region
 country: Country

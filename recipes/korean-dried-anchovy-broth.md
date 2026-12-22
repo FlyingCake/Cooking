@@ -18,15 +18,15 @@ format: legacy
 ## Ingredients
 
 - Kombu (Dried Kelp)(10 g)(1 Piece 10 cm x 10 cm)
-- Dried Anchovies (10-12)(Heads And Guts Removed)
+- Dried Anchovies (10–12)(Heads And Guts Removed)
 - Water (6 Cups)
 
 ### Optional
 
 - [produce] Korean Radish (100 g)
 - [produce] Onion (½)
-- Dried Anchovies (20-30 g)
-- Dried Shiitake Mushrooms (1-2)
+- Dried Anchovies (20–30 g)
+- Dried Shiitake Mushrooms (1–2)
 
 ## Instructions
 

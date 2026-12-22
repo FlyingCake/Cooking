@@ -2,7 +2,7 @@
 title: Lo Mein
 native: 捞面
 description: Soft Tossed Noodles with Vegetables and Savory Sauce
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: China
 methods:
@@ -24,14 +24,14 @@ format: legacy
 - [produce] Carrots (2)(Matchsticks)
 - [produce] Garlic (4)
 - [produce] Napa Cabbage (2 Cups)
-- [produce] Shiitake Mushrooms (5-6)
+- [produce] Shiitake Mushrooms (5–6)
 - [produce] Bell Pepper (1)
-- [produce] Green Onions (2-3)
+- [produce] Green Onions (2–3)
 - [produce] Bean Sprouts (1 Cup)
 
 ### Sauce
 
-- Light Soy Sauce (2-3 Tablespoons)
+- Light Soy Sauce (2–3 Tablespoons)
 - Dark Soy Sauce (1 Tablespoon)
 - Oyster Sauce (2 Tablespoon)
 - Shaoxing Wine (1 Tablespoon)

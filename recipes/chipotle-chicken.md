@@ -61,12 +61,12 @@ format: legacy
 1. Blend the chipotle peppers (4–5), adobo sauce (2–3 tablespoons), garlic (4 cloves), lime juice (2 tablespoons), olive oil (6 tablespoons), honey (2 tablespoons), cumin (½ teaspoon), salt (½ teaspoon) and black pepper (½ teaspoon) until smooth.
 2. Coat the chicken (2 lb / 900 g) in the marinade and refrigerate for at least 30 minutes, up to overnight.
 
-### Grill
+### Grill (Option 1)
 
 3. Preheat the grill to medium-high and oil the grates.
 4. Grill the chicken for 6–8 minutes per side, until charred and cooked through (165°F (74°C) inside).
 
-### Oven
+### Oven (Option 2)
 
 5. Or bake the chicken on a lined sheet pan for 20–35 minutes at 425°F (220°C).
 6. Broil for a few minutes to char the top.
@@ -74,12 +74,6 @@ format: legacy
 ### Serving
 
 7. Rest the chicken for 5 minutes, then slice or dice it. Serve it with rice, or use it in a [Chicken Burrito Bowl](chicken-burrito-bowl.md).
-
-## Related Recipes
-
-- [Chicken Burrito Bowl](chicken-burrito-bowl.md)
-- [Chipotle Mayo](chipotle-mayo.md)
-- [Pico De Gallo](pico-de-gallo.md)
 
 ## Sources
 

@@ -1,5 +1,5 @@
 ---
-title: Pico De Gallo (Fresh Tomato Salsa)
+title: Fresh Tomato Salsa
 native: Pico de Gallo
 description: Fresh Mexican Tomato Salsa
 servings: 4–6

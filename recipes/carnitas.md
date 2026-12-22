@@ -1,5 +1,5 @@
 ---
-title: Carnitas (Mexican Pulled Pork)
+title: Mexican Pulled Pork
 native: Carnitas
 description: Tender, Crispy Mexican Pulled Pork
 servings: 8–10

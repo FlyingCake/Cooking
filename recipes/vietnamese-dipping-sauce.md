@@ -1,8 +1,7 @@
 ---
-title: Nuoc Cham (Vietnamese Dipping Sauce)
+title: Vietnamese Dipping Sauce
 native: Nước Chấm
-also_known_as:
-- Vietnamese Dipping Sauce
+also_known_as: [Nuoc Cham]
 description: Vietnamese Sweet, Tangy & Savory Dipping Sauce
 yield: About 1 Cup
 region: Southeast Asian

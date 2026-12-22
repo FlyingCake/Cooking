@@ -1,5 +1,5 @@
 ---
-title: Mie Goreng (Indonesian Fried Noodles)
+title: Indonesian Fried Noodles
 native: Mie Goreng
 description: Indonesian Stir-Fried Noodles With Sweet Soy Sauce
 servings: 4–6

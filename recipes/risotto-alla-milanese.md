@@ -1,5 +1,5 @@
 ---
-title: Risotto Alla Milanese (Saffron Risotto)
+title: Saffron Risotto
 native: Risotto alla Milanese
 description: Creamy Saffron Risotto From Milan
 servings: 4–6

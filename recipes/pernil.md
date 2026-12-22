@@ -1,6 +1,7 @@
 ---
-title: Pernil (Puerto Rican Roast Pork)
+title: Puerto Rican Roast Pork
 native: Pernil De Cerdo
+also_known_as: [Pernil]
 description: Tender, Garlic-Marinated Puerto Rican Roast Pork With Crispy Skin
 servings: 10–12
 region: Caribbean

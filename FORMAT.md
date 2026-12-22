@@ -38,7 +38,11 @@ Influences make the dish show up under those countries too. Country names are wr
 add a new country there before using it. The checker reports a country that is missing or a region that doesn't match.
 
 Title rule: the page shows `title (native)`, e.g. **Bibimbap (비빔밥)**, **Cuban Picadillo (Picadillo A La Cubana)**.
-Leave `native` out when the dish has no separate native name (Hamburger, Mie Goreng).
+Leave `native` out when the dish has no separate native name (Hamburger).
+When the native name is in the Latin alphabet (Spanish, Italian, Somali, Indonesian, Vietnamese...), the title is the English name alone
+and the original name goes only in `native`, so it is not shown twice: **Somali Green Chili Sauce (Basbaas)**, not
+`Basbaas (Somali Green Chili Sauce)`. If the original is often typed without accents (Nuoc Cham), add that spelling to `also_known_as`
+so links and search still find it. Keep the original as the title only when it is the English name too (Cassoulet, Paella).
 When the title itself is a foreign name (Pad Kra Pao, Oi Muchim), put the English translation in
 `also_known_as: [Thai Basil Stir-Fry]` so search finds it. Do not add an `English Name:` line to `## Notes`.
 

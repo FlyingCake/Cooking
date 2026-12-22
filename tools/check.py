@@ -6,7 +6,7 @@ Usage:
   python tools/check.py --all           # include legacy recipes too (a to-do list for updating them)
 Exit code 1 when a checked file has errors.
 """
-import sys, os, re, glob
+import sys, os, re, glob, unicodedata
 import yaml
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from taxonomy import COUNTRY_REGION
@@ -85,6 +85,11 @@ def check(path):
     nat = meta.get('native') or ''
     if ',' in nat:
         errs.append(f'native name looks like it still has a romanization: "{nat}"')
+    tm = re.fullmatch(r'(.+?) \((.+)\)', str(meta.get('title') or ''))
+    if tm and nat and re.fullmatch(r"[\u0000-\u024F\u1E00-\u1EFF’]+", nat):
+        flat = lambda t: re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode()).strip()
+        if flat(tm.group(1)) == flat(nat) or flat(nat).startswith(flat(tm.group(1))):
+            warns.append(f'title repeats the Original name: use the English name alone as the title ("{tm.group(2)}") and keep "{nat}" in `native`')
     desc = meta.get('description') or ''
     if desc and any(w[:1].islower() for w in desc.split() if w.isalpha() and w not in ('and', 'with', 'in', 'of', 'a', 'the', 'or', 'on', 'over', 'for', 'to', 'de', 'la', 'à', 'au', 'et')):
         warns.append(f'description is not Title Case: "{desc}"')

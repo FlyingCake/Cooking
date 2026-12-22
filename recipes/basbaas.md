@@ -1,7 +1,6 @@
 ---
-title: Basbaas (Somali Green Chili Sauce)
+title: Somali Green Chili Sauce
 native: Basbaas
-also_known_as: [Somali Green Chili Sauce]
 description: Somali Green Chili Hot Sauce With Cilantro, Garlic And Lemon
 yield: About 1 Cup
 methods: [No-Cook]

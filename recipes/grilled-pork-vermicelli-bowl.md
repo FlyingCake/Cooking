@@ -1,8 +1,7 @@
 ---
-title: Bun Thit Nuong (Grilled Pork Vermicelli Bowl)
+title: Grilled Pork Vermicelli Bowl
 native: Bún Thịt Nướng
-also_known_as:
-- Grilled Pork Vermicelli Bowl
+also_known_as: [Bun Thit Nuong]
 description: Vietnamese Grilled Pork Over Vermicelli Noodles
 servings: 2–4
 region: Southeast Asian
@@ -55,7 +54,7 @@ format: legacy
 
 ## Notes
 
-- [Nuoc Cham (Nước Chấm)](vietnamese-dipping-sauce.md)
+- [Vietnamese Dipping Sauce (Nước Chấm)](vietnamese-dipping-sauce.md)
 
 ## Picture
 

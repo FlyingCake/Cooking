@@ -1,5 +1,5 @@
 ---
-title: Lemper Ayam (Chicken Sticky Rice Rolls)
+title: Chicken Sticky Rice Rolls
 native: Lemper Ayam
 description: Indonesian Chicken Sticky Rice
 servings: 2–4

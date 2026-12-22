@@ -1,5 +1,5 @@
 ---
-title: Panino Al Prosciutto (Prosciutto Sandwich)
+title: Prosciutto Sandwich
 native: Panino al Prosciutto
 description: Classic Italian Sandwich With Prosciutto And Fresh Ingredients
 servings: 4–6

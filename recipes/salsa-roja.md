@@ -1,5 +1,5 @@
 ---
-title: Salsa Roja (Red Salsa)
+title: Red Salsa
 native: Salsa Roja
 description: Classic Mexican Red Salsa
 yield: About 6 Tablespoons

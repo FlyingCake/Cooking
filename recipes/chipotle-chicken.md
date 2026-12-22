@@ -26,7 +26,7 @@ format: legacy
 - Chipotle Peppers In Adobo Sauce (Adobo Sauce)(2-3 Tablespoons)
 - Olive Oil (6 Tablespoons)
 - Honey (2 Tablespoons)
-- Cumin (1/2 Teaspoon)
+- Cumin (½ Teaspoon)
 - Salt (1/2 Teaspoon)
 - Black Pepper (1/2 Teaspoon)
 

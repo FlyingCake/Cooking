@@ -53,7 +53,7 @@ format: legacy
 
 - You can add water at the end for the desired consistency.
 - You actually need a lot of meat (it reduces over time).
-- Often eaten with potatoes and eggs?
+- Often eaten with potatoes and eggs.
 
 ## Sources
 

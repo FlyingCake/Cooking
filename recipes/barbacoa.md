@@ -11,6 +11,7 @@ type: Dish
 meat: Beef
 complete: false
 photo: barbacoa-dish.jpg
+header: barbacoa-1.jpg 50% 45%
 format: legacy
 ---
 
@@ -85,3 +86,9 @@ format: legacy
 - Started at 11:07 am (to put on high at 3:30 pm for 2 hours).
 
 ## Sources
+
+## Picture
+
+![](images/barbacoa-1.jpg)
+
+Photo by [Sharon Chen](https://commons.wikimedia.org/wiki/File:Slow_Cooker_Beef_Barbacoa-1_%2832012127471%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

@@ -12,6 +12,7 @@ methods:
 type: Side
 complete: false
 photo: seasoned-bean-sprouts-dish.jpg
+header: seasoned-bean-sprouts-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -30,3 +31,9 @@ format: legacy
 2. Mix the ingredients.
 
 ## Notes
+
+## Picture
+
+![](images/seasoned-bean-sprouts-1.jpg)
+
+Photo by [딸기맘양갱이](https://commons.wikimedia.org/wiki/File:Kongnamul_muchim_%28soybean_sprouts%29.jpg), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5), resized.

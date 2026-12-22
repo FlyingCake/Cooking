@@ -15,6 +15,7 @@ alternative: Lamb
 cut: Ground Beef / Ground Lamb
 complete: true
 photo: keema-matar-dish.jpg
+header: keema-matar-1.jpg 50% 50%
 format: current
 ---
 
@@ -84,3 +85,9 @@ format: current
 ## Sources
 
 - [DHABA STYLE KEEMA MATAR | KEEMA MATAR MASALA | MUTTON KEEMA RECIPE](https://www.youtube.com/watch?v=aaq8rtX43ac)
+
+## Picture
+
+![](images/keema-matar-1.jpg)
+
+Photo by [Affaf Ali](https://commons.wikimedia.org/wiki/File:Matar_keema1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

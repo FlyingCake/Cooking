@@ -13,6 +13,7 @@ meat: Pork
 cut: Pork Belly
 complete: false
 photo: samgyeopsal-dish.jpg
+header: samgyeopsal-1.jpg 50% 60%
 format: legacy
 ---
 
@@ -47,3 +48,9 @@ format: legacy
 1. X
 
 ## Notes
+
+## Picture
+
+![](images/samgyeopsal-1.jpg)
+
+Photo by [대경라이프](https://commons.wikimedia.org/wiki/File:Cutting_samgyeopsal_with_scissors.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

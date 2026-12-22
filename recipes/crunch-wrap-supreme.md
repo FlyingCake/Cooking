@@ -14,6 +14,7 @@ alternative: Egg
 cut: Ground Beef
 complete: false
 photo: crunch-wrap-supreme-dish.jpg
+header: crunch-wrap-supreme-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -49,3 +50,9 @@ format: legacy
 - Red Pepper Flakes (½ Teaspoon)
 - Salt
 - Pepper
+
+## Picture
+
+![](images/crunch-wrap-supreme-1.jpg)
+
+Photo by [theimpulsivebuy](https://commons.wikimedia.org/wiki/File:Taco_Bell_Beefy_Cheddar_Crunchwrap_Slider_%2815968583379%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.

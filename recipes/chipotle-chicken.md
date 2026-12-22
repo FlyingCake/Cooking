@@ -74,7 +74,7 @@ format: legacy
 
 ### Serving
 
-7. Rest the chicken for 5 minutes, then slice or dice it. Serve it with rice, or use it in a [Chicken Burrito Bowl](chicken-burrito-bowl.md).
+7. Rest the chicken for 5 minutes, then slice or dice it. Serve it with rice, or use it in a chicken burrito bowl.
 
 ## Sources
 

@@ -67,7 +67,7 @@ Ingredients and products, what they are and where they come from.
 
 ### Thai Oyster Sauce (น้ำมันหอย)
 
-![](recipes/images/product-thai-oyster-sauce.jpg)
+![](recipes/images/product-thai-oyster-sauce-2.jpg)
 
 - Also called: Nam Man Hoi, Maekrua Oyster Sauce
 - What it is: Thai-style oyster sauce, made from oyster extract, sugar, salt and starch

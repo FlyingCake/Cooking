@@ -24,6 +24,7 @@ button,input{font:inherit;color:inherit}
 #page{padding-bottom:40px;max-width:860px}
 #page h1{font-size:clamp(32px,5vw,48px);font-weight:800;margin:6px 0 14px}
 #page h2{font-size:26px;margin:28px 0 8px}
+#page[data-page=glossary] h2~h2{border-top:1px solid var(--line);margin-top:32px;padding-top:28px}  /* line between glossary sections */
 #page h3{font-size:18px;margin:18px 0 4px;font-family:Figtree,sans-serif}
 .search input{width:100%;height:44px;border-radius:22px;border:0;padding:0 18px;font-size:16px;background:#fff;color:#1b1714}
 

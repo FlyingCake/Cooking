@@ -18,7 +18,7 @@ status: inactive
 
 - [produce] Parsley (½ Cup)
 - [produce] Chives (¼ Cup)
-- [produce] Lemon Juice (1 Tablespoon)
+- [produce] Lemon Juice (1 Lemon)
 - Chickpeas (2 Cans)
 - Flour (1 Cup)
 - Olive Oil (¼ Cup)
@@ -33,7 +33,7 @@ status: inactive
 ### Tahini Sauce
 
 - [produce] Parsley (¼ Cup)
-- [produce] Lemon Juice (1½ Tablespoons)
+- [produce] Lemon Juice (1½ Lemons)
 - [produce] Lemon Zest (½ Teaspoon)(Grated)
 - Sesame Seeds (½ Tablespoon)
 - Tahini (⅓ Cup)

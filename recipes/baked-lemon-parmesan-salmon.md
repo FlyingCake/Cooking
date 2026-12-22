@@ -24,7 +24,7 @@ status: inactive
 - [produce] Garlic (2–3)
 - Butter (½ Cup)
 - Grated Parmesan (½ Cup)
-- Lemon Juice (1)
+- Lemon Juice (1 Tablespoon)
 - Italian Seasoning (1½ Teaspoons)
 - Salt
 - Pepper

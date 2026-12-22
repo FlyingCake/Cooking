@@ -37,7 +37,7 @@ format: legacy
 - [protein] Chicken (1 kg)
 - [produce] Garlic / Garlic Paste (1 Teaspoon)
 - [produce] Ginger / Ginger Paste (3 Teaspoons)
-- [produce] Lemon Juice (1)
+- [produce] Lemon Juice (1 Lemon)
 - [produce] Green Chili (1)(Sliced)(Seeded)
 - [produce] Mint (Bunch)
 - [produce] Cilantro (Bunch)

@@ -75,6 +75,22 @@ Ingredients and products, what they are and where they come from.
 - Storage: Refrigerate once opened
 - Pictured: Healthy Boy Brand Soybean Paste (800 g bottle)
 
+## Oyster Sauce
+
+### Thai Oyster Sauce (น้ำมันหอย)
+
+![](recipes/images/product-thai-oyster-sauce.jpg)
+
+- Also called: Nam Man Hoi, Maekrua Oyster Sauce
+- What it is: Thai-style oyster sauce, made from oyster extract, sugar, salt and starch
+- Origin: Thailand (from the Chinese oyster sauce)
+- Texture: Pourable sauce, usually thinner than Chinese oyster sauce, sold in a bottle
+- Flavour: Savoury, salty, lightly sweet
+- How to use: In stir-fries, noodles, fried rice and marinades
+- Substitute: Chinese oyster sauce
+- Storage: Refrigerate once opened
+- Pictured: Maekrua Oyster Sauce (300 ml bottle)
+
 ## Herbs & Leaves
 
 ### Pandan Leaves (ใบเตย)

@@ -1,10 +1,10 @@
-:root{color-scheme:light dark;
+/* the site is always dark; the light half of each light-dark() pair is only used for printing */
+:root{color-scheme:dark;
   --bg:light-dark(#ffffff,#0e1420);--ink:light-dark(#14202e,#e9eef6);--soft:light-dark(#5a6b80,#a6b4c8);
   --line:light-dark(#bcd3ee,#2a4166);--band:light-dark(#1b4f8f,#122c52);--band-ink:#f2f7ff;
   --chip:light-dark(#edf3fb,#172338);--accent:light-dark(#1b5bb0,#86b6ff);
   --protein:light-dark(#980000,#ff7a6e);--carb:light-dark(#b45f06,#f3a64a);
   --produce:light-dark(#38761d,#7fcf5c);--pantry:light-dark(#741b47,#e08ab6)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,"Noto Sans","Noto Sans Thai","Noto Sans Devanagari","Noto Sans Arabic",sans-serif;overflow-x:clip}
 a{color:inherit}
@@ -66,15 +66,13 @@ table.dt .yes{font-weight:700;color:light-dark(#2e8b3e,#6fd07f)}
 #recipe{padding-bottom:40px;max-width:1340px}  /* recipe pages are wider than the list; the header follows */
 body.in-recipe .top .wrap{max-width:1340px}
 .back{display:inline-block;margin:18px 0 0;font-weight:600;text-decoration:none;color:var(--accent);min-height:44px;line-height:44px}
-.rhead{border-bottom:3px solid var(--band);border-image:linear-gradient(90deg,transparent,var(--band) 5%,var(--band) 95%,transparent) 1;padding:6px 0 18px;margin-bottom:22px}
-/* blurred photo behind the recipe header, as wide as the line under it with faded sides (edge to edge on phones): only lightens the dark page (or darkens the light one), so it stays faint */
+.rhead{border-bottom:3px solid var(--band);border-image:linear-gradient(90deg,transparent,var(--band) 16px,var(--band) calc(100% - 16px),transparent) 1;padding:6px 0 18px;margin-bottom:22px}
+/* blurred photo behind the recipe header, as wide as the line under it with faded sides (edge to edge on phones): only lightens the dark page, so it stays faint */
 .rtop{position:relative}
-.rbg{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:.1;mix-blend-mode:darken;
+.rbg{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:.12;mix-blend-mode:lighten;
   mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .rbg img{position:absolute;left:-16px;top:-16px;width:calc(100% + 32px);height:calc(100% + 32px);object-fit:cover;filter:blur(5px)}
 @media (max-width:640px){.rbg{inset:0 calc(50% - 50vw);mask-image:none}}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .rbg{opacity:.12;mix-blend-mode:lighten}}
-:root[data-theme=dark] .rbg{opacity:.12;mix-blend-mode:lighten}
 .rhead.has-photo{display:flow-root}
 .rhead .rphoto{float:right;width:200px;aspect-ratio:1;object-fit:cover;border-radius:12px;margin:0 0 0 24px}
 @media (max-width:640px){.rhead .rphoto{display:none}}
@@ -119,6 +117,7 @@ ul.plain li{padding:2px 0}
 
 @media(max-width:600px){.frow{flex-direction:column;gap:4px}.flabel{padding-top:0}}
 @media print{
+  :root{color-scheme:light}
   .top,.filters,.back,.foot,.btn,.hero,.rbg{display:none!important}
   body{font-size:12pt;background:#fff;color:#000}
   .cols{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px}

@@ -122,7 +122,9 @@ The Protein filter and column are built from the red lines: every alternative on
   ingredient list names a product that has a picture in `glossary.md`. Never write this section in the recipe file.
 - To add a product: save its picture in `recipes/images/` as `product-<name>.jpg`, then give it a `###` entry in
   `glossary.md` with `![](recipes/images/product-<name>.jpg)` under the heading. The entry's "Used in" list is automatic too.
-- An ingredient matches when it contains the entry's title, or is exactly one of the names on its `- Also called:` line.
+- An ingredient that has a glossary entry, with or without a picture, also gets a small book icon that opens the entry.
+- An ingredient matches when it contains the entry's title (a one-word title must be the whole name), or is exactly one of
+  the names on its `- Also called:` line or in the title's brackets.
   Add any other name recipes use for the same product there.
 
 ### Instructions

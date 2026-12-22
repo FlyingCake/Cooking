@@ -299,10 +299,10 @@ function renderEditor() {
   };
   const secs = ed.sections.map((s, si) => `<section class="ed-sec">
     <div class="ed-sechead"><input class="ed-secname" data-sn="${si}" value="${esc(s.name)}" list="ed-secnames" aria-label="Section name">
-      <span class="ed-ctl"><button class="ed-ic" data-a="sup" data-p="${si}" aria-label="Move section up">↑</button><button class="ed-ic" data-a="sdown" data-p="${si}" aria-label="Move section down">↓</button><button class="ed-ic del" data-a="sdel" data-p="${si}" aria-label="Remove section">×</button></span></div>
+      <span class="ed-ctl"><button class="ed-ic" data-a="sup" data-p="${si}" title="Move section up" aria-label="Move section up">↑</button><button class="ed-ic" data-a="sdown" data-p="${si}" title="Move section down" aria-label="Move section down">↓</button><button class="ed-ic del" data-a="sdel" data-p="${si}" aria-label="Remove section">×</button></span></div>
     ${s.groups.map((g, gi) => `<div class="ed-grp">
       <div class="ed-grphead"><input class="ed-grpname" data-gn="${si}.${gi}" value="${esc(g.name)}" placeholder="${gi ? 'Group name' : 'Group name (optional)'}" aria-label="Group name">
-        <button class="ed-ic del" data-a="gdel" data-p="${si}.${gi}" aria-label="Remove group">×</button></div>
+        <span class="ed-ctl">${s.groups.length > 1 ? `<button class="ed-ic" data-a="gup" data-p="${si}.${gi}" title="Move group up" aria-label="Move group up">↑</button><button class="ed-ic" data-a="gdown" data-p="${si}.${gi}" title="Move group down" aria-label="Move group down">↓</button>` : ''}<button class="ed-ic del" data-a="gdel" data-p="${si}.${gi}" aria-label="Remove group">×</button></span></div>
       ${g.items.map((it, ii) => item(si, gi, ii, it, s)).join('')}
       <button class="btn small" data-a="add" data-p="${si}.${gi}" data-k="${kindOf(s)}">+ ${s.name === 'Instructions' ? 'Step' : s.name === 'Ingredients' ? 'Ingredient' : 'Line'}</button>
     </div>`).join('')}
@@ -348,6 +348,11 @@ function edAction(a, el) {
   else if (a === 'del') { const [s, g, i] = at(el.dataset.p); S[s].groups[g].items.splice(i, 1); }
   else if (a === 'up' || a === 'down') { const [s, g, i] = at(el.dataset.p); move(S[s].groups[g].items, i, a === 'up' ? -1 : 1); }
   else if (a === 'gadd') { S[+el.dataset.p].groups.push({ name: '', items: [] }); }
+  else if (a === 'gup' || a === 'gdown') {
+    const [s, g] = at(el.dataset.p), G = S[s].groups; move(G, g, a === 'gup' ? -1 : 1);
+    // only the first group can go without a name: in the file, unnamed lines further down would join the group above them
+    G.forEach((x, i) => { if (i && !x.name.trim() && x.items.some(it => it.t.trim())) x.name = S[s].name; });
+  }
   else if (a === 'gdel') { const [s, g] = at(el.dataset.p); const grp = S[s].groups[g]; if (grp.items.some(i => i.t.trim()) && !confirmInline(el, 'Remove this group and its lines?')) return; S[s].groups.splice(g, 1); }
   else if (a === 'sadd') { S.push({ name: 'New Section', groups: [{ name: '', items: [{ k: 'li', t: '' }] }] }); }
   else if (a === 'sdel') { const s = +el.dataset.p; if (S[s].groups.some(g => g.items.some(i => i.t.trim())) && !confirmInline(el, 'Remove this whole section?')) return; S.splice(s, 1); }

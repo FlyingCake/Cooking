@@ -2,7 +2,7 @@
 title: Pad See Ew (Stir-Fried Soy Sauce Noodles)
 native: ผัดซีอิ๊ว
 also_known_as: [Stir-Fried Soy Sauce Noodles]
-description: Thai Stir-Fried Wide Rice Noodles With Soy Sauce
+description: Thai Stir-Fried Flat Rice Noodles With Soy Sauce
 servings: 2–4
 region: Southeast Asian
 country: Thailand
@@ -23,7 +23,7 @@ format: legacy
 
 - [protein] Beef (1 lb / 453 g)(Thinly Sliced)
 - [protein] Eggs (2–3)(Scrambled)(Omelette)
-- [carb] Wide Rice Noodles (⅔ of the 400 g package)(Or All)
+- [carb] Flat Rice Noodles (⅔ of the 400 g package)(Or All)
 - [produce] Garlic (4)
 - [produce] Chinese Broccoli (Gai Lan)(1 Packet)
 - Oil (Canola)

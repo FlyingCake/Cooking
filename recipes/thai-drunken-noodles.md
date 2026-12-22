@@ -23,7 +23,7 @@ format: legacy
 ## Ingredients
 
 - [protein] Chicken / Pork
-- [carb] Wide Rice Noodles
+- [carb] Flat Rice Noodles
 - [produce] Thai Holy Basil / Thai Basil / Basil (The More The Better)
 - [produce] Garlic (2–5)(Finely Chopped)
 - [produce] Red Thai Chilies (3–7)(Thinly Sliced)

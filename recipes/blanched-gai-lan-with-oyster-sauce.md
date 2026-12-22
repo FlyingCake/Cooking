@@ -11,6 +11,7 @@ methods:
 type: Side
 complete: false
 photo: blanched-gai-lan-with-oyster-sauce-dish.jpg
+header: blanched-gai-lan-with-oyster-sauce-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -36,3 +37,9 @@ format: legacy
 7. Drizzle the sauce over the gai lan. Finish with a few drops of sesame oil if desired. Serve warm or at room temperature.
 
 ## Notes
+
+## Picture
+
+![](images/blanched-gai-lan-with-oyster-sauce-1.jpg)
+
+Photo by [stu_spivack](https://commons.wikimedia.org/wiki/File:Chinese_Broccoli_with_Oyster_sauce.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.

@@ -14,6 +14,7 @@ alternative: Beef
 cut: Ground Pork
 complete: false
 photo: mapo-tofu-dish.jpg
+header: mapo-tofu-1.jpg 40% 55%
 format: current
 ---
 
@@ -63,3 +64,9 @@ format: current
 
 - [Easy To Make Mapo Tofu](https://www.youtube.com/shorts/j_jQUz6aOkg)
 - [Mapo Tofu](https://takestwoeggs.com/mapo-tofu/)
+
+## Picture
+
+![](images/mapo-tofu-1.jpg)
+
+Photo by [Sharon Chen](https://commons.wikimedia.org/wiki/File:Gluten-Free_Mapo_Tofu-3_%2830699701196%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

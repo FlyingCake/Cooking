@@ -112,6 +112,7 @@ ul.plain{margin:0;padding-left:20px}
 ul.plain li{padding:2px 0}
 .pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
 .pics img{width:100%;border-radius:10px;display:block}
+.credit{color:var(--soft);font-size:13px;margin:6px 0 0;overflow-wrap:anywhere}
 .btn{border:1px solid var(--line);background:var(--chip);border-radius:18px;padding:6px 14px;min-height:36px;cursor:pointer;font:600 13px Figtree,sans-serif}
 .foot{color:var(--soft);font-size:13px;padding:30px 20px 40px;border-top:1px solid var(--line);margin-top:30px}
 

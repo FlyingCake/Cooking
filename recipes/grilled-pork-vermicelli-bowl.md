@@ -16,6 +16,7 @@ meat: Pork
 cut: Tenderloin / Loin
 complete: false
 photo: grilled-pork-vermicelli-bowl-dish.jpg
+header: grilled-pork-vermicelli-bowl-1.jpg 50% 60%
 format: legacy
 ---
 
@@ -55,3 +56,7 @@ format: legacy
 ## Notes
 
 - [Nuoc Cham (Nước Chấm)](vietnamese-dipping-sauce.md)
+
+## Picture
+
+![](images/grilled-pork-vermicelli-bowl-1.jpg)

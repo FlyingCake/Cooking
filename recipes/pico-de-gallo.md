@@ -10,6 +10,7 @@ methods:
 type: Side
 complete: false
 photo: pico-de-gallo-dish.jpg
+header: pico-de-gallo-1.jpg 50% 55%
 format: legacy
 ---
 
@@ -40,3 +41,9 @@ format: legacy
 - Just more tomatoes than onions.
 
 ## Sources
+
+## Picture
+
+![](images/pico-de-gallo-1.jpg)
+
+Photo by [jeffreyw](https://commons.wikimedia.org/wiki/File:Mmm..._Pico_de_Gallo_%285923456035%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

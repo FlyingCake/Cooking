@@ -15,6 +15,7 @@ meat: Chicken
 cut: Thigh
 complete: false
 photo: chicken-paprikash-dish.jpg
+header: chicken-paprikash-1.jpg 55% 55%
 format: legacy
 ---
 
@@ -66,3 +67,9 @@ format: legacy
 - We can maybe blend the onions and peppers for a smoother sauce?
 
 ## Sources
+
+## Picture
+
+![](images/chicken-paprikash-1.jpg)
+
+Photo by [Superchilum](https://commons.wikimedia.org/wiki/File:Paprik%C3%A1s_Csirke_Budapest.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

@@ -12,6 +12,7 @@ meat: Chicken
 cut: Any
 complete: false
 photo: chicken-salad-croissant-dish.jpg
+header: chicken-salad-croissant-1.jpg 40% 45%
 format: legacy
 ---
 
@@ -42,3 +43,9 @@ format: legacy
 4. Assemble the sandwich.
 
 ## Sources
+
+## Picture
+
+![](images/chicken-salad-croissant-1.jpg)
+
+Photo by [Ralph Daily](https://commons.wikimedia.org/wiki/File:Chicken_salad_croissant_at_Collage_Catering_%284670091146%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

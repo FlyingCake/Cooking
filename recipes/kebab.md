@@ -13,6 +13,7 @@ meat: Beef
 cut: Ground Beef
 complete: false
 photo: kebab-dish.jpg
+header: kebab-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -50,3 +51,7 @@ format: legacy
 
 - To be reworked.
 - Probably better to have 2 versions (one for ground meat and another for the skewer).
+
+## Picture
+
+![](images/kebab-1.jpg)

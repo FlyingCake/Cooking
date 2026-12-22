@@ -13,6 +13,7 @@ meat: Chicken
 cut: Any
 complete: false
 photo: chicken-a-la-king-dish.jpg
+header: chicken-a-la-king-1.jpg 50% 50%
 format: legacy
 status: inactive
 ---
@@ -58,3 +59,9 @@ status: inactive
 - Maybe a more fatty cut.
 - More paprika.
 - You can deglaze with red wine before adding the broth.
+
+## Picture
+
+![](images/chicken-a-la-king-1.jpg)
+
+Photo by [Chad](https://commons.wikimedia.org/wiki/File:Chicken-a-la-King.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.

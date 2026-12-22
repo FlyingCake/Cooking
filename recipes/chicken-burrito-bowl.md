@@ -14,6 +14,7 @@ meat: Chicken
 cut: Any
 complete: false
 photo: chicken-burrito-bowl-dish.jpg
+header: chicken-burrito-bowl-1.jpg 45% 55%
 format: legacy
 ---
 
@@ -42,3 +43,9 @@ format: legacy
 ## Sources
 
 - [Pressure Cooker Chicken Burrito Bowl](https://www.ricardocuisine.com/en/recipes/8317-pressure-cooker-chicken-burrito-bowl)
+
+## Picture
+
+![](images/chicken-burrito-bowl-1.jpg)
+
+Photo by [Sharon Chen](https://commons.wikimedia.org/wiki/File:Grilled_Chicken_Burrito_Bowl_2_%2828365029553%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

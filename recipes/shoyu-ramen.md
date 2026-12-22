@@ -15,6 +15,7 @@ type: Dish
 meat: Pork
 complete: false
 photo: shoyu-ramen-dish.jpg
+header: shoyu-ramen-1.jpg 45% 55%
 format: legacy
 ---
 
@@ -104,3 +105,9 @@ format: legacy
 ## Sources
 
 - [I Made The Easiest Ramen Ever](https://www.youtube.com/watch?v=eDSwdEDKYds)
+
+## Picture
+
+![](images/shoyu-ramen-1.jpg)
+
+Photo by [kawaiikiri](https://commons.wikimedia.org/wiki/File:2013.02.27.ramen.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.

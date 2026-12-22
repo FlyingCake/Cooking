@@ -11,6 +11,7 @@ meat: Salmon
 cut: Salmon
 complete: false
 photo: baked-lemon-parmesan-salmon-dish.jpg
+header: baked-lemon-parmesan-salmon-1.jpg 50% 72%
 format: legacy
 status: inactive
 ---
@@ -40,3 +41,9 @@ status: inactive
 ## Sources
 
 - [Baked Lemon Parmesan Salmon & Asparagus in Foil](https://www.lecremedelacrumb.com/baked-lemon-parmesan-salmon-asparagus-in-foil/?utm_source=chatgpt.com)
+
+## Picture
+
+![](images/baked-lemon-parmesan-salmon-1.jpg)
+
+Photo by [Famartin](https://commons.wikimedia.org/wiki/File:2021-02-23_20_32_58_Herb-grilled_salmon,_asparagus_and_broccoli_at_the_Olive_Garden_in_Fair_Lakes,_Fairfax_County,_Virginia.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

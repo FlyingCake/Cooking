@@ -14,6 +14,7 @@ meat: Pork
 cut: Any
 complete: false
 photo: char-siu-dish.jpg
+header: char-siu-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -78,3 +79,7 @@ format: legacy
 - Put water in the rack to avoid scorching.
 - Broil can be used to char the top.
 - A sauce with the drippings can be made with hoisin and soy sauce.
+
+## Picture
+
+![](images/char-siu-1.jpg)

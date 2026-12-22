@@ -16,6 +16,7 @@ meat: Chicken
 cut: Any
 complete: false
 photo: hyderabadi-chicken-biryani-dish.jpg
+header: hyderabadi-chicken-biryani-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -120,3 +121,9 @@ format: legacy
 
 - [Chicken Biryani - A step-by-step guide to the best rice dish ever](https://www.youtube.com/watch?v=6XlMguO9r-M)
 - [The Easiest Authentic Biryani At Home](https://www.youtube.com/watch?v=-cLDrBc4Of4)
+
+## Picture
+
+![](images/hyderabadi-chicken-biryani-1.jpg)
+
+Photo by [Mahi Tatavarty](https://commons.wikimedia.org/wiki/File:%22Hyderabadi_Dum_Biryani%22.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

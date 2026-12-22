@@ -11,6 +11,7 @@ meat: Chicken
 cut: Any
 complete: false
 photo: buffalo-chicken-wrap-dish.jpg
+header: buffalo-chicken-wrap-1.jpg 60% 40%
 format: legacy
 ---
 
@@ -43,3 +44,9 @@ format: legacy
 6. Assemble all the toppings.
 
 ## Sources
+
+## Picture
+
+![](images/buffalo-chicken-wrap-1.jpg)
+
+Photo by [Takeaway](https://commons.wikimedia.org/wiki/File:Smoked_chicken_and_avocado_wrap.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), resized.

@@ -14,6 +14,7 @@ meat: Chicken
 cut: Thigh / Breast
 complete: false
 photo: chicken-fajita-dish.jpg
+header: chicken-fajita-1.jpg 50% 50%
 format: current
 status: inactive
 ---
@@ -70,3 +71,9 @@ status: inactive
 ## Sources
 
 - [Chicken Fajitas (Downshiftology)](https://downshiftology.com/recipes/chicken-fajitas/)
+
+## Picture
+
+![](images/chicken-fajita-1.jpg)
+
+Photo by [Missvain](https://commons.wikimedia.org/wiki/File:Chicken_fajitas_-_La_Hacienda_-_Sarah_Stierch.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), resized.

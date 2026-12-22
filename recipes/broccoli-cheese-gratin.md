@@ -11,6 +11,7 @@ methods:
 type: Side
 complete: false
 photo: broccoli-cheese-gratin-dish.jpg
+header: broccoli-cheese-gratin-1.jpg 45% 45%
 format: legacy
 ---
 
@@ -44,3 +45,9 @@ format: legacy
 11. Broil for the last 2 minutes.
 
 ## Notes
+
+## Picture
+
+![](images/broccoli-cheese-gratin-1.jpg)
+
+Photo by [pelican](https://commons.wikimedia.org/wiki/File:Potato_gratin_with_shrimp_and_broccoli_%28379175770%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.

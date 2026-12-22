@@ -15,6 +15,7 @@ meat: Chicken
 cut: Thigh
 complete: true
 photo: butter-chicken-dish.jpg
+header: butter-chicken-1.jpg 50% 80%
 format: current
 ---
 
@@ -92,3 +93,9 @@ format: current
 - The dried fenugreek leaves need to be crushed.
 
 ## Sources
+
+## Picture
+
+![](images/butter-chicken-1.jpg)
+
+Photo by [Yuvraj Singh 97](https://commons.wikimedia.org/wiki/File:Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

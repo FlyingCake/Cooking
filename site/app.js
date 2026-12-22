@@ -1,11 +1,25 @@
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Names in other scripts, shown in brackets: "Tamarind Paste (มะขามเปียก)". Some browsers find no word ends in these scripts and
+// drop the closing bracket alone on the next line. The brackets and their text move to the next line together (<n-b>); a name longer than
+// a whole line still wraps, but each bracket stays with the letters beside it (<n-w>). They are tags of their own so that styles for span do not reach them. Takes HTML and changes its text only, not its tags.
+const OTHER_SCRIPT = /[^\u0000-\u024F\u1E00-\u1EFF\u2000-\u2BFF\uFE0F]/;
+const LETTER = /&[^;\s]+;|\P{M}\p{M}*/gu;  // one letter with its marks, or one escaped character
+const keepBrackets = h => h.replace(/(^|>)([^<]+)/g, (m, tag, text) => tag + text.replace(/\(([^()]+)\)/g, (all, name) => {
+  if (!OTHER_SCRIPT.test(name)) return all;
+  const nw = t => `<n-w>${t}</n-w>`, L = name.match(LETTER) || [];
+  if (L.length <= 8) return `<n-b>${nw(all)}</n-b>`;
+  // the word beside each bracket stays with it, or 3 letters of a long one (Thai, Chinese and Japanese have no spaces)
+  const near = ls => { const i = ls.findIndex(c => /\s/.test(c)); return i > 0 && i <= 8 ? i : 3; };
+  const a = near(L), z = L.length - near([...L].reverse());
+  return a >= z ? `<n-b>${nw(all)}</n-b>` : `<n-b>${nw('(' + L.slice(0, a).join(''))}${L.slice(a, z).join('')}${nw(L.slice(z).join('') + ')')}</n-b>`;
+}));
 // minimal inline markdown: [text](https://url) and **bold**, everything else escaped
-const inline = s => esc(s)
+const inline = s => keepBrackets(esc(s)
   .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`)
   .replace(/\[([^\]]+)\]\(([a-z0-9-]+)\.md\)/g, (m, t, s) => `<a href="#${s}">${t}</a>`)
-  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>'));
 // the original name is shown beside the title only when it adds something (not "Barbacoa (Barbacoa)")
 const simple = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/[^a-z0-9]+/g, ' ').trim();
 const nativeShown = r => r.native && simple(r.native) !== simple(r.title) ? r.native : '';
@@ -216,10 +230,10 @@ function ingredientPictures(r) {
   const ps = picturesFor(r);
   if (!ps.length) return '';
   return `<section class="sec"><h2>Ingredient Picture${ps.length > 1 ? 's' : ''}</h2><div class="products">${ps.map(p =>
-    `<a href="#glossary/${esc(p.id)}" title="Open the glossary entry"><img class="product" loading="lazy" src="images/${esc(p.image)}" alt=""><span>${esc(p.title)}</span></a>`).join('')}</div></section>`;
+    `<a href="#glossary/${esc(p.id)}" title="Open the glossary entry"><img class="product" loading="lazy" src="images/${esc(p.image)}" alt=""><span>${keepBrackets(esc(p.title))}</span></a>`).join('')}</div></section>`;
 }
 const usedInLinks = rs => `<span>Used in ${rs.length} recipe${rs.length > 1 ? 's' : ''}</span>${rs.sort((a, b) => a.title.localeCompare(b.title))
-  .map(x => `<a href="#${esc(x.slug)}">${esc(fullTitle(x))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}`;
+  .map(x => `<a href="#${esc(x.slug)}">${keepBrackets(esc(fullTitle(x)))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}`;
 // "(Optional)" on an ingredient is shown as a small tag after its name and amount; the recipe files keep the plain text
 const OPTIONAL = /\(optional\)/i;
 // marks always come in the same order: recipe tag, Optional tag, book icon
@@ -263,7 +277,7 @@ function renderRecipe(r) {
   $('recipe').innerHTML = `<div class="rtop">${headerPhoto(r)}<a class="back" href="#">← All recipes</a>
     <header class="rhead${r.photo && SHOW_HEADER_PHOTO ? ' has-photo' : ''}">
       ${r.photo && SHOW_HEADER_PHOTO ? `<img class="rphoto" src="images/${esc(r.photo)}" alt="${esc(r.title)}">` : ''}
-      <h1>${esc(r.title)}${nativeShown(r) ? ` <span class="native">(${esc(nativeShown(r))})</span>` : ''}</h1>
+      <h1>${esc(r.title)}${nativeShown(r) ? ` <span class="native">${keepBrackets(`(${esc(nativeShown(r))})`)}</span>` : ''}</h1>
       ${(() => {
         const sib = recipes.filter(x => x.title === r.title && (x.native || '') === (r.native || ''))
           .sort((a, b) => (a.variant ? 1 : 0) - (b.variant ? 1 : 0) || (a.variant || '').localeCompare(b.variant || ''));  // Main (no variant) first
@@ -467,7 +481,7 @@ addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => 
 window.RC = { get recipes() { return recipes; }, get allRecipes() { return allRecipes; }, get regionOfCountry() { return regionOfCountry; },
   bySlug, esc, flag, picon, $, renderList: () => renderList(), route: () => route(), haystack: r => haystack(r) };
 fetch('regions.json', { cache: 'no-cache' }).then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
-fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { pages = p; route(); }).catch(() => {});
+fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { for (const k in p) p[k].html = keepBrackets(p[k].html); pages = p; route(); }).catch(() => {});
 // a missing glossary.json only means no book icons or ingredient pictures: the recipes still load
 const loadEntries = fetch('glossary.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { entries = p; }).catch(() => {});
 fetch('recipes.json', { cache: 'no-cache' }).then(res => res.json()).then(async data => {

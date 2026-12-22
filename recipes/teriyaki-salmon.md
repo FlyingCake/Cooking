@@ -8,7 +8,7 @@ country: Japan
 methods:
 - Oven
 tags:
-- Skillet
+- Bake
 type: Dish
 meat: Salmon
 cut: Salmon

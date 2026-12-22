@@ -8,7 +8,7 @@ country: Tunisia
 methods:
 - Stovetop
 tags:
-- Egg Dish
+- Skillet
 type: Dish
 meat: Egg
 complete: false

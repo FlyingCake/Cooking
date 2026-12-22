@@ -17,7 +17,7 @@ format: legacy
 
 ## Ingredients
 
-- [produce] Thai Bird’s Eye Chilies (4–6)(Thinly Sliced)
+- [produce] Thai Red Chilies (4–6)(Thinly Sliced)
 - White Vinegar (4 Tablespoons)
 - Sugar (¼ Teaspoon)
 - Salt (Small Pinch)

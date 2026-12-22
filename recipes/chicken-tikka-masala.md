@@ -24,7 +24,7 @@ format: legacy
 
 - [produce] Garlic (7 Cloves)
 - [produce] Ginger (2 Inch Piece)
-- [produce] Fresno Chilies (2) / Bird’s Eye Chillies (2)
+- [produce] Fresno Chilies (2) / Thai Red Chilies (2)
 - Coriander Seeds (1 Tablespoon)
 - Cumin Seeds (½ Teaspoon)
 - Garam Masala (1 Tablespoon)

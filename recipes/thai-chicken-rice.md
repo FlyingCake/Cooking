@@ -44,7 +44,7 @@ format: legacy
 
 - [produce] Ginger (1 Tablespoon)
 - [produce] Garlic (2)
-- [produce] Thai Chilies (1–2)
+- [produce] Thai Red Chilies (1–2)
 - Tao Jiew (2 Tablespoons)
 - Light Soy Sauce (1 Tablespoon)
 - Dark Soy Sauce (1 Tablespoon)

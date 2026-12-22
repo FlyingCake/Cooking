@@ -34,7 +34,7 @@ format: legacy
 - Coriander Seeds
 - Soy Sauce (6 Tablespoons)
 - Fish Sauce (6 Tablespoons)
-- Chicken Broth (10 Tablespoons / 10 cl)
+- Chicken Broth (6 Tablespoons)
 - Sugar (1 Tablespoon)
 - Cornstarch (1 Tablespoon)
 - Lime Juice

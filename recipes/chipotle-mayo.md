@@ -19,7 +19,7 @@ format: legacy
 - [produce] Garlic (1)(Minced)
 - Mayonnaise (½ Cup)
 - Chipotle Peppers In Adobo Sauce (2 Peppers)
-- Chipotle Peppers In Adobo Sauce (Adobo Sauce)(1–2 Tablespoons)(From The Can)
+- Chipotle Peppers In Adobo Sauce (Adobo Sauce)(1–2 Tablespoons)
 - Honey (1 Teaspoon)
 - Salt (¼ Teaspoon)
 

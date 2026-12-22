@@ -36,6 +36,8 @@ Ingredients and products, what they are and where they come from.
 
 ### Thai Chili Paste (Nam Prik Pao)(น้ำพริกเผา)
 
+![](recipes/images/product-thai-chili-paste.jpg)
+
 - Also called: Chili Paste With Soya Bean Oil, Thai Chili Jam, Thai Roasted Chili Paste
 - What it is: Paste of roasted dried chilies, shallots and garlic cooked in oil, usually with dried shrimp, tamarind and palm sugar
 - Origin: Thailand
@@ -43,7 +45,7 @@ Ingredients and products, what they are and where they come from.
 - Flavour: Smoky, sweet, savoury, mildly spicy
 - How to use: Stir into fried rice, noodles, stir-fries and tom yum
 - Storage: Refrigerate once opened and use a clean spoon
-- To buy: Pantai Chili Paste With Soya Bean Oil
+- Pictured: Pantai Chili Paste With Soya Bean Oil, medium hot (500 g jar)
 
 ## Chili Peppers
 

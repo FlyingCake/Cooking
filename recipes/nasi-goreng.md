@@ -28,7 +28,7 @@ format: legacy
 - [produce] Garlic (4–6)
 - [produce] Green Onions (3–4)
 - [produce] Galangal (Peeled)(Grated) / Ginger (TBD)
-- [produce] Bird's Eye Chilies (2–4)(Finely Sliced)(Optional)
+- [produce] Thai Red Chilies (2–4)(Finely Sliced)(Optional)
 - Shrimp Paste (Terasi/Kapi)(1 Teaspoon) / Shrimp Paste With Soya Bean Oil (1–2 Teaspoons)
 - Salt (To Taste)
 - Vegetable Oil (3 Tablespoons)(Canola)

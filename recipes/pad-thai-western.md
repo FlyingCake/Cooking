@@ -16,6 +16,7 @@ alternative: Shrimp
 cut: Any
 complete: false
 photo: pad-thai-western-dish.jpg
+header: pad-thai-1.jpg 50% 45%
 format: legacy
 ---
 
@@ -63,3 +64,7 @@ format: legacy
 ## Sources
 
 - [Creme De La Crumb - Chicken Pad Thai](https://www.lecremedelacrumb.com/chicken-pad-thai/)
+
+## Picture
+
+![](images/pad-thai-1.jpg)

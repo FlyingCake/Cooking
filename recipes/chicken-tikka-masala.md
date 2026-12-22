@@ -14,7 +14,7 @@ type: Dish
 meat: Chicken
 complete: true
 photo: chicken-tikka-masala-dish.jpg
-header: chicken-tikka-masala-1.jpg 40% 45%
+header: chicken-tikka-masala-1.jpg 50% 56%
 format: legacy
 ---
 
@@ -107,5 +107,3 @@ format: legacy
 ## Picture
 
 ![](images/chicken-tikka-masala-1.jpg)
-
-Photo by [Michael Hays](https://commons.wikimedia.org/wiki/File:Chicken_tikka_masala_%28cropped%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

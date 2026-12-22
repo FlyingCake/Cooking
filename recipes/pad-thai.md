@@ -1,6 +1,7 @@
 ---
 title: Pad Thai
 native: ผัดไทย
+variant: Authentic
 description: Classic Thai Stir-Fried Noodles With Tamarind And Peanuts
 servings: 2–4
 region: Southeast Asian
@@ -33,7 +34,7 @@ format: legacy
 
 ### Sauce
 
-- Tamarind Paste (57 g)(3–4 Tablespoons)(Block)
+- Tamarind Paste (57 g)
 - Palm Sugar (3 Tablespoons)
 - Fish Sauce (3 Tablespoons)
 - Dark Soy Sauce (1 Tablespoon)(Max)(Less Common)

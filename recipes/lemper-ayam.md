@@ -38,7 +38,7 @@ status: inactive
 - Coriander Seeds
 - Salt
 - Daun Salam (2)(Indonesian Bay Leaf)(Optional)
-- Tamarind Paste (Wet)(1 Teaspoon + 3 Tablespoons Water)(Optional)
+- Tamarind Paste (5 g)(Optional)
 - Coconut Milk (100 ml)(Optional)
 
 ### Sticky Rice
@@ -55,7 +55,7 @@ status: inactive
 
 ### Tamarind Preparation (Optional)
 
-1. Put the block tamarind paste (1 teaspoon) in a small bowl and pour the boiling water (3 tablespoons) over it.
+1. Put the block tamarind paste (5 g) in a small bowl and pour the boiling water (3 tablespoons) over it.
 2. Soak for 20 minutes (until soft).
 3. Mash with a fork or your fingers until the water turns thick and brown.
 4. Press through a fine sieve, scraping the paste off the underside, and discard the fibres (makes about 3 tablespoons of thin tamarind water).

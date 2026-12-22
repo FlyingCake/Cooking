@@ -147,11 +147,11 @@ ul.plain li{padding:2px 0}
 .picon{width:1.6em;height:1.6em;margin-right:.3em;vertical-align:middle}
 .chip .picon{width:30px;height:30px;margin:-6px 4px -6px -4px}
 td.prot .picon{width:24px;height:24px;margin:-5px 3px -5px 0}
-#f-meat,#f-tags,#f-veg{gap:8px}
-#f-meat .chip,#f-tags .chip,#f-veg .chip{width:92px;height:92px;border-radius:12px;padding:6px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.1}
-#f-meat .chip .picon,#f-tags .chip .picon,#f-veg .chip .picon{width:48px;height:48px;margin:0}
-#f-meat .chip .n,#f-tags .chip .n,#f-veg .chip .n{margin:0}
-#f-meat .chip[aria-pressed=true],#f-tags .chip[aria-pressed=true],#f-veg .chip[aria-pressed=true]{background:light-dark(#d3e4fb,#1d3a66);border:2px solid var(--accent);color:var(--ink);font-weight:600}
+#f-meat,#f-tags,#f-veg,#f-herb{gap:8px}
+#f-meat .chip,#f-tags .chip,#f-veg .chip,#f-herb .chip{width:92px;height:92px;border-radius:12px;padding:6px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.1}
+#f-meat .chip .picon,#f-tags .chip .picon,#f-veg .chip .picon,#f-herb .chip .picon{width:48px;height:48px;margin:0}
+#f-meat .chip .n,#f-tags .chip .n,#f-veg .chip .n,#f-herb .chip .n{margin:0}
+#f-meat .chip[aria-pressed=true],#f-tags .chip[aria-pressed=true],#f-veg .chip[aria-pressed=true],#f-herb .chip[aria-pressed=true]{background:light-dark(#d3e4fb,#1d3a66);border:2px solid var(--accent);color:var(--ink);font-weight:600}
 .rhead h1,table.dt td a{color:var(--accent)}
 .chip.term{background:light-dark(#d3e4fb,#1d3a66);border-color:var(--accent);display:inline-flex;align-items:center;gap:6px}
 .chip.term .x{font-size:18px;line-height:1;opacity:.7}

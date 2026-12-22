@@ -103,6 +103,7 @@ The Protein filter and column are built from the red lines: every alternative on
 - No blank lines between ingredients inside a group.
 - Fresh vs dried: the plain name means fresh (`Thyme (3 Sprigs)`, `Ginger (1 Tablespoon)(Grated)`); dried is always
   written `Dried X` (`Dried Oregano (1 Teaspoon)`, `Dried White Beans (500 g)`).
+  The site's Herbs filter relies on this: it counts `Thyme` but not `Dried Thyme` (list of herbs: `HERB_WORDS` in `tools/build.py`).
 - Singular or plural follows the quantity: `Onion (1)`, `Onions (2)`, `Green Onions` when there is no count.
 
 ### Standard names and spelling

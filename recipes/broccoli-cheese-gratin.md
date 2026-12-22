@@ -19,7 +19,7 @@ format: legacy
 
 - [produce] Broccoli (6 Cups)(2 Heads)
 - [produce] Garlic (2)
-- Butter (4 Tablespoon)
+- Butter (4 Tablespoons)
 - Flour (3 Tablespoons)
 - Cheese (Grated)(1½ Cups)
 - Parmesan (Grated)(½ Cup)
@@ -34,7 +34,7 @@ format: legacy
 
 1. Preheat the oven to 400°F (200°C).
 2. Blanch the broccoli florets for 2–3 minutes.
-3. In a saucepan, melt the butter (4 tablespoon) over medium heat. Add the garlic (2) and cook for 30 seconds until fragrant.
+3. In a saucepan, melt the butter (4 tablespoons) over medium heat. Add the garlic (2) and cook for 30 seconds until fragrant.
 4. Stir in the flour (3 tablespoons) and whisk constantly for 1–2 minutes to make a roux.
 5. Slowly add the milk while whisking to avoid lumps. Cook until thickened, about 3–5 minutes.
 6. Stir in the Dijon mustard (1 teaspoon), salt, pepper, and nutmeg (¼ teaspoon).

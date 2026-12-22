@@ -33,9 +33,9 @@ status: inactive
 ### Tahini Sauce
 
 - [produce] Parsley (¼ Cup)
-- [produce] Lemon Juice (1 ½)
+- [produce] Lemon Juice (1½)
 - [produce] Lemon Zest (½ Teaspoon)(Grated)
-- Sesame Seeds (½ Tablespoons)
+- Sesame Seeds (½ Tablespoon)
 - Tahini (⅓ Cup)
 - Water (3 Tablespoons)
 - Salt & Pepper

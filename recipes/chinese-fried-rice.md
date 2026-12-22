@@ -19,7 +19,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chicken (1 ½ Cup)
+- [protein] Chicken (1½ Cups)
 - [protein] Eggs (3)
 - [carb] Jasmine Rice (4 Cups)(1 Day Old)(Cooked)
 - [produce] Carrots (1)
@@ -46,7 +46,7 @@ format: legacy
 
 ## Instructions
 
-1. Marinade the chicken (1 ½ cup), cook it and then remove it.
+1. Marinade the chicken (1½ cups), cook it and then remove it.
 2. Break up any clumps in the cold rice (4 cups) with your hands or a fork so it’s loose and easy to stir-fry.
 3. In a large wok or nonstick skillet, heat (1 tablespoon) vegetable oil over medium-high heat. Add the beaten eggs (3) and scramble until just set. Remove and set aside.
 4. Add the remaining (1 tablespoon) oil. Sauté garlic (2) for 10 seconds, then add carrots (1) and peas. Stir-fry for about 2 minutes until tender.

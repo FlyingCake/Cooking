@@ -31,7 +31,7 @@ format: legacy
 - Dried Oregano (1 Teaspoon)
 - Dried Thyme (1 Teaspoon)
 - Cayenne Pepper (1 Teaspoon)
-- Diced Tomatoes (1½ Cup)
+- Diced Tomatoes (1½ Cups)
 - Tomato Paste (1 Tablespoon)
 - White Wine (¼ Cup)
 - Butter (1 Tablespoon)
@@ -48,7 +48,7 @@ format: legacy
 2. Add the garlic (3–4).
 3. Add the chorizo (sliced or removed from the casing).
 4. Add the carrots (1), seasonings and white wine (¼ cup).
-5. Add the diced tomatoes (1½ cup) and tomato paste (1 tablespoon).
+5. Add the diced tomatoes (1½ cups) and tomato paste (1 tablespoon).
 6. Add the chicken stock (3 cups) and cook for 15 minutes.
 7. Add the spinach (4–6 cups) and beans (1–2 cans) and cook for 10 minutes.
 

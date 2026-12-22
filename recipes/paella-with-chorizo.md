@@ -30,7 +30,7 @@ format: legacy
 - [produce] Parsley (2 Tablespoons)(Fresh)(Chopped)
 - [produce] Lemon (1)(Cut Into Wedges)
 - Chicken Stock (1 L)(1 Carton)
-- Crushed Tomatoes (¾ cup)
+- Crushed Tomatoes (¾ Cup)
 - Frozen Peas (1 Cup)
 - Olive Oil (2 Tablespoons)
 - Smoked Paprika (2 Teaspoons)

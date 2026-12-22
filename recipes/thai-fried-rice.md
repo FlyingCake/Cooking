@@ -35,8 +35,8 @@ format: legacy
 ### Khao Pad Sauce
 
 - Golden Mountain (2–3 Tablespoons)
-- Fish Sauce (2 Tablespoon)
-- Light Soy Sauce (1 Tablespoons)
+- Fish Sauce (2 Tablespoons)
+- Light Soy Sauce (1 Tablespoon)
 - Brown Sugar (1 Tablespoon)
 - Thai Oyster Sauce (1 Tablespoon)
 

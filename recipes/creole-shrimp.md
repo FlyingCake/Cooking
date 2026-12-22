@@ -43,10 +43,10 @@ format: legacy
 - Garlic Powder (2 Tablespoons)
 - Dried Oregano (2 Tablespoons)
 - Dried Basil (2 Tablespoons)
-- Cayenne Pepper (1 Tablespoons)
-- Dried Thyme (1 Tablespoons)
-- Black Pepper (1 Tablespoons)
-- White Pepper (1 Tablespoons)
+- Cayenne Pepper (1 Tablespoon)
+- Dried Thyme (1 Tablespoon)
+- Black Pepper (1 Tablespoon)
+- White Pepper (1 Tablespoon)
 
 ## Instructions
 

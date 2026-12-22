@@ -16,7 +16,7 @@ format: legacy
 ## Ingredients
 
 - Sesame Seeds (3 Tablespoons)
-- Soy Sauce (1½ Tablespoon)
+- Soy Sauce (1½ Tablespoons)
 - Mirin (½ Teaspoon)
 - Sesame Oil (½ Teaspoon)
 - Sugar (1 Teaspoon)

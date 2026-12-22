@@ -14,13 +14,13 @@ format: legacy
 
 ## Ingredients
 
-- ¼ cup extra virgin olive oil
-- ¼ cup vinegar (balsamic, white wine, champagne, or apple cider)
-- 2 tablespoons mayonnaise (traditional or vegan)
-- 2 tablespoons Dijon, brown, or whole grain mustard
-- 1½ tablespoons maple syrup or honey
-- ½ teaspoon fine sea salt
-- ¼ teaspoon freshly ground black pepper
+- Extra Virgin Olive Oil (¼ Cup)
+- Vinegar (¼ Cup)(Balsamic, White Wine, Champagne Or Apple Cider)
+- Mayonnaise (2 Tablespoons)(Traditional Or Vegan)
+- Dijon / Brown / Whole Grain Mustard (2 Tablespoons)
+- Maple Syrup / Honey (1½ Tablespoons)
+- Fine Sea Salt (½ Teaspoon)
+- Black Pepper (¼ Teaspoon)(Freshly Ground)
 - Garlic (optional)
 
 ## Sources

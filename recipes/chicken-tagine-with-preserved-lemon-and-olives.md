@@ -64,7 +64,7 @@ format: legacy
 5. Add parsley and cilantro.
 6. Add the chopped preserved lemon (1) and nestle in the peels.
 7. Add water if needed.
-8. Cover and simmer on low for 1.5 to 2 hours.
+8. Cover and simmer on low for 1½–2 hours.
 9. Add green olives (at least 1 hour in).
 
 ## Notes

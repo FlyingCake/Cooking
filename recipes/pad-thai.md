@@ -33,7 +33,7 @@ format: legacy
 
 ### Sauce
 
-- Tamarind Paste (57 g)(3–4 Tablespoons)(Mixed with ½ cup of boiling water)(Strained)
+- Tamarind Paste (57 g)(3–4 Tablespoons)(Mixed With ½ Cup Boiling Water)(Strained)
 - Palm Sugar (3 Tablespoons)
 - Fish Sauce (3 Tablespoons)
 - Dark Soy Sauce (1 Tablespoon)(Max)(Less Common)

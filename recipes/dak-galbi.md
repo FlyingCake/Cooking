@@ -22,7 +22,7 @@ format: legacy
 - [produce] Green Cabbage (½ Medium Head)(500 g)(Cut into bite-sized pieces)
 - [produce] Onion (1 Large)(Sliced)
 - [produce] Carrot (1 Medium)(Thinly Sliced)
-- [produce] Green Onions (3)(2-inch Pieces)
+- [produce] Green Onions (3)(2-Inch Pieces)
 - [produce] Peppers (Long)(Red / Green)(For Colour)(Optional)
 - Korean Rice Cakes (300 g)(2 Cups)
 - Sesame Seeds (1 Tablespoon)
@@ -31,7 +31,7 @@ format: legacy
 
 ### Marinade / Sauce
 
-- [protein] Chicken (Thighs)(Boneless)(800 g)(1-inch Pieces)
+- [protein] Chicken (Thighs)(Boneless)(800 g)(1-Inch Pieces)
 - [produce] Garlic (5 Cloves)(Minced)
 - [produce] Ginger (1 Teaspoon)(Grated)
 - Gochujang (4 Tablespoons)

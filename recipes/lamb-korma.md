@@ -27,7 +27,7 @@ status: inactive
 - [produce] Ginger
 - [produce] Garlic
 - [produce] Cilantro
-- Garam Masala (2 Teaspoon)
+- Garam Masala (2 Teaspoons)
 - Turmeric (1 Teaspoon)
 - Cumin (1 Teaspoon)
 - Coconut Milk

@@ -27,7 +27,7 @@ format: legacy
 - [produce] Carrots (2)
 - [produce] Potatoes (2)
 - [produce] Parsley (Garnish)
-- Oil (2 Tablespoon)
+- Oil (2 Tablespoons)
 - Hungarian Sweet Paprika (2 Tablespoons)
 - Caraway Seeds (1 Teaspoon)
 - Tomato Paste (1 Tablespoon)
@@ -40,7 +40,7 @@ format: legacy
 
 ## Instructions
 
-1. Set the pressure cooker to Sauté mode. Heat the oil (2 tablespoon) and add onions (2). Cook until golden and soft (about 6–8 minutes). Add garlic (2) and cook another minute.
+1. Set the pressure cooker to Sauté mode. Heat the oil (2 tablespoons) and add onions (2). Cook until golden and soft (about 6–8 minutes). Add garlic (2) and cook another minute.
 2. Turn off the heat briefly (to avoid burning the paprika). Stir in the paprika (2 tablespoons), caraway, and tomato paste (1 tablespoon). Mix well.
 3. Return to sauté mode. Add beef chunks and brown on all sides (about 5–7 minutes).
 4. Toss in the carrots (2), bell pepper, potatoes (2), bay leaf, and pour in the broth until just covered. Season with salt and pepper.

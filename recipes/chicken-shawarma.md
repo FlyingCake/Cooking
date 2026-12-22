@@ -23,11 +23,11 @@ format: legacy
 - [produce] Garlic (2 Cloves)
 - Ground Cumin (1 Tablespoon)
 - Ground Coriander (1 Tablespoon)
-- Smoked Paprika (2 Teaspoon)
+- Smoked Paprika (2 Teaspoons)
 - Cayenne Pepper (1 Teaspoon)
-- Salt (2 Teaspoon)
-- Olive Oil (3 Tablespoon)
-- Lemon Juice (2 Tablespoon)
+- Salt (2 Teaspoons)
+- Olive Oil (3 Tablespoons)
+- Lemon Juice (2 Tablespoons)
 - Black Pepper
 
 ## Instructions

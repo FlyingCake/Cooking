@@ -28,7 +28,7 @@ format: legacy
 - [produce] Thyme (2 Sprigs)
 - [produce] Rosemary (2 Sprigs)
 - Olive Oil (3 Tablespoons)
-- Tomato Paste (1 Tablespoons)(Optional)
+- Tomato Paste (1 Tablespoon)(Optional)
 - Dry White Wine (1 Cup)
 - Beef Stock (3 Cups)
 - Bay Leaf (1)
@@ -58,7 +58,7 @@ format: legacy
 7. Return the veal shanks to the pot.
 8. Add stock, bay leaf (1), thyme and rosemary (2 sprigs).
 9. Liquid should come about halfway up the meat.
-10. Simmer, cover and cook on low heat for 2 to 2.5 hours.
+10. Simmer, cover and cook on low heat for 2–2½ hours.
 11. Mix lemon zest, parsley (3 tablespoons) and garlic together.
 
 ## Notes

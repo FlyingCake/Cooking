@@ -59,7 +59,7 @@ format: legacy
 7. Return the pork shanks to the pot.
 8. Add stock, crushed tomatoes (1 cup), bay leaf (1), thyme and rosemary (2 sprigs).
 9. Liquid should come about halfway up the meat.
-10. Simmer, cover and cook on low heat for 2 to 2.5 hours.
+10. Simmer, cover and cook on low heat for 2–2½ hours.
 11. Mix lemon zest, parsley (3 tablespoons) and garlic together.
 
 ## Notes

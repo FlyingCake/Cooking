@@ -39,7 +39,7 @@ format: legacy
 - Sesame Oil (½ Teaspoon)
 - Rice Vinegar (¼ Cup)
 - Soy Sauce (1 Teaspoon)
-- Honey (1 ½ Tablespoons)
+- Honey (1½ Tablespoons)
 - Hoisin Sauce (2 Tablespoons)
 - Sesame Seeds (1–2 Teaspoons)
 

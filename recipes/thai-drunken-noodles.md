@@ -37,8 +37,8 @@ format: legacy
 - Thai Oyster Sauce (5–6 Tablespoons)
 - Thai Dark Soy Sauce (2–3 Tablespoons)
 - Thai Light Soy Sauce (2–3 Tablespoons)
-- Fish Sauce (1.5 Tablespoons)
-- Sugar (1.5 Tablespoons)(Palm Sugar)
+- Fish Sauce (1½ Tablespoons)
+- Sugar (1½ Tablespoons)(Palm Sugar)
 - Water (2–3 Tablespoons)
 - Thai Chili Paste (Nam Prik Pao)(1–2 Tablespoons)(Optional)
 

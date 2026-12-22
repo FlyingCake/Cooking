@@ -43,7 +43,7 @@ format: current
 - [produce] Cilantro (⅓ Cup)(Chopped)
 - [produce] Lemon Juice (1½ Tablespoons)(Finish)
 - Garam Masala (1½ Teaspoons)
-- Kasuri Methi (1 teaspoon)(Crushed)
+- Kasuri Methi (1 Teaspoon)(Crushed)
 
 ### Aromatic Base
 

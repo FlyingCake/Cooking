@@ -24,7 +24,7 @@ format: legacy
 - [produce] Cilantro (Garnish)
 - Oil (1 Tablespoon)
 - Sofrito (¼ Cup)
-- Sazón Goya (1–2 Packet) / Homemade Sazón (1–2 Teaspoons)
+- Sazón Goya (1–2 Packets) / Homemade Sazón (1–2 Teaspoons)
 - Adobo Seasoning (1 Teaspoon)
 - Chicken Bouillon Cube (1) / Chicken Bouillon Powder (1 Teaspoon)
 - Tomato Sauce (½ Cup)

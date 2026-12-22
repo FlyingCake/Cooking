@@ -92,6 +92,14 @@ The Protein filter and column are built from the red lines: every alternative on
 - Volumes and counts are spelled out in full: `(1 Cup)`, `(2 Tablespoons)`, `(½ Teaspoon)`, `(6 Cloves)`, `(1 Can / 400 ml)`.
 - Weights always give pounds then metric, abbreviated: `(3 lb / 1.4 kg)`. Under 1 kg use grams: `(1.5 lb / 680 g)`.
 - Use fractions characters: ½ ⅓ ⅔ ¼ ¾ ⅛, never typed `1/2` or `1 1/2` (write `1½`).
+- Kitchen measures and counts never use decimals: `(1½ Tablespoons)`, not `(1.5 Tablespoons)`; `2½–3 hours`, not `2.5 to 3 hours`.
+  Decimals are only for weights and metric amounts: `(2.5 lb / 1.1 kg)`, `(1.5 kg)`, `(1.2 L)`.
+- Mixed amounts have no space: `1½`, not `1 ½`.
+- Units are spelled out in full (Cup, Tablespoon, Teaspoon, Clove...), Capitalized in the ingredient list and lowercase in the steps.
+  Singular for 1 or less (`1 Cup`, `½ Teaspoon`), plural above 1 (`1½ Cups`, `1–2 Tablespoons`).
+- Metric and weight units are abbreviated and lowercase: `lb`, `oz`, `g`, `kg`, `ml`, `cl`; litres are `L`. Never Pound, Ounce, mL, KG or Liters.
+- The amount always goes in parentheses after the name: `Mayonnaise (½ Cup)`, not `½ cup mayonnaise`.
+- A range is written once with its unit at the end: `(300–500 g)`, `(¼–½ Cup)`, not `(300 g-500 g)` or `(¼ Cup to ½ Cup)`.
 - Every range uses an en dash `–` with no spaces, never a hyphen `-`: `(2–3 Cups)`, `(1.5–2 kg)`, `20–35 minutes`, `servings: 6–8`.
   The hyphen is only for joining words: `Bite-Sized`, `2-inch pieces`.
 - Alternatives on the same line with ` / ` (it always means OR): `Lamb Stock (2–3 Cups) / Water (2–3 Cups)`.

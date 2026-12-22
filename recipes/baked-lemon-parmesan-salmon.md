@@ -25,7 +25,7 @@ status: inactive
 - Butter (½ Cup)
 - Grated Parmesan (½ Cup)
 - Lemon Juice (1)
-- Italian Seasoning (1 ½ Teaspoons)
+- Italian Seasoning (1½ Teaspoons)
 - Salt
 - Pepper
 

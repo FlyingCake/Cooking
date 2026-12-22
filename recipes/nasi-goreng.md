@@ -20,7 +20,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chicken (Thighs)(300 g-500 g)(Diced) / Shrimp (300 g)
+- [protein] Chicken (Thighs)(300–500 g)(Diced) / Shrimp (300 g)
 - [protein] Eggs (Fried)(1 Per Person)
 - [protein] Eggs (2–3)(Scrambled)(Optional)
 - [carb] Rice (Long Grain / Jasmine)(Day Old)
@@ -37,7 +37,7 @@ format: legacy
 ### Sauce
 
 - Sweet Soy Sauce (Kecap Manis)(4 Tablespoons)
-- Light Soy Sauce (1–2 Tablespoon)
+- Light Soy Sauce (1–2 Tablespoons)
 - Oyster Sauce (1 Tablespoon)
 - White Pepper (1 Teaspoon)
 
@@ -54,7 +54,7 @@ format: legacy
 
 ## Instructions
 
-1. If using chicken (300 g-500 g), cook it in oil then remove.
+1. If using chicken (300–500 g), cook it in oil then remove.
 2. In oil, cook the shrimp paste (1 teaspoon), shallots, garlic (4–6) and chilies.
 3. Add the chicken / shrimp (300 g).
 4. Cook the eggs separately or cook them in the pan.

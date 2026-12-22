@@ -20,7 +20,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Ground Beef (2.2 KG / ½ Tray)
+- [protein] Ground Beef (2.2 kg / ½ Tray)
 - [carb] Pasta
 - [produce] Onions (1–3)
 - [produce] Tomatoes (Fresh)

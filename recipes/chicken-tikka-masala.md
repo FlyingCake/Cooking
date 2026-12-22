@@ -23,7 +23,7 @@ format: legacy
 ### Tikka Paste (To Be Blended)
 
 - [produce] Garlic (7 Cloves)
-- [produce] Ginger (2 Inch Piece)
+- [produce] Ginger (2-Inch Piece)
 - [produce] Fresno Chilies (2) / Thai Red Chilies (2)
 - Coriander Seeds (1 Tablespoon)
 - Cumin Seeds (½ Teaspoon)
@@ -44,7 +44,7 @@ format: legacy
 - [produce] Onion (1 Large)(Finely Diced)
 - Crushed Tomatoes (3⅓ Cups)(1 Big Can Of Crushed Tomatoes)
 - Butter (4 Tablespoons)
-- Heavy Cream (1¼ Cup)(1 Small Carton)
+- Heavy Cream (1¼ Cups)(1 Small Carton)
 - Paprika (1 Tablespoon)
 - Chili Powder (1 Teaspoon)(Kashmiri)
 - Tikka Paste (Remaining Paste)
@@ -86,7 +86,7 @@ format: legacy
 10. Add the tikka masala paste along with paprika (1 tablespoon) and chili powder (1 teaspoon).
 11. Cook and stir often until the paste starts to stick to the pan.
 12. Add the crushed tomatoes (3⅓ cups) and cook over medium heat for 10 minutes.
-13. Add the heavy cream (1¼ cup).
+13. Add the heavy cream (1¼ cups).
 14. Add chicken back to the pan.
 15. Cook for an additional 10–15 minutes.
 16. Season to taste with salt and plate with rice.

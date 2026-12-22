@@ -35,7 +35,7 @@ format: legacy
 ### Marinade
 
 - Shaoxing Wine (2 Tablespoons)
-- Light Soy Sauce (1 Tablespoons)
+- Light Soy Sauce (1 Tablespoon)
 - Cornstarch (2 Tablespoons)
 - Oyster Sauce (Optional)
 - Salt
@@ -43,7 +43,7 @@ format: legacy
 ### Sauce
 
 - Light Soy Sauce (2 Tablespoons)
-- Chili Oil (½ Teaspoons)
+- Chili Oil (½ Teaspoon)
 - Brown Sugar (1 Tablespoon)
 - Doubanjiang (Chili Bean Paste)(1 Teaspoon)
 - Chinkiang (Black Rice Vinegar)(1 Teaspoon)

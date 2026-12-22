@@ -33,7 +33,7 @@ format: legacy
 
 - Light Soy Sauce (2–3 Tablespoons)
 - Dark Soy Sauce (1 Tablespoon)
-- Oyster Sauce (2 Tablespoon)
+- Oyster Sauce (2 Tablespoons)
 - Shaoxing Wine (1 Tablespoon)
 - Sugar (1 Teaspoon)
 - Sesame Oil (1 Teaspoon)

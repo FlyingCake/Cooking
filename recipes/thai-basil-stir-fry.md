@@ -25,7 +25,7 @@ format: legacy
 
 ### Beef
 
-- [protein] Ground Beef (750 g)(1.65 lb) / Ground Pork / Ground Chicken
+- [protein] Ground Beef (1.65 lb / 750 g) / Ground Pork / Ground Chicken
 - [protein] Egg (Fried)(1 Per Person)
 - [carb] Jasmine Rice
 - [produce] Garlic (6–12)

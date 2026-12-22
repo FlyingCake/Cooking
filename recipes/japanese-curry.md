@@ -28,7 +28,7 @@ status: inactive
 - [produce] Carrots
 - [produce] Potatoes
 - Japanese Curry Mix
-- Oil (2 Tablespoon)
+- Oil (2 Tablespoons)
 - Water
 
 ### Optional

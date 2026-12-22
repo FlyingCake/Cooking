@@ -33,9 +33,9 @@ status: inactive
 - [produce] Garlic (2 Cloves)
 - Hoisin Sauce (¼ Cup)
 - Rice Vinegar (2 Tablespoons)
-- Soy Sauce (1 Tablespoons)
-- Sesame Oil (½ Teaspoons)
-- Ground Ginger (½ Teaspoons)
+- Soy Sauce (1 Tablespoon)
+- Sesame Oil (½ Teaspoon)
+- Ground Ginger (½ Teaspoon)
 
 ### Optional
 

@@ -37,7 +37,7 @@ format: legacy
 - Cayenne Pepper (½ Teaspoon)
 - Dried Thyme (1 Teaspoon)
 - Worcestershire Sauce (1 Tablespoon)
-- Filé Powder (2 Teaspoon)
+- Filé Powder (2 Teaspoons)
 - Salt
 - Pepper
 
@@ -58,7 +58,7 @@ format: legacy
 8. Add bay leaves, paprika (1 teaspoon), cayenne, thyme (1 teaspoon), white pepper, salt, black pepper, and Worcestershire.
 9. Bring to a boil, then reduce heat to low and simmer uncovered for 1 hour, stirring occasionally.
 10. Skim off any fat.
-11. Stir in filé powder (2 teaspoon) if using, then simmer for 5 more minutes (do not boil filé).
+11. Stir in filé powder (2 teaspoons) if using, then simmer for 5 more minutes (do not boil filé).
 12. Taste and adjust seasoning.
 13. Spoon gumbo over warm white rice.
 14. Top with chopped green onions and parsley.

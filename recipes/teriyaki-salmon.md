@@ -28,14 +28,14 @@ format: legacy
 - Soy Sauce (3 Tablespoons)
 - Hoisin Sauce (3 Tablespoons)
 - Teriyaki Sauce (3 Tablespoons)
-- White Vinegar (1 Tablespoons)
-- Sesame Oil (1 Tablespoons)
+- White Vinegar (1 Tablespoon)
+- Sesame Oil (1 Tablespoon)
 - Brown Sugar (⅓ Cup)(Should probably use less)
 - Ginger
 
 ### Marinade #2 (To Be Tried)
 
-- [produce] Garlic (1–2 Clove)(Minced)
+- [produce] Garlic (1–2 Cloves)(Minced)
 - Soy Sauce (¼ Cup)
 - Mirin (¼ Cup)
 - Sugar (1–2 Tablespoons)

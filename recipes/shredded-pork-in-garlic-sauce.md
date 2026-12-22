@@ -36,7 +36,7 @@ format: legacy
 
 - Light Soy Sauce (1 Tablespoon)
 - Sugar (Pinch)
-- Shaoxing Wine (1 Tablespoons)
+- Shaoxing Wine (1 Tablespoon)
 - Water (1 Tablespoon)
 - Oil (1 Tablespoon)
 - Cornstarch (2 Teaspoons)
@@ -47,9 +47,9 @@ format: legacy
 - Black Rice Vinegar (3 Tablespoons)
 - Shaoxing Wine (2 Tablespoons)
 - Sugar (3 Tablespoons)
-- Light Soy Sauce (1.5 Tablespoons)
+- Light Soy Sauce (1½ Tablespoons)
 - Dark Soy Sauce (Splash)
-- Water (3 Tablespoon)
+- Water (3 Tablespoons)
 - Cornstarch (2 Tablespoons)
 - Salt (Pinch)
 

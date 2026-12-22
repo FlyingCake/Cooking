@@ -29,11 +29,11 @@ format: legacy
 - Smoke Paprika (2 Teaspoons)
 - Garlic Powder (2 Teaspoons)
 - Onion Powder (2 Teaspoons)
-- Dried Oregano (1 Teaspoons)
-- Dried Thyme (1 Teaspoons)
+- Dried Oregano (1 Teaspoon)
+- Dried Thyme (1 Teaspoon)
 - Cayenne Pepper (½ Teaspoon)
-- Salt (1 Teaspoons)
-- Pepper (1 Teaspoons)
+- Salt (1 Teaspoon)
+- Pepper (1 Teaspoon)
 - Oil
 
 ## Related Recipes

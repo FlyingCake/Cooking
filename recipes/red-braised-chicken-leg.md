@@ -24,7 +24,7 @@ format: legacy
 - [produce] Garlic (2–4)(Optional)
 - [produce] Ginger (Slices)(4–8)
 - [produce] Cilantro (Garnish)
-- Chicken Stock (2–3 Cup)
+- Chicken Stock (2–3 Cups)
 - Star Anise (1–2)
 - Cinnamon Stick (1)
 - Dried Red Chilies (2–3)

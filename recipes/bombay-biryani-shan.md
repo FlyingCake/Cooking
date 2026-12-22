@@ -40,7 +40,7 @@ format: legacy
 ### Dahi Chutney (Blend)
 
 - [produce] Green Chili (3)
-- [produce] Ginger (1 Inch Cube)
+- [produce] Ginger (1-Inch Cube)
 - [produce] Garlic (4)
 - [produce] Cilantro (1 Cup)
 - [produce] Mint (⅓ Cup)

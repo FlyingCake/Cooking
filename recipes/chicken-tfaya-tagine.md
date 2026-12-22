@@ -38,7 +38,7 @@ status: inactive
 - Ground Ginger (2 Teaspoons)
 - Turmeric (1 Teaspoon)
 - Saffron Threads (A Pinch)
-- Salt (1.5 Teaspoons)
+- Salt (1½ Teaspoons)
 - Black Pepper (½ Teaspoon)
 - Olive Oil (Splash)
 
@@ -73,8 +73,8 @@ status: inactive
 10. In a bowl, mix the chicken with garlic, ginger, turmeric, saffron, salt, pepper, herbs, and a drizzle of olive oil. Let sit for 1 hour (or overnight in the fridge).
 11. In a tagine or heavy pot, layer all the sliced onions across the base.
 12. Place the marinated chicken pieces over the onions.
-13. Add the cinnamon stick, ground cinnamon, and 1.5 cups of water. Drizzle the remaining olive oil over the top.
-14. Cover and cook over low heat for 1.5 to 2 hours, checking occasionally and turning the chicken once.
+13. Add the cinnamon stick, ground cinnamon, and 1½ cups of water. Drizzle the remaining olive oil over the top.
+14. Cover and cook over low heat for 1½–2 hours, checking occasionally and turning the chicken once.
 15. After 1 hour of cooking, add the drained raisins, honey, and butter.
 16. Continue to simmer, uncovered if possible, for the final 30 minutes, allowing the sauce to thicken and the onions and raisins to caramelize.
 17. Serve hot directly from the tagine, or transfer to a platter with chicken arranged on top of the glazed onion-raisin mixture.

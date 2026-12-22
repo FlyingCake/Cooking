@@ -19,14 +19,14 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Pork / Chicken (200 g-600 g)
+- [protein] Pork / Chicken (200–600 g)
 - [carb] Chow Mein Noodles (Egg Noodles)(400 g)
 - [produce] Carrots (2)(Matchsticks)
 - [produce] Bell Pepper (1)(Optional)
 - [produce] Onion (1)(Optional)
 - [produce] Garlic (4)
 - [produce] Green Onions (2–3)
-- [produce] Bean Sprouts (1–2 Cup)
+- [produce] Bean Sprouts (1–2 Cups)
 - [produce] Green Cabbage / Napa Cabbage
 - Vegetable Oil (2 Tablespoons)
 
@@ -59,7 +59,7 @@ format: legacy
 3. Add chicken (and shrimp, if using), and stir-fry until cooked through. Remove and set aside.
 4. In the same pan, add garlic (4), onion, bell pepper (1), and carrots. Stir-fry for 2–3 minutes.
 5. Add the cooked noodles (400 g), soy sauce, oyster sauce (2 tablespoons), hoisin sauce, and sesame oil. Stir well to coat.
-6. Return the chicken (and shrimp) to the pan, adding the bean sprouts (1–2 cup) and green onions (2–3). Toss everything together.
+6. Return the chicken (and shrimp) to the pan, adding the bean sprouts (1–2 cups) and green onions (2–3). Toss everything together.
 7. Stir-fry for another 2–3 minutes, ensuring everything is evenly mixed and heated through.
 8. Season with salt and pepper to taste.
 9. Serve hot, garnished with extra green onions if desired.

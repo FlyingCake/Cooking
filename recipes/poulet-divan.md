@@ -26,7 +26,7 @@ format: legacy
 
 ### Sauce
 
-- Cream of Chicken (2 Can)
+- Cream of Chicken (2 Cans)
 - Mayonnaise (1 Cup)
 - Lemon Juice (2 Teaspoons)
 - Curry Powder (½ Teaspoon)(Add More!)

@@ -19,11 +19,11 @@ format: legacy
 - [produce] Garlic (2)
 - [produce] Cilantro
 - [produce] Lime Juice (Splash)
-- [produce] Salt (1–2 Teaspoon)
+- [produce] Salt (1–2 Teaspoons)
 - Chile Puya (2)
 - Chile Morita (1)
 - Chile Arbol (15)
-- Salt (2 Teaspoon)
+- Salt (2 Teaspoons)
 - White Distilled Vinegar (1 Tablespoon)
 - Water (¼ Cup)
 

@@ -38,11 +38,11 @@ format: legacy
 
 - [produce] Garlic
 - [produce] Lime Juice
-- ½ Cup Ketchup
-- 4 Tablespoon Fish Sauce
-- 4 Tablespoon Sugar
-- 2 Teaspoon Soy Sauce
-- 2 Teaspoon Peanut Butter
+- Ketchup (½ Cup)
+- Fish Sauce (4 Tablespoons)
+- Sugar (4 Tablespoons)
+- Soy Sauce (2 Teaspoons)
+- Peanut Butter (2 Teaspoons)
 
 ### Optional
 

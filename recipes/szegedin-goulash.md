@@ -31,15 +31,15 @@ format: current
 - Ground Caraway Seeds (1 Teaspoon)
 - Ground Black Pepper (½ Teaspoon)
 - Bay Leaf (1)
-- Chicken Stock Or Pork Stock (2 Cups / 500 mL)
+- Chicken Stock Or Pork Stock (2 Cups / 500 ml)
 - Water (1 Cup)(As Needed)
 - Salt (To Taste)
 
 ### Finish
 
-- Sour Cream (1 Cup / 240 mL)(Full-Fat)
+- Sour Cream (1 Cup / 240 ml)(Full-Fat)
 - All-Purpose Flour (2 Tablespoons)
-- Cold Water (¼ Cup / 60 mL)
+- Cold Water (¼ Cup / 60 ml)
 
 ## Instructions
 
@@ -50,7 +50,7 @@ format: current
 5. Reduce the heat to low and briefly remove the pot from the burner.
 6. Stir in the sweet paprika (2 tablespoons), taking care not to burn it.
 7. Return the pork and any accumulated juices to the pot.
-8. Add the black pepper (½ teaspoon), bay leaf (1) and stock (2 cups / 500 mL).
+8. Add the black pepper (½ teaspoon), bay leaf (1) and stock (2 cups / 500 ml).
 9. Bring to a gentle simmer, cover and cook over low heat for about 45–60 minutes.
 10. Add the sauerkraut (680 g).
 11. Stir, cover and simmer for another 30–45 minutes.

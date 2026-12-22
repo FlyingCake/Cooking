@@ -20,7 +20,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Lamb (700 g-1 kg)
+- [protein] Lamb (700 g–1 kg)
 - [carb] Couscous
 - [carb] Bread
 - [produce] Onions (1–2)(Yellow)

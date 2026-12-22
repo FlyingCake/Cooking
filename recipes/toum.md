@@ -19,7 +19,7 @@ format: legacy
 - Canola Oil (3 Cups)
 - Lemon Juice (¼ Cup)
 - Ice Water (¼ Cup)
-- Salt (1–2 Teaspoon)
+- Salt (1–2 Teaspoons)
 
 ## Instructions
 

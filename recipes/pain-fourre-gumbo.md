@@ -20,10 +20,10 @@ format: legacy
 
 - [protein] Ground Beef (500 g)
 - [carb] Hot Dog Buns (6–9)
-- [produce] Onion (1 small)(Finely Chopped)
+- [produce] Onion (1 Small)(Finely Chopped)
 - [produce] Celery (1–2 Stalks)(Finely Chopped)
 - [produce] Garlic (2 Cloves)(Minced)
-- Canned Gumbo Soup (1 Cans)(Campbell’s)
+- Canned Gumbo Soup (1 Can)(Campbell’s)
 - Worcestershire Sauce (1 Tablespoon)
 - Yellow Mustard (1 Tablespoon)
 - Ketchup (2 Tablespoons)

@@ -25,7 +25,7 @@ format: current
 - [carb] Naan / Roti
 - [produce] Yellow Onion (2)(Medium)(Finely Sliced)
 - [produce] Garlic (5)(Minced)
-- [produce] Ginger (1 Tablespoons)(Grated)
+- [produce] Ginger (1 Tablespoon)(Grated)
 - [produce] Ginger Garlic Paste (1–2 Tablespoons)(Optional)
 - [produce] Tomatoes (5)(Medium)(Finely Chopped Or Blended)
 - [produce] Green Bell Pepper (1)(Large)(Cut Into Squares)

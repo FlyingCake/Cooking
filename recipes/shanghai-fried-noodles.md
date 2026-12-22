@@ -34,8 +34,8 @@ format: legacy
 
 ### Sauce
 
-- Dark Soy Sauce (2 Tablespoon)
-- Light Soy Sauce (2 Tablespoon)
+- Dark Soy Sauce (2 Tablespoons)
+- Light Soy Sauce (2 Tablespoons)
 - Sugar (1 Teaspoon)
 - Sesame Oil (1 Tablespoon)
 - Oyster Sauce (1 Tablespoon)

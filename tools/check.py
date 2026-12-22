@@ -145,6 +145,8 @@ def check(path):
             m = re.search(r'(?<![\d/.])\b(?:1/[2348]|2/3|3/[48]|[57]/8)\b(?![\d/])', plain)
             if m:
                 warns.append(f'typed fraction, use the fraction character (½ ¼ ¾ ⅓): "{m.group(0)}"')
+        if section in ('Ingredients', 'Instructions') and (line.startswith('- ') or re.match(r'^\d+\. ', line)):
+            warns.extend(measure_warnings(re.sub(r'https?://\S+|\]\([^)]*\)', '', line), section))
         if section == 'Instructions' and re.match(r'^\d+\. ', line):
             step = line.split('. ', 1)[1]
             for m in re.finditer(r'\((?:[\d½¼¾⅓⅔⅛.\-– ]+)\s*(Cups?|Tablespoons?|Teaspoons?|Cloves?)\b', step):
@@ -155,6 +157,40 @@ def check(path):
     if n_ing and len(noqty) > 0.3 * n_ing:
         warns.append(f'{len(noqty)} of {n_ing} ingredients have no quantity')
     return errs, warns
+
+FR = '½¼¾⅓⅔⅛⅜⅝⅞'
+AMT = rf'(?:\d+[{FR}]?|[{FR}])'
+KITCHEN = r'Cups?|Tablespoons?|Teaspoons?|Cloves?|Cans?|Sprigs?|Slices?|Stalks?|Packets?|Heads?|Pieces?|Bunch(?:es)?|Cubes?|Chunks?'
+
+
+def measure_warnings(line, section):
+    """Measurement format: fraction characters, Capitalized/lowercase full units, singular/plural, metric spelling."""
+    w = []
+    m = re.search(r'(?<![\d.])\d*\.\d+(?!\d)(?!\.)(?!\s*(?:–\s*[\d.]+\s*)?(?:lb|oz|kg|g|ml|L|cl|°[FC]|%)(?![A-Za-z]))', line)
+    if m:
+        w.append(f'decimal "{m.group(0)}" for a kitchen measure or count, use a fraction character (1½, ¼): {line[:80]}')
+    m = re.search(rf'\d [{FR}]', line)
+    if m:
+        w.append(f'no space inside a mixed fraction, write 1½: "{m.group(0)}"')
+    m = re.search(r'[\d.]+\s*(mL|ML|Ml|KG|Kg|CL|Liters?|Litres?|Pounds?|Ounces?|lbs|Grams?|Kilograms?)\b', line)
+    if m:
+        w.append(f'metric/imperial unit spelling, use ml, kg, cl, L, lb, oz, g: "{m.group(0)}"')
+    m = re.search(rf'{AMT}\s*\w*\s*(?:-|to)\s*{AMT}\s*(g|kg|ml)\b|\b(\d+) (g|ml|Cups?|Tablespoons?|Teaspoons?) ?[–-] ?\d+ \2\b|{AMT} \w+ to {AMT} \w+', line)
+    if m:
+        w.append(f'range should be written once, like 300–500 g or ¼–½ Cup: "{m.group(0)}"')
+    for m in re.finditer(rf'(?<![\d.])({AMT}(?:–{AMT})?) (?:Small |Medium |Large |small |medium |large )?({KITCHEN})\b', line, re.I):
+        amt, unit = m.group(1), m.group(2)
+        last = amt.split('–')[-1]
+        many = not (last == '1' or re.fullmatch(f'[{FR}]', last))
+        plural = re.search(r'(s|es)$', unit) and unit.lower() not in ('pieces',) or unit.lower() == 'pieces'
+        if unit.lower() in ('bunch',):
+            plural = False
+        if bool(many) != bool(plural):
+            w.append(f'unit should be {"plural" if many else "singular"}: "{m.group(0)}"')
+        if section == 'Ingredients' and unit[0].islower() and re.search(re.escape(m.group(0)) + r'[^()]*\)', line):
+            w.append(f'unit should be Capitalized in the ingredient list: "{m.group(0)}"')
+    return w
+
 
 CASUAL = re.compile(r"\bish\b|-ish\b|\ba (tiny |little )?bit\b|\bquite a bit\b|\ba lot\b|\bstuff\b|\bkinda\b|\bsorta\b|\bgonna\b|\bwanna\b|\betc\.\.|\?|!", re.I)
 

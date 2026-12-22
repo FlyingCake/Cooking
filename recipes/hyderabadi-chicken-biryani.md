@@ -24,7 +24,7 @@ format: legacy
 
 ### Rice
 
-- [carb] Basmati Rice (Aged)(1.5–2 Cups)
+- [carb] Basmati Rice (Aged)(1½–2 Cups)
 - [produce] Green Chili (1)(Halved)
 - Cinnamon Stick (1)
 - Green Cardamon Pods (2–4)(Lightly Crushed)
@@ -67,7 +67,7 @@ format: legacy
 ### Dahi Chutney (Blend)
 
 - [produce] Green Chili (3)
-- [produce] Ginger (1 Inch Cube)
+- [produce] Ginger (1-Inch Cube)
 - [produce] Garlic (4)
 - [produce] Cilantro (1 Cup)
 - [produce] Mint (⅓ Cup)

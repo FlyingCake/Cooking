@@ -19,11 +19,11 @@ format: legacy
 
 ## Ingredients
 
-- [carb] Dried Buckwheat Soba Noodles (12 Ounces)(340 g)
+- [carb] Dried Buckwheat Soba Noodles (12 oz / 340 g)
 - [produce] Green Onions (2)
 - Soy Sauce (3 Tablespoons)
 - Mirin (2 Tablespoons)
-- Sugar (1 Tablespoons)
+- Sugar (1 Tablespoon)
 - Dashi Stock (6 Cups)
 - Sesame Oil (1 Teaspoon)
 - Shichimi Togarashi (Optional)(Garnish)
@@ -35,7 +35,7 @@ format: legacy
 - Soy Sauce (3 Tablespoons)
 - Mirin (2 Tablespoons)
 - Sake (2 Tablespoons)
-- Sugar (1 Tablespoons)
+- Sugar (1 Tablespoon)
 
 ## Instructions
 

@@ -18,11 +18,11 @@ format: legacy
 ## Ingredients
 
 - [protein] Eggs (6–8)
-- [produce] Garlic (4 )
+- [produce] Garlic (4)
 - [produce] Ginger (4 Slices)
 - Soy Sauce (⅓ Cup)
 - Dark Soy Sauce (1 Tablespoon)(Optional)
-- Rock Sugar (1 Tablespoons)
+- Rock Sugar (1 Tablespoon)
 - Shaoxing Wine (¼ Cup)
 - Water (2 Cups)
 - Star Anise (2 Whole)

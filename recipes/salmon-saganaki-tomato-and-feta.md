@@ -17,7 +17,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Salmon (1 Pound)
+- [protein] Salmon (1 lb / 450 g)
 - [carb] Rice
 - [produce] Onions (1)
 - [produce] Garlic (2)
@@ -27,7 +27,7 @@ format: legacy
 - Olive Oil
 - Red Chili Pepper Flakes
 - Dried Oregano
-- Diced Tomatoes (28 Ounce Can Or Diced Fresh Tomatoes)
+- Diced Tomatoes (1 Can / 28 oz) / Fresh Tomatoes (Diced)
 - Feta Cheese (½ Cup)
 - Fennel Seeds (½ Teaspoon)(Optional)
 - White Wine (½ Cup)(Optional)

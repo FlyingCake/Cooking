@@ -50,7 +50,7 @@ format: legacy
 5. Cover and refrigerate for 12–24 hours.
 6. Pat dry the skin and salt it.
 7. Place onions and carrots in the roasting pan (optional).
-8. Bake the meat covered with foil for 3 to 4 hours at 325°F (160°C).
+8. Bake the meat covered with foil for 3–4 hours at 325°F (160°C).
 9. Increase the oven temperature to 375°F (190°C) and continue baking for an additional hour.
 10. Let the meat rest for at least 15 minutes.
 

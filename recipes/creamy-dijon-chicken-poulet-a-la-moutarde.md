@@ -28,7 +28,7 @@ format: current
 - Chicken Broth (1 Cup)
 - Heavy Cream (1 Cup)
 - Thyme (4 Sprigs)(1 Teaspoon Dried)
-- Butter (2 Tablespoon)
+- Butter (2 Tablespoons)
 - Lemon Juice (1 Teaspoon)
 - Olive Oil (1 Tablespoon)
 

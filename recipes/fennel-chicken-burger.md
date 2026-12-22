@@ -24,7 +24,7 @@ format: legacy
 - [produce] Lettuce
 - [produce] Tomato
 - [produce] Basil (1 Cup)
-- Dijon Mustard (1 Tablespoons)
+- Dijon Mustard (1 Tablespoon)
 - Worcestershire Sauce (2 Teaspoons)
 - Garlic (2 Cloves)
 - Lemon Juice (2 Tablespoons + 2 Teaspoons)
@@ -37,7 +37,7 @@ format: legacy
 
 ### Step 1
 
-- Whisk mustard, Worcestershire, garlic, 2 Tbsp. lemon juice, and 2 tsp. black pepper in a medium bowl. Whisking constantly, stream in ⅓ cup oil until emulsified. Transfer half of marinade to a small bowl, then whisk in mayonnaise and cornichons (this will be the special sauce). Season mayo dressing with salt; set aside.
+- Whisk mustard, Worcestershire, garlic, 2 tablespoons lemon juice, and 2 teaspoons black pepper in a medium bowl. Whisking constantly, stream in ⅓ cup oil until emulsified. Transfer half of marinade to a small bowl, then whisk in mayonnaise and cornichons (this will be the special sauce). Season mayo dressing with salt; set aside.
 
 ### Step 2
 
@@ -53,7 +53,7 @@ format: legacy
 
 ### Step 5
 
-- While chicken rests, coarsely chop fennel fronds. Toss fronds, sliced fennel, basil, red pepper flakes (if using), and remaining 2 tsp. oil and 2 tsp. lemon juice in a medium bowl; season with salt and black pepper.
+- While chicken rests, coarsely chop fennel fronds. Toss fronds, sliced fennel, basil, red pepper flakes (if using), and remaining 2 teaspoons oil and 2 teaspoons lemon juice in a medium bowl; season with salt and black pepper.
 
 ### Step 6
 

@@ -25,9 +25,9 @@ status: inactive
 
 - [protein] Beef (Chuck)(3 lb / 1.4 kg)(Cut Into 2-Inch Cubes)
 - [carb] Jasmine Rice (3 Cups)
-- [carb] Waxy Potatoes (1.5 lb / 680 g)(Peeled)(Cut Into 1.5-Inch Chunks)
+- [carb] Waxy Potatoes (1.5 lb / 680 g)(Peeled)(Cut Into 1½-Inch Chunks)
 - [produce] Shallots (8)(Peeled)(Left Whole) / Small Yellow Onions (3)(Quartered)
-- Coconut Milk (3 Cans / 1.2 Liters)(Unshaken)
+- Coconut Milk (3 Cans / 1.2 L)(Unshaken)
 - Massaman Curry Paste (6 Tablespoons)
 - Roasted Unsalted Peanuts (¾ Cup)
 - Water / Beef Stock (2 Cups)

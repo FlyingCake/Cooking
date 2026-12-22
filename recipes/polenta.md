@@ -15,7 +15,7 @@ format: legacy
 
 ## Ingredients
 
-- [carb] Polenta (2 Cup)(Coarse Ground)
+- [carb] Polenta (2 Cups)(Coarse Ground)
 - Water (8 Cups)
 - Salt (1 Teaspoon)
 - Butter (2 Tablespoons)

@@ -33,7 +33,7 @@ format: legacy
 ### Sauce
 
 - [protein] Meat Drippings
-- 1 Cup Water
+- Water (1 Cup)
 - Flour
 
 ### Optional

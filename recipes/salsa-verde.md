@@ -22,7 +22,7 @@ format: legacy
 - [produce] Garlic (2–3)
 - [produce] Cilantro
 - [produce] Lime Juice (Splash)
-- [produce] Salt (1–2 Teaspoon)
+- [produce] Salt (1–2 Teaspoons)
 - Chile Arbol (5)
 - Water (If Needed)
 

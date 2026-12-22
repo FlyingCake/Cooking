@@ -38,7 +38,7 @@ status: inactive
 - Coriander Seeds
 - Salt
 - Daun Salam (2)(Indonesian Bay Leaf)(Optional)
-- Tamarind (Wet)(1 Teaspoon + 3 Tablespoon Water)(Optional)
+- Tamarind (Wet)(1 Teaspoon + 3 Tablespoons Water)(Optional)
 - Coconut Milk (100 ml)(Optional)
 
 ### Sticky Rice
@@ -47,7 +47,7 @@ status: inactive
 - [produce] Pandan Leaves (2)
 - [produce] Makrut Lime Leaves (6–8)
 - [produce] Lemongrass Stalk (1)(Bruised)
-- Santen (250 g) / Coconut Milk (225 ml to 550 ml)
+- Santen (250 g) / Coconut Milk (225–550 ml)
 - Salt
 - Daun Salam (4)(Indonesian Bay Leaf)(Optional)
 
@@ -62,12 +62,12 @@ status: inactive
 7. Boil the chicken filets (kept whole) in enough water cover it. Amount of time needed depends on size of the chicken breast, ± 10 minutes.
 8. Remove the chicken (500 g), keep the water for later use. Finely chop the cooked chicken.
 9. In a food processor add the rest of the filling ingredients, EXCEPT THE LIME LEAVES, and blend into a smooth spice paste (bumbu).
-10. Heat 1 tbsp of vegetable or peanut oil in a pan and add the bumbu and the lime leaves. Sauté on medium heat while you keep stirring for ± 5 minutes. When fragrant and the oils start to separate add the chicken.
+10. Heat 1 tablespoon of vegetable or peanut oil in a pan and add the bumbu and the lime leaves. Sauté on medium heat while you keep stirring for ± 5 minutes. When fragrant and the oils start to separate add the chicken.
 11. Pour 50 ml of the held back chicken ‘stock’ to the mix, stir and heat through. f the chicken pieces are still too big you can pulse the mixture with a handheld blender to get your desired consistency. It should be wet but still hold together well. Add more of the stock if desired.
-12. Taste and season with salt or light soy sauce to taste (I added about 2 tsp of soy sauce). Remove the lime leaves.
+12. Taste and season with salt or light soy sauce to taste (I added about 2 teaspoons of soy sauce). Remove the lime leaves.
 13. To start prepare ± 16 clingfilm pieces of A4 size cm. Get a bowl of water ready to wet your hands now and then, the rice can be very sticky.
 14. Take ⅓ cup of rice and place it in the middle of a cling film sheet. By folding the edges of the plastic wrap over and pressing down create rectangle shapes, just slightly smaller than a regular envelope. Fold the plastic sides open again.
-15. Place ± 1 tbsp chicken filling in the middle along the length of the rectangle, leaving the short sides empty so when you roll it up the chicken is inside the ‘sausage’.
+15. Place ± 1 tablespoon chicken filling in the middle along the length of the rectangle, leaving the short sides empty so when you roll it up the chicken is inside the ‘sausage’.
 16. Now create your ‘sausage form: first roll one side over with the cling film, then the other side and tightly roll it all up into a nice sausage Tightly make a knot on 1 side and then by twisting the other side push all the ingredients tightly together.
 17. Repeat until all the filling and rice have been used.
 

@@ -34,7 +34,7 @@ format: legacy
 ### Dry Rub (Small Batch)
 
 - Brown Sugar (2 Tablespoons)
-- Paprika (1 Tablespoons)
+- Paprika (1 Tablespoon)
 - Garlic Powder (1 Teaspoon)
 - Onion Powder (1 Teaspoon)
 - Salt (1 Teaspoon)
@@ -55,7 +55,7 @@ format: legacy
 
 ### Cooking (#1)
 
-- Cook at 300°F (150°C) for 2.5 to 3 hours in foil.
+- Cook at 300°F (150°C) for 2½–3 hours in foil.
 - Broil for 3–5 minutes / Cook at 400–425°F (200–220°C) for 10–15 minutes.
 
 ### Cooking (#2)

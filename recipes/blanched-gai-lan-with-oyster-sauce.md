@@ -17,7 +17,7 @@ format: legacy
 
 ## Ingredients
 
-- [produce] Gai Lan (Chinese Broccoli)(1 Pound)
+- [produce] Gai Lan (Chinese Broccoli)(1 lb / 450 g)
 - [produce] Garlic (3 Cloves)
 - Oyster Sauce (2 Tablespoons)
 - Soy Sauce (1 Teaspoon)

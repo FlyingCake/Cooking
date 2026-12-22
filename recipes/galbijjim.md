@@ -19,7 +19,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Beef Short Ribs (Bone-in)(1.5 kg) / Beef Brisket (1–2 Inch Cubes)
+- [protein] Beef Short Ribs (Bone-in)(1.5 kg) / Beef Brisket (1–2-Inch Cubes)
 - [carb] Rice (Short Grain)
 - [produce] Korean Radish / Daikon (200 g)(Large Chunks)
 - [produce] Carrots (2)(Large Chunks)

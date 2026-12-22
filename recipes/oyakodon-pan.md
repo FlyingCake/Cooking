@@ -32,7 +32,7 @@ format: legacy
 ### Broth
 
 - Dashi (100 ml)(2 Cups)
-- Sugar (3–4 Tablespoon)
+- Sugar (3–4 Tablespoons)
 - Soy Sauce (6–8 Tablespoons)
 - Mirin (9–12 Tablespoons)
 - Sake (Splash)(Optional)

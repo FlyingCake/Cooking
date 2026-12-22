@@ -29,7 +29,7 @@ format: current
 - [produce] Potatoes (1–3)(Small)(Small Diced)(My Addition / Preference)
 - [produce] Thai Eggplant (1 Cup)(Quartered)(Optional)
 - [produce] Green Beans (½ Cup)(Cut Into 2-inch Pieces)(Optional)
-- Coconut Milk (1 Can / 400 mL)
+- Coconut Milk (1 Can / 400 ml)
 - Thai Red Curry Paste (4 Tablespoons)
 - Bamboo Shoots (1 Cup)(Sliced)(1 Small Can)
 - Vegetable Oil (1 Tablespoon)

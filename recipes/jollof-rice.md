@@ -42,10 +42,10 @@ format: legacy
 - [produce] Tomatoes (4)
 - [produce] Red Onion (Half)
 - [produce] Red Scotch Bonnet (2)
-- [produce] Ginger (2 inch square)
+- [produce] Ginger (2-Inch Square)
 - [produce] Thyme (Sprig)(1–2)
 - [produce] Garlic / Garlic Bulb
-- Oil (1 ¾ Teaspoons)
+- Oil (1¾ Teaspoons)
 
 ### Rice
 
@@ -54,14 +54,14 @@ format: legacy
 - [produce] Garlic (4)
 - Canola Oil (⅓ Cup)
 - Tomato Paste (1)(170 g)
-- Salt (1 ¾ Teaspoons)
+- Salt (1¾ Teaspoons)
 - Dried Thyme (1 Teaspoon)
 - Curry Powder (1 Tablespoon)
-- Chicken Bouillon (4 Blocs)
-- Paprika (2 ½ Teaspoons)
+- Chicken Bouillon (4 Cubes)
+- Paprika (2½ Teaspoons)
 - Rice Paste
 - Water (1 Cup)
-- Chicken Stock (2 Cup)
+- Chicken Stock (2 Cups)
 - Bay Leaf (2)
 - Butter
 
@@ -86,7 +86,7 @@ format: legacy
 2. In a sauce pot, boil, then simmer to reduce.
 3. In the main pan, add oil, red onion, garlic and salt and brown..
 4. Add tomato paste (170 g).
-5. Add salt (1 ¾ teaspoons)
+5. Add salt (1¾ teaspoons)
 6. Add the salt, thyme, curry powder, chicken bouillon (4 blocs) and paprika.
 7. Add the rice paste.
 8. Bring to a boil.

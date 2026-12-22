@@ -29,7 +29,7 @@ format: legacy
 - [produce] Garlic (2 Cloves)
 - Butter
 - Olive Oil
-- Smoked Paprika / Paprika (2 Teaspoon)
+- Smoked Paprika / Paprika (2 Teaspoons)
 - Dried Bay Leaf (2)
 - Tomato Paste (1 Can)(Concentrated Tomatoes)
 - Beef Broth (1 Carton)(3 Cups And ½)

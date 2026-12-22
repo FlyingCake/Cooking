@@ -17,12 +17,12 @@ format: legacy
 ## Ingredients
 
 - [protein] Egg (1)
-- Milk (1 ½ Cup)
-- Flour (1 ⅓ Cup)
+- Milk (1½ Cups)
+- Flour (1⅓ Cups)
 - Poudre a Pate (1 Tablespoon)
 - Salt (½ Teaspoon)
 - Vanilla (1 Teaspoon)
-- Oil (2 Tablespoon)(Pan)
+- Oil (2 Tablespoons)(Pan)
 
 ## Instructions
 

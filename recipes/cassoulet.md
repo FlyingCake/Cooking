@@ -41,7 +41,7 @@ status: inactive
 
 - [produce] Onion (Diced)
 - [produce] Garlic (3–4)
-- Tomato Paste (1 Tablespoons)
+- Tomato Paste (1 Tablespoon)
 - Herbes De Provence (½ Teaspoon)(Thyme And Rosemary)
 - Dry White Wine (1 Cup)
 - Chicken Stock (2–3 Cups)
@@ -61,14 +61,14 @@ status: inactive
 4. Brown the sausages (2) and set aside.
 5. If using raw duck legs, sear them as well (skip if already confit).
 6. In the same pot, cook onion and garlic until soft.
-7. Add tomato paste (1 tablespoons) and cook for 1–2 min.
+7. Add tomato paste (1 tablespoon) and cook for 1–2 min.
 8. Deglaze with white wine (1 cup), scraping up any brown bits.
 9. Return beans and meats to the pot in layers (beans → meat → beans → sausage).
 10. Add herbs, season with salt and pepper, and pour in enough stock to barely cover.
 11. Simmer gently for 30 minutes on low heat.
 12. Preheat oven to 325°F (160°C).
 13. Transfer pot to oven uncovered.
-14. Bake for 1.5 to 2 hours, occasionally pressing the crust down with a spoon.
+14. Bake for 1½–2 hours, occasionally pressing the crust down with a spoon.
 15. Optionally, sprinkle breadcrumbs and drizzle duck fat on top in the last 30 minutes for a golden crust.
 
 ## Picture

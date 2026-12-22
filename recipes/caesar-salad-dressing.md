@@ -29,7 +29,7 @@ format: legacy
 ### Recipe (GPT)
 
 - Anchovy Paste (1 Teaspoon)
-- Garlic (1 small clove, minced)
+- Garlic (1 Small Clove)(Minced)
 - Mayonnaise (2 Tablespoons)
 - Dijon Mustard (1 Teaspoon)
 - Lemon Juice (2 Tablespoons)

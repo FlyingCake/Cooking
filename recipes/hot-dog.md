@@ -39,9 +39,9 @@ format: legacy
 - [produce] Cabbage (3 Cups)
 - [produce] Onion (1)
 - [produce] Celery (1 Stalk)
-- White Vinegar (1.5 Tablespoons)
-- Sugar (0.5 Tablespoon)
-- Neutral Oil (0.5 Tablespoon)
+- White Vinegar (1½ Tablespoons)
+- Sugar (½ Tablespoon)
+- Neutral Oil (½ Tablespoon)
 - Salt (1 Teaspoon)
 - Black Pepper
 - Water (2–3 Tablespoons)

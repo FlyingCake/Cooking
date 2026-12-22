@@ -35,7 +35,7 @@ format: legacy
 
 - [produce] Garlic (1)
 - Soy Sauce (2 Tablespoons)
-- Chili Oil (1–2 Teaspoon)(Lao Gan Ma)
+- Chili Oil (1–2 Teaspoons)(Lao Gan Ma)
 - Rice Vinegar (1 Tablespoon)
 - Sugar (¼ Teaspoon)
 

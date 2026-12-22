@@ -39,7 +39,7 @@ format: current
 
 ### Ingredients
 
-- [produce] Green Onions (2)(2-inch Pieces)
+- [produce] Green Onions (2)(2-Inch Pieces)
 - Sesame Oil (Light Coat)(For The Pan)
 
 ### Sides & Garnishes

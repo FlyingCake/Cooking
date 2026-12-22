@@ -25,7 +25,7 @@ status: inactive
 - [produce] Carrots (2)
 - [produce] Potatoes (2)
 - [produce] Parsley (Garnish)
-- Oil (2 Tablespoon)
+- Oil (2 Tablespoons)
 - Hungarian Sweet Paprika (2 Tablespoons)
 - Caraway Seeds (1 Teaspoon)
 - Tomato Paste (1 Tablespoon)

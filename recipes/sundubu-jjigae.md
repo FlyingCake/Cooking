@@ -29,7 +29,7 @@ format: legacy
 - [produce] Garlic (2–3)
 - [produce] Enoki Mushrooms
 - [produce] Zucchini
-- Myeolchi Yuksu (2–3 Cup)
+- Myeolchi Yuksu (2–3 Cups)
 - Gochugaru (1–2 Tablespoons)
 - Gochujang (1 Tablespoon)
 - Sesame Oil (1 Teaspoon)

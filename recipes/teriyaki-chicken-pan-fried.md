@@ -22,7 +22,7 @@ format: legacy
 - [protein] Chicken (Thighs)(600 g)
 - [carb] Rice (Short Grain)
 - [produce] Green Onions (1–2)(Thick Slices)(Pan-Fried)
-- Olive Oil (1–2 Tablespoon)(To Cover The Pan)
+- Olive Oil (1–2 Tablespoons)(To Cover The Pan)
 - Cornstarch (To Lightly Coat The Chicken)
 - Salt
 - Pepper
@@ -32,7 +32,7 @@ format: legacy
 - Soy Sauce (3 Tablespoons)(Japanese)
 - Mirin (3 Tablespoons)
 - Sake (3 Tablespoons)
-- Brown Sugar (1½ Tablespoon)
+- Brown Sugar (1½ Tablespoons)
 
 ## Instructions
 

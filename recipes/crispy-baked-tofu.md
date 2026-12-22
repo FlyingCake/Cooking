@@ -27,6 +27,6 @@ format: legacy
 - Rice Vinegar (¼ Cup)
 - Soy Sauce (⅓ Cup)
 - Honey (3 Tablespoons)
-- Ginger (1 ½ Teaspoons)
-- Red Pepper Flakes (¼ Teaspoons)
+- Ginger (1½ Teaspoons)
+- Red Pepper Flakes (¼ Teaspoon)
 - Coconut Milk (2–4 Tablespoons)(Water Alternatively)

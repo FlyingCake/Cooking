@@ -18,7 +18,7 @@ format: legacy
 
 - [carb] Bread Flour / All-Purpose Flour (400–450 g)
 - [carb] Fine Semolina Flour (100–150 g)
-- Water (1½ Cup)(As Needed)
+- Water (1½ Cups)(As Needed)
 - Salt (2 Teaspoons)
 - Sugar (1 Teaspoon)
 - Instant Yeast (2 Teaspoons)
@@ -29,7 +29,7 @@ format: legacy
 1. Mix the bread flour (or all-purpose flour), fine semolina flour (100–150 g), salt (2 teaspoons), sugar (1 teaspoon), and instant yeast (2 teaspoons) in a large bowl.
 2. Gradually add the warm water while mixing until a soft dough forms.
 3. Add the olive oil (1 tablespoon) and knead for 8–12 minutes until the dough becomes smooth, elastic, and slightly tacky but not sticky.
-4. Cover the dough and let it rise for 1 to 1½ hours until doubled in size.
+4. Cover the dough and let it rise for 1–1½ hours until doubled in size.
 5. Divide the dough into 2–4 equal portions depending on desired loaf size.
 6. Shape each portion into a round, slightly flattened disc about 2–3 cm thick.
 7. Place on a floured or semolina-dusted tray, cover, and let rise again for 30–45 minutes.

@@ -33,7 +33,7 @@ format: legacy
 - Soy Sauce (1 Tablespoon)
 - Garlic Powder (⅛ Teaspoon)
 - Onion Powder (⅛ Teaspoon)
-- Sugar (1½ Teaspoon)
+- Sugar (1½ Teaspoons)
 - Oyster Sauce (Alternative?)
 
 ### Sauce 02

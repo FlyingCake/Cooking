@@ -27,7 +27,7 @@ format: legacy
 - Flour (⅓ Cup)
 - Cheddar Cheese (1 Cup)(Shredded)
 - Sour Cream (½ Cup)
-- Cream Of Mushroom (1 Can) / Milk (2 Cups) With Sliced Mushrooms (1 Can)(4½ Ounces)
+- Cream Of Mushroom (1 Can) / Milk (2 Cups) With Sliced Mushrooms (1 Can)(4½ oz)
 - Milk (Splash)(Optional)
 - Dijon Mustard (1–2 Teaspoons)(Optional)
 

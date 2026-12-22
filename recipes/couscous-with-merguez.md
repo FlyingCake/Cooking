@@ -1,5 +1,5 @@
 ---
-title: Couscous with Merguez
+title: Couscous With Merguez
 native: كسكس بالمرقاز
 description: A Spiced Semolina Couscous Served With Lamb or Beef Merguez Sausages
 servings: 4-6

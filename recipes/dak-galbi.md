@@ -1,5 +1,5 @@
 ---
-title: Dak-galbi (Spicy Stir-Fried Chicken)
+title: Dak-Galbi (Spicy Stir-Fried Chicken)
 native: 닭갈비
 description: Spicy Korean Stir-Fried Chicken With Cabbage, Sweet Potato And Rice Cakes
 servings: 4-6

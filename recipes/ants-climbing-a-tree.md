@@ -1,5 +1,5 @@
 ---
-title: Ants Climbing a Tree
+title: Ants Climbing A Tree
 native: 蚂蚁上树
 description: Spicy Sichuan Glass Noodles with Ground Pork
 servings: 4-6

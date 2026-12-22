@@ -1,5 +1,5 @@
 ---
-title: Chicken à la King
+title: Chicken À La King
 description: Chicken In A Creamy Sauce With Mushrooms And Peppers
 servings: 2-4
 region: North American

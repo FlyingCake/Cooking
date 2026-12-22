@@ -1,5 +1,5 @@
 ---
-title: Soft-boiled Egg
+title: Soft-Boiled Egg
 description: Tender Whites With Creamy, Jammy Yolks
 servings: 4-6
 region: North American

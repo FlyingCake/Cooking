@@ -8,6 +8,8 @@ region: Caribbean
 country: Puerto Rico
 methods:
 - Oven Roasted
+tags:
+- Roast
 type: Dish
 meat: Pork
 cut: Pork Picnic Shoulder (Bone-in)

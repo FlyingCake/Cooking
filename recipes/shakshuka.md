@@ -7,6 +7,8 @@ region: North African
 country: Tunisia
 methods:
 - Stovetop
+tags:
+- Egg Dish
 type: Dish
 meat: Egg
 complete: false

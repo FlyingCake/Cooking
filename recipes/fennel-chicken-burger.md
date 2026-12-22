@@ -7,6 +7,8 @@ country: United States
 methods:
 - Stovetop
 - Grill
+tags:
+- Handheld
 type: Dish
 meat: Chicken
 cut: Thigh

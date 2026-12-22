@@ -8,6 +8,8 @@ country: China
 style: Cantonese
 methods:
 - Stovetop
+tags:
+- Fried
 type: Dish
 meat: Pork
 cut: Shoulder

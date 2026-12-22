@@ -9,6 +9,8 @@ influences: [France]
 methods:
 - Stovetop
 - Oven
+tags:
+- Bake
 type: Dish
 meat: Chicken
 cut: Whole Cooked Chicken /Thigh / Breast

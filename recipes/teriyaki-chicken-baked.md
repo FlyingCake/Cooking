@@ -9,6 +9,8 @@ country: Japan
 methods:
 - Stovetop
 - Oven
+tags:
+- Skillet
 type: Dish
 meat: Chicken
 cut: Thigh

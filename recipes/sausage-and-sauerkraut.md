@@ -6,6 +6,8 @@ region: European
 country: Germany
 methods:
 - Stovetop
+tags:
+- Skillet
 type: Dish
 meat: Sausage
 complete: true

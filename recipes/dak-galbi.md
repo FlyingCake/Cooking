@@ -8,6 +8,8 @@ country: South Korea
 style: Chuncheon
 methods:
 - Stovetop
+tags:
+- Stir-Fry
 type: Dish
 meat: Chicken
 cut: Thigh

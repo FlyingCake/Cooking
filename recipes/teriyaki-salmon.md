@@ -7,6 +7,8 @@ region: East Asian
 country: Japan
 methods:
 - Oven
+tags:
+- Skillet
 type: Dish
 meat: Salmon
 cut: Salmon

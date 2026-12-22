@@ -7,6 +7,8 @@ country: United States
 methods:
 - Stovetop
 - Oven
+tags:
+- Bake
 type: Dish
 meat: Pork
 cut: Ham

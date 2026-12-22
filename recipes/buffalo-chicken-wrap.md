@@ -6,6 +6,8 @@ region: North American
 country: United States
 methods:
 - Stovetop
+tags:
+- Handheld
 type: Dish
 meat: Chicken
 cut: Any

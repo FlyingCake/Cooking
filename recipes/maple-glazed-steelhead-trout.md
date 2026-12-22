@@ -6,6 +6,8 @@ region: North American
 country: Canada
 methods:
 - Stovetop
+tags:
+- Skillet
 type: Dish
 meat: Trout
 complete: false

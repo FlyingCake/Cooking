@@ -9,6 +9,8 @@ influences: [Turkey]
 methods:
 - Stovetop
 - Oven
+tags:
+- BBQ & Grill
 type: Dish
 meat: Chicken
 cut: Thigh / Breast

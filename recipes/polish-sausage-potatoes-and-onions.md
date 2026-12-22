@@ -6,6 +6,8 @@ region: European
 country: Poland
 methods:
 - Stovetop
+tags:
+- Skillet
 type: Dish
 meat: Pork
 cut: Sausage

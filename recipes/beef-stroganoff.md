@@ -7,6 +7,8 @@ region: European
 country: Russia
 methods:
 - Pressure Cooker
+tags:
+- Stew
 type: Dish
 meat: Beef
 cut: Cubes

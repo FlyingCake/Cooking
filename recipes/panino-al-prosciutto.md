@@ -7,6 +7,8 @@ region: European
 country: Italy
 methods:
 - No-Cook
+tags:
+- Handheld
 type: Dish
 meat: Pork
 cut: Prosciutto

@@ -7,6 +7,8 @@ country: United States
 influences: [Italy]
 methods:
 - Stovetop
+tags:
+- Skillet
 type: Dish
 meat: Salmon
 complete: false

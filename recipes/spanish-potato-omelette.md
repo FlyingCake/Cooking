@@ -7,6 +7,8 @@ country: Spain
 servings: 4–6
 methods:
 - Stovetop
+tags:
+- Egg Dish
 type: Dish
 meat: Egg
 complete: false

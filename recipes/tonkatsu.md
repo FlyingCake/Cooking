@@ -7,6 +7,8 @@ region: East Asian
 country: Japan
 methods:
 - Stovetop
+tags:
+- Fried
 type: Dish
 meat: Pork
 cut: Loin

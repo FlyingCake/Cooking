@@ -8,6 +8,8 @@ region: East Asian
 country: Japan
 methods:
 - Stovetop
+tags:
+- Skillet
 type: Dish
 meat: Chicken
 cut: Thigh

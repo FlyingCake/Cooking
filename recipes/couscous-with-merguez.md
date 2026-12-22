@@ -7,6 +7,8 @@ region: North African
 country: Morocco
 methods:
 - Stovetop
+tags:
+- Stew
 type: Dish
 meat: Lamb
 alternative: Chicken

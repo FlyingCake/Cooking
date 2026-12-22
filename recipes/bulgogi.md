@@ -8,6 +8,8 @@ country: South Korea
 methods:
 - Stovetop
 - Grill
+tags:
+- BBQ & Grill
 type: Dish
 meat: Beef
 cut: Any

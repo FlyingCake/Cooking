@@ -32,7 +32,7 @@ format: legacy
 - [produce] Thyme (3 Sprigs)
 - [produce] Button Mushrooms (250 g)
 - [produce] Parsley (Garnish)
-- Burgundy Wine (750 ml)(1 Bottle)
+- Burgundy Wine (Red)(Pinot Noire)(750 ml)(1 Bottle)
 - Beef Stock (2 Cups)
 - Tomato Paste (1 Tablespoon)
 - All-Purpose Flour (2 Tablespoons)

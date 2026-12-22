@@ -118,10 +118,10 @@ window.renderAnalytics = function () {
      <div class="a-legend">${Object.keys(mix).map(k => `<span><i class="s-${k}"></i>${esc(MIXN[k])}${mix[k] / mixTotal > .07 ? '' : ` ${pct(mix[k], mixTotal)}`}</span>`).join('')}</div>`
     + table(['Group', 'Lines', 'Share'], Object.keys(mix).map(k => [MIXN[k], mix[k], pct(mix[k], mixTotal)])));
 
-  // ---- servings
+  // ---- servings (SHOW_SERVINGS in app.js)
   const serv = {}; R.forEach(r => { if (r.servings) serv[r.servings] = (serv[r.servings] || 0) + 1; });
   const servE = Object.entries(serv).sort((a, b) => parseFloat(a[0]) - parseFloat(b[0]) || a[0].localeCompare(b[0]));
-  h += card('Servings', `${R.filter(r => !r.servings).length} recipes give a yield instead (sauces, spice blends).`, columns(servE));
+  if (RC.SHOW_SERVINGS) h += card('Servings', `${R.filter(r => !r.servings).length} recipes give a yield instead (sauces, spice blends).`, columns(servE));
 
   // ---- influences
   const infl = countBy(R, r => r.influences || []);

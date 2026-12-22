@@ -201,6 +201,7 @@ function renderList() {
 // Header thumbnails on recipe pages are turned off for now; set to true to bring them back (files and photo fields are kept)
 const SHOW_HEADER_PHOTO = false;
 const SHOW_SHOPPING_LIST = false;  // "Copy shopping list" button on recipe pages (turned off for now)
+const SHOW_SERVINGS = false;  // show servings to visitors: recipe page tag, Analytics card, list export (turned off for now; the recipe files and the editor keep them). Yields such as "About 1 Cup" always show
 function rlinks(i) {
   const ls = (i.links || (i.link ? [i.link] : [])).filter(l => bySlug[l]);
   if (ls.length === 1) return ` <a class="rlink" href="#${esc(ls[0])}" title="Open the ${esc(bySlug[ls[0]].title)} recipe">Recipe →</a>`;
@@ -247,8 +248,9 @@ const GLOSSARY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 
 const glossaryLinks = t => entriesFor([t]).map(e =>
   ` <a class="gloss" href="#glossary/${esc(e.id)}" aria-label="${esc(e.title)}: open the glossary entry">${GLOSSARY_ICON}</a>`).join('');
 function renderRecipe(r) {
-  // tag row: country (with its flag) first, then servings, then cooking methods
-  const tags = [r.country, r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean)
+  // tag row: country (with its flag) first, then servings or yield, then cooking methods
+  const amount = r.servings ? `${r.servings} Servings` : r.yield;
+  const tags = [r.country, SHOW_SERVINGS || !/serving/i.test(amount) ? amount : '', ...(r.methods || [])].filter(Boolean)
     .map(t => `<span>${t === r.country ? flag(t) : ''}${esc(t)}</span>`);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
     r.influences && r.influences.length && `Influences: ${r.influences.join(', ')}`,
@@ -477,10 +479,10 @@ addEventListener('resize', hideGloss);
 addEventListener('hashchange', hideGloss);
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('th[data-sort]')) e.target.click(); });
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
-  Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: ptext(r), Servings: r.servings || '' }))));
+  Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: ptext(r), ...(SHOW_SERVINGS && { Servings: r.servings || '' }) }))));
 
 // shared with analytics.js
-window.RC = { get recipes() { return recipes; }, get allRecipes() { return allRecipes; }, get regionOfCountry() { return regionOfCountry; },
+window.RC = { SHOW_SERVINGS, get recipes() { return recipes; }, get allRecipes() { return allRecipes; }, get regionOfCountry() { return regionOfCountry; },
   bySlug, esc, flag, picon, $, isAdmin, renderList: () => renderList(), route: () => route(), haystack: r => haystack(r) };
 fetch('regions.json', { cache: 'no-cache' }).then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
 fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { for (const k in p) p[k].html = keepBrackets(p[k].html); pages = p; route(); }).catch(() => {});

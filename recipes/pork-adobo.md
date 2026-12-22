@@ -47,7 +47,7 @@ format: legacy
 4. Add the pork and 1–2 cups of water.
 5. Cover and cook for 1–1.5 hours with the lid on.
 6. Remove the cover and cook for 30 minutes.
-7. It’s ready when the sauce thickens.
+7. It’s ready when the sauce thickens (adjust with water).
 
 ## Notes
 

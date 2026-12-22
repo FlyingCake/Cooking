@@ -31,7 +31,7 @@ format: legacy
 - Shaoxing Wine (1 Tablespoon)
 - Chicken Stock / Water (1 Cup)
 - Sugar (1 Teaspoon)
-- Sichuan Peppercorns (1/2 Teaspoon)(Optional)
+- Sichuan Peppercorns (½ Teaspoon)(Optional)
 - Chili Oil (1 Tablespoon)(Optional)
 - Oil (2 Tablespoons)
 

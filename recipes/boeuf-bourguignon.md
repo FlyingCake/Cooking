@@ -17,6 +17,7 @@ meat: Beef
 cut: Beef Cubes
 complete: false
 photo: boeuf-bourguignon-dish.jpg
+header: boeuf-bourguignon-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -58,3 +59,7 @@ format: legacy
 - I used 4 cups of beef broth as I only had 1 cup of wine.
 
 ## Sources
+
+## Picture
+
+![](images/boeuf-bourguignon-1.jpg)

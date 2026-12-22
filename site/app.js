@@ -161,6 +161,11 @@ function renderChips() {
   }
   $('f-terms').innerHTML = state.terms.map(t => `<button class="chip term" data-term="${esc(t)}" aria-label="Remove ${esc(t)}">${esc(t)}<span class="x" aria-hidden="true">×</span></button>`).join('');
   $('f-terms').closest('.frow').hidden = !state.terms.length;
+  // a separator line shows only when a visible row sits between it and the line before, so a hidden row takes its line along
+  let open = false;
+  for (const el of document.querySelector('.filters').children) {
+    if (el.tagName === 'HR') { el.hidden = !open; open = false; } else if (!el.hidden) open = true;
+  }
   $('f-complete').setAttribute('aria-pressed', state.complete);
   // Clear Filters turns red while there is something to clear
   $('f-clear').classList.toggle('on', !!(state.q || state.terms.length || state.complete || Object.values(state.sel).some(s => s.length)));

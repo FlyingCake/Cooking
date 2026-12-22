@@ -13,6 +13,7 @@ type: Dish
 meat: Pork
 complete: false
 photo: pork-adobo-dish.jpg
+header: pork-adobo-1.jpg 40% 54%
 format: legacy
 ---
 
@@ -55,3 +56,7 @@ format: legacy
 ## Sources
 
 - [My Pork Adobo that Uncle Roger reviewed](https://www.youtube.com/watch?v=MvNh2Yg0Shg)
+
+## Picture
+
+![](images/pork-adobo-1.jpg)

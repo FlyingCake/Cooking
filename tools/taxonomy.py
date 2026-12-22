@@ -22,6 +22,6 @@ REGIONS = {
     'Oceanian': ['Australia', 'New Zealand'],
 }
 # Dish tags (site Tags filter). A new tag also needs an icon in site/icons/ and its name in PROTEIN_ICONS (site/app.js).
-DISH_TAGS = ['Bake', 'BBQ & Grill', 'Braise', 'Curry', 'Egg Dish', 'Fried', 'Handheld', 'Noodles', 'Pasta', 'Pie', 'Rice Dish',
+DISH_TAGS = ['Bake', 'Braise', 'Curry', 'Egg Dish', 'Fried', 'Grill', 'Handheld', 'Noodles', 'Pasta', 'Pie', 'Rice Dish',
              'Roast', 'Skillet', 'Stew', 'Stir-Fry', 'Tagine']
 COUNTRY_REGION = {c: r for r, cs in REGIONS.items() for c in cs}

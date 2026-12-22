@@ -9,7 +9,7 @@ methods:
 - Stovetop
 - Oven
 tags:
-- BBQ & Grill
+- Grill
 type: Dish
 meat: Beef
 cut: Ground Beef

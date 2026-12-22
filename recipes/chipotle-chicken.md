@@ -8,7 +8,7 @@ influences: [Mexico]
 methods:
 - Oven
 tags:
-- BBQ & Grill
+- Grill
 type: Dish
 meat: Chicken
 cut: Any

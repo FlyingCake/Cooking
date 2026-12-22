@@ -15,6 +15,7 @@ alternative: Shrimp
 cut: Any
 complete: false
 photo: pad-thai-dish.jpg
+header: pad-thai-1.jpg 50% 45%
 format: legacy
 ---
 

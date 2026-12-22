@@ -182,6 +182,11 @@ function rlinks(i) {
   if (ls.length === 1) return ` <a class="rlink" href="#${esc(ls[0])}" title="Open the ${esc(bySlug[ls[0]].title)} recipe">Recipe →</a>`;
   return ls.map(l => ` <a class="rlink" href="#${esc(l)}" title="Open the ${esc(bySlug[l].title)} recipe">${esc(bySlug[l].title.replace(/\s*\(.*\)$/, ''))} →</a>`).join('');
 }
+// blurred photo behind the header, from `header: <file> <x>% <y>%` (which part of the photo to keep in view); decoration only
+function headerPhoto(r) {
+  const [, file, pos] = String(r.header || '').match(/^([\w.-]+)(?:\s+(\d+% \d+%))?$/) || [];
+  return file ? `<div class="rbg" aria-hidden="true"><img src="images/${esc(file)}" alt="" style="object-position:${pos || '50% 50%'}"></div>` : '';
+}
 function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
@@ -208,7 +213,7 @@ function renderRecipe(r) {
   const ing = r.sections.filter(s => s.name === 'Ingredients');
   // skip sections with nothing in them (empty Notes, Sources, Picture...)
   const rest = r.sections.filter(s => s.name !== 'Ingredients' && s.groups.some(g => g.items.length));
-  $('recipe').innerHTML = `<a class="back" href="#">← All recipes</a>
+  $('recipe').innerHTML = `<div class="rtop">${headerPhoto(r)}<a class="back" href="#">← All recipes</a>
     <header class="rhead${r.photo && SHOW_HEADER_PHOTO ? ' has-photo' : ''}">
       ${r.photo && SHOW_HEADER_PHOTO ? `<img class="rphoto" src="images/${esc(r.photo)}" alt="${esc(r.title)}">` : ''}
       <h1>${esc(r.title)}${nativeShown(r) ? ` <span class="native">(${esc(nativeShown(r))})</span>` : ''}</h1>
@@ -223,7 +228,7 @@ function renderRecipe(r) {
       <p class="facts">${facts.map(esc).join(' · ')}</p>
       ${r.used_in?.length ? `<p class="usedin"><span>Used in ${r.used_in.length} recipe${r.used_in.length > 1 ? 's' : ''}</span>${r.used_in.map(s => bySlug[s]).filter(Boolean)
         .sort((a, b) => a.title.localeCompare(b.title)).map(x => `<a href="#${esc(x.slug)}">${esc(fullTitle(x))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}</p>` : ''}
-    </header>
+    </header></div>
     <div class="cols"><div>${ing.map(sec).join('')}</div><div>${rest.map(sec).join('')}</div></div>`;
   document.title = fullTitle(r) + ' · Recipe Collection';
   scrollTo(0, 0); window.RCAdmin?.afterRecipe(r);

@@ -17,6 +17,7 @@ meat: Chicken
 cut: Any
 complete: true
 photo: thai-chicken-rice-dish.jpg
+header: thai-chicken-rice-3.jpg 60% 50%
 format: legacy
 ---
 

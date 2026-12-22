@@ -15,6 +15,7 @@ meat: Beef
 cut: Any
 complete: false
 photo: bibimbap-dish.jpg
+header: bibimbap-1.jpg 50% 52%
 format: current
 ---
 

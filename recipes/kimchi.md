@@ -10,6 +10,7 @@ methods:
 type: Side
 complete: true
 photo: kimchi-dish.jpg
+header: kimchi-1.jpg 50% 45%
 format: legacy
 ---
 

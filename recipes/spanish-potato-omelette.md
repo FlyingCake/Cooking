@@ -8,7 +8,7 @@ servings: 4–6
 methods:
 - Stovetop
 tags:
-- Egg Dish
+- Skillet
 type: Dish
 meat: Egg
 complete: false

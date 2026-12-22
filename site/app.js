@@ -118,7 +118,7 @@ const FLAGS = {
   'Australia': canton('#012169', '#012169'), 'New Zealand': '#012169',
 };
 const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb', 'Salmon', 'Trout', 'Tuna', 'Duck', 'Goat', 'Veal', 'Lentils', 'Curry', 'Noodles', 'Tagine', 'Pasta', 'Rice Dish', 'Stew', 'Braise', 'Stir-Fry', 'Pie',
-  'Skillet', 'Grill', 'Egg Dish', 'Fried', 'Bake', 'Roast', 'Handheld'];
+  'Skillet', 'Grill', 'Fried', 'Bake', 'Roast', 'Handheld'];
 // " / " on an ingredient line means OR: one group per line, options joined with " / ", lines with ", "
 const pgroups = r => r.protein_groups || (r.proteins || []).map(p => [p]);
 const ptext = r => pgroups(r).map(g => g.join(' / ')).join(', ');

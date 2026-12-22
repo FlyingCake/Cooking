@@ -32,7 +32,7 @@ variant: Mom's Classic            # optional: when the same dish has several ver
 ```
 
 Dish tags (`tags`): one of these for a main dish, two only when both really fit (Boeuf Bourguignon: Stew, Braise). Sides, salads and sauces need none.
-Bake, Braise, Curry, Egg Dish, Fried, Grill (grilled and barbecued dishes, whatever is in `methods`), Handheld (burgers, sandwiches, tacos, wraps, pizza), Noodles, Pasta, Pie, Rice Dish, Roast (roasts and pulled meat),
+Bake, Braise, Curry, Fried, Grill (grilled and barbecued dishes, whatever is in `methods`), Handheld (burgers, sandwiches, tacos, wraps, pizza), Noodles, Pasta, Pie, Rice Dish, Roast (roasts and pulled meat),
 Skillet, Stew, Stir-Fry, Tagine. The list is `DISH_TAGS` in `tools/taxonomy.py`; a new tag also needs an icon in `site/icons/`.
 
 Classification rule: `region` > `country` > `style`. Every recipe gets a real country, never "Multiethnic" or "N/A".

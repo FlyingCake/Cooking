@@ -213,6 +213,20 @@ Ingredients and products, what they are and where they come from.
 
 ## Herbs & Leaves
 
+### Makrut Lime Leaves (ใบมะกรูด)
+
+![](recipes/images/product-makrut-lime-leaves.jpg)
+
+- Also called: Makrut Lime Leaf, Kaffir Lime Leaves, Thai Lime Leaves, Bai Makrut, Daun Jeruk Purut
+- What it is: Glossy, fragrant leaves of the makrut lime tree, which grow in pairs joined end to end
+- Origin: Southeast Asia
+- Texture: Thick and leathery; whole or torn leaves are left on the side of the plate, very finely sliced ones can be eaten
+- Flavour: Strong citrus perfume, floral and slightly bitter
+- How to use: Tear and simmer in curries, soups and broths, or remove the centre rib and slice very finely for garnishes and salads
+- Substitute: Lime zest, which is less floral; regular lime leaves are not the same
+- Storage: Freezes very well for months, used straight from the freezer; dried leaves are much weaker
+- Pictured: Fresh makrut lime leaves
+
 ### Pandan Leaves (ใบเตย)
 
 ![](recipes/images/product-pandan-leaves.jpg)

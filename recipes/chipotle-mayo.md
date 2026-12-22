@@ -10,6 +10,7 @@ methods:
 type: Condiment
 complete: false
 photo: chipotle-mayo-dish.jpg
+header: chipotle-mayo-1.jpg 50% 42%
 format: legacy
 ---
 
@@ -29,3 +30,7 @@ format: legacy
 2. Chill for 10–15 minutes before serving.
 
 ## Sources
+
+## Picture
+
+![](images/chipotle-mayo-1.jpg)

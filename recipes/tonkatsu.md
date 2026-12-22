@@ -2,7 +2,7 @@
 title: Tonkatsu (Breaded Pork Cutlet)
 native: とんかつ
 description: Japanese Deep-Fried Breaded Pork Cutlet
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: Japan
 methods:
@@ -29,17 +29,17 @@ format: legacy
 ### Sauce 01
 
 - Ketchup (4 Tablespoons)
-- Worcestershire Sauce (2 1/2 Tablespoons)
+- Worcestershire Sauce (2½ Tablespoons)
 - Soy Sauce (1 Tablespoon)
 - Garlic Powder (⅛ Teaspoon)
 - Onion Powder (⅛ Teaspoon)
-- Sugar (1 1/2 Teaspoon)
+- Sugar (1½ Teaspoon)
 - Oyster Sauce (Alternative?)
 
 ### Sauce 02
 
 - Ketchup (5 Tablespoons)
-- Worcestershire Sauce (4 1/2 Tablespoons)
+- Worcestershire Sauce (4½ Tablespoons)
 - Sugar (2 Tablespoons)
 - Oyster Sauce (2 Tablespoons)
 

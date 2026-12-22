@@ -4,7 +4,7 @@ native: 오이무침
 also_known_as:
 - Cucumber Salad
 description: Spicy Korean Cucumber Salad
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: South Korea
 methods:

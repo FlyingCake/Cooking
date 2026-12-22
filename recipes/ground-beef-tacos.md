@@ -1,7 +1,7 @@
 ---
 title: Ground Beef Tacos
 description: Seasoned Ground Beef In Crispy Or Soft Tortillas With Toppings
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 style: Tex-Mex
@@ -44,9 +44,9 @@ format: legacy
 ### Taco Beef
 
 - [protein] Ground Beef
-- [produce] Onions (1-2)
-- [produce] Garlic (2-5)
-- Tomato Paste (1-4 Tablespoons)(Optional)
+- [produce] Onions (1–2)
+- [produce] Garlic (2–5)
+- Tomato Paste (1–4 Tablespoons)(Optional)
 - Water / Beef Broth (¼ Cup)(Optional)
 
 ## Instructions

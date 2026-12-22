@@ -19,10 +19,10 @@ format: legacy
 - [produce] Tomatillos (7)
 - [produce] Onion (½)
 - [produce] Jalapeño / Serrano (1)
-- [produce] Garlic (2-3)
+- [produce] Garlic (2–3)
 - [produce] Cilantro
 - [produce] Lime Juice (Splash)
-- [produce] Salt (1-2 Teaspoon)
+- [produce] Salt (1–2 Teaspoon)
 - Chile Arbol (5)
 - Water (If Needed)
 

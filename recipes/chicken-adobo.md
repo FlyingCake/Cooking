@@ -4,7 +4,7 @@ native: Adobong Manok
 description: Filipino Braised Chicken In Soy Sauce, Vinegar And Garlic
 region: Southeast Asian
 country: Philippines
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 tags:

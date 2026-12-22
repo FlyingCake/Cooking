@@ -1,7 +1,7 @@
 ---
 title: Taco Bowl
 description: Seasoned Ground Beef With Rice, Beans And Fresh Toppings
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 style: Tex-Mex

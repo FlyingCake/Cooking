@@ -4,7 +4,7 @@ native: Peposo alla Fornacina
 also_known_as:
 - Peposo
 description: Tuscan Black Pepper and Red Wine Braised Beef
-servings: 6-8
+servings: 6–8
 region: European
 country: Italy
 style: Tuscan
@@ -24,13 +24,13 @@ format: legacy
 ## Ingredients
 
 - [protein] Beef Chuck / Boneless Bottom Blade Roast (1.5 kg)(3 lb)(Big Cubes)
-- [produce] Garlic (3-4)
+- [produce] Garlic (3–4)
 - [produce] Rosemary (1 Sprig)
 - Red Wine (Chianti)(3 Cups)(750 ml)(1 Bottle)
-- Black Peppercorns (2-3 Tablespoons)(Coarsely Crushed)(Use Less)
+- Black Peppercorns (2–3 Tablespoons)(Coarsely Crushed)(Use Less)
 - Black Pepper (2 Teaspoons)(Use Less)
 - Salt (1 Tablespoon)(Use Less)
-- Bay Leaves (1-2)
+- Bay Leaves (1–2)
 - Olive Oil (2 Tablespoons)
 - Canned Whole Tomatoes (Crushed)(400 g)(Optional)
 

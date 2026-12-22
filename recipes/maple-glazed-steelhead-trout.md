@@ -1,7 +1,7 @@
 ---
 title: Maple-Glazed Steelhead Trout
 description: Canadian-style Sweet And Savory Glazed Trout With Crispy Edges
-servings: 4-6
+servings: 4–6
 region: North American
 country: Canada
 methods:
@@ -21,7 +21,7 @@ format: legacy
 
 ### Sauce
 
-- [produce] Garlic (1-3)(Minced)
+- [produce] Garlic (1–3)(Minced)
 - Pure Maple Syrup (3 Tablespoons)
 - Soy Sauce (2 Tablespoons)
 - Dijon Mustard (1 Tablespoon)

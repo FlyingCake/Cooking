@@ -1,7 +1,7 @@
 ---
 title: Chicken Burrito Bowl
 description: Pressure Cooker Chicken And Rice With Black Beans, Corn And Fresh Toppings
-servings: 2-4
+servings: 2–4
 region: North American
 country: United States
 influences: [Mexico]
@@ -27,7 +27,7 @@ format: legacy
 - [produce] Avocados
 - [produce] Cilantro
 - Chicken Broth (1 Cup)
-- Frozen Corn Kernels (1 1/2 Cup)
+- Frozen Corn Kernels (1½ Cup)
 - Salsa (1 Cup)
 - Black Beans
 - Chili Powder (1 Tablespoon)

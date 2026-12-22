@@ -1,7 +1,7 @@
 ---
 title: Jollof Rice
 description: Classic West African Tomato Rice With Warm Spices
-servings: 8-10
+servings: 8–10
 region: Sub-Saharan African
 country: Nigeria
 methods:
@@ -43,7 +43,7 @@ format: legacy
 - [produce] Red Onion (Half)
 - [produce] Red Scotch Bonnet (2)
 - [produce] Ginger (2 inch square)
-- [produce] Thyme (Sprig)(1-2)
+- [produce] Thyme (Sprig)(1–2)
 - [produce] Garlic / Garlic Bulb
 - Oil (1 ¾ Teaspoons)
 

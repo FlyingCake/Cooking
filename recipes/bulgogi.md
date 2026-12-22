@@ -2,7 +2,7 @@
 title: Bulgogi (Korean BBQ Beef)
 native: 불고기
 description: Korean BBQ Beef (Marinated And Grilled)
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: South Korea
 methods:
@@ -23,10 +23,10 @@ format: legacy
 
 - [protein] Beef (2 lb / 900 g)(Thinly Sliced)
 - [produce] Garlic (5)
-- [produce] Onions (1-2)(Sliced)
+- [produce] Onions (1–2)(Sliced)
 - [produce] Asian Pear (½–1)
 - Soy Sauce (6 Tablespoons)
-- Sugar (3-4 Tablespoons)
+- Sugar (3–4 Tablespoons)
 - Sesame Oil (2 Tablespoons)
 - Honey (1 Tablespoon)
 - Mirin (Dash)
@@ -34,7 +34,7 @@ format: legacy
 
 ### Ingredients
 
-- [produce] Green Onions (3-7)
+- [produce] Green Onions (3–7)
 - Sesame Seeds (Garnish)
 
 ### Optional

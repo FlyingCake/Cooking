@@ -2,7 +2,7 @@
 title: Niku Soba (Beef Soba Noodles)
 native: 肉蕎麦
 description: Hot Soba Noodles With Sweet Soy-Simmered Beef
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: Japan
 methods:

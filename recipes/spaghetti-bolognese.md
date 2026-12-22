@@ -2,7 +2,7 @@
 title: Spaghetti Bolognese
 native: Spaghetti alla Bolognese
 description: Italian Pasta with Rich Tomato and Ground Meat Sauce
-servings: 10-12
+servings: 10–12
 region: European
 country: Italy
 style: Emilian
@@ -22,13 +22,13 @@ format: legacy
 
 - [protein] Ground Beef (2.2 KG / ½ Tray)
 - [carb] Pasta
-- [produce] Onions (1-3)
+- [produce] Onions (1–3)
 - [produce] Tomatoes (Fresh)
-- [produce] Garlic (3-7)
-- [produce] Celery (1-2)
-- [produce] Carrots (1-3)
+- [produce] Garlic (3–7)
+- [produce] Celery (1–2)
+- [produce] Carrots (1–3)
 - [produce] Basil
-- Tomato Paste (1-3)
+- Tomato Paste (1–3)
 - Crushed Tomatoes (1) / Tomato Sauce (1)
 - Italian Seasoning
 - Dried Oregano
@@ -39,8 +39,8 @@ format: legacy
 - Salt & Pepper
 - Sugar (Pinch)
 - Water
-- Milk (1-2 Cups)
-- Olive Oil (2-5 Tablespoons)
+- Milk (1–2 Cups)
+- Olive Oil (2–5 Tablespoons)
 - Parmesan Cheese (Garnish)(Grated)
 - Basil / Parsley (Garnish)
 

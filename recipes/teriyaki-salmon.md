@@ -2,7 +2,7 @@
 title: Teriyaki Salmon
 native: 照り焼きサーモン
 description: Japanese Glazed Salmon with Sweet Soy Sauce
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: Japan
 methods:
@@ -35,7 +35,7 @@ format: legacy
 
 ### Marinade #2 (To Be Tried)
 
-- [produce] Garlic (1-2 Clove)(Minced)
+- [produce] Garlic (1–2 Clove)(Minced)
 - Soy Sauce (¼ Cup)
 - Mirin (¼ Cup)
 - Sugar (1–2 Tablespoons)

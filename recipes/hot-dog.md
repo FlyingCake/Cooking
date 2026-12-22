@@ -1,7 +1,7 @@
 ---
 title: Hot Dog
 description: Classic Simple Hot Dog
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 methods:
@@ -44,7 +44,7 @@ format: legacy
 - Neutral Oil (0.5 Tablespoon)
 - Salt (1 Teaspoon)
 - Black Pepper
-- Water (2-3 Tablespoons)
+- Water (2–3 Tablespoons)
 
 ## Instructions
 

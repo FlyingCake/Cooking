@@ -4,7 +4,7 @@ native: 蛋餅
 also_known_as:
 - Taiwanese Egg Crepe
 description: Taiwanese Egg Crepe With Chewy Scallion Batter
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: Taiwan
 methods:
@@ -33,10 +33,10 @@ format: legacy
 
 ### Optional Fillings
 
-- [protein] Ham Or Bacon (1/2 Cup)(Cooked And Chopped)
-- Shredded Cheese (1/2 Cup)
-- Corn Kernels (1/3 Cup)(Cooked)
-- Sautéed Mushrooms (1/3 Cup)
+- [protein] Ham Or Bacon (½ Cup)(Cooked And Chopped)
+- Shredded Cheese (½ Cup)
+- Corn Kernels (⅓ Cup)(Cooked)
+- Sautéed Mushrooms (⅓ Cup)
 
 ### Sauce
 

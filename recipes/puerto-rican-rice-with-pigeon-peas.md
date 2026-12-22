@@ -2,7 +2,7 @@
 title: Puerto Rican Rice With Pigeon Peas
 native: Arroz Con Gandules
 description: Puerto Rican Rice Made With Pigeon Peas, Sofrito And Sazón
-servings: 4-6
+servings: 4–6
 region: Caribbean
 country: Puerto Rico
 methods:
@@ -24,7 +24,7 @@ format: legacy
 - [produce] Cilantro (Garnish)
 - Oil (1 Tablespoon)
 - Sofrito (¼ Cup)
-- Sazón Goya (1-2 Packet) / Homemade Sazón (1-2 Teaspoons)
+- Sazón Goya (1–2 Packet) / Homemade Sazón (1–2 Teaspoons)
 - Adobo Seasoning (1 Teaspoon)
 - Chicken Bouillon Cube (1) / Chicken Bouillon Powder (1 Teaspoon)
 - Tomato Sauce (½ Cup)

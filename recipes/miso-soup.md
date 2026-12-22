@@ -2,7 +2,7 @@
 title: Miso Soup
 native: 味噌汁
 description: Japanese Soup With Dashi, Miso, Tofu, Wakame And Green Onion
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: Japan
 methods:

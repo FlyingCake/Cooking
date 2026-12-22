@@ -5,7 +5,7 @@ description: Kashmiri Lamb Curry With Aromatic Whole Spices
 region: South Asian
 country: India
 style: Kashmiri
-servings: 6-8
+servings: 6–8
 methods:
 - Stovetop
 tags:
@@ -27,7 +27,7 @@ format: current
 - [produce] Garlic (4)(Minced)
 - [produce] Ginger (1 Tablespoon)(Grated)(Not Traditional)
 - Mustard Oil (⅓ Cup) / Vegetable Oil (⅓ Cup)
-- Lamb Stock (2-3 Cups) / Water (2-3 Cups)
+- Lamb Stock (2–3 Cups) / Water (2–3 Cups)
 - Tomato Paste (4 Tablespoons)(Not Traditional)
 
 ### Whole Spices
@@ -49,8 +49,8 @@ format: current
 
 ### Ground Spices
 
-- Kashmiri Chili Powder (2-3 Tablespoons)
-- Ground Coriander (1-2 Tablespoons)
+- Kashmiri Chili Powder (2–3 Tablespoons)
+- Ground Coriander (1–2 Tablespoons)
 - Ground Ginger (1 Teaspoon)
 - Turmeric (½ Teaspoon)
 - Salt (2 Teaspoons)(For The Lamb)

@@ -2,7 +2,7 @@
 title: Chicken Tagine With Onions And Dried Fruits
 native: طاجين الدجاج بالبصل والفواكه الجافة
 description: Moroccan Chicken Tagine with Onions, Prunes and Raisins
-servings: 4-6
+servings: 4–6
 region: North African
 country: Morocco
 methods:
@@ -24,8 +24,8 @@ status: inactive
 - [carb] Couscous
 - [carb] Bread
 - [produce] Red Onions (Generous Amount)
-- [produce] Tomatoes (3-4 Slices)
-- [produce] Garlic (3-4)
+- [produce] Tomatoes (3–4 Slices)
+- [produce] Garlic (3–4)
 - [produce] Cilantro
 - [produce] Parsley
 - [produce] Hot Pepper (Optional)

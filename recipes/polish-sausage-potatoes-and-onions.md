@@ -1,7 +1,7 @@
 ---
 title: Polish Sausage, Potatoes & Onions
 description: Pan-Fried Garlic Sausage with Crispy Potatoes, Caramelized Onions And Mustard
-servings: 2-4
+servings: 2–4
 region: European
 country: Poland
 methods:

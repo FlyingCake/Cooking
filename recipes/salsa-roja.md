@@ -15,11 +15,11 @@ format: legacy
 
 ## Ingredients
 
-- [produce] Roma Tomatoes (2-4)
+- [produce] Roma Tomatoes (2–4)
 - [produce] Garlic (2)
 - [produce] Cilantro
 - [produce] Lime Juice (Splash)
-- [produce] Salt (1-2 Teaspoon)
+- [produce] Salt (1–2 Teaspoon)
 - Chile Puya (2)
 - Chile Morita (1)
 - Chile Arbol (15)

@@ -2,7 +2,7 @@
 title: Char Siu (Chinese BBQ Pork)
 native: 叉烧
 description: Chinese BBQ Pork With a Sweet and Savory Marinade
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: China
 style: Cantonese

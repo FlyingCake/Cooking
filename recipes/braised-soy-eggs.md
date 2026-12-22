@@ -2,7 +2,7 @@
 title: Braised Soy Eggs
 native: 滷蛋
 description: Taiwanese Soy-Braised Eggs with Aromatic Spices
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: Taiwan
 methods:
@@ -17,7 +17,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Eggs (6-8)
+- [protein] Eggs (6–8)
 - [produce] Garlic (4 )
 - [produce] Ginger (4 Slices)
 - Soy Sauce (⅓ Cup)

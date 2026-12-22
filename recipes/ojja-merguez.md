@@ -2,7 +2,7 @@
 title: Ojja Merguez (Tomato And Egg Stew With Merguez)
 native: عجة مرقاز
 description: Spicy Tunisian Tomato And Egg Skillet With Merguez Sausage
-servings: 2-4
+servings: 2–4
 region: North African
 country: Tunisia
 methods:
@@ -62,9 +62,9 @@ format: legacy
 
 ## Notes
 
-- Add 1-2 tablespoons of your harissa spice mix to 2 tablespoons of olive oil and 1–2 teaspoons of lemon juice or vinegar.
+- Add 1–2 tablespoons of your harissa spice mix to 2 tablespoons of olive oil and 1–2 teaspoons of lemon juice or vinegar.
 - Green peppers are often used.
-- They often use 2-3 fresh tomatoes instead of crushed tomatoes.
+- They often use 2–3 fresh tomatoes instead of crushed tomatoes.
 - Maybe use less crushed tomatoes for less tomato taste.
 - Not using crushed tomatoes worked.
 - Harissa paste was a good addition.

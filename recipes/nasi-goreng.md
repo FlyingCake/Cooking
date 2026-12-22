@@ -2,7 +2,7 @@
 title: Nasi Goreng (Indonesian Fried Rice)
 native: Nasi Goreng
 description: Classic Indonesian Fried Rice
-servings: 2-4
+servings: 2–4
 region: Southeast Asian
 country: Indonesia
 methods:
@@ -22,13 +22,13 @@ format: legacy
 
 - [protein] Chicken (Thighs)(300 g-500 g)(Diced) / Shrimp (300 g)
 - [protein] Eggs (Fried)(1 Per Person)
-- [protein] Eggs (2-3)(Scrambled)(Optional)
+- [protein] Eggs (2–3)(Scrambled)(Optional)
 - [carb] Rice (Long Grain / Jasmine)(Day Old)
-- [produce] Shallots (2-3)(Finely Diced)
-- [produce] Garlic (4-6)
-- [produce] Green Onions (3-4)
+- [produce] Shallots (2–3)(Finely Diced)
+- [produce] Garlic (4–6)
+- [produce] Green Onions (3–4)
 - [produce] Galangal (Peeled)(Grated) / Ginger (TBD)
-- [produce] Bird's Eye Chilies (2-4)(Finely Sliced)(Optional)
+- [produce] Bird's Eye Chilies (2–4)(Finely Sliced)(Optional)
 - Shrimp Paste (Terasi/Kapi)(1 Teaspoon) / Shrimp Paste With Soya Bean Oil (1–2 Teaspoons)
 - Salt (To Taste)
 - Vegetable Oil (3 Tablespoons)(Canola)
@@ -37,7 +37,7 @@ format: legacy
 ### Sauce
 
 - Sweet Soy Sauce (Kecap Manis)(4 Tablespoons)
-- Light Soy Sauce (1-2 Tablespoon)
+- Light Soy Sauce (1–2 Tablespoon)
 - Oyster Sauce (1 Tablespoon)
 - White Pepper (1 Teaspoon)
 

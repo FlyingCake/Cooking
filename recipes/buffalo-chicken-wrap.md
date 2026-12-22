@@ -1,7 +1,7 @@
 ---
 title: Buffalo Chicken Wrap
 description: Spicy Buffalo Chicken With Lettuce And Creamy Dressing
-servings: 2-4
+servings: 2–4
 region: North American
 country: United States
 methods:
@@ -17,7 +17,7 @@ format: legacy
 
 ## Ingredients
 
-- [carb] Large Flour Tortillas (4-6)
+- [carb] Large Flour Tortillas (4–6)
 - [produce] Iceberg Lettuce (2 Cups)(Shredded)
 - [produce] Tomato (2)(Diced)
 - Ranch
@@ -31,7 +31,7 @@ format: legacy
 
 ### Buffalo Sauce
 
-- Buffalo Sauce (1/2 Cup)
+- Buffalo Sauce (½ Cup)
 - Butter (2 Tablespoons)
 
 ## Instructions

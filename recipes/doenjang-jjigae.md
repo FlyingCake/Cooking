@@ -2,7 +2,7 @@
 title: Doenjang Jjigae (Soybean Paste Stew)
 native: 된장찌개
 description: Korean Fermented Soybean Paste Stew With Vegetables And Tofu
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: South Korea
 methods:
@@ -24,7 +24,7 @@ format: legacy
 - [produce] Onion (½)
 - [produce] Green Onions (2)
 - [produce] Potato (1)
-- [produce] Garlic (2-3)
+- [produce] Garlic (2–3)
 - [produce] Chili Pepper (1)(Green Or Red)
 - Doenjang (3 Tablespoons)
 - Korean Dried Anchovy Broth (5 Cups)

@@ -1,7 +1,7 @@
 ---
 title: Moroccan Carrot Salad
 description: Tender Carrots With Cumin, Garlic And Lemon
-servings: 4-6
+servings: 4–6
 region: North African
 country: Morocco
 methods:
@@ -15,8 +15,8 @@ format: legacy
 ## Ingredients
 
 - [produce] Carrots (700 g)(Sliced Into Rounds)
-- [produce] Garlic (2-3 Cloves)(Finely Minced)
-- [produce] Parsley / Cilantro (2-3 Tablespoons)(Chopped)
+- [produce] Garlic (2–3 Cloves)(Finely Minced)
+- [produce] Parsley / Cilantro (2–3 Tablespoons)(Chopped)
 - Olive Oil (3 Tablespoons)
 - Lemon Juice (2 Tablespoons)
 - Ground Cumin (1½ Teaspoons)
@@ -38,6 +38,6 @@ format: legacy
 
 ## Notes
 
-- Harissa paste could potentially be added (1-2 tablespoons).
+- Harissa paste could potentially be added (1–2 tablespoons).
 
 ## Sources

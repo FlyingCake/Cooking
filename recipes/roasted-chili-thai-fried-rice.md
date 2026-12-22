@@ -34,7 +34,7 @@ format: legacy
 ### Ingredients
 
 - [protein] Eggs (4)
-- [carb] Cooked Jasmine Rice (3-4 Cups)(Day Old)
+- [carb] Cooked Jasmine Rice (3–4 Cups)(Day Old)
 - [produce] Garlic (8 Cloves)(Chopped)
 - [produce] Onion (1 Cup)(Diced)
 - [produce] Thai Chilies (2–6)(Sliced)
@@ -65,7 +65,7 @@ format: legacy
 3. Heat some of the neutral oil (or butter) in a wok over high heat, scramble the eggs (4) until just set and remove.
 4. Add more oil, the garlic (8 cloves) and roasted chili flakes (1–2 teaspoons) and stir for a few seconds until fragrant.
 5. Add the chicken and cook until done. Work in 2 batches if your wok is small.
-6. Add the rice (3-4 cups) and the sauce and toss until the rice is evenly coated and hot.
+6. Add the rice (3–4 cups) and the sauce and toss until the rice is evenly coated and hot.
 7. Add the onion (1 cup), Thai chilies (2–6) and tomatoes (2) and toss for 1–2 minutes.
 8. Turn off the heat, return the eggs and toss in the green onions (4) and Thai basil (2 cups).
 9. Serve hot with lime wedges and cucumber slices.

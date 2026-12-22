@@ -2,7 +2,7 @@
 title: Sundubu Jjigae (Soft Tofu Stew)
 native: 순두부찌개
 description: Spicy Soft Tofu Stew
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: South Korea
 methods:
@@ -26,11 +26,11 @@ format: legacy
 - [protein] Soft Tofu / Silken Tofu
 - [produce] Onions (Sliced)
 - [produce] Green Onions
-- [produce] Garlic (2-3)
+- [produce] Garlic (2–3)
 - [produce] Enoki Mushrooms
 - [produce] Zucchini
-- Myeolchi Yuksu (2-3 Cup)
-- Gochugaru (1-2 Tablespoons)
+- Myeolchi Yuksu (2–3 Cup)
+- Gochugaru (1–2 Tablespoons)
 - Gochujang (1 Tablespoon)
 - Sesame Oil (1 Teaspoon)
 - Soy Sauce (1 Tablespoon)

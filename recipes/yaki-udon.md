@@ -2,7 +2,7 @@
 title: Yaki Udon (Stir-Fried Udon)
 native: 焼きうどん
 description: Japanese Stir-Fried Udon Noodles
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: Japan
 methods:
@@ -25,7 +25,7 @@ format: legacy
 - [produce] Onions (1)
 - [produce] Green Cabbage / Napa Cabbage
 - [produce] Green Onions (2)
-- [produce] Carrots (1-2)
+- [produce] Carrots (1–2)
 - Sesame Seeds (Garnish)
 - Vegetable Oil (Pan)
 - Salt & Pepper

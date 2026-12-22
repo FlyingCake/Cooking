@@ -2,7 +2,7 @@
 title: Chana Aloo (Chickpea And Potato Curry)
 native: चना आलू
 description: Chickpeas and Potatoes In A Spiced Tomato Masala
-servings: 4-6
+servings: 4–6
 region: South Asian
 country: India
 style: Punjabi
@@ -25,7 +25,7 @@ format: legacy
 - [produce] Green Onions (2)(Sliced)
 - [produce] Parsley (2 Tablespoons)
 - Chickpeas (2 Cans)(Drained)
-- Crushed Tomatoes (1-2 Cups)(About)
+- Crushed Tomatoes (1–2 Cups)(About)
 - Diced Tomatoes (Optional)(Can Or Fresh)
 - Chicken Stock / Vegetable Stock (2 Cups)
 - Salt (1 Teaspoon)

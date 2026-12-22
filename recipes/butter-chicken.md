@@ -5,7 +5,7 @@ description: Creamy North Indian Chicken Curry With Tomato, Cream And Aromatic S
 region: South Asian
 country: India
 style: Punjabi
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 tags:
@@ -26,7 +26,7 @@ format: current
 - [protein] Chicken Thighs (1.5 lb / 700–800 g)(Boneless)(Skinless)(Diced)
 - [produce] Garlic (4 Cloves)(Minced)
 - [produce] Ginger (1 Tablespoon)(Grated)
-- [produce] Lemon Juice (1-2 Tablespoon)
+- [produce] Lemon Juice (1–2 Tablespoon)
 - Plain Yogurt (½ Cup)(Full Fat)(Strained)
 - Garam Masala (1 Teaspoon)
 - Ground Cumin (1 Teaspoon)
@@ -41,7 +41,7 @@ format: current
 - [produce] Onion (1 Medium)(Finely Chopped)
 - [produce] Garlic (3 Cloves)(Minced)
 - [produce] Ginger (1 Tablespoon)(Grated)
-- Neutral Oil (1-2 Tablespoons) / Ghee (2 Tablespoons)
+- Neutral Oil (1–2 Tablespoons) / Ghee (2 Tablespoons)
 - Butter (4 Tablespoons)
 - Tomato Passata (2 Cups) / Crushed Tomatoes (2 Cups)
 - Tomato Paste (1 Tablespoon)
@@ -53,7 +53,7 @@ format: current
 - Kasuri Methi / Dried Fenugreek Leaves (2 Teaspoon)(Crushed)
 - Heavy Cream (¾ Cup)
 - Water (½ Cup)
-- Sugar (1-2 Teaspoons)(To Taste)
+- Sugar (1–2 Teaspoons)(To Taste)
 - Salt (To Taste)
 - Cinnamon Stick (1)(Optional)
 - Cardamom Pods (6)

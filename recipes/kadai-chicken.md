@@ -5,7 +5,7 @@ description: North Indian-Style Chicken Curry With Tomatoes And Bell Peppers
 region: South Asian
 country: India
 style: Punjabi
-servings: 6-8
+servings: 6–8
 methods:
 - Stovetop
 tags:
@@ -26,7 +26,7 @@ format: current
 - [produce] Yellow Onion (2)(Medium)(Finely Sliced)
 - [produce] Garlic (5)(Minced)
 - [produce] Ginger (1 Tablespoons)(Grated)
-- [produce] Ginger Garlic Paste (1-2 Tablespoons)(Optional)
+- [produce] Ginger Garlic Paste (1–2 Tablespoons)(Optional)
 - [produce] Tomatoes (5)(Medium)(Finely Chopped Or Blended)
 - [produce] Green Bell Pepper (1)(Large)(Cut Into Squares)
 - [produce] Red Bell Pepper (1)(Large)(Cut Into Squares)

@@ -1,7 +1,7 @@
 ---
 title: Chipotle Chicken
 description: Smoky, Spicy Grilled Chicken In Chipotle Adobo Marinade
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 influences: [Mexico]
@@ -22,13 +22,13 @@ format: legacy
 - [protein] Chicken (2 lb)
 - [produce] Garlic (4)
 - [produce] Lime Juice (2 Tablespoons)
-- Chipotle Peppers (4-5)
-- Adobo Sauce (2-3 Tablespoons)
+- Chipotle Peppers In Adobo Sauce (4–5 Peppers)
+- Chipotle Peppers In Adobo Sauce (Adobo Sauce)(2–3 Tablespoons)
 - Olive Oil (6 Tablespoons)
 - Honey (2 Tablespoons)
-- Cumin (1/2 Teaspoon)
-- Salt (1/2 Teaspoon)
-- Black Pepper (1/2 Teaspoon)
+- Cumin (½ Teaspoon)
+- Salt (½ Teaspoon)
+- Black Pepper (½ Teaspoon)
 
 ### Chicken Burrito Bowl
 

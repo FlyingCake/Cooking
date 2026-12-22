@@ -1,7 +1,7 @@
 ---
 title: Feta Salad
 description: Fresh Greens, Tomatoes And Cucumbers With Feta And A Honey Dijon Dressing
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 influences: [Greece]

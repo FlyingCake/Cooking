@@ -4,7 +4,7 @@ native: Picadillo A La Cubana
 description: Savory Cuban Ground Beef Stew With Tomatoes, Olives & Raisins
 region: Caribbean
 country: Cuba
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 tags:
@@ -20,10 +20,10 @@ format: current
 ## Ingredients
 
 - [protein] Ground Beef (900 g)
-- [produce] Yellow Onion (1-2 Medium)(Finely Diced)
+- [produce] Yellow Onion (1–2 Medium)(Finely Diced)
 - [produce] Green Bell Pepper (1)(Finely Diced)(Red Works Too)
-- [produce] Garlic (6-8)(Minced)
-- [produce] Potatoes (2-3 Small)(Optional)
+- [produce] Garlic (6–8)(Minced)
+- [produce] Potatoes (2–3 Small)(Optional)
 - Tomato Sauce (1½ Cups)
 - Dry White Wine (½ Cup)(Vino Seco)(Cooking Wine)
 - Green Olives (½ Cup)
@@ -36,7 +36,7 @@ format: current
 - Black Pepper (1 Teaspoon)
 - Bay Leaf (2)
 - Salt (1 Teaspoon)
-- Capers (1-2 Tablespoons)(Optional)
+- Capers (1–2 Tablespoons)(Optional)
 - Water (If Needed)
 - Sazón (1 Packet)(Optional)(To Try)
 

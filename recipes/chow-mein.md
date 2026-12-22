@@ -2,7 +2,7 @@
 title: Chow Mein
 native: 炒面
 description: Stir-fried Noodles with Vegetables and Protein of Choice
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: China
 methods:
@@ -25,8 +25,8 @@ format: legacy
 - [produce] Bell Pepper (1)(Optional)
 - [produce] Onion (1)(Optional)
 - [produce] Garlic (4)
-- [produce] Green Onions (2-3)
-- [produce] Bean Sprouts (1-2 Cup)
+- [produce] Green Onions (2–3)
+- [produce] Bean Sprouts (1–2 Cup)
 - [produce] Green Cabbage / Napa Cabbage
 - Vegetable Oil (2 Tablespoons)
 
@@ -43,7 +43,7 @@ format: legacy
 
 - Soy Sauce (1 Tablespoon)
 - Cornstarch (1 Teaspoon)
-- Sesame Oil (1/2 Teaspoon)
+- Sesame Oil (½ Teaspoon)
 - Shaoxing Wine (1 Teaspoon)
 
 ### Optional

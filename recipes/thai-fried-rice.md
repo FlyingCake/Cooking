@@ -4,7 +4,7 @@ native: ข้าวผัด
 also_known_as:
 - Thai Fried Rice
 description: Thai-Style Stir-Fried Rice With Egg And Vegetables
-servings: 4-6
+servings: 4–6
 region: Southeast Asian
 country: Thailand
 methods:
@@ -23,18 +23,18 @@ format: legacy
 ## Ingredients
 
 - [protein] Chicken / Shrimp / Pork
-- [protein] Eggs (3-6)(Scrambled)
+- [protein] Eggs (3–6)(Scrambled)
 - [carb] Cooked Jasmine Rice (Day Old)
-- [produce] Garlic (4-8)
-- [produce] Shallots (2-4) / Small Onion (1-2)
-- [produce] Thai Red Chilies (4-12)(Thinly Sliced)
-- [produce] Green Onions (2-3)
+- [produce] Garlic (4–8)
+- [produce] Shallots (2–4) / Small Onion (1–2)
+- [produce] Thai Red Chilies (4–12)(Thinly Sliced)
+- [produce] Green Onions (2–3)
 - Oil (2 Tablespoons)(Neutral)(Canola)
 - Salt & Pepper (To Taste)
 
 ### Khao Pad Sauce
 
-- Golden Mountain (2-3 Tablespoons)
+- Golden Mountain (2–3 Tablespoons)
 - Fish Sauce (2 Tablespoon)
 - Light Soy Sauce (1 Tablespoons)
 - Brown Sugar (1 Tablespoon)
@@ -44,7 +44,7 @@ format: legacy
 
 - Fish Sauce (3 Tablespoons)
 - Light Soy Sauce (3 Tablespoons)
-- Brown Sugar (2-3 Tablespoons)
+- Brown Sugar (2–3 Tablespoons)
 - Oyster Sauce (1 Tablespoon)
 
 ### Sides & Garnishes

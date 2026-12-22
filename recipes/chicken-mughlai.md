@@ -5,7 +5,7 @@ description: Mughlai-Style Chicken Curry With Cream, Yogurt, Cashews And Almonds
 region: South Asian
 country: India
 style: Mughlai
-servings: 6-8
+servings: 6–8
 methods:
 - Stovetop
 tags:
@@ -37,7 +37,7 @@ format: current
 - [produce] Garlic (4 Cloves)(Minced)
 - [produce] Ginger (2 Teaspoons)(Grated)
 - [produce] Tomatoes (2 Medium)(Finely Chopped) / Tomato Puree (½ Cup) / Crushed Tomatoes (½ Cup)
-- [produce] Green Chillies (1-2)(Whole Or Sliced)(Optional)
+- [produce] Green Chillies (1–2)(Whole Or Sliced)(Optional)
 - Cashews (½ Cup)(Unsalted)
 - Almonds (¼ Cup)(Blanched or Peeled)
 - Cooking Oil (3 Tablespoons)
@@ -57,7 +57,7 @@ format: current
 - [produce] Cilantro (⅓ Cup)(Chopped)
 - [produce] Lemon Juice (1 Tablespoon)(Optional)
 - Heavy Cream (¾ Cup)(If Needed)
-- Kasuri Methi (1-2 Teaspoons)(Crushed)
+- Kasuri Methi (1–2 Teaspoons)(Crushed)
 - Garam Masala (1½ Teaspoons)
 
 ### Sides & Garnishes

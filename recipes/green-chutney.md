@@ -17,7 +17,7 @@ status: active
 - [produce] Cilantro (2 Cups)
 - [produce] Garlic (3 Cloves)
 - [produce] Ginger (1-Inch Cube)
-- [produce] Green Thai Chilies (3)(Small) / Serrano Peppers (1-2)
+- [produce] Green Thai Chilies (3)(Small) / Serrano Peppers (1–2)
 - Kosher Salt (⅔ Teaspoon)
 - Toasted Cumin Seeds (1 Teaspoon)
 - Water (Splash)

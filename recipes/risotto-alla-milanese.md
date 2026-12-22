@@ -2,7 +2,7 @@
 title: Risotto Alla Milanese (Saffron Risotto)
 native: Risotto alla Milanese
 description: Creamy Saffron Risotto From Milan
-servings: 4-6
+servings: 4–6
 region: European
 country: Italy
 style: Lombardy
@@ -22,8 +22,8 @@ format: legacy
 - [produce] Onion (1 Small)
 - Unsalted Butter (4 Tablespoons)
 - Beef / Chicken Stock (6 Cups)
-- Dry White Wine (1/2 Cup)
-- Saffron Threads (Pinch)(15-30 Threads)
+- Dry White Wine (½ Cup)
+- Saffron Threads (Pinch)(15–30 Threads)
 - Parmesan Cheese (1 Cup)
 - Salt & Pepper
 
@@ -44,5 +44,5 @@ format: legacy
 
 ## Notes
 
-- You have to slowly add the stock (takes 20-25 minutes).
+- You have to slowly add the stock (takes 20–25 minutes).
 - Actually, I really used 6 cups.

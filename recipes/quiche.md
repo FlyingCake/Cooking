@@ -2,7 +2,7 @@
 title: Quiche
 native: Quiche
 description: French Savory Egg Custard Tart
-servings: 2-4
+servings: 2–4
 region: European
 country: France
 style: Lorraine
@@ -22,7 +22,7 @@ format: legacy
 
 ### Ingredients (Makes 2 Quiches)
 
-- [protein] Eggs (4-5)
+- [protein] Eggs (4–5)
 - [protein] Ham
 - [carb] Pie Crust
 - [produce] Broccoli (Lightly Cooked)

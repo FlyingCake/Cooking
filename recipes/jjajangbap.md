@@ -2,7 +2,7 @@
 title: Jjajangbap (Black Bean Sauce Rice)
 native: 짜장밥
 description: Korean Black Bean Sauce with Rice
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: South Korea
 influences: [China]
@@ -26,10 +26,10 @@ format: legacy
 - [produce] Zucchini (1 Cup)
 - [produce] Potatoes (1 Cup)
 - [produce] Cabbage (½ Cup)
-- [produce] Garlic (2-4)
+- [produce] Garlic (2–4)
 - [produce] Ginger
 - [produce] Cucumber (Garnish)
-- Chunjang (4-6 Tablespoons)(Korean Black Bean Paste)
+- Chunjang (4–6 Tablespoons)(Korean Black Bean Paste)
 - Sugar (2 Tablespoons)
 - Water Or Chicken Stock (3 Cups)
 - Oil

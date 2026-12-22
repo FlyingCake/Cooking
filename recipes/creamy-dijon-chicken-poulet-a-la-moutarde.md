@@ -5,7 +5,7 @@ description: Pan-Seared Chicken Thighs In A Rich French Dijon Mustard Cream Sauc
 region: European
 country: France
 style: Burgundy
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 type: Dish

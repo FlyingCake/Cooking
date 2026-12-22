@@ -2,7 +2,7 @@
 title: Shoyu Ramen (Soy Sauce Ramen)
 native: 醤油ラーメン
 description: Japanese Soy Sauce Chicken Ramen With Braised Pork Slices
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: Japan
 style: Tokyo
@@ -54,7 +54,7 @@ format: legacy
 
 - [protein] Soft-Boiled Eggs (2)
 - [protein] Chashu Pork Slices
-- [produce] Green Onions (1-2)(Sliced)
+- [produce] Green Onions (1–2)(Sliced)
 - [produce] Bean Sprouts (½ Cup)
 - [produce] Corn (¼ Cup)
 - [produce] Bamboo Shoots
@@ -99,7 +99,7 @@ format: legacy
 - The recipe is for 2 bowls.
 - Broth can be mixed with dashi.
 - Cut the pork in very thin slices.
-- Needed at least 2-3 tablespoons of tare.
+- Needed at least 2–3 tablespoons of tare.
 - Cut the pork when cold.
 
 ## Sources

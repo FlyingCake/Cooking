@@ -2,7 +2,7 @@
 title: Lemper Ayam (Chicken Sticky Rice Rolls)
 native: Lemper Ayam
 description: Indonesian Chicken Sticky Rice
-servings: 2-4
+servings: 2–4
 region: Southeast Asian
 country: Indonesia
 style: Javanese
@@ -27,7 +27,7 @@ status: inactive
 - [protein] Chicken (500 g)(Breast Or Thighs)
 - [produce] White Onions (2) / Shallots (100 g)
 - [produce] Lemongrass Stalk (1)(Chopped)
-- [produce] Garlic (2-4)
+- [produce] Garlic (2–4)
 - [produce] Makrut Lime Leaves (4)
 - Candlenuts (4)(Kemiri Nuts)
 - Trassi (1 Teaspoon)(Indonesian Shrimp Paste)
@@ -45,7 +45,7 @@ status: inactive
 
 - [carb] Ketan Rice (500 g)(Soak Overnight)(1 to one rice to coconut milk ratio)
 - [produce] Pandan Leaves (2)
-- [produce] Makrut Lime Leaves (6-8)
+- [produce] Makrut Lime Leaves (6–8)
 - [produce] Lemongrass Stalk (1)(Bruised)
 - Santen (250 g) / Coconut Milk (225 ml to 550 ml)
 - Salt
@@ -66,7 +66,7 @@ status: inactive
 11. Pour 50 ml of the held back chicken ‘stock’ to the mix, stir and heat through. f the chicken pieces are still too big you can pulse the mixture with a handheld blender to get your desired consistency. It should be wet but still hold together well. Add more of the stock if desired.
 12. Taste and season with salt or light soy sauce to taste (I added about 2 tsp of soy sauce). Remove the lime leaves.
 13. To start prepare ± 16 clingfilm pieces of A4 size cm. Get a bowl of water ready to wet your hands now and then, the rice can be very sticky.
-14. Take 1/3 cup of rice and place it in the middle of a cling film sheet. By folding the edges of the plastic wrap over and pressing down create rectangle shapes, just slightly smaller than a regular envelope. Fold the plastic sides open again.
+14. Take ⅓ cup of rice and place it in the middle of a cling film sheet. By folding the edges of the plastic wrap over and pressing down create rectangle shapes, just slightly smaller than a regular envelope. Fold the plastic sides open again.
 15. Place ± 1 tbsp chicken filling in the middle along the length of the rectangle, leaving the short sides empty so when you roll it up the chicken is inside the ‘sausage’.
 16. Now create your ‘sausage form: first roll one side over with the cling film, then the other side and tightly roll it all up into a nice sausage Tightly make a knot on 1 side and then by twisting the other side push all the ingredients tightly together.
 17. Repeat until all the filling and rice have been used.

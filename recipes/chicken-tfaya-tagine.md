@@ -2,7 +2,7 @@
 title: Chicken Tfaya Tagine
 native: طاجين الدجاج بالتفاية
 description: Moroccan Chicken Tagine with Sweet Caramelized Onion and Raisin Sauce
-servings: 4-6
+servings: 4–6
 region: North African
 country: Morocco
 methods:
@@ -39,13 +39,13 @@ status: inactive
 - Turmeric (1 Teaspoon)
 - Saffron Threads (A Pinch)
 - Salt (1.5 Teaspoons)
-- Black Pepper (1/2 Teaspoon)
+- Black Pepper (½ Teaspoon)
 - Olive Oil (Splash)
 
 ### Tfaya
 
 - [produce] Yellow Onions (3 Large)
-- Raisins (3/4 Cup)(Soaked)(Warm Water)
+- Raisins (¾ Cup)(Soaked)(Warm Water)
 - Ground Cinnamon (1 Teaspoon)
 - Honey (2–3 Tablespoons) / Sugar
 - Butter (2 Tablespoons)

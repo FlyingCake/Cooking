@@ -1,7 +1,7 @@
 ---
 title: North African–Style Couscous Salad With Feta
 description: Golden Couscous With Herbs, Vegetables And Warm Aromatics
-servings: 4-6
+servings: 4–6
 region: North African
 country: Morocco
 influences: [Greece]
@@ -18,7 +18,7 @@ format: legacy
 
 - [carb] Couscous (2 Cups)
 - [produce] Cherry Tomatoes (Halved)(200 g)(A Bunch)
-- [produce] Cucumber (1-2)(Depending On Size)
+- [produce] Cucumber (1–2)(Depending On Size)
 - [produce] Red Bell Pepper (1)
 - [produce] Red Onion (½)
 - [produce] Curly Parsley (1 Cup)

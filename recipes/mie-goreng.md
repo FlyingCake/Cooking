@@ -2,7 +2,7 @@
 title: Mie Goreng (Indonesian Fried Noodles)
 native: Mie Goreng
 description: Indonesian Stir-Fried Noodles With Sweet Soy Sauce
-servings: 4-6
+servings: 4–6
 region: Southeast Asian
 country: Indonesia
 methods:
@@ -20,24 +20,24 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chicken (Breast)(2-3)
+- [protein] Chicken (Breast)(2–3)
 - [protein] Shrimp (Optional)
 - [protein] Eggs (Fried)(1 Per Person)
 - [carb] Egg Noodles (Yellow Wheat Egg Noodles)(4 Packets)
 - [produce] Onion (1) / Shallots (Some)
 - [produce] Garlic (3)
 - [produce] Bean Sprouts
-- [produce] Green Onions (4-5)
+- [produce] Green Onions (4–5)
 - [produce] Cilantro (Garnish)
 - [produce] Napa Cabbage (6 Leaves)(200 g)
 - [produce] Celery Leaves (Chopped)
-- [produce] Ginger (1-2 Chunk)
+- [produce] Ginger (1–2 Chunk)
 - Chicken Bouillon (1 Cube / 1 Tablespoon)
 - Canola Oil (Splash)
 
 ### Sauce
 
-- Sweet Soy Sauce (4-5 Tablespoons)
+- Sweet Soy Sauce (4–5 Tablespoons)
 - Light Soy Sauce (2 Tablespoons)
 - Sambal Oelek (1 Tablespoon)
 - White Pepper (½ Teaspoon)

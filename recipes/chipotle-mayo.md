@@ -10,6 +10,7 @@ methods:
 type: Condiment
 complete: false
 photo: chipotle-mayo-dish.jpg
+header: chipotle-mayo-1.jpg 50% 42%
 format: legacy
 ---
 
@@ -19,7 +20,7 @@ format: legacy
 - [produce] Garlic (1)(Minced)
 - Mayonnaise (½ Cup)
 - Chipotle Peppers In Adobo Sauce (2 Peppers)
-- Adobo Sauce (1–2 Tablespoons)(From The Can)
+- Chipotle Peppers In Adobo Sauce (Adobo Sauce)(1–2 Tablespoons)
 - Honey (1 Teaspoon)
 - Salt (¼ Teaspoon)
 
@@ -29,3 +30,7 @@ format: legacy
 2. Chill for 10–15 minutes before serving.
 
 ## Sources
+
+## Picture
+
+![](images/chipotle-mayo-1.jpg)

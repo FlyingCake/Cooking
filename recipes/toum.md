@@ -17,9 +17,9 @@ format: legacy
 
 - [produce] Garlic (1 Cup)
 - Canola Oil (3 Cups)
-- Lemon Juice (1/4 Cup)
-- Ice Water (1/4 Cup)
-- Salt (1-2 Teaspoon)
+- Lemon Juice (¼ Cup)
+- Ice Water (¼ Cup)
+- Salt (1–2 Teaspoon)
 
 ## Instructions
 

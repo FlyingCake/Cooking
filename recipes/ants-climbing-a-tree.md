@@ -2,7 +2,7 @@
 title: Ants Climbing A Tree
 native: 蚂蚁上树
 description: Spicy Sichuan Glass Noodles with Ground Pork
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: China
 style: Sichuan
@@ -13,7 +13,7 @@ tags:
 type: Dish
 meat: Pork
 cut: Ground Pork
-complete: false
+complete: true
 photo: ants-climbing-a-tree-dish.jpg
 header: ants-climbing-a-tree-1.jpg 50% 49%
 format: legacy

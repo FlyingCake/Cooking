@@ -16,7 +16,7 @@ format: current
 
 ## Ingredients
 
-- Ground Annatto (Achiote, Paprika, or Turmeric)(1-2 Tablespoon)
+- Ground Annatto (Achiote, Paprika, or Turmeric)(1–2 Tablespoon)
 - Ground Coriander (1 Tablespoon)
 - Ground Cumin (1 Tablespoon)
 - Garlic Powder (1 Tablespoon)

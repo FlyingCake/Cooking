@@ -17,12 +17,12 @@ format: legacy
 
 - Kombu (Dried Kelp)(10 g)(1 Piece 10 cm x 10 cm)
 - Katsuobushi (Bonito Flakes)
-- Water (4-5 Cups)
+- Water (4–5 Cups)
 
 ### Optional
 
 - [produce] Shiitake Mushrooms
-- Dried Anchovies (20-30 g)
+- Dried Anchovies (20–30 g)
 
 ## Instructions
 
@@ -35,5 +35,5 @@ format: legacy
 
 ## Notes
 
-- Serves about 4-5 cups.
+- Serves about 4–5 cups.
 - Maybe leave bonito flakes for a shorter time.

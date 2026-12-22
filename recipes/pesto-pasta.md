@@ -2,7 +2,7 @@
 title: Pesto Pasta
 native: Pasta al Pesto
 description: Italian Pasta with Basil Pesto and Grilled Chicken
-servings: 4-6
+servings: 4–6
 region: European
 country: Italy
 style: Ligurian

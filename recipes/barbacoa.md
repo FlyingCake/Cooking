@@ -2,7 +2,7 @@
 title: Barbacoa (Slow-Cooked Shredded Beef)
 native: Barbacoa
 description: Slow-Cooked Mexican Shredded Beef
-servings: 8-10
+servings: 8–10
 region: Latin American
 country: Mexico
 methods:
@@ -26,7 +26,7 @@ format: legacy
 - [produce] Garlic (5 Cloves)
 - [produce] Lime Juice (2 Tablespoons)
 - Chipotle Peppers In Adobo Sauce (3–4 Peppers)
-- Adobo Sauce (2 Tablespoons)
+- Chipotle Peppers In Adobo Sauce (Adobo Sauce)(2 Tablespoons)
 - Apple Cider Vinegar (2 Tablespoons)
 - Beef Broth (1 Cup)
 

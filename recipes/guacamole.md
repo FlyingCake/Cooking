@@ -1,7 +1,7 @@
 ---
 title: Guacamole
 description: Mexican Avocado Dip Mashed In A Molcajete With Serrano, Onion And Cilantro
-servings: 6-8
+servings: 6–8
 methods: [No-Cook]
 region: Latin American
 country: Mexico

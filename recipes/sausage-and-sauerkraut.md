@@ -1,7 +1,7 @@
 ---
 title: Sausage And Sauerkraut
 description: Smoky Sausage Simmered With Tangy Sauerkraut And Onions
-servings: 4-6
+servings: 4–6
 region: European
 country: Germany
 methods:
@@ -19,7 +19,7 @@ format: legacy
 - [protein] Bratwurst (4–6) / Kielbasa (4–6)
 - [produce] Onion (1)(Sliced)
 - [produce] Apple (1)(Peeled)(Grated)
-- [produce] Potatoes (3-5)(Small)
+- [produce] Potatoes (3–5)(Small)
 - Sauerkraut (500 g)(Drained)
 - Caraway Seeds (1 Teaspoon)
 - Bay Leaf (1)
@@ -27,7 +27,7 @@ format: legacy
 - Dry White Wine (½ Cup) / Apple Cider (½ Cup) / Chicken Broth (½ Cup) + White Wine Vinegar (1 Teaspoon)
 - Butter (1 Tablespoon)
 - Salt and Black Pepper
-- Sugar (Brown)(1-2 Tablespoons)(Optional)
+- Sugar (Brown)(1–2 Tablespoons)(Optional)
 
 ### Sides & Garnishes
 
@@ -36,7 +36,7 @@ format: legacy
 
 ## Instructions
 
-1. Boil the potatoes (3-5).
+1. Boil the potatoes (3–5).
 2. Cook the onions (1) in the butter (1 tablespoon).
 3. Add the grated apple (1).
 4. Add the sauerkraut (500 g), caraway seeds (1 teaspoon), bay leaf (1), white wine (½ cup) and chicken stock.

@@ -11,7 +11,7 @@ recipe itself. The website, the index and the checker all read these files, so t
 title: Rogan Josh                 # English / common name
 native: रोगन जोश                   # name in the dish's own language and script. No romanization.
 description: Kashmiri Lamb Curry With Aromatic Whole Spices   # Title Case, one line
-servings: 6-8                     # always present for dishes (use `yield:` instead for sauces, spice blends)
+servings: 6–8                     # always present for dishes (use `yield:` instead for sauces, spice blends)
 methods: [Stovetop]               # Stovetop, Oven, Pressure Cooker, Slow Cooker, Tagine, Grill, Air Fryer, No-Cook
 region: South Asian               # broad region, set by the country (see tools/taxonomy.py)
 country: India                    # country most associated with the dish (where it was created)
@@ -91,7 +91,9 @@ The Protein filter and column are built from the red lines: every alternative on
 - Everything is Capitalized (Title Case), including units.
 - Volumes and counts are spelled out in full: `(1 Cup)`, `(2 Tablespoons)`, `(½ Teaspoon)`, `(6 Cloves)`, `(1 Can / 400 ml)`.
 - Weights always give pounds then metric, abbreviated: `(3 lb / 1.4 kg)`. Under 1 kg use grams: `(1.5 lb / 680 g)`.
-- Use fractions characters: ½ ⅓ ⅔ ¼ ¾ ⅛. Ranges use an en dash: `(2–3 Cups)`.
+- Use fractions characters: ½ ⅓ ⅔ ¼ ¾ ⅛, never typed `1/2` or `1 1/2` (write `1½`).
+- Every range uses an en dash `–` with no spaces, never a hyphen `-`: `(2–3 Cups)`, `(1.5–2 kg)`, `20–35 minutes`, `servings: 6–8`.
+  The hyphen is only for joining words: `Bite-Sized`, `2-inch pieces`.
 - Alternatives on the same line with ` / ` (it always means OR): `Lamb Stock (2–3 Cups) / Water (2–3 Cups)`.
   Separate lines mean AND.
 - An ingredient named like a recipe in the collection (Couscous, Dashi, Chicken Stock) links to that recipe.
@@ -103,6 +105,7 @@ The Protein filter and column are built from the red lines: every alternative on
 - No blank lines between ingredients inside a group.
 - Fresh vs dried: the plain name means fresh (`Thyme (3 Sprigs)`, `Ginger (1 Tablespoon)(Grated)`); dried is always
   written `Dried X` (`Dried Oregano (1 Teaspoon)`, `Dried White Beans (500 g)`).
+  The site's Herbs filter relies on this: it counts `Thyme` but not `Dried Thyme` (list of herbs: `HERB_WORDS` in `tools/build.py`).
 - Singular or plural follows the quantity: `Onion (1)`, `Onions (2)`, `Green Onions` when there is no count.
 
 ### Standard names and spelling
@@ -111,6 +114,15 @@ The Protein filter and column are built from the red lines: every alternative on
 - Use: Sichuan (not Szechuan), Jalapeño, Gruyère, Napa Cabbage, Makrut Lime Leaves, Sambal Oelek, Avocados, Candlenuts,
   Five-Spice Powder, Green Onions (not scallions), Shaoxing Wine, Doubanjiang (Chili Bean Paste), Garlic (6 Cloves).
 - Ingredients and products that need explaining go in `glossary.md`.
+
+### Ingredient pictures (automatic)
+
+- The site ends a recipe with an "Ingredient Picture" section ("Ingredient Pictures" when there are several) when its
+  ingredient list names a product that has a picture in `glossary.md`. Never write this section in the recipe file.
+- To add a product: save its picture in `recipes/images/` as `product-<name>.jpg`, then give it a `###` entry in
+  `glossary.md` with `![](recipes/images/product-<name>.jpg)` under the heading. The entry's "Used in" list is automatic too.
+- An ingredient matches when it contains the entry's title, or is exactly one of the names on its `- Also called:` line.
+  Add any other name recipes use for the same product there.
 
 ### Instructions
 

@@ -2,7 +2,7 @@
 title: Sweet And Sour Pork
 native: 咕噜肉
 description: Cantonese Deep-Fried Pork with Pineapple and Tangy Sauce
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: China
 style: Cantonese
@@ -21,9 +21,9 @@ format: legacy
 - [protein] Pork (Shoulder)
 - [carb] Rice
 - [produce] Red Onion (1)
-- [produce] Red Bell Pepper (1-2)(Red)(Green)
+- [produce] Red Bell Pepper (1–2)(Red)(Green)
 - [produce] Pineapple (1 Cup)
-- [produce] Garlic (1-3)
+- [produce] Garlic (1–3)
 - Flour / Cornflour / Cornstarch / Baking Powder
 
 ### Marinade

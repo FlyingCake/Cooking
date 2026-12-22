@@ -1,7 +1,7 @@
 ---
 title: Mango Salsa
 description: Bright, Sweet, Tangy Salsa With A Little Heat
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 influences: [Mexico]

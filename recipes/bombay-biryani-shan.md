@@ -1,7 +1,7 @@
 ---
 title: Bombay Biryani (Shan)
 description: Tangy Tomato And Potato Curry With Chicken, Beef Or Lamb, Layered With Basmati Rice
-servings: 4-6
+servings: 4–6
 region: South Asian
 country: India
 style: Bombay
@@ -22,7 +22,7 @@ format: legacy
 
 - [carb] Basmati Rice (Aged)(3½ Normal Cups)
 - [produce] Onions (3)(300 g)
-- [produce] Tomatoes (3-4)(300 g)(Diced)
+- [produce] Tomatoes (3–4)(300 g)(Diced)
 - [produce] Cilantro
 - Oil (1 Cup)
 - Water (Chicken: 2 Cups)(Beef / Lamb: 4 Cups)

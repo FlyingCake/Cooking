@@ -2,7 +2,7 @@
 title: Bruschetta
 native: Bruschetta
 description: Toasted Bread With Tomatoes, Garlic And Basil
-servings: 4-6
+servings: 4–6
 region: European
 country: Italy
 methods:

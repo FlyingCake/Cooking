@@ -2,7 +2,7 @@
 title: Pad Thai
 native: ผัดไทย
 description: Classic Thai Stir-Fried Noodles With Tamarind And Peanuts
-servings: 2-4
+servings: 2–4
 region: Southeast Asian
 country: Thailand
 methods:
@@ -21,24 +21,24 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Eggs (2-3)
+- [protein] Eggs (2–3)
 - [carb] Rice Noodles (225 g)(8 oz)
-- [produce] Garlic (4-6 Cloves)
+- [produce] Garlic (4–6 Cloves)
 - [produce] Shallots (2) / Onions
 - [produce] Bean Sprouts (2 Cups)
-- [produce] Green Onions (1 Cup)(3-5 Stalks)
+- [produce] Green Onions (1 Cup)(3–5 Stalks)
 - Vegetable Oil (3 Tablespoons)(Canola)
 - Dried Shrimp (Shredded)(Optional)
-- Shrimp Paste With Soya Bean Oil (1-2 Teaspoons)(Thai Shrimp Paste)(Optional)
+- Shrimp Paste With Soya Bean Oil (1–2 Teaspoons)(Thai Shrimp Paste)(Optional)
 
 ### Sauce
 
-- Tamarind Paste (57 g)(3-4 Tablespoons)(Mixed with ½ cup of boiling water)(Strained)
+- Tamarind Paste (57 g)(3–4 Tablespoons)(Mixed with ½ cup of boiling water)(Strained)
 - Palm Sugar (3 Tablespoons)
 - Fish Sauce (3 Tablespoons)
 - Dark Soy Sauce (1 Tablespoon)(Max)(Less Common)
 - Water (2 Tablespoons)(If Needed)
-- Thai Chili Flakes (1/2 Teaspoon)(Optional)
+- Thai Chili Flakes (½ Teaspoon)(Optional)
 - Chili Paste With Soya Bean Oil (Nam Prik Pao )(Splash)(Optional)
 
 ### Marinade
@@ -46,8 +46,8 @@ format: legacy
 - [protein] Chicken (300 g) / Shrimp (300 g)
 - Salt (Splash)
 - White Pepper (1 Teaspoon)
-- Cornstarch (2-4 Teaspoons)
-- Thai Sweet Soya Sauce (2-4 Teaspoons)
+- Cornstarch (2–4 Teaspoons)
+- Thai Sweet Soya Sauce (2–4 Teaspoons)
 
 ### Sides & Garnishes
 

@@ -2,7 +2,7 @@
 title: Jjajangmyeon (Black Bean Noodles)
 native: 짜장면
 description: Korean Black Bean Sauce With Noodles
-servings: 4-6
+servings: 4–6
 region: East Asian
 country: South Korea
 influences: [China]
@@ -26,11 +26,11 @@ format: legacy
 - [produce] Zucchini (1 Cup)
 - [produce] Potatoes (1 Cup)
 - [produce] Cabbage (½ Cup)
-- [produce] Garlic (2-4)
+- [produce] Garlic (2–4)
 - [produce] Ginger
 - [produce] Cucumber (Garnish)
-- Chunjang (4-6 Tablespoons)(Korean Black Bean Paste)
-- Sugar (2-3 Tablespoons)
+- Chunjang (4–6 Tablespoons)(Korean Black Bean Paste)
+- Sugar (2–3 Tablespoons)
 - Water Or Chicken Stock (3 Cups)(Possibly Less)
 - Oil
 - Cornstarch (1 Tablespoon)
@@ -61,7 +61,7 @@ format: legacy
 - Frying the paste may be optional if you cook it in oil with the pork and vegetables.
 - May not need that much liquid.
 - Cutting small chunks seems the best.
-- Probably need more of those small udon packets (3-4).
+- Probably need more of those small udon packets (3–4).
 - Paste looked like it was not enough so I added 1 tablespoon for it to be more rich.
 - Thaw the fresh frozen noodles.
 - Pork belly with beef broth was good.

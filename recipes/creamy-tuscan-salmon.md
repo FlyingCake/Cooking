@@ -1,7 +1,7 @@
 ---
 title: Creamy Tuscan Salmon
 description: Pan-Seared Salmon In A Garlic Cream Sauce With Spinach And Tomatoes
-servings: 4-6
+servings: 4–6
 region: North American
 country: United States
 influences: [Italy]
@@ -22,13 +22,13 @@ format: legacy
 
 ### Sauce
 
-- [produce] Onions (1-2)
+- [produce] Onions (1–2)
 - [produce] Cheery Tomatoes (Bunch)
-- [produce] Garlic (2-6)
+- [produce] Garlic (2–6)
 - [produce] Baby Spinach (1 Cup)
 - [produce] Basil / Parsley (Garnish)
-- Paprika (1-2 Teaspoons)
-- Italian Seasoning (1-2 Teaspoons)
+- Paprika (1–2 Teaspoons)
+- Italian Seasoning (1–2 Teaspoons)
 - Heavy Cream (1 Cup)
 - Sun Dried Tomatoes In Oil (½ Cup)
 - Parmesan (½ Cup)

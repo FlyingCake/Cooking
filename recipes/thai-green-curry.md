@@ -4,7 +4,7 @@ native: แกงเขียวหวาน
 description: Thai Green Curry With Chicken, Coconut Milk, Basil And Green Curry Paste
 region: Southeast Asian
 country: Thailand
-servings: 6-8
+servings: 6–8
 methods:
 - Stovetop
 tags:
@@ -22,7 +22,7 @@ format: current
 - [protein] Chicken Thighs (2 lb / 900 g)(Boneless)(Skinless)(Cut Into Bite-Sized Pieces)
 - [produce] Thai Basil (1 Cup)(Loosely Packed)
 - [produce] Bamboo Shoots (1½ Cups)(Drained And Rinsed)
-- [produce] Thai Green Chilies (2-4)(Sliced)(Optional)
+- [produce] Thai Green Chilies (2–4)(Sliced)(Optional)
 - [produce] Cilantro
 - [produce] Lemongrass
 - [produce] Garlic (Optional)
@@ -37,8 +37,8 @@ format: current
 - Thai Green Curry Paste (⅓ Cup)
 - Coconut Cream (From The Top Of An Unshaken Can Of Coconut Milk)
 - Coconut Milk (1 Can)(Full-Fat)
-- Fish Sauce (2-3 Tablespoons)
-- Palm Sugar (1-2 Tablespoons)(Grated)(Or Brown Sugar)
+- Fish Sauce (2–3 Tablespoons)
+- Palm Sugar (1–2 Tablespoons)(Grated)(Or Brown Sugar)
 - Neutral Cooking Oil (1 Tablespoon)(If Needed)
 - Lime Juice (Optional)
 - Chicken Stock (Optional)

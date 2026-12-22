@@ -1,7 +1,7 @@
 ---
 title: Cambodian Pork
 description: Meat with Leeks and Rice
-servings: 4-6
+servings: 4–6
 region: Southeast Asian
 country: Cambodia
 methods:
@@ -25,7 +25,7 @@ format: legacy
 - [produce] Leek
 - [produce] Garlic
 - [produce] Green Onions
-- [produce] 1-4 Spicy Pepper
+- [produce] 1–4 Spicy Pepper
 - [produce] Cilantro
 - [produce] Cabbage
 - [produce] Bell Peppers

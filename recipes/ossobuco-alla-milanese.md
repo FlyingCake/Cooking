@@ -2,7 +2,7 @@
 title: Ossobuco Alla Milanese (Milan-Style Braised Veal Shanks)
 native: Ossobuco alla Milanese
 description: Braised Veal Shanks With White Wine And Gremolata
-servings: 4-6
+servings: 4–6
 region: European
 country: Italy
 style: Lombardy
@@ -20,7 +20,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Veal Shank (4-6)
+- [protein] Veal Shank (4–6)
 - [produce] Onion (1 Large)
 - [produce] Carrot (2 Medium)
 - [produce] Celery Stalk (2)

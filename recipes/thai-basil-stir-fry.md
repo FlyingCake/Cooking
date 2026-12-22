@@ -4,7 +4,7 @@ native: ผัดกะเพรา
 also_known_as:
 - Thai Basil Stir-Fry
 description: Thai Basil Stir-Fry With Meat And Chilies
-servings: 2-4
+servings: 2–4
 region: Southeast Asian
 country: Thailand
 methods:
@@ -28,12 +28,12 @@ format: legacy
 - [protein] Ground Beef (750 g)(1.65 lb) / Ground Pork / Ground Chicken
 - [protein] Egg (Fried)(1 Per Person)
 - [carb] Jasmine Rice
-- [produce] Garlic (6-12)
-- [produce] Thai Red Chilies (6-15)
+- [produce] Garlic (6–12)
+- [produce] Thai Red Chilies (6–15)
 - [produce] Thai Holy Basil / Thai Basil / Basil
-- Thai Oyster Sauce (2-3 Tablespoons)
-- Thai Light Soy Sauce (2-3 Tablespoons)
-- Fish Sauce (2-3 Tablespoons)
+- Thai Oyster Sauce (2–3 Tablespoons)
+- Thai Light Soy Sauce (2–3 Tablespoons)
+- Fish Sauce (2–3 Tablespoons)
 - Thai Dark Soy Sauce (1 Tablespoon)(Optional)
 - Brown Sugar (1 Tablespoon)
 - Chicken Stock Or Water (Optional)(For Sauce)

@@ -2,7 +2,7 @@
 title: Chorizo And White Bean Stew
 native: Alubias con Chorizo
 description: Smoky Spanish-style Bean Stew Finished With Tender Spinach
-servings: 4-6
+servings: 4–6
 region: European
 country: Spain
 methods:
@@ -20,13 +20,13 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chorizo (2-4)
+- [protein] Chorizo (2–4)
 - [protein] Semi Cured Chorizo (Chunks)
 - [produce] Onion (1)(Diced)
-- [produce] Garlic (3-4)
+- [produce] Garlic (3–4)
 - [produce] Carrots (1)
-- [produce] Spinach (4-6 Cups)
-- White Beans / Alubias Extras (1-2 Cans)(Drained And Rinsed)
+- [produce] Spinach (4–6 Cups)
+- White Beans / Alubias Extras (1–2 Cans)(Drained And Rinsed)
 - Chicken Stock (3 Cups)
 - Dried Oregano (1 Teaspoon)
 - Dried Thyme (1 Teaspoon)

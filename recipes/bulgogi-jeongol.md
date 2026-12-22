@@ -2,7 +2,7 @@
 title: Bulgogi Jeongol (Bulgogi Hot Pot)
 native: 불고기 전골
 description: Korean Hot Pot with Marinated Beef and Sweet Potato Glass Noodles
-servings: 2-4
+servings: 2–4
 region: East Asian
 country: South Korea
 methods:
@@ -62,4 +62,4 @@ format: legacy
 
 ## Notes
 
-- I needed 2-4 cups of liquid to fill the earthenware pot.
+- I needed 2–4 cups of liquid to fill the earthenware pot.

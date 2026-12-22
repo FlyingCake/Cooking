@@ -4,7 +4,7 @@ native: ผัดวุ้นเส้น
 also_known_as:
 - Thai Glass Noodles
 description: Thai Stir-Fried Glass Noodles With Chicken and Vegetables
-servings: 2-4
+servings: 2–4
 region: Southeast Asian
 country: Thailand
 methods:
@@ -22,7 +22,7 @@ format: legacy
 ## Ingredients
 
 - [protein] Chicken (Thighs)(Boneless)(500 g)(Diced)
-- [protein] Eggs (3-4)
+- [protein] Eggs (3–4)
 - [carb] Thai Glass Noodles (Woon Sen)(Mung Bean)(Bean Thread)(200 g)
 - [produce] Garlic (4)
 - [produce] Onion (1 Medium)

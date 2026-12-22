@@ -4,7 +4,7 @@ native: Habichuelas Guisadas
 description: Savory, Creamy Puerto Rican Stewed Beans With Sofrito, Potatoes & Olives
 region: Caribbean
 country: Puerto Rico
-servings: 4-6
+servings: 4–6
 methods:
 - Stovetop
 tags:

@@ -2,7 +2,7 @@
 title: Prebranac Sa Kobasicom (Serbian Baked Beans With Sausage)
 native: Пребранац са кобасицом
 description: Serbian Baked Beans With Sausage
-servings: 2-4
+servings: 2–4
 region: European
 country: Serbia
 methods:
@@ -23,12 +23,12 @@ format: legacy
 - [protein] Serbian Smoked Sausage / Kobasica (300–400 g)(Sliced)
 - [carb] Dried White Beans (500 g) / White Beans (3 Cans)
 - [produce] Yellow Onions (3 Large)(400 g)(Thinly Sliced)
-- [produce] Garlic (3-4)(Minced)
+- [produce] Garlic (3–4)(Minced)
 - Sweet Paprika (2 Tablespoons)
 - Smoked Paprika (1 Teaspoon)
 - Peppercorns (Pinch)
-- Bay Leaves (3-4)
-- Tomato Juice (100 ml) / Blended Tomatoes (1-3)
+- Bay Leaves (3–4)
+- Tomato Juice (100 ml) / Blended Tomatoes (1–3)
 - Vegetable Oil (3 Tablespoons)
 - Salt (1 Teaspoon)
 
@@ -61,7 +61,7 @@ format: legacy
 
 ## Notes
 
-- 1-3 tomatoes can be blended for tomato juice (or you can use a can of diced tomatoes).
+- 1–3 tomatoes can be blended for tomato juice (or you can use a can of diced tomatoes).
 - You actually need smoked sausages (not cured).
 - Maybe add more fat / lard.
 - Add water if it’s dry.

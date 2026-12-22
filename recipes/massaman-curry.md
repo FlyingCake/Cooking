@@ -5,7 +5,7 @@ description: Rich Southern Thai Beef Curry With Potatoes, Peanuts And Warm Spice
 region: Southeast Asian
 country: Thailand
 style: Southern Thai
-servings: 6-8
+servings: 6–8
 methods:
 - Stovetop
 tags:

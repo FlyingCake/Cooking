@@ -2,7 +2,7 @@
 title: Carnitas (Mexican Pulled Pork)
 native: Carnitas
 description: Tender, Crispy Mexican Pulled Pork
-servings: 8-10
+servings: 8–10
 region: Latin American
 country: Mexico
 style: Michoacán

@@ -2,7 +2,7 @@
 title: Hyderabadi Chicken Biryani
 native: حیدرآبادی بریانی
 description: Layered Dum Biryani With Saffron Rice, Crispy Fried Onions, Ghee And Fresh Mint
-servings: 4-6
+servings: 4–6
 region: South Asian
 country: India
 style: Hyderabadi
@@ -24,10 +24,10 @@ format: legacy
 
 ### Rice
 
-- [carb] Basmati Rice (Aged)(1.5-2 Cups)
+- [carb] Basmati Rice (Aged)(1.5–2 Cups)
 - [produce] Green Chili (1)(Halved)
 - Cinnamon Stick (1)
-- Green Cardamon Pods (2-4)(Lightly Crushed)
+- Green Cardamon Pods (2–4)(Lightly Crushed)
 - Salt
 - Cloves (2)
 - Cumin Seeds (1 Teaspoon)
@@ -44,13 +44,13 @@ format: legacy
 - Yogurt (4 Tablespoons)(Plain Full-Fat Yogurt)
 - Kashmiri Chili Powder (1 Teaspoon)
 - Garam Masala (1 Teaspoon)
-- Turmeric (1/2 Teaspoon)
+- Turmeric (½ Teaspoon)
 - Cumin Seeds (1 Teaspoon)
 - Green Cardamon Pods (6)(Lightly Crushed)
 - Cloves (4)
 - Cinnamon Stick (1)
 - Salt (1 Tablespoon)
-- Fried Onions (1/3 of the batch)
+- Fried Onions (⅓ of the batch)
 - Ghee (¼ Cup)(Melted)
 - Biryani Spices (Optional)
 

@@ -122,6 +122,9 @@ The Protein filter and column are built from the red lines: every alternative on
 - Use: Sichuan (not Szechuan), Jalapeño, Gruyère, Napa Cabbage, Makrut Lime Leaves, Sambal Oelek, Avocados, Candlenuts,
   Five-Spice Powder, Green Onions (not scallions), Shaoxing Wine, Doubanjiang (Chili Bean Paste), Garlic (6 Cloves).
 - Thai recipes (`country: Thailand`) use `Thai Oyster Sauce`, never plain `Oyster Sauce`.
+- Thai recipes name fresh chilies `Thai Red Chilies` or `Thai Green Chilies` (`Thai Red Chili (1)` for one), never plain `Red Chili`,
+  `Red Thai Chilies` or a chili without its colour. Dried chilies, flakes, powder and pastes keep their own names.
+  `tools/check.py` reports both Thai rules as errors.
 - Ingredients and products that need explaining go in `glossary.md`.
 
 ### Ingredient pictures (automatic)

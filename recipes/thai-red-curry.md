@@ -40,7 +40,7 @@ format: current
 ### Toppings
 
 - [produce] Thai Basil (Extra)
-- [produce] Red Chili (1)(Thinly Sliced)
+- [produce] Thai Red Chili (1)(Thinly Sliced)
 - [produce] Makrut Lime Leaves (1–2)(Finely Sliced)
 
 ## Instructions
@@ -52,7 +52,7 @@ format: current
 5. Add the bamboo shoots (1 cup) and bell pepper (1).
 6. Simmer for 8–10 minutes until the chicken is cooked.
 7. Stir in the Thai basil and remove from heat.
-8. Garnish with Thai basil, sliced red chili (1) and finely sliced makrut lime leaves.
+8. Garnish with Thai basil, sliced Thai red chili (1) and finely sliced makrut lime leaves.
 9. Serve with steamed jasmine rice.
 
 ## Notes

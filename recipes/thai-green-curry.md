@@ -48,7 +48,7 @@ format: current
 - [carb] Jasmine Rice
 - [produce] Thai Basil (Extra For Garnish)
 - [produce] Cilantro
-- [produce] Red Chili Slices (For Garnish)(Optional)
+- [produce] Thai Red Chilies (Sliced)(For Garnish)(Optional)
 
 ## Instructions
 
@@ -62,7 +62,7 @@ format: current
 8. Add the red bell pepper (1), if using, and simmer for 2–3 minutes.
 9. Season with fish sauce (3 tablespoons) and palm sugar (2 tablespoons).
 10. Turn off the heat and stir in the Thai sweet basil (1 cup) and sliced Thai green chilies (2–4).
-11. Garnish with additional Thai basil and sliced red chilies, if desired.
+11. Garnish with additional Thai basil and sliced Thai red chilies, if desired.
 
 ## Notes
 

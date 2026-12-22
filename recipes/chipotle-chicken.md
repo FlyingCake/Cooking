@@ -10,6 +10,7 @@ methods:
 - Oven
 tags:
 - Grill
+- Bake
 type: Dish
 meat: Chicken
 cut: Any

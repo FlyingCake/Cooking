@@ -112,6 +112,15 @@ The Protein filter and column are built from the red lines: every alternative on
   Five-Spice Powder, Green Onions (not scallions), Shaoxing Wine, Doubanjiang (Chili Bean Paste), Garlic (6 Cloves).
 - Ingredients and products that need explaining go in `glossary.md`.
 
+### Ingredient pictures (automatic)
+
+- The site ends a recipe with an "Ingredient Picture" section ("Ingredient Pictures" when there are several) when its
+  ingredient list names a product that has a picture in `glossary.md`. Never write this section in the recipe file.
+- To add a product: save its picture in `recipes/images/` as `product-<name>.jpg`, then give it a `###` entry in
+  `glossary.md` with `![](recipes/images/product-<name>.jpg)` under the heading. The entry's "Used in" list is automatic too.
+- An ingredient matches when it contains the entry's title, or is exactly one of the names on its `- Also called:` line.
+  Add any other name recipes use for the same product there.
+
 ### Instructions
 
 - Numbered, short, in cooking order. No filler, no explanations of basics.

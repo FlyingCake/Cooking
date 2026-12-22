@@ -112,6 +112,7 @@ const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" ari
 
 let recipes = [], allRecipes = [];
 let pages = {};
+let products = [];  // glossary entries with a picture: { id, title, names, image }
 let regionOfCountry = {};
 const bySlug = {};
 
@@ -187,6 +188,27 @@ function headerPhoto(r) {
   const [, file, pos] = String(r.header || '').match(/^([\w.-]+)(?:\s+(\d+% \d+%))?$/) || [];
   return file ? `<div class="rbg" aria-hidden="true"><img src="images/${esc(file)}" alt="" style="object-position:${pos || '50% 50%'}"></div>` : '';
 }
+// ---- pictures of specialised ingredients ----
+// Worked out from the ingredient list each time a page is shown and never written to the recipe file.
+// A product matches when an ingredient contains its glossary title, or is exactly one of its "Also called" names;
+// capitals, accents and plurals don't matter, and each " / " option counts.
+const plainName = t => simple(t).split(' ').map(w => w.replace(/s$/, '')).join(' ');
+function picturesFor(r) {
+  const names = (r.sections || []).filter(s => s.name === 'Ingredients').flatMap(s => s.groups.flatMap(g => g.items.filter(i => i.k === 'li')
+    .flatMap(i => i.t.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\([^)]*\)/g, ' ').split(/\s+\/\s+/).map(plainName))));
+  return products.filter(p => {
+    const [title, ...also] = p.names.map(plainName);
+    return names.some(n => n && ` ${n} `.includes(` ${title} `) || also.includes(n));
+  });
+}
+function ingredientPictures(r) {
+  const ps = picturesFor(r);
+  if (!ps.length) return '';
+  return `<section class="sec"><h2>Ingredient Picture${ps.length > 1 ? 's' : ''}</h2><div class="products">${ps.map(p =>
+    `<a href="#glossary/${esc(p.id)}" title="Open the glossary entry"><img class="product" loading="lazy" src="images/${esc(p.image)}" alt=""><span>${esc(p.title)}</span></a>`).join('')}</div></section>`;
+}
+const usedInLinks = rs => `<span>Used in ${rs.length} recipe${rs.length > 1 ? 's' : ''}</span>${rs.sort((a, b) => a.title.localeCompare(b.title))
+  .map(x => `<a href="#${esc(x.slug)}">${esc(fullTitle(x))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}`;
 function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
@@ -227,10 +249,9 @@ function renderRecipe(r) {
       ${r.description ? `<p class="desc">${esc(r.description)}</p>` : ''}
       ${tags.length ? `<div class="tags">${tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
       <p class="facts">${facts.map(esc).join(' · ')}</p>
-      ${r.used_in?.length ? `<p class="usedin"><span>Used in ${r.used_in.length} recipe${r.used_in.length > 1 ? 's' : ''}</span>${r.used_in.map(s => bySlug[s]).filter(Boolean)
-        .sort((a, b) => a.title.localeCompare(b.title)).map(x => `<a href="#${esc(x.slug)}">${esc(fullTitle(x))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}</p>` : ''}
+      ${r.used_in?.length ? `<p class="usedin">${usedInLinks(r.used_in.map(s => bySlug[s]).filter(Boolean))}</p>` : ''}
     </header></div>
-    <div class="cols"><div>${ing.map(sec).join('')}</div><div>${rest.map(sec).join('')}</div></div>`;
+    <div class="cols"><div>${ing.map(sec).join('')}</div><div>${rest.map(sec).join('')}${ingredientPictures(r)}</div></div>`;
   document.title = fullTitle(r) + ' · Recipe Collection';
   scrollTo(0, 0); window.RCAdmin?.afterRecipe(r);
 }
@@ -239,7 +260,8 @@ function route() {
   const slug = decodeURIComponent(location.hash.slice(1));
   if (slug === 'to-try') { location.replace('#to-do'); return; }  // old name of the To Do page
   if (window.RCAdmin?.route(slug)) return;  // admin pages: #admin, #new-recipe, #edit/<slug>
-  const r = bySlug[slug], pg = pages[slug], an = slug === 'analytics';
+  const [page, entry] = slug.split('/');  // #glossary/<entry> opens the page at that entry
+  const r = bySlug[slug], pg = pages[page], an = slug === 'analytics';
   document.body.classList.toggle('in-recipe', !!r);  // phones hide the blue header on recipe pages
   $('home').hidden = !!(r || pg || an); $('recipe').hidden = !r; $('page').hidden = !pg; $('analytics').hidden = !an;
   if (an) { if (recipes.length && window.renderAnalytics) renderAnalytics(); }
@@ -248,6 +270,11 @@ function route() {
     // page HTML is generated at build time from our own Markdown files, with all text escaped
     $('page').innerHTML = `<a class="back" href="#">← All recipes</a><h1>${esc(pg.title)}</h1>${pg.html}`;
     document.title = pg.title + ' · Recipe Collection'; scrollTo(0, 0); window.RCAdmin?.afterPage?.(slug);
+    document.querySelectorAll('#page [data-product]').forEach(el => {
+      const p = products.find(x => x.id === el.dataset.product), rs = p ? recipes.filter(x => picturesFor(x).includes(p)) : [];
+      if (rs.length) { el.innerHTML = usedInLinks(rs); el.hidden = false; }
+    });
+    if (entry) document.getElementById(entry)?.scrollIntoView();
   } else { document.title = 'Recipe Collection'; }
 }
 
@@ -357,7 +384,10 @@ window.RC = { get recipes() { return recipes; }, get allRecipes() { return allRe
   bySlug, esc, flag, picon, $, renderList: () => renderList(), route: () => route(), haystack: r => haystack(r) };
 fetch('regions.json', { cache: 'no-cache' }).then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
 fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { pages = p; route(); }).catch(() => {});
-fetch('recipes.json', { cache: 'no-cache' }).then(res => res.json()).then(data => {
+// a missing products.json only means no ingredient pictures: the recipes still load
+const loadProducts = fetch('products.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { products = p; }).catch(() => {});
+fetch('recipes.json', { cache: 'no-cache' }).then(res => res.json()).then(async data => {
+  await loadProducts;
   allRecipes = data;
   // inactive recipes are hidden; admin mode shows them (greyed) so they can be edited and reactivated
   recipes = data.filter(r => r.status !== 'inactive' || isAdmin());

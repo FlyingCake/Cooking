@@ -47,6 +47,64 @@ Ingredients and products, what they are and where they come from.
 - Storage: Refrigerate once opened and use a clean spoon
 - Pictured: Pantai Chili Paste With Soya Bean Oil, medium hot (500 g jar)
 
+## Curry Paste
+
+### Thai Red Curry Paste (พริกแกงเผ็ด)
+
+![](recipes/images/product-thai-red-curry-paste.jpg)
+
+- Also called: Red Curry Paste, Red Thai Curry Paste, Prik Gaeng Phet, Prik Gaeng Daeng
+- What it is: A paste of dried red chilies pounded with lemongrass, galangal, garlic, shallots, makrut lime zest, coriander root and salt, often with shrimp paste and a little cumin and coriander seed
+- Origin: Thailand, mostly the central region
+- Texture: Thick, dense and slightly fibrous
+- Flavour: Hot, salty and savoury, with lemongrass and dried chili
+- How to use: Fry it in oil or thick coconut cream for 1–2 minutes until fragrant, then add the coconut milk. It is also used in stir-fries, fish cakes and peanut sauce. Store-bought pastes are already salty, so taste before adding fish sauce
+- Substitute: Thai Yellow Curry Paste is milder and sweeter; Thai Green Curry Paste is fresher and more herbal
+- Storage: Close the tub well and keep it in the fridge once opened, using a clean spoon. It also freezes well
+- Pictured: Aroy-D Red Curry Paste (14 oz / 400 g)
+
+### Thai Green Curry Paste (พริกแกงเขียวหวาน)
+
+![](recipes/images/product-thai-green-curry-paste.jpg)
+
+- Also called: Green Curry Paste, Green Thai Curry Paste, Prik Gaeng Khiao Wan
+- What it is: A paste of fresh green chilies pounded with lemongrass, galangal, garlic, shallots, makrut lime zest, coriander root and salt, often with shrimp paste, cumin, coriander seed and white pepper
+- Origin: Central Thailand
+- Texture: Thick, moist and slightly fibrous
+- Flavour: Hot, fresh and herbal, with lemongrass and lime zest
+- How to use: Fry it in oil or thick coconut cream for 2–3 minutes until fragrant, then add the coconut milk. Thai basil goes in at the end. Store-bought pastes are already salty, so taste before adding fish sauce
+- Substitute: Thai Red Curry Paste keeps the heat, but the curry will be red and less fresh
+- Storage: Close the tub well and keep it in the fridge once opened, using a clean spoon. It also freezes well
+- Pictured: Aroy-D Green Curry Paste (7.1 oz / 200 g)
+
+### Thai Yellow Curry Paste (พริกแกงกะหรี่)
+
+![](recipes/images/product-thai-yellow-curry-paste.jpg)
+
+- Also called: Yellow Curry Paste, Yellow Thai Curry Paste, Prik Gaeng Kari
+- What it is: A paste of dried red chilies, garlic, shallots, lemongrass, galangal or ginger and salt, with turmeric and curry powder spices such as cumin and coriander seed
+- Origin: Thailand, with Indian influence in the spices
+- Texture: Thick, dense and smooth
+- Flavour: Mild, warm, earthy and slightly sweet
+- How to use: Fry it in oil or thick coconut cream for 1–2 minutes until fragrant, then add the coconut milk. It is classic with chicken, potatoes and onion. Store-bought pastes are already salty, so taste before adding fish sauce
+- Substitute: Thai Red Curry Paste with a little curry powder and turmeric, which will be hotter
+- Storage: Close the tub well and keep it in the fridge once opened, using a clean spoon. It also freezes well
+- Pictured: Aroy-D Yellow Curry Paste (14 oz / 400 g)
+
+### Thai Massaman Curry Paste (พริกแกงมัสมั่น)
+
+![](recipes/images/product-thai-massaman-curry-paste.jpg)
+
+- Also called: Massaman Curry Paste, Matsaman Curry Paste, Prik Gaeng Massaman
+- What it is: A paste of dried red chilies, garlic, shallots, lemongrass and galangal with warm dry spices such as cinnamon, cardamom, cloves, nutmeg, cumin and coriander seed, often with shrimp paste
+- Origin: Thailand, with Muslim, Persian and Indian influence
+- Texture: Thick and dense
+- Flavour: Mild, warm and sweetly spiced
+- How to use: Fry it in thick coconut cream for 3–4 minutes until fragrant and darker, then add it to slow-cooked beef or chicken with potatoes, peanuts, tamarind and palm sugar. Store-bought pastes are already salty, so taste before adding fish sauce
+- Substitute: Thai Red Curry Paste with ground cinnamon, cardamom, cloves, nutmeg and cumin, which will be hotter
+- Storage: Close the tub well and keep it in the fridge once opened, using a clean spoon. It also freezes well
+- Pictured: Aroy-D Massaman Curry Paste (14 oz / 400 g)
+
 ## Chili Peppers
 
 ### Chipotle Peppers In Adobo Sauce

@@ -11,7 +11,7 @@ tags:
 - Braise
 type: Dish
 meat: Pork
-complete: false
+complete: true
 photo: pork-adobo-dish.jpg
 header: pork-adobo-1.jpg 40% 54%
 format: legacy

@@ -20,8 +20,9 @@ const FACETS = {
   tags: r => r.tags || [],
   meat: r => r.proteins || [],  // from the red ingredient lines
   veg: r => r.vegetables || [],  // any ingredient line naming the vegetable
+  herb: r => r.herbs || [],  // fresh herbs only, dried ones don't count
 };
-const state = { q: '', sel: {region: [], country: [], style: [], type: [], tags: [], meat: [], veg: []}, complete: false, terms: [] };
+const state = { q: '', sel: {region: [], country: [], style: [], type: [], tags: [], meat: [], veg: [], herb: []}, complete: false, terms: [] };
 try { localStorage.removeItem('recipe-filters-v2'); } catch (e) {}  // filters always start fresh on page load
 const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'complete', 'status'];
 // "View As Visitor" (admin bar): the page shows what a visitor sees, the admin bar stays (this tab only)
@@ -107,7 +108,8 @@ const PROTEIN_ICONS = ['Beef', 'Chicken', 'Pork', 'Egg', 'Shrimp', 'Tofu', 'Lamb
 const pgroups = r => r.protein_groups || (r.proteins || []).map(p => [p]);
 const ptext = r => pgroups(r).map(g => g.join(' / ')).join(', ');
 const VEG_ICONS = ['Onion', 'Carrot', 'Bell Pepper', 'Tomato', 'Cucumber', 'Jalapeño', 'Lettuce', 'Celery', 'Mushroom', 'Avocado', 'Bean Sprouts', 'Zucchini', 'Sweet Potatoes'];
-const picon = p => PROTEIN_ICONS.includes(p) || VEG_ICONS.includes(p) ? `<img class="picon" src="icons/${p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ /g, '-')}.svg" alt="" aria-hidden="true">` : '';
+const HERB_ICONS = ['Basil', 'Cilantro', 'Mint', 'Parsley', 'Sage', 'Thai Basil', 'Thyme'];
+const picon = p => [PROTEIN_ICONS, VEG_ICONS, HERB_ICONS].some(l => l.includes(p)) ? `<img class="picon" src="icons/${p.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ /g, '-')}.svg" alt="" aria-hidden="true">` : '';
 const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" aria-hidden="true"></i>` : '';
 
 let recipes = [], allRecipes = [];
@@ -120,9 +122,9 @@ const haystack = r => [r.title, r.native, ...(r.also_known_as || []), r.descript
   ...(r.sections || []).filter(s => s.name === 'Ingredients').flatMap(s => s.groups.flatMap(g => g.items.map(i => i.t)))]
   .filter(Boolean).join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
-// protein, tags, vegetables, type and region narrow down: every selected option must be in the recipe (AND);
+// protein, tags, vegetables, herbs, type and region narrow down: every selected option must be in the recipe (AND);
 // country and style widen: any selected option (OR)
-const ALL_OF = new Set(['meat', 'tags', 'veg', 'type', 'region']);
+const ALL_OF = new Set(['meat', 'tags', 'veg', 'herb', 'type', 'region']);
 function matches(r, skip) {
   for (const f in FACETS) {
     if (f === skip) continue;
@@ -155,7 +157,7 @@ function renderChips() {
     }
     if (!KEEP_CHIPS) all = all.filter(v => counts[v] || state.sel[f].includes(v)); // hide options with no matching recipe
     $('f-' + f).closest('.frow').hidden = !all.length; // and the whole row when nothing is left
-    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}"${!counts[v] && !state.sel[f].includes(v) ? ' disabled' : ''}>${f === 'country' ? flag(v) : f === 'meat' || f === 'tags' || f === 'veg' ? picon(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
+    $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}"${!counts[v] && !state.sel[f].includes(v) ? ' disabled' : ''}>${f === 'country' ? flag(v) : ['meat', 'tags', 'veg', 'herb'].includes(f) ? picon(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
   }
   $('f-terms').innerHTML = state.terms.map(t => `<button class="chip term" data-term="${esc(t)}" aria-label="Remove ${esc(t)}">${esc(t)}<span class="x" aria-hidden="true">×</span></button>`).join('');
   $('f-terms').closest('.frow').hidden = !state.terms.length;
@@ -314,7 +316,7 @@ $('q').addEventListener('input', e => { state.q = e.target.value.trim(); if (loc
 // ---- search suggestions: recipes, filters (region, country, style, type, protein, method) and ingredients ----
 const norm = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 let sugIndex = [], sugItems = [], sugActive = -1;
-const FACET_LABEL = { region: 'Region', country: 'Country', style: 'Style', type: 'Type', tags: 'Tag', meat: 'Protein', veg: 'Vegetable' };
+const FACET_LABEL = { region: 'Region', country: 'Country', style: 'Style', type: 'Type', tags: 'Tag', meat: 'Protein', veg: 'Vegetable', herb: 'Fresh Herb' };
 function buildSuggestions() {
   const out = [], seen = new Set();
   const add = (text, kind, act, n = 1, alt = '') => { const key = kind + '|' + text; if (seen.has(key)) return; seen.add(key); out.push({ text, kind, act, n, alt, t: norm(text + ' ' + alt) }); };
@@ -331,7 +333,7 @@ function buildSuggestions() {
   for (const x in ing) add(x, 'Ingredient', { q: x }, ing[x]);
   sugIndex = out;
 }
-const KIND_RANK = { Region: 0, Country: 0, Style: 0, Type: 1, Protein: 1, Vegetable: 1, Method: 1, Recipe: 2, Ingredient: 3 };
+const KIND_RANK = { Region: 0, Country: 0, Style: 0, Type: 1, Protein: 1, Vegetable: 1, 'Fresh Herb': 1, Method: 1, Recipe: 2, Ingredient: 3 };
 function suggest() {
   const q = norm($('q').value.trim()), box = $('sugg');
   if (q.length < 2 || !sugIndex.length) return closeSugg();

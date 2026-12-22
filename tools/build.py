@@ -50,6 +50,7 @@ def parse(path):
     meta['proteins'] = proteins_of(meta)
     meta['protein_groups'] = protein_groups(meta)
     meta['vegetables'] = vegetables_of(meta)
+    meta['herbs'] = herbs_of(meta)
     meta['slug'] = os.path.splitext(os.path.basename(path))[0]
     meta['sections'] = sections
     return meta
@@ -190,6 +191,31 @@ def vegetables_of(r):
                 for tag, pat in VEG_WORDS:
                     if tag not in found and re.search(pat, t): found.append(tag)
     return [tag for tag, _ in VEG_WORDS if tag in found]
+
+# Herbs filter: fresh herbs only. The plain name means fresh (see FORMAT.md), so an option named "Dried X",
+# "Ground X" and so on doesn't count. Only the name before the brackets is read, and each " / " option counts.
+HERB_WORDS = [
+    ('Basil', r'(?<!thai )(?<!holy )\bbasil\b'),
+    ('Cilantro', r'\bcilantro\b'),
+    ('Mint', r'\bmint\b'),
+    ('Parsley', r'\bparsley\b'),
+    ('Sage', r'\bsage\b'),
+    ('Thai Basil', r'\bthai basil\b'),
+    ('Thyme', r'\bthyme\b'),
+]
+NOT_FRESH_HERB = r'\b(dried|ground|powder|seeds?|roots?|paste|sauce|with)\b'
+def herbs_of(r):
+    found = set()
+    for s in r['sections']:
+        if s['name'] != 'Ingredients': continue
+        for g in s['groups']:
+            for i in g['items']:
+                if i['k'] != 'li': continue
+                for part in top_split(re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', i['t'])):
+                    name = part.split('(')[0].lower()
+                    if re.search(NOT_FRESH_HERB, name): continue
+                    found.update(tag for tag, pat in HERB_WORDS if re.search(pat, name))
+    return [tag for tag, _ in HERB_WORDS if tag in found]
 
 def proteins_of(r):
     """Every protein the recipe can use (for the filter): all options of all lines."""

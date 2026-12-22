@@ -68,10 +68,6 @@ format: current
 15. Garnish with cilantro and sliced Thai red chili (1).
 16. Serve with steamed jasmine rice.
 
-## Notes
-
-- X.
-
 ## Sources
 
 ## Picture

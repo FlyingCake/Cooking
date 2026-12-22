@@ -29,7 +29,7 @@ format: current
 - [produce] Tomatoes (2 Medium)(Diced)
 - [produce] Curry Leaves (10–15)
 - [produce] Lime Juice (1 Tablespoon)
-- [produce] Pandan Leaf (1 Small Piece)(Optional)
+- [produce] Pandan Leaves (1 Small Piece)(Optional)
 - Vegetable Oil (2 Tablespoons)
 - Salt (1½ Teaspoons + Chicken Seasoning)
 - Black Pepper (Chicken Seasoning)

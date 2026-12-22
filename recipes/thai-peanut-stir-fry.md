@@ -27,7 +27,7 @@ status: inactive
 - [produce] Bean Sprouts
 - [produce] Carrots
 - [produce] Cabbage
-- [produce] Red Thai Chilies
+- [produce] Thai Red Chilies
 - [produce] Green Onions
 - Thai Peanut Sauce
 - Coconut Milk

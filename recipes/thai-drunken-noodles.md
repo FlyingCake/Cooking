@@ -26,7 +26,7 @@ format: legacy
 - [carb] Flat Rice Noodles
 - [produce] Thai Holy Basil / Thai Basil / Basil (The More The Better)
 - [produce] Garlic (2–5)(Finely Chopped)
-- [produce] Red Thai Chilies (3–7)(Thinly Sliced)
+- [produce] Thai Red Chilies (3–7)(Thinly Sliced)
 - [produce] Bell Pepper (1)
 - [produce] Small Onion (1–2) / Shallots (2–3)(Finely Diced)
 - [produce] Green Onions (3–5)
@@ -46,7 +46,7 @@ format: legacy
 
 1. If using dried rice noodles, soak in warm water until softened but still chewy. Drain and set aside.
 2. Mix all the ingredients for the sauce.
-3. Heat oil and add the garlic (2–5) and chilies (3–7) and stir-fry until fragrant (10–15 seconds).
+3. Heat oil and add the garlic (2–5) and Thai red chilies (3–7) and stir-fry until fragrant (10–15 seconds).
 4. Add your meat and stir-fry until mostly cooked through.
 5. Add the onions / shallots (2–3), bell pepper (1) and any optional vegetables.
 6. Add the noodles and pour in the sauce.

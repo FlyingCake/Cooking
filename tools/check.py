@@ -125,6 +125,8 @@ def check(path):
             if re.match(r'^[\d½¼¾⅓⅔]', item):
                 warns.append(f'quantity should come after the name, in parentheses: {item}')
             name = item.split('(')[0].strip()
+            if c == 'Thailand':
+                errs.extend(thai_name_errors(item))
             small = [w for w in name.split() if w[:1].islower() and w not in ('and', 'or', 'of', 'with', 'de', 'a', 'la')]
             if small:
                 warns.append(f'ingredient name not Capitalized: {item}')
@@ -157,6 +159,21 @@ def check(path):
     if n_ing and len(noqty) > 0.3 * n_ing:
         warns.append(f'{len(noqty)} of {n_ing} ingredients have no quantity')
     return errs, warns
+
+THAI_CHILI = re.compile(r"(?:(?:Fresh|Red|Green|Thai|Hot|Small|Bird['’]?s?|Eye) )*Chill?(?:i|is|ie|ies|e|es|y)(?: (?:Peppers?|Slices?))?", re.I)
+
+
+def thai_name_errors(item):
+    """Thai recipes use the glossary names for fresh chilies and oyster sauce."""
+    out = []
+    for name in re.sub(r'\([^)]*\)', ' ', re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', item)).split(' / '):
+        name = ' '.join(name.split())
+        if THAI_CHILI.fullmatch(name) and not re.fullmatch(r'Thai (Red|Green) Chil(i|ies)', name):
+            out.append(f'Thai recipes use "Thai Red Chilies" or "Thai Green Chilies": {item}')
+        if name.lower() == 'oyster sauce':
+            out.append(f'Thai recipes use "Thai Oyster Sauce": {item}')
+    return out
+
 
 FR = '½¼¾⅓⅔⅛⅜⅝⅞'
 AMT = rf'(?:\d+[{FR}]?|[{FR}])'

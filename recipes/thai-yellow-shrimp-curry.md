@@ -39,7 +39,7 @@ format: current
 
 ### Toppings
 
-- [produce] Red Chili (1)(Thinly Sliced)
+- [produce] Thai Red Chili (1)(Thinly Sliced)
 - [produce] Cilantro
 - [produce] Thai Basil (Optional)
 
@@ -54,7 +54,7 @@ format: current
 7. Simmer for 12–15 minutes, until the potatoes are nearly tender.
 8. Add the shrimp (1½ lb / 680 g) and simmer for 3–5 minutes.
 9. Stir in Thai basil (if using) and lime juice.
-10. Garnish with sliced red chili (1) and additional Thai basil.
+10. Garnish with sliced Thai red chili (1) and additional Thai basil.
 11. Serve with steamed jasmine rice.
 
 ## Notes

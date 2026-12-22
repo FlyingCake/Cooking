@@ -39,7 +39,7 @@ format: current
 
 ### Toppings
 
-- [produce] Red Chili (1)(Thinly Sliced)
+- [produce] Thai Red Chili (1)(Thinly Sliced)
 - [produce] Cilantro
 - [produce] Thai Basil (Optional)
 
@@ -55,7 +55,7 @@ format: current
 8. Simmer for 15–20 minutes.
 9. If using, add the tomatoes (1–2) and bell peppers (1).
 10. Stir in Thai basil (if using) and remove from heat.
-11. Garnish with cilantro and fresh red chilis (1).
+11. Garnish with cilantro and sliced Thai red chili (1).
 12. Serve with steamed jasmine rice.
 
 ## Notes

@@ -21,9 +21,9 @@ format: legacy
 
 ## Ingredients
 
-### Marinade
+### Chicken Marinade
 
-- [protein] Chicken (2 lb / 900 g)
+- [protein] Chicken (2 lb)
 - [produce] Garlic (4)
 - [produce] Lime Juice (2 Tablespoons)
 - Chipotle Peppers In Adobo Sauce (4–5 Peppers)
@@ -33,6 +33,26 @@ format: legacy
 - Cumin (½ Teaspoon)
 - Salt (½ Teaspoon)
 - Black Pepper (½ Teaspoon)
+
+### Chicken Burrito Bowl
+
+- [protein] Chipotle Chicken
+- [carb] Rice (Long Grain)
+- [produce] Cilantro
+- [produce] Red Onions / Onions
+- [produce] Avocado
+- [produce] Tomatoes
+- [produce] Lettuce
+- [produce] Jalapeño
+- [produce] Lime Wedge
+- Corn
+- Black Bean
+- Pico De Gallo
+- Chipotle Mayo
+- Sour Cream
+- Salsa
+- Cheese
+- Guacamole
 
 ## Instructions
 

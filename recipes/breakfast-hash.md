@@ -12,6 +12,7 @@ meat: Egg
 complete: false
 photo: breakfast-hash-dish.jpg
 format: legacy
+status: inactive
 ---
 
 ## Ingredients

@@ -9,7 +9,6 @@ region: Southeast Asian
 country: Thailand
 methods:
 - Stovetop
-- Oven
 tags:
 - Rice Dish
 type: Dish

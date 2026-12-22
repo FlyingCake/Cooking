@@ -226,7 +226,7 @@ const ingredientText = i => {
 // marks an ingredient that has a glossary entry; to change the look, swap this icon (and .gloss in style.css)
 const GLOSSARY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.9 7 4.2 3 4.5v14c4-.3 7 .4 9 2 2-1.6 5-2.3 9-2v-14c-4-.3-7 .4-9 2zm0 0v14"/></svg>';
 const glossaryLinks = t => entriesFor([t]).map(e =>
-  `\u00a0<a class="gloss" href="#glossary/${esc(e.id)}" title="${esc(e.title)}: open the glossary entry" aria-label="${esc(e.title)}: open the glossary entry">${GLOSSARY_ICON}</a>`).join('');
+  `\u00a0<a class="gloss" href="#glossary/${esc(e.id)}" aria-label="${esc(e.title)}: open the glossary entry">${GLOSSARY_ICON}</a>`).join('');
 function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
@@ -396,6 +396,64 @@ $('sugg').addEventListener('mousedown', e => { const li = e.target.closest('li[d
 $('q').addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== $('q')) closeSugg(); }, 100));
 $('q').addEventListener('focus', suggest);
 addEventListener('hashchange', route);
+
+// ---- glossary card: hovering a book icon, or reaching it with the keyboard, shows the entry ----
+// Its content is taken from the glossary page. Touch has no hover: a tap opens the page, as a click does.
+const gcard = document.body.appendChild(Object.assign(document.createElement('div'), { id: 'gloss-card', className: 'gcard', hidden: true }));
+gcard.setAttribute('role', 'tooltip');
+let gIcon = null, gTimer;
+function showGloss(icon) {
+  clearTimeout(gTimer);
+  if (icon === gIcon) return;
+  const tpl = document.createElement('template'); tpl.innerHTML = pages.glossary?.html || '';
+  const h = tpl.content.getElementById(icon.getAttribute('href').split('/')[1]);
+  if (!h) return;
+  hideGloss();
+  let img = '', body = '';
+  for (let n = h.nextElementSibling; n && !/^H[1-3]$/.test(n.tagName); n = n.nextElementSibling) {
+    if (n.matches('img')) img = `<img src="${esc(n.getAttribute('src'))}" alt="">`;
+    else if (!n.matches('[data-product]')) body += n.outerHTML;
+  }
+  gcard.innerHTML = `<div class="ghead">${img}<strong>${h.innerHTML}</strong></div>${body}`;
+  gcard.hidden = false; gcard.scrollTop = 0; gIcon = icon; icon.setAttribute('aria-describedby', gcard.id);
+  placeGloss();
+}
+// under the icon, else above it, else beside it, whichever shows the whole entry; always inside the window
+function placeGloss() {
+  gcard.style.maxHeight = '';
+  const r = gIcon.getBoundingClientRect(), gap = 6, edge = 10, W = document.documentElement.clientWidth, H = innerHeight;
+  const w = gcard.offsetWidth, h = gcard.offsetHeight, below = H - r.bottom - gap - edge, above = r.top - gap - edge;
+  let left = r.left - 24, top, max;
+  if (h > below && h > above && W - r.right - gap - edge >= w) {
+    max = H - 2 * edge; left = r.right + gap; top = Math.max(edge, Math.min(r.top - h / 2, H - edge - h));
+  } else {
+    const down = h <= below || below >= above;
+    max = Math.max(down ? below : above, 80); top = down ? r.bottom + gap : r.top - gap - Math.min(h, max);
+  }
+  gcard.style.maxHeight = max + 'px'; gcard.style.top = top + 'px';
+  gcard.style.left = Math.max(edge, Math.min(left, W - w - edge)) + 'px';
+}
+function hideGloss() {
+  clearTimeout(gTimer); gIcon?.removeAttribute('aria-describedby'); gIcon = null;
+  gcard.hidden = true; gcard.style.maxHeight = '';
+}
+document.addEventListener('pointerover', e => {
+  if (e.pointerType !== 'mouse') return;
+  const icon = e.target.closest?.('.gloss');
+  if (icon) { clearTimeout(gTimer); gTimer = setTimeout(() => { if (icon.isConnected) showGloss(icon); }, 120); }
+  else if (gcard.contains(e.target)) clearTimeout(gTimer);
+  else { clearTimeout(gTimer); if (gIcon) gTimer = setTimeout(hideGloss, 250); }  // time to move onto the card
+});
+document.documentElement.addEventListener('pointerleave', hideGloss);
+document.addEventListener('focusin', e => { if (e.target.matches('.gloss:focus-visible')) showGloss(e.target); });
+document.addEventListener('focusout', e => { if (e.target === gIcon) hideGloss(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') hideGloss(); });
+document.addEventListener('scroll', e => {  // tabbing to an icon can scroll the page: the card follows it
+  if (!gIcon || gcard.contains(e.target)) return;
+  if (gIcon.matches(':focus-visible')) placeGloss(); else hideGloss();
+}, true);
+addEventListener('resize', hideGloss);
+addEventListener('hashchange', hideGloss);
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('th[data-sort]')) e.target.click(); });
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => ({
   Dish: fullTitle(r), Description: r.description || '', Cuisine: [r.style, r.country].filter(Boolean).join(', '), Type: r.type || '', Protein: ptext(r), Servings: r.servings || '' }))));

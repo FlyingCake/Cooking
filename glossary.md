@@ -212,6 +212,22 @@ Ingredients and products, what they are and where they come from.
 - Storage: Airtight, in a cool, dry place; it hardens with time but stays good
 - Pictured: O-Cha Palm Sugar (tub of hard discs)
 
+## Tamarind
+
+### Tamarind Paste (มะขามเปียก)
+
+![](recipes/images/product-tamarind-paste.jpg)
+
+- Also called: Tamarind, Tamarind Pulp, Block Tamarind, Seedless Tamarind, Wet Tamarind, Makham Piak, Me Chua
+- What it is: Pulp of ripe tamarind pods, pressed into a block. It is not ready to use: it has to be soaked in boiling water and strained first
+- Origin: Tropical Africa; long grown in India and Southeast Asia
+- Texture: Dense, sticky block with fibres and sometimes a few bits of seed; smooth and pourable once strained
+- Flavour: Sour and fruity, slightly sweet, like tart dried apricot
+- How to use: Soak 1 tablespoon (about 15 g) of the block in 2 tablespoons of boiling water for 20 minutes, mash, then press through a fine sieve. It makes about 2 tablespoons of paste
+- Substitute: Jarred tamarind varies a lot. Dark, thick Indian-style concentrate is much stronger, so start with about a third of the amount; Thai jars labelled "concentrate" are often already diluted and closer to the strained paste. Lime juice with a little brown sugar also works
+- Storage: Keep the block well wrapped in the fridge, where it lasts for months. The strained paste keeps up to 2 weeks in the fridge, or freeze it in small portions
+- Pictured: Dragon 88 Brand Tamarind Seedless (14 oz / 400 g block)
+
 ## Noodles
 
 ### Flat Rice Noodles (เส้นใหญ่)

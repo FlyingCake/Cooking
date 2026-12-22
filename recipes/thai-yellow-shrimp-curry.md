@@ -45,17 +45,27 @@ format: current
 
 ## Instructions
 
-1. Heat the oil in a large pan over medium heat.
-2. Add the yellow curry paste (3–4 tablespoons) and fry for 1–2 minutes.
-3. Add the thick coconut cream from the top of the can and cook for 2–3 minutes.
-4. Add the potatoes (3 medium / 450 g) and onion (1 large).
-5. Add the remaining coconut milk and enough water or stock to create a moderately thin curry.
-6. Add the fish sauce (1½ tablespoons), palm sugar and makrut lime leaves (if using).
-7. Simmer for 12–15 minutes, until the potatoes are nearly tender.
-8. Add the shrimp (1½ lb / 680 g) and simmer for 3–5 minutes.
-9. Stir in Thai basil (if using) and lime juice.
-10. Garnish with sliced Thai red chili (1) and additional Thai basil.
-11. Serve with steamed jasmine rice.
+### Tamarind Preparation (Optional)
+
+1. Put the block tamarind paste (1 tablespoon / 15 g) in a small bowl and pour the boiling water (2 tablespoons) over it.
+2. Soak for 20 minutes (until soft).
+3. Mash with a fork or your fingers until the water turns thick and brown.
+4. Press through a fine sieve, scraping the paste off the underside, and discard the fibres (makes about 2 tablespoons).
+
+### Curry
+
+5. Heat the oil in a large pan over medium heat.
+6. Add the yellow curry paste (3–4 tablespoons) and fry for 1–2 minutes.
+7. Add the thick coconut cream from the top of the can and cook for 2–3 minutes.
+8. Add the prepared tamarind paste (1–2 tablespoons), if using.
+9. Add the potatoes (3 medium / 450 g) and onion (1 large).
+10. Add the remaining coconut milk and enough water or stock to create a moderately thin curry.
+11. Add the fish sauce (1½ tablespoons), palm sugar and makrut lime leaves (if using).
+12. Simmer for 12–15 minutes, until the potatoes are nearly tender.
+13. Add the shrimp (1½ lb / 680 g) and simmer for 3–5 minutes.
+14. Stir in Thai basil (if using) and lime juice.
+15. Garnish with sliced Thai red chili (1) and additional Thai basil.
+16. Serve with steamed jasmine rice.
 
 ## Notes
 

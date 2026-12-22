@@ -33,7 +33,7 @@ format: legacy
 
 ### Sauce
 
-- Tamarind Paste (57 g)(3–4 Tablespoons)(Mixed With ½ Cup Boiling Water)(Strained)
+- Tamarind Paste (57 g)(3–4 Tablespoons)(Block)
 - Palm Sugar (3 Tablespoons)
 - Fish Sauce (3 Tablespoons)
 - Dark Soy Sauce (1 Tablespoon)(Max)(Less Common)
@@ -58,18 +58,27 @@ format: legacy
 
 ## Instructions
 
-1. Soak the rice noodles (225 g) in warm water for 30 minutes.
-2. Mix the pad thai sauce ingredients in a small bowl.
-3. Marinate the chicken (300 g).
-4. Cook the eggs (2–3) then remove (or cook in a separate pan).
-5. Cook the chicken / shrimp in oil then remove.
-6. Add more oil if needed then sauté the shallots (2) and garlic.
-7. Add the shrimp paste (if using).
-8. Add the noodles and the sauce.
-9. Add the cooked chicken back in.
-10. Add the green onions (1 cup) and bean sprouts.
-11. Add the eggs.
-12. Garnish with crushed peanuts and lime wedges.
+### Tamarind Preparation
+
+1. Put the block tamarind paste (57 g) in a small bowl and pour the boiling water (½ cup) over it.
+2. Soak for 20 minutes (until soft).
+3. Mash with a fork or your fingers until the water turns thick and brown.
+4. Press through a fine sieve, scraping the paste off the underside, and discard the fibres (makes about ½ cup).
+
+### Pad Thai
+
+5. Soak the rice noodles (225 g) in warm water for 30 minutes.
+6. Mix all of the prepared tamarind paste with the other sauce ingredients in a small bowl.
+7. Marinate the chicken (300 g).
+8. Cook the eggs (2–3) then remove (or cook in a separate pan).
+9. Cook the chicken / shrimp in oil then remove.
+10. Add more oil if needed then sauté the shallots (2) and garlic.
+11. Add the shrimp paste (if using).
+12. Add the noodles and the sauce.
+13. Add the cooked chicken back in.
+14. Add the green onions (1 cup) and bean sprouts.
+15. Add the eggs.
+16. Garnish with crushed peanuts and lime wedges.
 
 ## Notes
 

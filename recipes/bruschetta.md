@@ -10,6 +10,7 @@ methods:
 type: Appetizer
 complete: false
 photo: bruschetta-dish.jpg
+header: bruschetta-1.jpg 50% 35%
 format: legacy
 ---
 
@@ -36,3 +37,9 @@ format: legacy
 ## Notes
 
 - Remove liquid from tomatoes.
+
+## Picture
+
+![](images/bruschetta-1.jpg)
+
+Photo by [Petr Chutny](https://commons.wikimedia.org/wiki/File:Bruschetta_%2834699838%29.jpeg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), resized.

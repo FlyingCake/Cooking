@@ -13,6 +13,7 @@ type: Dish
 meat: Beef
 complete: false
 photo: gyudon-dish.jpg
+header: gyudon-1.jpg 55% 55%
 format: legacy
 ---
 
@@ -49,3 +50,9 @@ format: legacy
 - [Dashi (出汁)](dashi.md)
 
 ## Sources
+
+## Picture
+
+![](images/gyudon-1.jpg)
+
+Photo by [Calgary Reviews](https://commons.wikimedia.org/wiki/File:Beef_Bowl,_Gy%C5%ABdon.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

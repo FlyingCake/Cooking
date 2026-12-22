@@ -12,6 +12,7 @@ meat: Pork
 cut: Ground Pork
 complete: false
 photo: asian-pork-patties-dish.jpg
+header: asian-pork-patties-1.jpg 55% 45%
 format: legacy
 status: inactive
 ---
@@ -45,3 +46,7 @@ status: inactive
 - [HOISIN ASIAN MEATBALLS](https://damndelicious.net/2012/12/16/hoisin-asian-meatballs-sundaysupper/)
 
 ## Picture
+
+![](images/asian-pork-patties-1.jpg)
+
+Photo by [Choo Yut Shing](https://commons.wikimedia.org/wiki/File:Pork_Patty_%2853496870493%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

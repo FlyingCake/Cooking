@@ -11,6 +11,7 @@ type: Dish
 meat: Egg
 complete: false
 photo: shakshuka-dish.jpg
+header: shakshuka-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -43,3 +44,9 @@ format: legacy
 ## Notes
 
 - Cover to cook the top of the eggs.
+
+## Picture
+
+![](images/shakshuka-1.jpg)
+
+Photo by [HaJunkiyada](https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Classic_Red_Shakshuka_with_Egg.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

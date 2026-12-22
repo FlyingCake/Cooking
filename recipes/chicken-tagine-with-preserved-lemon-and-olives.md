@@ -14,6 +14,7 @@ meat: Chicken
 cut: Any
 complete: false
 photo: chicken-tagine-with-preserved-lemon-and-olives-dish.jpg
+header: chicken-tagine-with-preserved-lemon-and-olives-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -70,3 +71,9 @@ format: legacy
 
 - Started at 3:50 PM and finished at 5:50 PM and cooked on low heat.
 - 1 small quartered preserved lemon and 1 sliced lemon is enough.
+
+## Picture
+
+![](images/chicken-tagine-with-preserved-lemon-and-olives-1.jpg)
+
+Photo by [Solima arizo](https://commons.wikimedia.org/wiki/File:Tajine_de_poulet_et_olives.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

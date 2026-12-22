@@ -9,6 +9,7 @@ methods:
 type: Dessert
 complete: false
 photo: banana-carrot-apple-blueberry-pineapple-muffins-dish.jpg
+header: banana-carrot-apple-blueberry-pineapple-muffins-1.jpg 50% 45%
 format: legacy
 status: inactive
 ---
@@ -50,3 +51,9 @@ status: inactive
 ## Notes
 
 - Half of the flour can be substituted by protein powder.
+
+## Picture
+
+![](images/banana-carrot-apple-blueberry-pineapple-muffins-1.jpg)
+
+Photo by [SKopp](https://commons.wikimedia.org/wiki/File:Blueberry_muffins,_whole_and_partial.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), resized.

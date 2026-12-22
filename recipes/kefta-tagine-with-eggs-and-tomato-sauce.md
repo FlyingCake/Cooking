@@ -14,6 +14,7 @@ meat: Beef
 cut: Ground Beef
 complete: false
 photo: kefta-tagine-with-eggs-and-tomato-sauce-dish.jpg
+header: kefta-tagine-with-eggs-and-tomato-sauce-1.jpg 50% 80%
 format: legacy
 ---
 
@@ -64,3 +65,9 @@ format: legacy
 ## Notes
 
 - You probably want to add more spices / onions / garlic to the sauce.
+
+## Picture
+
+![](images/kefta-tagine-with-eggs-and-tomato-sauce-1.jpg)
+
+Photo by [Mzximvs VdB](https://commons.wikimedia.org/wiki/File:Tajine_kefta_%288348397161%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.

@@ -13,6 +13,7 @@ tags:
 type: Dish
 complete: false
 photo: rosee-pasta-sauce-dish.jpg
+header: rosee-pasta-sauce-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -45,3 +46,9 @@ format: legacy
 11. Serve over the pasta.
 
 ## Sources
+
+## Picture
+
+![](images/rosee-pasta-sauce-1.jpg)
+
+Photo by [Joy](https://commons.wikimedia.org/wiki/File:Penne_alla_Vodka.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

@@ -13,6 +13,7 @@ meat: Pork
 cut: Pepperoni
 complete: false
 photo: pepperoni-pizza-dish.jpg
+header: pepperoni-pizza-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -94,3 +95,9 @@ format: legacy
 1. Cook at 425°F (220°C) for 15–20 minutes.
 
 ## Notes
+
+## Picture
+
+![](images/pepperoni-pizza-1.jpg)
+
+Photo by [Thriving Vegetarian](https://commons.wikimedia.org/wiki/File:Vegan_Pepperoni_Naan_Pizza.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

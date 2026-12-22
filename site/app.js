@@ -231,8 +231,10 @@ function renderRecipe(r) {
       if (s.name === 'Ingredients') h += `<ul class="ing">${lis.map(i => `<li class="c-${i.c || 'pantry'}">${ingredientText(i.t)}${rlinks(i)}</li>`).join('')}</ul>`;
       else if (lis.length) h += `<ul class="plain">${lis.map(i => `<li>${inline(i.t)}</li>`).join('')}</ul>`;
       if (steps.length) h += `<ol class="steps">${steps.map(i => `<li>${inline(i.t)}</li>`).join('')}</ol>`;
-      h += ps.map(p => `<p>${inline(p.t)}</p>`).join('');
+      const text = ps.map(p => `<p>${inline(p.t)}</p>`).join('');
+      if (s.name !== 'Picture') h += text;
       if (imgs.length) h += `<div class="pics">${imgs.map(i => `<img loading="lazy" src="images/${esc(i.t)}" alt="${esc(r.title)}">`).join('')}</div>`;
+      if (s.name === 'Picture') h += text.replaceAll('<p>', '<p class="credit">');  // photo credits go under the photos
       return h;
     }).join('');
     return `<section class="sec">${noTitle ? '' : `<h2>${esc(s.name || 'Recipe')}${btn}</h2>`}${body}</section>`;

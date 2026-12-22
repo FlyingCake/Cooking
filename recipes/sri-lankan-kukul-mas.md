@@ -14,6 +14,7 @@ meat: Chicken
 cut: Thigh
 complete: true
 photo: sri-lankan-kukul-mas-dish.jpg
+header: sri-lankan-kukul-mas-1.jpg 50% 40%
 format: current
 ---
 
@@ -89,3 +90,9 @@ format: current
 - Crushed tomatoes could be used for a smoother texture.
 
 ## Sources
+
+## Picture
+
+![](images/sri-lankan-kukul-mas-1.jpg)
+
+Photo by [Swarnamala Priyadarshani](https://commons.wikimedia.org/wiki/File:Sri_lankan_chicken_curry.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

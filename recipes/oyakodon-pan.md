@@ -16,6 +16,7 @@ meat: Chicken
 cut: Thigh / Breast
 complete: false
 photo: oyakodon-pan-dish.jpg
+header: oyakodon-pan-1.jpg 50% 45%
 format: legacy
 ---
 
@@ -56,3 +57,7 @@ format: legacy
 ## Sources
 
 - [OYAKODON/JAPANESE COOKING](https://www.youtube.com/watch?v=Ee0Kn-4GNWw)
+
+## Picture
+
+![](images/oyakodon-pan-1.jpg)

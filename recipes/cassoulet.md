@@ -16,6 +16,7 @@ meat: Duck
 cut: Any
 complete: false
 photo: cassoulet-dish.jpg
+header: cassoulet-1.jpg 50% 45%
 format: legacy
 status: inactive
 ---
@@ -69,3 +70,9 @@ status: inactive
 13. Transfer pot to oven uncovered.
 14. Bake for 1.5 to 2 hours, occasionally pressing the crust down with a spoon.
 15. Optionally, sprinkle breadcrumbs and drizzle duck fat on top in the last 30 minutes for a golden crust.
+
+## Picture
+
+![](images/cassoulet-1.jpg)
+
+Photo by [BrokenSphere](https://commons.wikimedia.org/wiki/File:Bowl_of_cassoulet.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), resized.

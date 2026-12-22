@@ -9,6 +9,7 @@ methods:
 type: Sauce
 complete: false
 photo: barbecue-sauce-dish.jpg
+header: barbecue-sauce-1.jpg 40% 45%
 format: legacy
 ---
 
@@ -34,3 +35,9 @@ format: legacy
 - Used for breaded chicken strips.
 
 ## Sources
+
+## Picture
+
+![](images/barbecue-sauce-1.jpg)
+
+Photo by [Number55](https://commons.wikimedia.org/wiki/File:Barbecue_sauce.JPG), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), resized.

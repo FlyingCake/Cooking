@@ -13,6 +13,7 @@ meat: Pork
 cut: Pork Picnic Shoulder
 complete: false
 photo: carnitas-dish.jpg
+header: carnitas-1.jpg 50% 60%
 format: legacy
 ---
 
@@ -68,3 +69,9 @@ format: legacy
 ## Sources
 
 - [The BEST Carnitas Tacos At Home](https://www.youtube.com/shorts/MNZ_mGAyDLY)
+
+## Picture
+
+![](images/carnitas-1.jpg)
+
+Photo by [Arnold Gatilao](https://commons.wikimedia.org/wiki/File:Carnitas_Plate_-oakland_-mexican_%2815550594698%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

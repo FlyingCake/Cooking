@@ -10,6 +10,7 @@ methods:
 type: Side
 complete: false
 photo: tabbouleh-dish.jpg
+header: tabbouleh-1.jpg 50% 45%
 format: legacy
 ---
 
@@ -30,3 +31,9 @@ format: legacy
 ## Sources
 
 - [Lebanese Tabbouleh Salad](https://feelgoodfoodie.net/recipe/traditional-lebanese-tabbouleh-salad/)
+
+## Picture
+
+![](images/tabbouleh-1.jpg)
+
+Photo by [cyclonebill](https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tabbouleh.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.

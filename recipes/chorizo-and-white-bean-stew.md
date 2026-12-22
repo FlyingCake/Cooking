@@ -14,6 +14,7 @@ meat: Pork
 cut: Sausage
 complete: false
 photo: chorizo-and-white-bean-stew-dish.jpg
+header: chorizo-and-white-bean-stew-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -59,3 +60,9 @@ format: legacy
 ## Sources
 
 - [Chorizo and White Bean Stew with Spinach](https://spanishsabores.com/chorizo-and-white-bean-stew-with-spinach/#recipe)
+
+## Picture
+
+![](images/chorizo-and-white-bean-stew-1.jpg)
+
+Photo by [Valdavia](https://commons.wikimedia.org/wiki/File:Cocina_Palentina_Alubias_de_Salda%C3%B1a_con_Chorizo_001.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), resized.

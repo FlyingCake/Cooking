@@ -12,6 +12,7 @@ meat: Lamb
 cut: Lamb Leg
 complete: false
 photo: greek-lamb-roast-dish.jpg
+header: greek-lamb-roast-3.jpg 50% 50%
 format: legacy
 ---
 
@@ -85,3 +86,7 @@ format: legacy
 
 - [The ONLY Greek Slow Roasted Lamb Recipe You'll Need!](https://www.youtube.com/watch?v=YrtJtpTqm2c)
 - [Cooking the lamb and rice in this luxurious way makes it wonderful for a feast!](https://www.youtube.com/watch?v=mjxJ7nTRhZk)
+
+## Picture
+
+![](images/greek-lamb-roast-3.jpg)

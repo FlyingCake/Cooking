@@ -10,6 +10,7 @@ methods:
 type: Bread
 complete: false
 photo: khobz-dish.jpg
+header: khobz-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -43,3 +44,9 @@ format: legacy
 - Parchment paper or semolina can be used to prevent sticking.
 
 ## Sources
+
+## Picture
+
+![](images/khobz-1.jpg)
+
+Photo by [Werner100359](https://commons.wikimedia.org/wiki/File:Meknes_%282020%29_04.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

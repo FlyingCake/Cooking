@@ -14,6 +14,7 @@ meat: Lamb
 cut: Any
 complete: false
 photo: lamb-tagine-with-prunes-and-almonds-dish.jpg
+header: lamb-tagine-with-prunes-and-almonds-1.jpg 45% 45%
 format: legacy
 ---
 
@@ -83,3 +84,9 @@ format: legacy
 ## Related Recipes
 
 - [Moroccan Carrot Salad](moroccan-carrot-salad.md)
+
+## Picture
+
+![](images/lamb-tagine-with-prunes-and-almonds-1.jpg)
+
+Photo by [Basile dit : Basili](https://commons.wikimedia.org/wiki/File:Tajin_aux_pruneaux.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

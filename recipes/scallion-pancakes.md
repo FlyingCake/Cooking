@@ -10,6 +10,7 @@ methods:
 type: Side
 complete: false
 photo: scallion-pancakes-dish.jpg
+header: scallion-pancakes-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -70,3 +71,9 @@ format: legacy
 - The homemade sweet soy paste was good.
 - I would make them as thin as possible on the final roll.
 - Divided the ball in 4 pieces.
+
+## Picture
+
+![](images/scallion-pancakes-1.jpg)
+
+Photo by [bryan...](https://commons.wikimedia.org/wiki/File:Food_%E8%94%A5%E6%B2%B9%E9%A4%85,_%E6%9D%B1%E9%96%80%E9%A4%83%E5%AD%90%E9%A4%A8,_%E5%8F%B0%E5%8C%97_%2814293598550%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.

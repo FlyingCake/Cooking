@@ -15,6 +15,7 @@ meat: Pork
 cut: Pork Belly
 complete: false
 photo: jjajangbap-dish.jpg
+header: jjajangbap-1.jpg 50% 60%
 format: legacy
 ---
 
@@ -52,3 +53,9 @@ format: legacy
 5. Add in the water or broth.
 6. Add the cornstarch (1 tablespoon).
 7. Cook the rice.
+
+## Picture
+
+![](images/jjajangbap-1.jpg)
+
+Photo by [경빈마마](https://commons.wikimedia.org/wiki/File:Jajang-bap.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), resized.

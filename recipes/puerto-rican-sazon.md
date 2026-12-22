@@ -10,6 +10,7 @@ methods:
 type: Spice Blend
 complete: false
 photo: puerto-rican-sazon-dish.jpg
+header: puerto-rican-sazon-1.jpg 50% 50%
 format: current
 ---
 
@@ -35,3 +36,9 @@ format: current
 ## Sources
 
 - [Sazon Seasoning Recipe](https://sweetysalado.com/en/sazon-seasoning-recipe/)
+
+## Picture
+
+![](images/puerto-rican-sazon-1.jpg)
+
+Photo by [Ryan Snyder](https://commons.wikimedia.org/wiki/File:Achiote_Spice_Mix_%282426867568%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

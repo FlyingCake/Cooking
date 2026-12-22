@@ -13,6 +13,7 @@ meat: Chicken
 cut: Thigh
 complete: false
 photo: teriyaki-chicken-pan-fried-dish.jpg
+header: teriyaki-chicken-pan-fried-1.jpg 50% 35%
 format: legacy
 ---
 
@@ -55,3 +56,9 @@ format: legacy
 
 - [CA Perfect Chicken Teriyaki | Authentic Japanese Recipe](https://www.youtube.com/watch?v=A4yY7rkzATI)
 - [CA How to Make Teriyaki Chicken : Juicy and Easy to Make at Home!](https://www.youtube.com/watch?v=a69NokJVSs8)
+
+## Picture
+
+![](images/teriyaki-chicken-pan-fried-1.jpg)
+
+Photo by [FASTILY](https://commons.wikimedia.org/wiki/File:Chicken_Teriyaki_1_2017-04-10.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

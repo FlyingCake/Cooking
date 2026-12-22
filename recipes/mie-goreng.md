@@ -14,6 +14,7 @@ meat: Chicken
 cut: Any
 complete: false
 photo: mie-goreng-dish.jpg
+header: mie-goreng-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -107,3 +108,9 @@ Flavour: Strong, salty, fermented shrimp flavour
 Origin: Thailand
 Texture: Soft paste in a jar
 Flavour: Milder, smoother, ready to use
+
+## Picture
+
+![](images/mie-goreng-1.jpg)
+
+Photo by [Midori](https://commons.wikimedia.org/wiki/File:Mi_goreng.JPG), [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/), resized.

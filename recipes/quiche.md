@@ -14,6 +14,7 @@ type: Breakfast
 meat: Egg
 complete: false
 photo: quiche-dish.jpg
+header: quiche-1.jpg 50% 50%
 format: legacy
 ---
 
@@ -50,3 +51,9 @@ format: legacy
 - For my small metal sheets, I should probably use less than 1 cup of liquids.
 
 ## Sources
+
+## Picture
+
+![](images/quiche-1.jpg)
+
+Photo by [Katrin Gilger](https://commons.wikimedia.org/wiki/File:Bacon-Lauch-Quiche_%285352670132%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.

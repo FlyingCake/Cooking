@@ -14,6 +14,7 @@ alternative: Beef
 cut: Any
 complete: false
 photo: neuros-yellow-curry-slow-cooker-dish.jpg
+header: neuros-yellow-curry-slow-cooker-1.jpg 35% 50%
 format: legacy
 status: inactive
 ---
@@ -40,3 +41,9 @@ status: inactive
 ## Sources
 
 - [Neuro’s Yellow Curry](https://www.youtube.com/watch?v=0LFf9LjLEHs)
+
+## Picture
+
+![](images/neuros-yellow-curry-slow-cooker-1.jpg)
+
+Photo by [Dana Yi](https://commons.wikimedia.org/wiki/File:Thai_yellow_curry_with_jasmine_rice.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.

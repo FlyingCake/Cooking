@@ -11,6 +11,7 @@ type: Side
 meat: Egg
 complete: false
 photo: braised-soy-eggs-dish.jpg
+header: braised-soy-eggs-1.jpg 50% 55%
 format: legacy
 ---
 
@@ -37,3 +38,9 @@ format: legacy
 6. Reheat gently before serving or serve chilled as a side.
 
 ## Notes
+
+## Picture
+
+![](images/braised-soy-eggs-1.jpg)
+
+Photo by [Chloe Lim](https://commons.wikimedia.org/wiki/File:Boiled_eggs_in_soy_sauce_-Jangjolim-_%286275954552%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

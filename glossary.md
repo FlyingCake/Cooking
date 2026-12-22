@@ -24,6 +24,7 @@ Ingredients and products, what they are and where they come from.
 
 ### Pantai Shrimp Paste With Soya Bean Oil
 
+- Also called: Shrimp Paste With Soya Bean Oil
 - Origin: Thailand
 - Texture: Soft paste in a jar
 - Flavour: Milder, smoother, ready to use

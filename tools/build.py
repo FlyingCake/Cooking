@@ -68,21 +68,23 @@ def anchor(name):
     t = unicodedata.normalize('NFD', re.sub(r'\s*\([^)]*\)', '', name)).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', '-', t).strip('-')
 
-def glossary_products(path):
-    """Glossary entries (###) that have a picture. The site shows that picture on every recipe listing the product
-    (see picturesFor in app.js). `names`: the entry's title, then everything on its "Also called" line."""
+def glossary_entries(path):
+    """Every glossary entry (###). The site marks ingredients that have one, and shows the entry's picture, if any,
+    on every recipe listing it (see entriesFor in app.js). `names`: the entry's title, then its other names:
+    the brackets in the title ("Terasi (Trassi)") and everything on its "Also called" line."""
     out, cur = [], None
     for line in open(path, encoding='utf-8').read().splitlines():
         if line.startswith('#'):
             cur = None
             if line.startswith('### '):
                 title = line[4:].strip()
-                cur = {'id': anchor(title), 'title': title, 'names': [re.sub(r'\s*\([^)]*\)', '', title)]}
+                cur = {'id': anchor(title), 'title': title, 'names': [re.sub(r'\s*\([^)]*\)', '', title), *re.findall(r'\(([^)]*)\)', title)]}
+                out.append(cur)
         elif cur is None: continue
         elif (m := IMG_LINE.match(line)) and 'image' not in cur:
             if not os.path.exists(os.path.join(ROOT, 'recipes', 'images', m.group(1))):
                 sys.exit(f'glossary.md: picture {m.group(1)} of "{cur["title"]}" is not in recipes/images/')
-            cur['image'] = m.group(1); out.append(cur)
+            cur['image'] = m.group(1)
         elif line.startswith('- Also called:'):
             cur['names'] += [n.strip() for n in line.split(':', 1)[1].split(',') if n.strip()]
     return out
@@ -355,8 +357,8 @@ def main():
         json.dump(COUNTRY_REGION, fh, ensure_ascii=False)
     with open(os.path.join(dist, 'pages.json'), 'w', encoding='utf-8') as fh:
         json.dump(pages, fh, ensure_ascii=False)
-    with open(os.path.join(dist, 'products.json'), 'w', encoding='utf-8') as fh:
-        json.dump(glossary_products(os.path.join(ROOT, 'glossary.md')), fh, ensure_ascii=False)
+    with open(os.path.join(dist, 'glossary.json'), 'w', encoding='utf-8') as fh:
+        json.dump(glossary_entries(os.path.join(ROOT, 'glossary.md')), fh, ensure_ascii=False)
     # spreadsheet-style index (replaces the hand-kept Dish Summary)
     cols = ['title', 'native', 'methods', 'proteins', 'meat', 'alternative', 'cut', 'region', 'country', 'style', 'influences', 'tags', 'type', 'complete', 'status']
     with open(os.path.join(dist, 'dish-summary.csv'), 'w', newline='', encoding='utf-8') as fh:

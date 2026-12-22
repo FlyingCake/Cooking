@@ -114,7 +114,7 @@ const flag = c => FLAGS[c] ? `<i class="flag" style="background:${FLAGS[c]}" ari
 
 let recipes = [], allRecipes = [];
 let pages = {};
-let products = [];  // glossary entries with a picture: { id, title, names, image }
+let entries = [];  // glossary entries: { id, title, names, image (if it has a picture) }
 let regionOfCountry = {};
 const bySlug = {};
 
@@ -195,14 +195,16 @@ function headerPhoto(r) {
 // ---- pictures of specialised ingredients ----
 // Worked out from the ingredient list each time a page is shown and never written to the recipe file.
 // A product matches when an ingredient contains its glossary title, or is exactly one of its "Also called" names;
-// capitals, accents and plurals don't matter, and each " / " option counts.
+// a one-word title must be the whole ingredient ("Sambal Terasi" is not Terasi). Capitals, accents and plurals don't matter,
+// and each " / " option counts.
 const plainName = t => simple(t).split(' ').map(w => w.replace(/s$/, '')).join(' ');
-function picturesFor(r) {
-  const names = (r.sections || []).filter(s => s.name === 'Ingredients').flatMap(s => s.groups.flatMap(g => g.items.filter(i => i.k === 'li')
-    .flatMap(i => i.t.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\([^)]*\)/g, ' ').split(/\s+\/\s+/).map(plainName))));
-  return products.filter(p => {
+const ingredientLines = r => (r.sections || []).filter(s => s.name === 'Ingredients').flatMap(s => s.groups.flatMap(g => g.items.filter(i => i.k === 'li').map(i => i.t)));
+const picturesFor = r => entriesFor(ingredientLines(r)).filter(e => e.image);
+function entriesFor(lines) {
+  const names = lines.flatMap(t => t.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\([^)]*\)/g, ' ').split(/\s+\/\s+/).map(plainName));
+  return entries.filter(p => {
     const [title, ...also] = p.names.map(plainName);
-    return names.some(n => n && ` ${n} `.includes(` ${title} `) || also.includes(n));
+    return names.some(n => n && (n === title || (title.includes(' ') && ` ${n} `.includes(` ${title} `)) || also.includes(n)));
   });
 }
 function ingredientPictures(r) {
@@ -215,7 +217,11 @@ const usedInLinks = rs => `<span>Used in ${rs.length} recipe${rs.length > 1 ? 's
   .map(x => `<a href="#${esc(x.slug)}">${esc(fullTitle(x))}${x.variant ? ` (${esc(x.variant)})` : ''}</a>`).join('')}`;
 // "(Optional)" on an ingredient is shown as a small tag after its name and amount; the recipe files keep the plain text
 const OPTIONAL = /\(optional\)/i;
-const ingredientText = t => OPTIONAL.test(t) ? `${inline(t.replace(OPTIONAL, '').trim())} <span class="opt">Optional</span>` : inline(t);
+const ingredientText = t => inline(t.replace(OPTIONAL, '').trim()) + glossaryLinks(t) + (OPTIONAL.test(t) ? ' <span class="opt">Optional</span>' : '');
+// marks an ingredient that has a glossary entry; to change the look, swap this icon (and .gloss in style.css)
+const GLOSSARY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.9 7 4.2 3 4.5v14c4-.3 7 .4 9 2 2-1.6 5-2.3 9-2v-14c-4-.3-7 .4-9 2zm0 0v14"/></svg>';
+const glossaryLinks = t => entriesFor([t]).map(e =>
+  `\u00a0<a class="gloss" href="#glossary/${esc(e.id)}" title="${esc(e.title)}: open the glossary entry" aria-label="${esc(e.title)}: open the glossary entry">${GLOSSARY_ICON}</a>`).join('');
 function renderRecipe(r) {
   const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
@@ -281,7 +287,7 @@ function route() {
     $('page').innerHTML = `<a class="back" href="#">← All recipes</a><h1>${esc(pg.title)}</h1>${pg.html}`;
     document.title = pg.title + ' · Recipe Collection'; scrollTo(0, 0); window.RCAdmin?.afterPage?.(slug);
     document.querySelectorAll('#page [data-product]').forEach(el => {
-      const p = products.find(x => x.id === el.dataset.product), rs = p ? recipes.filter(x => picturesFor(x).includes(p)) : [];
+      const p = entries.find(x => x.id === el.dataset.product), rs = p ? recipes.filter(x => picturesFor(x).includes(p)) : [];
       if (rs.length) { el.innerHTML = usedInLinks(rs); el.hidden = false; }
     });
     if (entry) document.getElementById(entry)?.scrollIntoView();
@@ -394,10 +400,10 @@ window.RC = { get recipes() { return recipes; }, get allRecipes() { return allRe
   bySlug, esc, flag, picon, $, renderList: () => renderList(), route: () => route(), haystack: r => haystack(r) };
 fetch('regions.json', { cache: 'no-cache' }).then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
 fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { pages = p; route(); }).catch(() => {});
-// a missing products.json only means no ingredient pictures: the recipes still load
-const loadProducts = fetch('products.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { products = p; }).catch(() => {});
+// a missing glossary.json only means no book icons or ingredient pictures: the recipes still load
+const loadEntries = fetch('glossary.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { entries = p; }).catch(() => {});
 fetch('recipes.json', { cache: 'no-cache' }).then(res => res.json()).then(async data => {
-  await loadProducts;
+  await loadEntries;
   allRecipes = data;
   // inactive recipes are hidden; admin mode shows them (greyed) so they can be edited and reactivated
   recipes = data.filter(r => r.status !== 'inactive' || isAdmin());

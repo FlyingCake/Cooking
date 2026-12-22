@@ -6,7 +6,7 @@ region: North African
 country: Morocco
 methods:
 - Stovetop
-type: Dish
+type: Side
 complete: false
 photo: moroccan-carrot-salad-dish.jpg
 format: legacy

@@ -10,6 +10,7 @@ type: Dish
 meat: Sausage
 complete: true
 photo: sausage-and-sauerkraut-dish.jpg
+header: sausage-and-sauerkraut-1.jpg 50% 50%
 format: legacy
 ---
 

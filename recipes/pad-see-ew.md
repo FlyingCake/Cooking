@@ -15,6 +15,7 @@ meat: Beef
 cut: Any
 complete: true
 photo: pad-see-ew-tritone.jpg
+header: pad-see-ew-2.jpg 50% 53%
 format: legacy
 ---
 

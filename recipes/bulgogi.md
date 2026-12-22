@@ -13,6 +13,7 @@ meat: Beef
 cut: Any
 complete: true
 photo: bulgogi-dish.jpg
+header: bulgogi-1.jpg 50% 50%
 format: legacy
 ---
 

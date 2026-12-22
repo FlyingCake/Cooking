@@ -11,6 +11,7 @@ methods:
 type: Condiment
 complete: true
 photo: prik-nam-som-dish.jpg
+header: prik-nam-som-1.jpg 50% 44%
 format: legacy
 ---
 

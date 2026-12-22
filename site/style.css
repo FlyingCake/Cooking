@@ -66,7 +66,7 @@ table.dt .yes{font-weight:700;color:light-dark(#2e8b3e,#6fd07f)}
 #recipe{padding-bottom:40px;max-width:1340px}  /* recipe pages are wider than the list; the header follows */
 body.in-recipe .top .wrap{max-width:1340px}
 .back{display:inline-block;margin:18px 0 0;font-weight:600;text-decoration:none;color:var(--accent);min-height:44px;line-height:44px}
-.rhead{border-bottom:3px solid var(--band);border-image:linear-gradient(90deg,transparent,var(--band) 16px,var(--band) calc(100% - 16px),transparent) 1;padding:6px 0 18px;margin-bottom:22px}
+.rhead{border-bottom:3px solid var(--band);padding:6px 0 18px;margin-bottom:22px}
 /* blurred photo behind the recipe header, as wide as the line under it with faded sides (edge to edge on phones): only lightens the dark page, so it stays faint */
 .rtop{position:relative}
 .rbg{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:.12;mix-blend-mode:lighten;

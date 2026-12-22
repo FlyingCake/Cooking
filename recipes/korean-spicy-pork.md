@@ -16,6 +16,7 @@ meat: Pork
 cut: Any
 complete: true
 photo: korean-spicy-pork-dish.jpg
+header: korean-spicy-pork-1.jpg 50% 50%
 format: current
 ---
 

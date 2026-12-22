@@ -16,6 +16,7 @@ meat: Chicken
 cut: Any
 complete: false
 photo: thai-drunken-noodles-dish.jpg
+header: thai-drunken-noodles-1.jpg 50% 54%
 format: legacy
 ---
 

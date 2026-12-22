@@ -14,6 +14,7 @@ alternative: Beef
 cut: Ground Pork
 complete: false
 photo: cambodian-pork-dish.jpg
+header: cambodian-pork-1.jpg 75% 42%
 format: legacy
 ---
 

@@ -51,7 +51,7 @@ format: legacy
 1. Pound or finely chop the garlic (6–12) and Thai chilies (6–15) together into a rough paste.
 2. Heat oil and add the chili-garlic mix and stir-fry until fragrant (about 30 seconds).
 3. Add the ground meat and stir-fry until fully cooked, breaking it apart as it browns.
-4. Add oyster sauce (2–3 tablespoons), soy sauce, fish sauce (2–3 tablespoons), dark soy sauce (if using), and sugar. Mix well. Add water or stock if you want a slightly saucier version.
+4. Add Thai oyster sauce (2–3 tablespoons), soy sauce, fish sauce (2–3 tablespoons), dark soy sauce (if using), and sugar. Mix well. Add water or stock if you want a slightly saucier version.
 5. Turn off the heat and add in the basil and stir until wilted from the residual heat.
 6. Scoop onto plates with steamed jasmine rice. Top with a crispy fried egg (1 per person) if desired.
 

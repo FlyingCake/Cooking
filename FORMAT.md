@@ -113,6 +113,7 @@ The Protein filter and column are built from the red lines: every alternative on
 - Canadian spelling: colour, flavour.
 - Use: Sichuan (not Szechuan), Jalapeño, Gruyère, Napa Cabbage, Makrut Lime Leaves, Sambal Oelek, Avocados, Candlenuts,
   Five-Spice Powder, Green Onions (not scallions), Shaoxing Wine, Doubanjiang (Chili Bean Paste), Garlic (6 Cloves).
+- Thai recipes (`country: Thailand`) use `Thai Oyster Sauce`, never plain `Oyster Sauce`.
 - Ingredients and products that need explaining go in `glossary.md`.
 
 ### Ingredient pictures (automatic)

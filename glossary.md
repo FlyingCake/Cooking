@@ -33,11 +33,16 @@ Ingredients and products, what they are and where they come from.
 
 ### Doubanjiang (豆瓣酱)
 
-- Also called: Chili Bean Paste, Chili Bean Sauce, Toban Djan
+![](recipes/images/product-doubanjiang.jpg)
+
+- Also called: Chili Bean Paste, Chili Bean Sauce, Broad Bean Paste, Pixian Doubanjiang, Toban Djan
+- What it is: Fermented paste of broad beans, chilies, salt and wheat flour, the base of many Sichuan dishes
 - Origin: China (Sichuan; the best known comes from Pixian)
-- Texture: Thick, chunky paste in a jar
-- Flavour: Salty, spicy, deeply fermented broad bean and chili
-- Used in: [Mapo Tofu](mapo-tofu.md), [Twice-Cooked Pork](twice-cooked-pork.md), [Dan Dan Noodles](dan-dan-noodles.md), [Ants Climbing a Tree](ants-climbing-a-tree.md), [Shredded Pork in Garlic Sauce](shredded-pork-in-garlic-sauce.md), [Sichuan Beef Stir Fry](sichuan-beef-stir-fry.md), [Taiwanese Beef Noodle Soup](taiwanese-beef-noodle-soup.md), [Scallion Pancakes](scallion-pancakes.md)
+- Texture: Thick, chunky paste, sold in a jar
+- Flavour: Salty, spicy, deeply fermented
+- How to use: Fry in oil until the oil turns red, before adding the liquids; it is salty, so go easy on other salt
+- Storage: Refrigerate once opened and use a clean spoon
+- Pictured: Juan Cheng Pixian Doubanjiang In Red Oil (鹃城牌红油郫县豆瓣)(500 g jar)
 
 ## Chili Peppers
 
@@ -69,6 +74,22 @@ Ingredients and products, what they are and where they come from.
 - Substitute: Doenjang
 - Storage: Refrigerate once opened
 - Pictured: Healthy Boy Brand Soybean Paste (800 g bottle)
+
+## Oyster Sauce
+
+### Thai Oyster Sauce (น้ำมันหอย)
+
+![](recipes/images/product-thai-oyster-sauce.jpg)
+
+- Also called: Nam Man Hoi, Maekrua Oyster Sauce
+- What it is: Thai-style oyster sauce, made from oyster extract, sugar, salt and starch
+- Origin: Thailand (from the Chinese oyster sauce)
+- Texture: Pourable sauce, usually thinner than Chinese oyster sauce, sold in a bottle
+- Flavour: Savoury, salty, lightly sweet
+- How to use: In stir-fries, noodles, fried rice and marinades
+- Substitute: Chinese oyster sauce
+- Storage: Refrigerate once opened
+- Pictured: Maekrua Oyster Sauce (300 ml bottle)
 
 ## Herbs & Leaves
 

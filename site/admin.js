@@ -133,27 +133,6 @@ function writeBody(sections) {
   }
   return out.join('\n').replace(/^\n+/, '\n') + '\n';
 }
-// The recipe may have changed on GitHub while the editor was open: keep both sides, section by section.
-// base = as opened, mine = as edited here, theirs = as it is on GitHub now. Throws when both changed the same section.
-function mergeSections(base, mine, theirs) {
-  const index = secs => { const m = new Map(), seen = {}; for (const s of secs) { const n = seen[s.name] = (seen[s.name] || 0) + 1; m.set(`${s.name}#${n}`, s); } return m; };
-  const B = index(base), M = index(mine), T = index(theirs), text = s => (s ? writeBody([s]).trim() : null);
-  const out = [], clash = [];
-  const pick = k => {
-    const b = text(B.get(k)), m = text(M.get(k)), t = text(T.get(k));
-    if (m === t || t === b) return M.get(k);
-    if (m === b) return T.get(k);
-    clash.push((M.get(k) || T.get(k)).name || 'Recipe');
-  };
-  for (const k of M.keys()) { const s = pick(k); if (s) out.push([k, s]); }
-  let prev = null;  // sections only GitHub has go after the section they follow there
-  for (const k of T.keys()) {
-    if (!M.has(k)) { const s = pick(k); if (s) out.splice(prev === null ? 0 : out.findIndex(x => x[0] === prev) + 1, 0, [k, s]); }
-    if (out.some(x => x[0] === k)) prev = k;
-  }
-  if (clash.length) throw new Error(`${clash.join(' and ')} also changed on GitHub since you opened this page. Copy your changes, reopen the recipe and add them again.`);
-  return out.map(x => x[1]);
-}
 const list = s => String(s || '').split(',').map(x => x.trim()).filter(Boolean);
 const slugify = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -374,18 +353,16 @@ async function saveRecipe() {
   const btn = document.querySelector('[data-a="save"]'); btn.disabled = true; msg('Saving…');
   try {
     if (ed.isNew && (RC.allRecipes.some(r => r.slug === slug) || await fileExists(`recipes/${slug}.md`))) throw new Error(`a recipe file named ${slug}.md already exists`);
-    const now = ed.isNew ? null : splitFile(await readFile(`recipes/${slug}.md`));  // re-read so nothing changed since opening is lost
-    let fm = ed.isNew ? ed.fm : now.fm;
-    const sections = now && now.body !== ed.body ? mergeSections(parseBody(ed.body), ed.sections, parseBody(now.body)) : ed.sections;
+    let fm = ed.isNew ? ed.fm : splitFile(await readFile(`recipes/${slug}.md`)).fm;  // re-read so nothing changed since opening is lost
     const vals = { ...M, region: RC.regionOfCountry[M.country], also_known_as: list(M.also_known_as), complete: !!M.complete };
     const O = ed.orig ? { ...ed.orig, region: RC.regionOfCountry[ed.orig.country], also_known_as: list(ed.orig.also_known_as), complete: !!ed.orig.complete } : {};
     for (const k of KEY_ORDER) if (k in vals && JSON.stringify(vals[k]) !== JSON.stringify(O[k])) fm = setMeta(fm, k, k === 'status' && vals[k] === 'active' && !/^status:/m.test(fm) ? '' : vals[k]);
-    const content = `---\n${fm}\n---\n${writeBody(sections)}`;
+    const content = `---\n${fm}\n---\n${writeBody(ed.sections)}`;
     const sha = await commitFiles([{ path: `recipes/${slug}.md`, content }], `${ed.isNew ? 'Add' : 'Edit'} ${M.title} (from the site)`);
     // show the change right away; the rebuilt site replaces it in 1–2 minutes
     let r = RC.allRecipes.find(x => x.slug === slug);
     const upd = { ...M, also_known_as: list(M.also_known_as), region: RC.regionOfCountry[M.country], countries: [M.country, ...M.influences],
-      regions: [...new Set([M.country, ...M.influences].map(c => RC.regionOfCountry[c]))], sections: JSON.parse(JSON.stringify(sections)), slug };
+      regions: [...new Set([M.country, ...M.influences].map(c => RC.regionOfCountry[c]))], sections: JSON.parse(JSON.stringify(ed.sections)), slug };
     if (r) Object.assign(r, upd); else { r = { proteins: [], ...upd }; RC.allRecipes.push(r); RC.recipes.push(r); }
     r._h = RC.haystack(r); RC.bySlug[slug] = r;
     ed = null; location.hash = '#' + slug;

@@ -22,7 +22,7 @@ format: legacy
 
 ## Ingredients
 
-- [protein] Chicken / Pork (More Common In Thailand)
+- [protein] Chicken / Pork
 - [carb] Wide Rice Noodles
 - [produce] Thai Holy Basil / Thai Basil / Basil (The More The Better)
 - [produce] Garlic (2–5)(Finely Chopped)

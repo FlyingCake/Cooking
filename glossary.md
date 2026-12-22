@@ -196,6 +196,22 @@ Ingredients and products, what they are and where they come from.
 - Storage: Keep in a cool, dark place; refrigerate once opened to keep it longer
 - Pictured: Golden Mountain Seasoning Sauce (20 fl oz / 600 ml bottle)
 
+## Sugar
+
+### Palm Sugar (น้ำตาลมะพร้าว)
+
+![](recipes/images/product-palm-sugar.jpg)
+
+- Also called: Coconut Sugar, Coconut Palm Sugar, Thai Palm Sugar, Nam Tan Pip, Nam Tan Maphrao
+- What it is: Unrefined sugar made by boiling down the sap of palm flowers. Coconut palm and palmyra palm are both used, and "palm sugar" and "coconut sugar" are often names for the same product (the Thai name on this label means coconut sugar)
+- Origin: Southeast Asia and South Asia
+- Texture: Hard discs or blocks, or a soft paste in tubs
+- Flavour: Caramel, butterscotch, rounder and less sharp than white sugar
+- How to use: Grate, chop or crush the discs, or soften them in the microwave, then dissolve in curries, sauces and dressings
+- Substitute: Light brown sugar, in the same amount
+- Storage: Airtight, in a cool, dry place; it hardens with time but stays good
+- Pictured: O-Cha Palm Sugar (tub of hard discs)
+
 ## Noodles
 
 ### Flat Rice Noodles (เส้นใหญ่)

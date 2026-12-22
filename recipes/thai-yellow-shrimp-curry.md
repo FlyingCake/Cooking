@@ -68,10 +68,6 @@ format: current
 15. Garnish with sliced Thai red chili (1) and additional Thai basil.
 16. Serve with steamed jasmine rice.
 
-## Notes
-
-- Shredded carrot probably wasn’t the best cut aesthetically.
-
 ## Sources
 
 ## Picture

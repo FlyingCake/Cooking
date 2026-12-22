@@ -4,31 +4,18 @@ Ingredients and products, what they are and where they come from.
 
 ## Shrimp Paste
 
-### Terasi (Trassi)
+### Pantai Shrimp Paste With Soya Bean Oil (มันกุ้งเสวย)
 
-- Origin: Indonesia
-- Texture: Usually firm block or cake
-- Flavour: Strong, fermented, concentrated
-
-### Belacan
-
-- Origin: Malaysia / Singapore
-- Texture: Usually firm block
-- Flavour: Strong, fermented, slightly smokier
-
-### Kapi
-
-- Origin: Thailand
-- Texture: Firm paste or block
-- Flavour: Strong, salty, fermented shrimp flavour
-
-### Pantai Shrimp Paste With Soya Bean Oil
+![](recipes/images/product-pantai-shrimp-paste-with-soya-bean-oil.jpg)
 
 - Also called: Shrimp Paste With Soya Bean Oil
+- What it is: Thai shrimp paste cooked in soybean oil, ready to use straight from the jar
 - Origin: Thailand
-- Texture: Soft paste in a jar
-- Flavour: Milder, smoother, ready to use
-- Used in: [Pad Thai (ผัดไทย)](pad-thai.md)
+- Texture: Soft, oily paste, sold in a jar
+- Flavour: Milder and smoother than block shrimp paste (terasi, belacan, kapi)
+- How to use: Stir into fried rice, noodles and stir-fries; no toasting needed
+- Storage: Refrigerate once opened and use a clean spoon
+- Pictured: Pantai Norasingh Shrimp Paste With Soya Bean Oil (200 g jar)
 
 ## Chili Bean Paste
 

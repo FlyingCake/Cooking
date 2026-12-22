@@ -162,6 +162,7 @@ ul.plain li{padding:2px 0}
 /* blue theme: dish names in the accent blue */
 .picon{width:1.6em;height:1.6em;margin-right:.3em;vertical-align:middle}
 .chip .picon{width:30px;height:30px;margin:-6px 4px -6px -4px}
+.tags .picon{width:24px;height:24px;margin:-5px 5px -5px -4px}
 td.prot .picon{width:24px;height:24px;margin:-5px 3px -5px 0}
 #f-meat,#f-tags,#f-veg,#f-herb{gap:8px}
 #f-meat .chip,#f-tags .chip,#f-veg .chip,#f-herb .chip{width:92px;height:92px;border-radius:12px;padding:6px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.1}

@@ -10,7 +10,7 @@ methods:
 - Stovetop
 - Oven
 tags:
-- Skillet
+- Bake
 type: Dish
 meat: Chicken
 cut: Thigh

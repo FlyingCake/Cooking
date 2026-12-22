@@ -10,7 +10,7 @@ methods:
 - Stovetop
 - Oven
 tags:
-- BBQ & Grill
+- Grill
 type: Dish
 meat: Pork
 cut: Any

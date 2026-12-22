@@ -9,7 +9,7 @@ methods:
 - Stovetop
 - Grill
 tags:
-- BBQ & Grill
+- Grill
 type: Dish
 meat: Pork
 cut: Pork Belly

@@ -7,7 +7,7 @@ country: United States
 methods:
 - Oven
 tags:
-- BBQ & Grill
+- Grill
 type: Dish
 meat: Pork
 cut: Baby Back Ribs / Spare Ribs

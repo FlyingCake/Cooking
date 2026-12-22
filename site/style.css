@@ -106,10 +106,10 @@ ul.ing{list-style:none;margin:0;padding:0}
 ul.ing li{padding:5px 0 5px 30px;position:relative;cursor:pointer;border-bottom:1px solid var(--line);font-weight:500}
 ul.ing li::before{content:"";position:absolute;left:2px;top:9px;width:16px;height:16px;border:1.5px solid currentColor;border-radius:4px;opacity:.7}
 ul.ing .iname{margin-right:6px}  /* space before the first mark; on the name, so marks that wrap start at the left edge */
-ul.ing{--mark-opacity:.5}  /* how strong the Optional, recipe and book tags look: 1 = full */
+ul.ing{--mark-opacity:.6}  /* how strong the Optional, recipe and book tags look: 1 = full */
 ul.ing .opt,ul.ing .rlink,ul.ing .gloss{opacity:var(--mark-opacity);display:inline-block;padding:0 7px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:11px;font-weight:600;line-height:16px;vertical-align:1px;white-space:nowrap}
 ul.ing .rlink{text-decoration:none}ul.ing .rlink:hover,ul.ing .gloss:hover{background:var(--chip)}
-ul.ing :is(.rlink,.gloss):is(:hover,:focus-visible,[aria-describedby]){opacity:1}  /* aria-describedby: its glossary card is open */
+ul.ing :is(.opt,.rlink,.gloss):is(:hover,:focus-visible,[aria-describedby]){opacity:1}  /* aria-describedby: its glossary card is open */
 ul.ing .gloss{position:relative}ul.ing .gloss::after{content:"";position:absolute;inset:-2px}  /* square hover area, so the pointer reaches the card past the round corners too */
 ul.ing .gloss svg{width:14px;height:14px;vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
 ul.ing li.done{text-decoration:line-through;opacity:.45}

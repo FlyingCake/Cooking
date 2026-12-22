@@ -15,7 +15,7 @@ meat: Chicken
 cut: Thigh
 complete: false
 photo: teriyaki-chicken-pan-fried-dish.jpg
-header: teriyaki-chicken-pan-fried-1.jpg 50% 35%
+header: teriyaki-chicken-pan-fried-1.jpg 50% 44%
 format: legacy
 ---
 
@@ -62,5 +62,3 @@ format: legacy
 ## Picture
 
 ![](images/teriyaki-chicken-pan-fried-1.jpg)
-
-Photo by [FASTILY](https://commons.wikimedia.org/wiki/File:Chicken_Teriyaki_1_2017-04-10.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized.

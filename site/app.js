@@ -247,7 +247,9 @@ const GLOSSARY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 
 const glossaryLinks = t => entriesFor([t]).map(e =>
   ` <a class="gloss" href="#glossary/${esc(e.id)}" aria-label="${esc(e.title)}: open the glossary entry">${GLOSSARY_ICON}</a>`).join('');
 function renderRecipe(r) {
-  const tags = [r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean);
+  // tag row: country (with its flag) first, then servings, then cooking methods
+  const tags = [r.country, r.servings ? `${r.servings} Servings` : r.yield, ...(r.methods || [])].filter(Boolean)
+    .map(t => `<span>${t === r.country ? flag(t) : ''}${esc(t)}</span>`);
   const facts = [[r.style, r.country, r.region].filter(Boolean).join(', '),
     r.influences && r.influences.length && `Influences: ${r.influences.join(', ')}`,
     r.type, ptext(r), (r.tags || []).join(', ')].filter(Boolean);
@@ -286,7 +288,7 @@ function renderRecipe(r) {
           `<a href="#${esc(x.slug)}"${x === r ? ' aria-current="page"' : ''}>${esc(x.variant || 'Main')}</a>`).join('')}</nav>`;
       })()}
       ${r.description ? `<p class="desc">${esc(r.description)}</p>` : ''}
-      ${tags.length ? `<div class="tags">${tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
+      ${tags.length ? `<div class="tags">${tags.join('')}</div>` : ''}
       <p class="facts">${facts.map(esc).join(' · ')}</p>
       ${r.used_in?.length ? `<p class="usedin">${usedInLinks(r.used_in.map(s => bySlug[s]).filter(Boolean))}</p>` : ''}
     </header></div>

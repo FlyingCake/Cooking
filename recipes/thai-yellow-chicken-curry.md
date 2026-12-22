@@ -14,6 +14,7 @@ meat: Chicken
 cut: Thigh
 complete: true
 photo: thai-yellow-chicken-curry-dish.jpg
+header: thai-yellow-chicken-curry-1.jpg 50% 60%
 format: current
 ---
 
@@ -72,3 +73,7 @@ format: current
 - X.
 
 ## Sources
+
+## Picture
+
+![](images/thai-yellow-chicken-curry-1.jpg)

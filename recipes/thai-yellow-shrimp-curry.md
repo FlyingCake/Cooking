@@ -14,6 +14,7 @@ meat: Shrimp
 cut: Shrimp
 complete: true
 photo: thai-yellow-shrimp-curry-dish.jpg
+header: thai-yellow-chicken-curry-1.jpg 50% 60%
 format: current
 ---
 
@@ -72,3 +73,7 @@ format: current
 - Shredded carrot probably wasn’t the best cut aesthetically.
 
 ## Sources
+
+## Picture
+
+![](images/thai-yellow-chicken-curry-1.jpg)

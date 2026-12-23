@@ -156,32 +156,31 @@ function matches(r, skip) {
   return true;
 }
 
-// Filter options with no matching recipe, chosen with the Highlight / Filter toggle and remembered in this browser:
-// highlight (default): they stay in place, greyed out and disabled, so the layout doesn't move; filter: they are removed.
-const MODE_KEY = 'recipe-filter-mode';
-let filterMode = 'highlight';
-try { if (localStorage.getItem(MODE_KEY) === 'filter') filterMode = 'filter'; } catch (e) {}
-function setFilterMode(m) {
-  filterMode = m;
-  try { localStorage.setItem(MODE_KEY, m); } catch (e) {}
-  // the rows above change height: scroll along, so the toggle stays under the pointer
-  const b = document.querySelector('[data-mode]'), y = b.getBoundingClientRect().top;
+// The Filter button (Show row) decides what happens to filter options with no matching recipe; remembered in this browser.
+// off (default): they stay in place, greyed out and disabled, so the layout doesn't move; on: they are removed.
+const HIDE_KEY = 'recipe-filter-on';
+let hideEmpty = false;
+try { localStorage.removeItem('recipe-filter-mode'); hideEmpty = localStorage.getItem(HIDE_KEY) === '1'; } catch (e) {}
+function toggleHideEmpty() {
+  hideEmpty = !hideEmpty;
+  try { localStorage.setItem(HIDE_KEY, hideEmpty ? '1' : '0'); } catch (e) {}
+  // the rows above change height: scroll along, so the button stays under the pointer
+  const y = $('f-hide').getBoundingClientRect().top;
   renderChips();
-  window.scrollBy(0, b.getBoundingClientRect().top - y);
+  window.scrollBy(0, $('f-hide').getBoundingClientRect().top - y);
 }
 function renderChips() {
-  const keep = filterMode === 'highlight';
   for (const f in FACETS) {
     const counts = {};
     recipes.filter(r => matches(r, ALL_OF.has(f) ? undefined : f)).forEach(r => FACETS[f](r).forEach(v => counts[v] = (counts[v] || 0) + 1));
     let all = [...new Set(recipes.flatMap(FACETS[f]))].sort((a, b) => a === 'Other' ? 1 : b === 'Other' ? -1 : a.localeCompare(b));
     // nested: countries only for the chosen regions, styles only for the chosen countries
-    if (f === 'country' && state.sel.region.length && !keep)
+    if (f === 'country' && state.sel.region.length && hideEmpty)
       all = all.filter(v => state.sel.country.includes(v) || state.sel.region.includes(regionOfCountry[v]));
     if (f === 'style') {
       all = state.sel.country.length ? all.filter(v => state.sel.style.includes(v) || recipes.some(r => r.style === v && state.sel.country.includes(r.country))) : [];
     }
-    if (!keep) all = all.filter(v => counts[v] || state.sel[f].includes(v)); // hide options with no matching recipe
+    if (hideEmpty) all = all.filter(v => counts[v] || state.sel[f].includes(v)); // hide options with no matching recipe
     $('f-' + f).closest('.frow').hidden = !all.length; // and the whole row when nothing is left
     $('f-' + f).innerHTML = all.map(v => `<button class="chip" data-f="${esc(f)}" data-v="${esc(v)}" aria-pressed="${state.sel[f].includes(v)}"${!counts[v] && !state.sel[f].includes(v) ? ' disabled' : ''}>${f === 'country' ? flag(v) : ['meat', 'tags', 'veg', 'herb'].includes(f) ? picon(v) : ''}${esc(v)}<span class="n">${counts[v] || 0}</span></button>`).join('');
   }
@@ -193,7 +192,7 @@ function renderChips() {
     if (el.tagName === 'HR') { el.hidden = !open; open = false; } else if (!el.hidden) open = true;
   }
   $('f-complete').setAttribute('aria-pressed', state.complete);
-  document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === filterMode));
+  $('f-hide').setAttribute('aria-pressed', hideEmpty);
   // Clear Filters turns red while there is something to clear
   $('f-clear').classList.toggle('on', !!(state.q || state.terms.length || state.complete || Object.values(state.sel).some(s => s.length)));
 }
@@ -363,7 +362,7 @@ document.addEventListener('click', e => {
   const th = e.target.closest('th[data-sort]');
   if (th) { const k = th.dataset.sort; state.sort = { col: k, dir: state.sort.col === k ? -state.sort.dir : 1 }; renderList(); return; }
   if (e.target.id === 'f-complete') { state.complete = !state.complete; renderList(); return; }
-  if (e.target.dataset.mode) { setFilterMode(e.target.dataset.mode); return; }
+  if (e.target.id === 'f-hide') { toggleHideEmpty(); return; }
   if (e.target.id === 'f-clear') { resetFilters(); return; }
   // the "Recipes" title in the top bar always goes back to a fresh list: no filters, no search, top of the page
   if (e.target.closest('.top .brand')) { resetFilters(); window.scrollTo(0, 0); return; }

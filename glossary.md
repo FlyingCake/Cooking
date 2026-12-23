@@ -333,6 +333,34 @@ Ingredients and products, what they are and where they come from.
 - Storage: Airtight, away from light and heat; whole pods keep their flavour for 1 year or more
 - Pictured: Whole star anise
 
+### Sichuan Peppercorns (花椒)
+
+![](recipes/images/product-sichuan-peppercorns.jpg)
+
+- Also called: Szechuan Peppercorns, Szechwan Peppercorns, Sichuan Pepper, Hua Jiao
+- What it is: Dried husks of the berries of the prickly ash tree. They are not related to black pepper or to chilies
+- Origin: China (Sichuan and the regions around it)
+- Texture: Light, papery, open husks; the shiny black seeds and the twigs are gritty and should be removed
+- Flavour: Citrusy and floral, with a tingling, numbing feel on the tongue rather than heat
+- How to use: Fry in oil over medium heat for a few seconds to flavour the oil, then remove them, or toast in a dry pan and crush. They burn quickly and turn bitter. For the powder, see Ground Sichuan Peppercorns
+- Substitute: Japanese sansho is the closest. Black pepper with a little lemon zest gives some of the aroma, but not the numbing
+- Storage: Airtight, away from light and heat; best within 1 year, because the numbing fades
+- Pictured: Whole red Sichuan peppercorns
+
+### Ground Sichuan Peppercorns (花椒粉)
+
+![](recipes/images/product-ground-sichuan-peppercorns.jpg)
+
+- Also called: Ground Sichuan Pepper, Sichuan Peppercorn Powder, Sichuan Pepper Powder, Szechuan Peppercorn Powder, Hua Jiao Fen
+- What it is: Sichuan Peppercorns that have been toasted and ground to a powder
+- Origin: China (Sichuan and the regions around it)
+- Texture: Fine to slightly coarse brown powder; sift it if it feels gritty
+- Flavour: Citrusy, floral and numbing, felt faster than with whole peppercorns
+- How to use: Stir into sauces or sprinkle over noodles, tofu and meat at the end of cooking. Start with a little, because too much is bitter and very numbing. To make it, toast whole Sichuan Peppercorns in a dry pan over medium-low heat until fragrant, let them cool, then grind and sift
+- Substitute: Whole Sichuan Peppercorns, toasted and freshly ground, which taste stronger than store-bought powder
+- Storage: Airtight, away from light and heat. It fades within a few months, so grind or buy small amounts
+- Pictured: Ground Sichuan peppercorns
+
 ## Herbs & Leaves
 
 ### Makrut Lime Leaves (ใบมะกรูด)

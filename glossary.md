@@ -305,6 +305,20 @@ Ingredients and products, what they are and where they come from.
 - Storage: Airtight, away from light and heat, for about 1 year; pods keep their flavour much longer than ground cardamom
 - Pictured: Whole green cardamom pods
 
+### Black Cardamom Pods (बड़ी इलायची)
+
+![](recipes/images/product-black-cardamom-pods.jpg)
+
+- Also called: Black Cardamom, Brown Cardamom, Badi Elaichi, Kali Elaichi
+- What it is: Large, wrinkled dark brown seed pods, usually dried over fire, which gives them their smoky taste. A relative of green cardamom, but a different spice
+- Origin: Eastern Himalayas (Nepal, northeast India and Bhutan)
+- Texture: Tough, leathery pods with sticky dark seeds; whole pods are left on the side of the plate
+- Flavour: Smoky, earthy and strong, with a cool, camphor-like note
+- How to use: Crush lightly, then fry in oil or ghee at the start of meat curries, biryani and dal, or simmer in broths. One or two pods are enough for a whole pot
+- Substitute: Nothing has the same smokiness. Leave it out, or use a clove and a little smoked paprika. Green cardamom is sweet and floral, so it gives a different dish
+- Storage: Airtight, away from light and heat, for about 1 year
+- Pictured: Whole black cardamom pods
+
 ## Herbs & Leaves
 
 ### Makrut Lime Leaves (ใบมะกรูด)

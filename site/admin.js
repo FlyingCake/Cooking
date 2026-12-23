@@ -409,10 +409,11 @@ function editTable(rows) {
   return `<div class="te-bar"><button class="btn primary" data-a="te-save"${n ? '' : ' disabled'}>Save ${n || ''} change${n === 1 ? '' : 's'}</button>
     <button class="btn ghost" data-a="te-cancel">Discard changes</button><span class="te-note">Protein comes from the red ingredient lines and Region from the country, so edit those in the recipe.</span></div>
     <datalist id="te-countries">${countries.map(c => `<option value="${esc(c)}">`).join('')}</datalist>
-    <div class="tablewrap"><table class="dt te"><thead><tr><th>Dish</th><th>Variation</th><th>Original</th><th>Protein</th><th>Region</th><th>Country</th><th>Style</th><th>Influences</th><th>Type</th><th>Complete</th><th>Status</th></tr></thead><tbody>
+    <div class="tablewrap"><table class="dt te"><thead><tr><th>Dish</th><th>Variation</th><th>Original</th><th>Protein</th><th>Region</th><th>Country</th><th>Style</th><th>Influences</th><th>Type</th><th>Picture</th><th>Complete</th><th>Status</th></tr></thead><tbody>
     ${rows.map(r => `<tr class="${tableEdits[r.slug] ? 'dirty' : ''}${r.status === 'inactive' ? ' inactive' : ''}"><td>${inp(r, 'title', 28)}</td><td>${inp(r, 'variant', 10)}</td><td>${inp(r, 'native', 14)}</td>
-      <td class="ro">${esc(ptext(r) || '—')}</td><td class="ro">${esc(RC.regionOfCountry[v(r, 'country')] || '—')}</td>
+      <td class="ro">${esc(RC.ptext(r) || '—')}</td><td class="ro">${esc(RC.regionOfCountry[v(r, 'country')] || '—')}</td>
       <td>${inp(r, 'country', 14)}</td><td>${inp(r, 'style', 10)}</td><td>${inp(r, 'influences', 16)}</td><td>${sel(r, 'type', TYPES)}</td>
+      <td class="ro">${RC.hasPicture(r) ? 'Yes' : 'No'}</td>
       <td><input type="checkbox" data-te="${esc(r.slug)}" data-k="complete"${v(r, 'complete') ? ' checked' : ''} aria-label="Complete"></td>
       <td>${sel(r, 'status', ['active', 'inactive'])}</td></tr>`).join('')}</tbody></table></div>`;
 }

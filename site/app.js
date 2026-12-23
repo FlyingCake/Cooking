@@ -38,10 +38,12 @@ const FACETS = {
 };
 const state = { q: '', sel: {region: [], country: [], style: [], type: [], tags: [], meat: [], veg: [], herb: []}, complete: false, terms: [] };
 try { localStorage.removeItem('recipe-filters-v2'); } catch (e) {}  // filters always start fresh on page load
-const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'complete', 'status'];
+const COLS_KEYS = ['title', 'native', 'meat', 'region', 'country', 'style', 'influences', 'type', 'picture', 'complete', 'status'];
 // "View As Visitor" (admin bar): the page shows what a visitor sees, the admin bar stays (this tab only)
 const isAdmin = () => { try { return !!localStorage.getItem('rc-admin-token') && !sessionStorage.getItem('rc-view-visitor'); } catch (e) { return false; } };
 if (!state.sort || !COLS_KEYS.includes(state.sort.col)) state.sort = { col: 'title', dir: 1 };
+// a dish photo on the recipe page (## Picture); the hidden `photo:` thumbnails and the glossary's ingredient pictures don't count
+const hasPicture = r => (r.sections || []).some(s => s.groups.some(g => g.items.some(i => i.k === 'img')));
 const COLS = [
   ['title', 'Dish', r => r.title + (r.variant ? ` (${r.variant})` : '')],
   ['native', 'Original', r => r.native || ''],
@@ -51,6 +53,7 @@ const COLS = [
   ['style', 'Style', r => r.style || ''],
   ['influences', 'Influences', r => (r.influences || []).join(', ')],
   ['type', 'Type', r => r.type || ''],
+  ['picture', 'Picture', r => hasPicture(r) ? 'Yes' : 'No', 'admin'],  // admin mode only
   ['complete', 'Complete', r => r.complete ? 'Yes' : 'No', 'admin'],  // admin mode only
   ['status', 'Status', r => r.status === 'inactive' ? 'Inactive' : 'Active', 'admin'],  // admin mode only
 ];
@@ -72,6 +75,7 @@ function renderTable(list = shown) {
     rows.map(r => `<tr${r.status === 'inactive' ? ' class="inactive" title="Inactive: hidden from visitors"' : ''}>${C.map(([k, , f], i) => i === 0 ? `<td><a href="#${esc(r.slug)}">${esc(f(r))}</a></td>`
       : k === 'country' && r.country ? `<td>${flag(r.country)}${esc(r.country)}</td>`
       : k === 'meat' && (r.proteins || []).length ? `<td class="prot">${pgroups(r).map(g => g.map(p => `<span>${picon(p)}${esc(p)}</span>`).join(' / ')).join(', ')}</td>`
+      : k === 'picture' ? `<td><span class="cpill ${hasPicture(r) ? 'yes' : 'no'}">${f(r)}</span></td>`
       : k === 'complete' ? `<td data-complete="${esc(r.slug)}"><span class="cpill ${r.complete ? 'yes' : 'no'}">${r.complete ? 'Complete' : 'Incomplete'}</span></td>`
       : k === 'status' ? `<td data-status="${esc(r.slug)}"><span class="cpill ${r.status === 'inactive' ? 'no' : 'yes'}">${r.status === 'inactive' ? 'Inactive' : 'Active'}</span></td>`
       : `<td>${esc(f(r) || '—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
@@ -507,7 +511,7 @@ addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(r => 
 
 // shared with analytics.js
 window.RC = { SHOW_SERVINGS, get recipes() { return recipes; }, get allRecipes() { return allRecipes; }, get regionOfCountry() { return regionOfCountry; },
-  bySlug, esc, flag, picon, $, isAdmin, renderList: () => renderList(), route: () => route(), haystack: r => haystack(r) };
+  bySlug, esc, flag, picon, $, isAdmin, hasPicture, ptext, renderList: () => renderList(), route: () => route(), haystack: r => haystack(r) };
 fetch('regions.json', { cache: 'no-cache' }).then(res => res.json()).then(m => { regionOfCountry = m; if (recipes.length) renderList(); }).catch(() => {});
 fetch('pages.json', { cache: 'no-cache' }).then(res => res.json()).then(p => { for (const k in p) p[k].html = keepBrackets(p[k].html); pages = p; route(); }).catch(() => {});
 // a missing glossary.json only means no book icons or ingredient pictures: the recipes still load

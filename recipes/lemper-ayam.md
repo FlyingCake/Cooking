@@ -38,7 +38,7 @@ status: inactive
 - Coriander Seeds
 - Salt
 - Daun Salam (2)(Indonesian Bay Leaf)(Optional)
-- Tamarind Paste (5 g)(Optional)
+- Tamarind Paste (5 g / 1 Teaspoon)(Optional)
 - Coconut Milk (100 ml)(Optional)
 
 ### Sticky Rice

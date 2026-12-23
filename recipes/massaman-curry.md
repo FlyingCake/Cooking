@@ -14,7 +14,7 @@ type: Dish
 meat: Beef
 alternative: Chicken
 cut: Chuck
-complete: false
+complete: true
 photo: massaman-curry-dish.jpg
 header: massaman-curry-1.jpg 50% 45%
 format: current
@@ -42,7 +42,7 @@ status: active
 
 ### Seasoning
 
-- Tamarind Paste (25 g)
+- Tamarind Paste (25 g / 1½ Tablespoons)
 - Palm Sugar (3 Tablespoons)(Chopped)
 - Fish Sauce (3 Tablespoons)
 

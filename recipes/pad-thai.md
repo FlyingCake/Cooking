@@ -34,7 +34,7 @@ format: legacy
 
 ### Sauce
 
-- Tamarind Paste (57 g)
+- Tamarind Paste (57 g / 4 Tablespoons)
 - Palm Sugar (3 Tablespoons)
 - Fish Sauce (3 Tablespoons)
 - Dark Soy Sauce (1 Tablespoon)(Max)(Less Common)

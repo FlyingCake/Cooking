@@ -16,6 +16,7 @@ alternative: Chicken
 cut: Pork Belly
 complete: false
 photo: kimchi-jjigae-dish.jpg
+header: kimchi-jjigae-1.jpg 50% 52%
 format: legacy
 ---
 
@@ -59,3 +60,7 @@ format: legacy
 ## Notes
 
 - [Myeolchi Yuksu (멸치육수)](korean-dried-anchovy-broth.md)
+
+## Picture
+
+![](images/kimchi-jjigae-1.jpg)

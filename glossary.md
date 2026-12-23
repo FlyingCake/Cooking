@@ -319,6 +319,20 @@ Ingredients and products, what they are and where they come from.
 - Storage: Airtight, away from light and heat, for about 1 year
 - Pictured: Whole black cardamom pods
 
+### Star Anise (八角)
+
+![](recipes/images/product-star-anise.jpg)
+
+- Also called: Chinese Star Anise, Badian, Badiane, Ba Jiao
+- What it is: Dried, star-shaped seed pods of a small evergreen tree. It is one of the spices in Chinese five-spice powder, and is not related to anise seed, although they taste alike
+- Origin: Southern China and northern Vietnam
+- Texture: Hard, woody pods, usually with eight points and a shiny seed in each; not eaten, removed before serving
+- Flavour: Strong, sweet and warm, like licorice
+- How to use: Simmer whole in braises, broths, curries and marinades. One or two are enough for a whole pot, because more can taste medicinal
+- Substitute: Five-spice powder, about ½ teaspoon for 1 star, or a little anise seed or fennel seed
+- Storage: Airtight, away from light and heat; whole pods keep their flavour for 1 year or more
+- Pictured: Whole star anise
+
 ## Herbs & Leaves
 
 ### Makrut Lime Leaves (ใบมะกรูด)

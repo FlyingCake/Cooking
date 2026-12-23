@@ -237,7 +237,7 @@ function entriesFor(lines) {
   const names = lines.flatMap(t => t.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\([^)]*\)/g, ' ').split(/\s+\/\s+/).map(plainName));
   return entries.filter(p => {
     const [title, ...also] = p.names.map(plainName);
-    return names.some(n => n && (n === title || (title.includes(' ') && n.endsWith(' ' + title) && !n.startsWith('dried ')) || also.includes(n)));
+    return names.some(n => n && (n === title || (title.includes(' ') && n.endsWith(' ' + title) && !/^(dried|ground) /.test(n)) || also.includes(n)));
   });
 }
 function ingredientPictures(r) {

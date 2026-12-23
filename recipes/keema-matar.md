@@ -49,7 +49,7 @@ format: current
 
 - Canola Oil (2 Tablespoons)
 - Ghee (2 Tablespoons)
-- Cardamon (4)
+- Green Cardamom Pods (4)
 - Cloves (5)
 - Cinnamon Stick (1)
 - Black Peppercorns (10)
@@ -57,7 +57,7 @@ format: current
 
 ## Instructions
 
-1. Cook the cardamon (4), cloves (5), cinnamon stick (1), dried red chillies (4) and black peppercorns (10) in the oil (2 tablespoons) and ghee (2 tablespoons).
+1. Cook the green cardamom pods (4), cloves (5), cinnamon stick (1), dried red chillies (4) and black peppercorns (10) in the oil (2 tablespoons) and ghee (2 tablespoons).
 2. Add the onions (2) and cook for 10 minutes.
 3. Add the garlic (6)(or garlic paste) and ginger (1½ tablespoons fresh or 2 teaspoons for the paste).
 4. Add the tomatoes (3 or 5 tablespoons for the puree).

@@ -258,6 +258,20 @@ Ingredients and products, what they are and where they come from.
 - Storage: Once opened, close it and keep it in the fridge for 3–5 days, or freeze leftovers in small portions for cooking
 - Pictured: M&S Classics No. 19 Red Burgundy, Pinot Noir
 
+### Shaoxing Wine (绍兴酒)
+
+![](recipes/images/product-shaoxing-wine.jpg)
+
+- Also called: Shao Hsing Wine, Shaohsing Wine, Shaoxing Cooking Wine, Shaoxing Rice Wine, Hua Tiao Chiew, Hua Diao Jiu
+- What it is: Chinese wine fermented from glutinous rice and wheat, amber to brown in colour. Bottles sold for cooking usually have salt added
+- Origin: China (Shaoxing, Zhejiang)
+- Texture: Thin liquid
+- Flavour: Nutty, savoury and slightly sweet, a little like dry sherry
+- How to use: Add to marinades for meat, splash around the edge of a hot wok, or simmer in braises so the alcohol cooks off. If the bottle has salt added, use a little less soy sauce or salt
+- Substitute: Dry sherry is the closest. Mirin is much sweeter, so reduce the sugar. Rice vinegar is not a swap
+- Storage: Closed, in a cool, dark cupboard; once opened, best within about 6 months, or longer in the fridge
+- Pictured: Shao Hsing Cooking Hua Tiao Chiew, 640 ml (17.5% alcohol, 1.5% salt)
+
 ## Noodles
 
 ### Flat Rice Noodles (เส้นใหญ่)

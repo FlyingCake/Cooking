@@ -40,7 +40,7 @@ format: current
 ### Spices
 
 - Cinnamon Stick (1)
-- Cardamom Pods (3)(Crushed)
+- Green Cardamom Pods (3)(Crushed)
 - Cloves (3)
 - Sri Lankan Roasted Curry Powder (2 Tablespoons)
 - Turmeric (1 Teaspoon)
@@ -69,7 +69,7 @@ format: current
 5. Place the chicken thighs skin-side down and brown for 5–7 minutes.
 6. Flip and brown the other side for 2–3 minutes and then remove the chicken.
 7. Reduce the heat to medium and add the onion (1 large) and cook for 5–7 minutes.
-8. Add the garlic (5–6 cloves), ginger (1 tablespoon), green chilies (2–3), curry leaves, pandan leaf (1 small piece), cinnamon stick (1), cardamom and cloves (3).
+8. Add the garlic (5–6 cloves), ginger (1 tablespoon), green chilies (2–3), curry leaves, pandan leaf (1 small piece), cinnamon stick (1), green cardamom pods (3) and cloves (3).
 9. Add the roasted spice mixture, Sri Lankan roasted curry powder (2 tablespoons), turmeric (1 teaspoon), chili powder (1–2 teaspoons) and paprika (1 teaspoon).
 10. Add the tomatoes (2 medium) and cook for 4–5 minutes until they soften and form a thick paste.
 11. Return the chicken to the pot, skin-side up.

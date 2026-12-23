@@ -56,7 +56,7 @@ format: current
 - Sugar (1–2 Teaspoons)(To Taste)
 - Salt (To Taste)
 - Cinnamon Stick (1)(Optional)
-- Cardamom Pods (6)
+- Green Cardamom Pods (6)
 - Cloves (5)
 
 ### Sides & Garnishes
@@ -78,7 +78,7 @@ format: current
 6. Add the tomato paste (1 tablespoon), Kashmiri chili powder (1 teaspoon), cumin (1 teaspoon), coriander (1 teaspoon), turmeric (½ teaspoon), kasuri methi and garam masala (1 teaspoon).
 7. Add the tomato passata (2 cups).
 8. Cook for 10–15 minutes, stirring occasionally, until the sauce thickens.
-9. If using, add a cinnamon stick (1), 6 cardamon pods and 5 cloves.
+9. If using, add a cinnamon stick (1), 6 green cardamom pods and 5 cloves.
 10. Transfer the sauce to a blender and blend until completely smooth. Return the sauce to the skillet and stir in the water (½ cup).
 11. Return the chicken and any accumulated juices to the skillet. Simmer for 8–10 minutes, until the chicken is fully cooked and tender.
 12. Reduce the heat to low and stir in the heavy cream (¾ cup) and remaining butter (2 tablespoons).
@@ -88,7 +88,7 @@ format: current
 ## Notes
 
 - Could broil the chicken.
-- A cinnamon stick, 6 cardamon pods and 5 cloves can be added in the curry before blending (in a pouch).
+- A cinnamon stick, 6 cardamom pods and 5 cloves can be added in the curry before blending (in a pouch).
 - Raw tomatoes could possibly be added in the mix.
 - The dried fenugreek leaves need to be crushed.
 

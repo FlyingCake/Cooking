@@ -63,6 +63,8 @@ def md_inline(t):
 
 IMG_LINE = re.compile(r'^!\[[^\]]*\]\((?:recipes/)?images/([^)]+)\)')
 
+FACT_LINE = re.compile(r'^- ([A-Z][A-Za-z ]{1,18}): (.+)$')
+
 def anchor(name):
     """Heading text -> id, used by links like #glossary/chipotle-peppers-in-adobo-sauce."""
     t = unicodedata.normalize('NFD', re.sub(r'\s*\([^)]*\)', '', name)).encode('ascii', 'ignore').decode().lower()
@@ -91,14 +93,18 @@ def glossary_entries(path):
 
 def md_page(path):
     """Small Markdown -> HTML for the extra pages (glossary, to-do, notes)."""
-    out, title, inlist, heading = [], None, False, ''
+    out, title, inlist, heading = [], None, None, ''  # inlist: the list tag that is open, if any
     used_in = ''  # placeholder waiting for its place: under the entry's picture, or under its title when it has none
     for line in open(path, encoding='utf-8').read().splitlines():
         if used_in and line.strip() and not IMG_LINE.match(line): out.append(used_in); used_in = ''
         if line.startswith('- '):
-            if not inlist: out.append('<ul class="plain">'); inlist = True
-            out.append(f'<li>{md_inline(line[2:])}</li>'); continue
-        if inlist: out.append('</ul>'); inlist = False
+            fact = FACT_LINE.match(line) if os.path.basename(path) == 'glossary.md' else None
+            kind = 'dl' if fact else 'ul'
+            if inlist and inlist != kind: out.append(f'</{inlist}>'); inlist = None
+            if not inlist: out.append('<dl class="gfacts">' if fact else '<ul class="plain">'); inlist = kind
+            # "- Origin: Thailand" in the glossary: the label and its text are separate, so the page can set them in two columns
+            out.append(f'<div><dt>{html.escape(fact.group(1))}</dt><dd>{md_inline(fact.group(2))}</dd></div>' if fact else f'<li>{md_inline(line[2:])}</li>'); continue
+        if inlist: out.append(f'</{inlist}>'); inlist = None
         m = re.match(r'^(#{1,3}) (.*)$', line)
         if m:
             if len(m.group(1)) == 1 and title is None: title = m.group(2); continue
@@ -112,7 +118,7 @@ def md_page(path):
         if m:
             out.append(f'<img class="product" src="images/{html.escape(m.group(1))}" alt="{html.escape(heading)}">'); continue
         if line.strip(): out.append(f'<p>{md_inline(line)}</p>')
-    if inlist: out.append('</ul>')
+    if inlist: out.append(f'</{inlist}>')
     return {'title': title or os.path.basename(path), 'html': '\n'.join(out)}
 
 # The Kitchen Notes pages are turned off for now (their files are kept). Set to True to bring them back,

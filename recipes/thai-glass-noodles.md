@@ -16,6 +16,7 @@ meat: Chicken
 cut: Thigh
 complete: true
 photo: thai-glass-noodles-dish.jpg
+header: thai-glass-noodles-1.jpg 50% 53%
 format: legacy
 ---
 
@@ -62,3 +63,7 @@ format: legacy
 - Noodles are to be cut with scissors.
 
 ## Sources
+
+## Picture
+
+![](images/thai-glass-noodles-1.jpg)

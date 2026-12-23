@@ -259,6 +259,22 @@ Ingredients and products, what they are and where they come from.
 - Storage: Keep dried noodles in a cool, dry place; use fresh ones within a few days
 - Pictured: Erawan Brand Rice Stick, size XL (375 g package)
 
+## Mushrooms
+
+### Enoki Mushrooms (えのき)
+
+![](recipes/images/product-enoki-mushrooms.jpg)
+
+- Also called: Enoki, Enokitake, Golden Needle Mushrooms, Paengi Beoseot, Jin Zhen Gu
+- What it is: Long, thin white mushrooms with tiny caps, grown in a tight bunch joined at the base
+- Origin: East Asia (Japan, Korea and China)
+- Texture: Crisp and slightly chewy, silky once cooked
+- Flavour: Mild, lightly sweet and earthy
+- How to use: Cut off the brown base, rinse quickly and pull apart into small bunches. Add to soups, stews and hot pots for the last 2–3 minutes, or pan-fry. Always cook them until hot all the way through: raw enoki have been linked to Listeria
+- Substitute: Thinly sliced oyster or king oyster mushrooms, or beech mushrooms (shimeji)
+- Storage: Refrigerate in their package for up to about 1 week, and use soon after opening; discard if slimy
+- Pictured: Fresh enoki mushrooms
+
 ## Herbs & Leaves
 
 ### Makrut Lime Leaves (ใบมะกรูด)

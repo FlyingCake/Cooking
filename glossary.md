@@ -178,6 +178,22 @@ Ingredients and products, what they are and where they come from.
 - Storage: Refrigerate once opened, well closed, and use a clean spoon. It lasts for months and darkens with time
 - Pictured: CJ Haechandle Doenjang Soybean Paste (17.65 oz / 500 g tub)
 
+## Fish Sauce
+
+### Fish Sauce (น้ำปลา)
+
+![](recipes/images/product-fish-sauce.jpg)
+
+- Also called: Nam Pla, Nuoc Mam, Nước Mắm, Patis, Thai Fish Sauce, Vietnamese Fish Sauce
+- What it is: Salty liquid drawn from small fish, usually anchovies, fermented with salt for many months. Many brands add a little sugar
+- Origin: Southeast Asia (Thailand and Vietnam are the best known producers)
+- Texture: Thin, clear, amber to reddish-brown liquid
+- Flavour: Very salty and savoury. The smell is strong in the bottle and softens with cooking
+- How to use: Season curries, stir-fries, soups, marinades and dipping sauces with it in place of some or all of the salt. Add it a little at a time and taste, because brands differ in saltiness
+- Substitute: Light soy sauce gives the salt and some of the savouriness, but not the same flavour
+- Storage: Closed, in a cool, dark cupboard; once opened, best in the fridge. Salt crystals in the bottle are harmless
+- Pictured: Squid Brand Fish Sauce, 725 ml (Thailand)
+
 ## Oyster Sauce
 
 ### Thai Oyster Sauce (น้ำมันหอย)

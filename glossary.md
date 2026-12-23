@@ -164,6 +164,20 @@ Ingredients and products, what they are and where they come from.
 - Storage: Refrigerate once opened
 - Pictured: Healthy Boy Brand Soybean Paste (800 g bottle)
 
+### Doenjang (된장)
+
+![](recipes/images/product-doenjang.jpg)
+
+- Also called: Korean Soybean Paste, Korean Fermented Soybean Paste, Dwenjang
+- What it is: Korean fermented soybean paste, traditionally made only from soybeans and salt water. Store-bought tubs often add wheat or other grains
+- Origin: Korea
+- Texture: Thick, slightly coarse paste, often with bits of soybean
+- Flavour: Salty, deeply savoury and fermented, stronger and more rustic than miso
+- How to use: Stir into stews and soups, where it can simmer, or mix into dipping sauces, marinades and seasoned vegetables. It is salty, so go easy on other salt
+- Substitute: Red miso, which is milder and sweeter
+- Storage: Refrigerate once opened, well closed, and use a clean spoon. It lasts for months and darkens with time
+- Pictured: CJ Haechandle Doenjang Soybean Paste (17.65 oz / 500 g tub)
+
 ## Oyster Sauce
 
 ### Thai Oyster Sauce (น้ำมันหอย)

@@ -27,7 +27,7 @@ format: legacy
 - [carb] Basmati Rice (Aged)(1½–2 Cups)
 - [produce] Green Chili (1)(Halved)
 - Cinnamon Stick (1)
-- Green Cardamon Pods (2–4)(Lightly Crushed)
+- Green Cardamom Pods (2–4)(Lightly Crushed)
 - Salt
 - Cloves (2)
 - Cumin Seeds (1 Teaspoon)
@@ -46,7 +46,7 @@ format: legacy
 - Garam Masala (1 Teaspoon)
 - Turmeric (½ Teaspoon)
 - Cumin Seeds (1 Teaspoon)
-- Green Cardamon Pods (6)(Lightly Crushed)
+- Green Cardamom Pods (6)(Lightly Crushed)
 - Cloves (4)
 - Cinnamon Stick (1)
 - Salt (1 Tablespoon)

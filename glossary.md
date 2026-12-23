@@ -289,6 +289,22 @@ Ingredients and products, what they are and where they come from.
 - Storage: Refrigerate in their package for up to about 1 week, and use soon after opening; discard if slimy
 - Pictured: Fresh enoki mushrooms
 
+## Spices
+
+### Green Cardamom Pods (हरी इलायची)
+
+![](recipes/images/product-green-cardamom-pods.jpg)
+
+- Also called: Green Cardamom, True Cardamom, Choti Elaichi, Hari Elaichi
+- What it is: Dried seed pods of a plant in the ginger family. The papery green shell holds small, sticky black seeds, which carry the flavour
+- Origin: Southern India and Sri Lanka; Guatemala is now also a major grower
+- Texture: Dry, papery pods with hard little seeds; whole pods are left on the side of the plate
+- Flavour: Sweet, floral and lemony, with a light eucalyptus note. Black cardamom is a different spice, larger and smoky
+- How to use: Crush lightly to open the pods, then fry in oil or ghee at the start, or simmer in curries, rice, broths and tea. For ground cardamom, remove the shells and grind the seeds
+- Substitute: Ground cardamom, about ½ teaspoon for 3 pods, added later in the cooking. Black cardamom is not a swap
+- Storage: Airtight, away from light and heat, for about 1 year; pods keep their flavour much longer than ground cardamom
+- Pictured: Whole green cardamom pods
+
 ## Herbs & Leaves
 
 ### Makrut Lime Leaves (ใบมะกรูด)

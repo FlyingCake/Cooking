@@ -13,6 +13,7 @@ type: Dish
 meat: Tofu
 complete: false
 photo: doenjang-jjigae-dish.jpg
+header: doenjang-jjigae-1.jpg 50% 53%
 format: legacy
 ---
 
@@ -51,3 +52,7 @@ format: legacy
 8. Taste and adjust seasoning—add a little salt or more doenjang if needed.
 
 ## Notes
+
+## Picture
+
+![](images/doenjang-jjigae-1.jpg)

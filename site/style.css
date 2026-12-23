@@ -122,7 +122,7 @@ ul.ing li.done::before{background:currentColor}
 ol.steps{margin:0;padding-left:26px}
 ol.steps li{padding:4px 0 8px}
 ol.steps li::marker{font-weight:700;color:var(--accent)}
-n-b{display:inline-block;max-width:100%;white-space:normal}n-w{white-space:nowrap}  /* names in brackets and ingredient marks: see keepBrackets and withMarks in app.js */
+n-b{display:inline-block;max-width:100%;white-space:normal}n-w{white-space:nowrap}n-s{display:inline-block;white-space:pre}  /* names in brackets and ingredient marks: see keepBrackets and withMarks in app.js; n-s is the space before a mark, which the line through a ticked ingredient skips */
 a>n-b{text-decoration:inherit}ul.ing li.done n-b{text-decoration:line-through}
 .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,200px));gap:14px}
 .products a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}

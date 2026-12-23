@@ -263,7 +263,7 @@ const NAME_END = /(?:<n-b>.*<\/n-b>|<(a|strong)\b[^>]*>[^<]*<\/\1>|\([^()<>]*\)|
 const withMarks = (name, marks) => {
   const at = name.search(NAME_END), end = at < 0 ? name : name.slice(at);
   const cut = /[<>]/.test(end) ? 0 : end.search(/\S+$/);  // where the last word starts; a name in tags is kept whole
-  return `${at < 0 ? '' : name.slice(0, at)}<n-b>${end.slice(0, cut)}<n-w><span class="iname">${end.slice(cut)}</span>${marks}</n-w></n-b>`;
+  return `${at < 0 ? '' : name.slice(0, at)}<n-b>${end.slice(0, cut)}<n-w><span class="iname">${end.slice(cut)}</span>${marks.replace(/ (?=<(?:a|span) class="(?:rlink|opt|gloss)")/g, '<n-s> </n-s>')}</n-w></n-b>`;
 };
 // marks an ingredient that has a glossary entry; to change the look, swap this icon (and .gloss in style.css)
 const GLOSSARY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.9 7 4.2 3 4.5v14c4-.3 7 .4 9 2 2-1.6 5-2.3 9-2v-14c-4-.3-7 .4-9 2zm0 0v14"/></svg>';

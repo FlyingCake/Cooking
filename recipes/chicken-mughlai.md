@@ -48,7 +48,7 @@ format: current
 - Kashmiri Chili Powder (1 Teaspoon)
 - Turmeric (½ Teaspoon)
 - Cinnamon Stick (1)
-- Cardamom Pods (5) / Ground Cardamom (½ Teaspoon)
+- Green Cardamom Pods (5) / Ground Cardamom (½ Teaspoon)
 - Water (1 Cup)(As Needed)
 - Salt (½ Teaspoon)(To Taste)
 
@@ -84,7 +84,7 @@ format: current
 6. Soak the cashews (½ cup) and almonds in hot water for 15 minutes.
 7. Drain and blend with a little fresh water until completely smooth.
 8. Heat the remaining cooking oil and ghee (2 tablespoons) over medium heat.
-9. Add the cinnamon stick (1), cumin seeds (1 teaspoon) and cardamom pods (5).
+9. Add the cinnamon stick (1), cumin seeds (1 teaspoon) and green cardamom pods (5).
 10. Add the onions and cook for 10–15 minutes until deeply golden brown.
 11. Add the garlic (4) and ginger (1 tablespoon). Cook for 1–2 minutes.
 12. Add the ground coriander (2 teaspoons), ground cumin (1 teaspoon), Kashmiri chili powder (1 teaspoon) and turmeric (½ teaspoon). Stir for 30 seconds.

@@ -29,7 +29,7 @@ format: legacy
 - [produce] Carrots (Grated Or Whole)
 - Tomato Paste (3 Tablespoons) / Tomatoes (3)(Pureed) / Tomatoes (3)(Diced)
 - Ghee / Vegetable Oil (4–5 Tablespoons)
-- Cardamom Pods (8) / Ground Cardamom (1 Teaspoon)
+- Green Cardamom Pods (8) / Ground Cardamom (1 Teaspoon)
 - Cinnamon Sticks (2–3) / Ground Cinnamon (½ Teaspoon)
 - Cloves (8) / Ground Cloves (¼ Teaspoon)
 - Black Pepper (1 Teaspoon)
@@ -61,7 +61,7 @@ format: legacy
 2. Brown the goat cubes in oil (can be marinated prior with xawaash, black pepper and salt).
 3. Cook onions (1–2) in oil and a pinch of turmeric, ground coriander, cumin and cumin seeds.
 4. Add the cinnamon sticks (2–3).
-5. Add the garlic (4–5), cloves (8), cardamom pods (8) and green chilies (1–2).
+5. Add the garlic (4–5), cloves (8), green cardamom pods (8) and green chilies (1–2).
 6. Add the tomato paste (3 tablespoons) / tomato puree (3 tomatoes) / tomatoes (3).
 7. Add the vegetable seasoning (1–2 tablespoons).
 8. Add the xawaash (1–2 tablespoons).

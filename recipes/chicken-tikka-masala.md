@@ -51,7 +51,8 @@ format: legacy
 
 ### Sides & Garnishes
 
-- [carb] Basmati Rice (With 3 Cardamom Pods)
+- [carb] Basmati Rice
+- Green Cardamom Pods (3)(For the Rice)
 - [carb] Naan (Toasted)
 - [produce] Cilantro (Garnish)
 - Cucumber Raita

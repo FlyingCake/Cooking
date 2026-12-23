@@ -190,9 +190,9 @@ def tamarind_errors(body):
     lines = [re.sub(r'^- (\[\w+\] )?', '', l) for l in ings.splitlines() if re.match(r'^- (\[\w+\] )?[^(]*\btamarind\b', l, re.I)]
     out = []
     for item in lines:
-        m = re.fullmatch(r'Tamarind Paste \((\d+ g)\)(\(Optional\))?', item.strip())
+        m = re.fullmatch(r'Tamarind Paste \((\d+ g) / [\d½¼¾⅓⅔]+ (?:Teaspoons?|Tablespoons?)\)(\(Optional\))?', item.strip())
         if not m:
-            out.append(f'tamarind should read like "Tamarind Paste (57 g)" or "Tamarind Paste (15 g)(Optional)": {item}')
+            out.append(f'tamarind should read like "Tamarind Paste (57 g / 4 Tablespoons)" or "Tamarind Paste (15 g / 1 Tablespoon)(Optional)": {item}')
             continue
         prep = re.search(r'^### Tamarind Preparation.*?(?=^##|\Z)', steps, re.M | re.S)
         if not prep:

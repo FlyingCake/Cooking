@@ -36,7 +36,7 @@ format: current
 - Palm Sugar / Brown Sugar (1–2 Tablespoons)
 - Vegetable Oil (1 Tablespoon)
 - Water / Chicken Stock (½–1 Cup)(As Needed)
-- Tamarind Paste (15 g)(Optional)
+- Tamarind Paste (15 g / 1 Tablespoon)(Optional)
 
 ### Toppings
 

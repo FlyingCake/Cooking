@@ -42,7 +42,7 @@ status: active
 
 ### Seasoning
 
-- Tamarind Paste (25 g)
+- Tamarind Paste (25 g / 1½ Tablespoons)
 - Palm Sugar (3 Tablespoons)(Chopped)
 - Fish Sauce (3 Tablespoons)
 

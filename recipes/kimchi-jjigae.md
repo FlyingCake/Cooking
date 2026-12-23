@@ -57,10 +57,6 @@ format: legacy
 8. Add the tofu slices and simmer for another 5 minutes.
 9. Top with chopped scallions before serving.
 
-## Notes
-
-- [Myeolchi Yuksu (멸치육수)](korean-dried-anchovy-broth.md)
-
 ## Picture
 
 ![](images/kimchi-jjigae-1.jpg)

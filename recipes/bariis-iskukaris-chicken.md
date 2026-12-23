@@ -29,7 +29,7 @@ format: legacy
 - [produce] Carrots (Grated Or Whole)
 - Tomato Paste (3 Tablespoons) / Tomatoes (3)(Pureed) / Tomatoes (3)(Diced)
 - Ghee / Vegetable Oil (4–5 Tablespoons)
-- Cardamom Pods (6) / Ground Cardamom (1 Teaspoon)
+- Green Cardamom Pods (6) / Ground Cardamom (1 Teaspoon)
 - Cinnamon Sticks (1–2) / Ground Cinnamon (½ Teaspoon)
 - Cloves (5–6) / Ground Cloves (¼ Teaspoon)
 - Black Pepper (1 Teaspoon)
@@ -61,7 +61,7 @@ format: legacy
 2. Brown the chicken pieces in oil (can be marinated prior with xawaash, black pepper and salt) and remove it.
 3. Cook onions (1–2) in oil and a pinch of turmeric, ground coriander, cumin and cumin seeds.
 4. Add the cinnamon sticks (1–2).
-5. Add the garlic (4–5), cloves (5–6), cardamom pods (6) and green chilies (1–2).
+5. Add the garlic (4–5), cloves (5–6), green cardamom pods (6) and green chilies (1–2).
 6. Add the tomato paste (3 tablespoons) / tomato puree (3 tomatoes) / tomatoes (3).
 7. Add the vegetable seasoning (1–2 tablespoons).
 8. Add the xawaash (1–2 tablespoons).

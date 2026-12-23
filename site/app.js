@@ -467,11 +467,14 @@ function showGloss(icon) {
 }
 // under the icon, else above it, else beside it, whichever shows the whole entry; always inside the window
 function placeGloss() {
-  gcard.style.maxHeight = '';
+  gcard.style.maxHeight = gcard.style.width = '';
   const r = gIcon.getBoundingClientRect(), gap = -1, edge = 10, W = document.documentElement.clientWidth, H = innerHeight;  // the negative gap makes the card overlap the tag's outline, so the pointer can cross over
-  const w = gcard.offsetWidth, h = gcard.offsetHeight, below = H - r.bottom - gap - edge, above = r.top - gap - edge;
+  const below = H - r.bottom - gap - edge, above = r.top - gap - edge, beside = W - r.right - gap - edge;
+  let w = gcard.offsetWidth, h = gcard.offsetHeight;
+  const side = h > below && h > above && beside >= Math.min(w, 400);
+  if (side && beside < w) { gcard.style.width = beside + 'px'; w = gcard.offsetWidth; h = gcard.offsetHeight; }  // narrower beside the icon rather than cut off
   let left = r.left - 24, top, max;
-  if (h > below && h > above && W - r.right - gap - edge >= w) {
+  if (side) {
     max = H - 2 * edge; left = r.right + gap; top = Math.max(edge, Math.min(r.top - h / 2, H - edge - h));
   } else {
     const down = h <= below || below >= above;

@@ -292,7 +292,7 @@ table.te tr.dirty td{background:light-dark(#fff7d6,#2b2614)}
 body:not(.is-admin) .admin-only{display:none}  /* Complete filter etc.: admin mode only */
 .chip:disabled{opacity:.35;cursor:default;filter:grayscale(1)}
 /* glossary entry shown when hovering a book icon */
-.gcard{position:fixed;z-index:30;width:min(480px,calc(100vw - 20px));box-sizing:border-box;overflow:auto;padding:14px 16px;background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgb(0 0 0/.35);font-size:14px;line-height:1.45}
+.gcard{position:fixed;z-index:30;width:min(720px,calc(100vw - 20px));box-sizing:border-box;overflow:auto;padding:14px 16px;background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgb(0 0 0/.35);font-size:14px;line-height:1.45}
 .gcard .ghead{display:flex;gap:12px;align-items:center;margin-bottom:8px}
 .gcard .ghead strong{font-size:16px;line-height:1.3}
 .gcard .ghead img{flex:none;width:92px;height:92px;object-fit:contain;background:#fff;border-radius:8px;padding:4px;box-sizing:border-box}

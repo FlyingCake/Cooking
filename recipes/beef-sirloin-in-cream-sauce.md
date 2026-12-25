@@ -101,3 +101,11 @@ status: active
 ## Picture
 
 ![](images/beef-sirloin-in-cream-sauce-1.jpg)
+
+## Cooking Process
+
+![](images/beef-sirloin-in-cream-sauce-process-1.jpg)
+![](images/beef-sirloin-in-cream-sauce-process-2.jpg)
+![](images/beef-sirloin-in-cream-sauce-process-3.jpg)
+![](images/beef-sirloin-in-cream-sauce-process-4.jpg)
+![](images/beef-sirloin-in-cream-sauce-process-5.jpg)

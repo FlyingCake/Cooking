@@ -301,6 +301,7 @@ function renderRecipe(r) {
   const ing = r.sections.filter(s => s.name === 'Ingredients');
   // skip sections with nothing in them (empty Notes, Sources, Picture...)
   const rest = r.sections.filter(s => s.name !== 'Ingredients' && s.groups.some(g => g.items.length));
+  const isProcess = s => s.name === 'Cooking Process';  // always the last section, after the ingredient pictures too
   $('recipe').innerHTML = `<div class="rtop">${headerPhoto(r)}<a class="back" href="#">← All recipes</a>
     <header class="rhead${r.photo && SHOW_HEADER_PHOTO ? ' has-photo' : ''}">
       ${r.photo && SHOW_HEADER_PHOTO ? `<img class="rphoto" src="images/${esc(r.photo)}" alt="${esc(r.title)}">` : ''}
@@ -317,7 +318,7 @@ function renderRecipe(r) {
       <p class="facts">${facts.map(esc).join(' · ')}</p>
       ${r.used_in?.length ? `<p class="usedin">${usedInLinks(r.used_in.map(s => bySlug[s]).filter(Boolean))}</p>` : ''}
     </header></div>
-    <div class="cols"><div>${ing.map(sec).join('')}</div><div>${rest.map(sec).join('')}${ingredientPictures(r)}</div></div>`;
+    <div class="cols"><div>${ing.map(sec).join('')}</div><div>${rest.filter(s => !isProcess(s)).map(sec).join('')}${ingredientPictures(r)}${rest.filter(isProcess).map(sec).join('')}</div></div>`;
   document.title = fullTitle(r) + ' · Recipe Collection';
   scrollTo(0, 0); window.RCAdmin?.afterRecipe(r);
 }

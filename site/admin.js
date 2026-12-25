@@ -312,7 +312,7 @@ function renderEditor() {
     <datalist id="ed-countries">${countries.map(c => `<option value="${esc(c)}">`).join('')}</datalist>
     <datalist id="ed-tags">${[...new Set(RC.allRecipes.flatMap(r => r.tags || []))].sort().map(c => `<option value="${esc(c)}">`).join('')}</datalist>
     <datalist id="ed-methods">${methodsAll.map(c => `<option value="${esc(c)}">`).join('')}</datalist>
-    <datalist id="ed-secnames">${['Ingredients', 'Instructions', 'Notes', 'Related Recipes', 'Sources', 'Picture'].map(c => `<option value="${c}">`).join('')}</datalist>
+    <datalist id="ed-secnames">${['Ingredients', 'Instructions', 'Notes', 'Related Recipes', 'Sources', 'Picture', 'Cooking Process'].map(c => `<option value="${c}">`).join('')}</datalist>
     <h2>Details</h2>
     <div class="ed-grid">
       ${field('Title', 'title', M.title)}${field('Original name', 'native', M.native, { ph: 'Native script, optional' })}

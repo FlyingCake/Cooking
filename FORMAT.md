@@ -169,7 +169,10 @@ The Protein filter and column are built from the red lines: every alternative on
 - Notes: personal tips, what to change next time, serving ideas. Bulleted.
 - Sources: links to the videos or articles the recipe came from.
   Another version worth trying goes under its own `### Alternative Recipe` subheading at the end of Sources.
-- Optional extra sections: `## Related Recipes` (other recipes in the collection to serve with it), `## Picture`.
+- Optional extra sections: `## Related Recipes` (other recipes in the collection to serve with it), `## Picture`, `## Cooking Process`.
+- `## Cooking Process`: the owner's own photos of the dish being made, step by step, in cooking order. It is always the last section,
+  after `## Picture` when the recipe has one (the site also shows it after the automatic ingredient pictures). One picture per line, saved in `recipes/images/` as `<slug>-process-1.jpg`, `<slug>-process-2.jpg`...:
+  `![](images/beef-sirloin-in-cream-sauce-process-1.jpg)`. Only the owner's photos go here; leave the section out when there are none.
 - A photo taken by someone else needs a free license (CC0, public domain, CC BY or CC BY-SA). For CC BY and CC BY-SA, put the credit under the picture:
   `Photo by [Author](link to the photo page), [CC BY 2.0](link to the license), resized.`
 - Link to another recipe in the collection with its file name: `[Oi Muchim (오이무침)](cucumber-salad.md)`.

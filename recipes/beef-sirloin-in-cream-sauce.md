@@ -74,7 +74,7 @@ status: active
 8. Stir in the sugar (½ cup) and let it caramelize.
 9. Add the vinegar (⅓ cup) and cook until it has evaporated.
 10. Return the beef to the pot and add hot water until it is almost covered.
-11. Add the bay leaves (6), allspice (10), peppercorns (10) and salt (1 teaspoon).
+11. Add the bay leaves (6), allspice (10 berries or ½ teaspoon of ground allspice), peppercorns (10) and salt (1 teaspoon).
 12. Bring to a boil, cover and simmer on the lowest heat for about 2½ hours, until tender.
 13. Remove the beef and keep warm. Remove all the spices and bay leaves.
 14. Remove about ¼ of the vegetables.

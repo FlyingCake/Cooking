@@ -12,6 +12,18 @@ from taxonomy import COUNTRY_REGION
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATS = {'protein', 'carb', 'produce'}
 
+def jpeg_ratio(name):
+    """Width / height of a picture in recipes/images/ (read from the JPEG header), or None when it can't be read."""
+    try: data = open(os.path.join(ROOT, 'recipes', 'images', name), 'rb').read()
+    except OSError: return None
+    i = 2
+    while data[:2] == b'\xff\xd8' and i + 9 < len(data) and data[i] == 0xFF:
+        if 0xC0 <= data[i + 1] <= 0xCF and data[i + 1] not in (0xC4, 0xC8, 0xCC):  # the frame header holds the size
+            h, w = int.from_bytes(data[i + 5:i + 7], 'big'), int.from_bytes(data[i + 7:i + 9], 'big')
+            return round(w / h, 3) if w and h else None
+        i += 2 + int.from_bytes(data[i + 2:i + 4], 'big')
+    return None
+
 def parse(path):
     text = open(path, encoding='utf-8').read()
     _, fm, body = text.split('---', 2)
@@ -31,7 +43,9 @@ def parse(path):
             grp = {'name': '', 'items': []}; sec['groups'].append(grp)
         m = re.match(r'^!\[[^\]]*\]\(images/([^)]+)\)', line)
         if m:
-            grp['items'].append({'k': 'img', 't': m.group(1)}); continue
+            item = {'k': 'img', 't': m.group(1)}
+            if sec['name'] == 'Cooking Process' and (ratio := jpeg_ratio(m.group(1))): item['r'] = ratio  # used to tile the photos
+            grp['items'].append(item); continue
         m = re.match(r'^-\s+(?:\[(\w+)\]\s+)?(.*)$', line)
         if m:
             item = {'k': 'li', 't': m.group(2).strip()}

@@ -268,6 +268,19 @@ const withMarks = (name, marks) => {
 const GLOSSARY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.9 7 4.2 3 4.5v14c4-.3 7 .4 9 2 2-1.6 5-2.3 9-2v-14c-4-.3-7 .4-9 2zm0 0v14"/></svg>';
 const glossaryLinks = t => entriesFor([t]).map(e =>
   ` <a class="gloss" href="#glossary/${esc(e.id)}" aria-label="${esc(e.title)}: open the glossary entry">${GLOSSARY_ICON}</a>`).join('');
+// Cooking Process photos: full rows of equal height, uncropped and in step order (left to right, then down).
+// Splits them into the rows whose total width/height ratio is closest to ROW_RATIO. On phones they are one column (style.css).
+const ROW_RATIO = 2.4;
+function photoRows(imgs) {
+  const best = [{ cost: 0, rows: [] }];  // best[n]: the best rows for the first n photos
+  for (let n = 1; n <= imgs.length; n++) {
+    for (let from = 0, b; from < n; from++) {
+      const row = imgs.slice(from, n), cost = best[from].cost + (row.reduce((a, i) => a + (i.r || 1), 0) - ROW_RATIO) ** 2;
+      if (!(b = best[n]) || cost < b.cost) best[n] = { cost, rows: [...best[from].rows, row] };
+    }
+  }
+  return best[imgs.length].rows;
+}
 function renderRecipe(r) {
   // tag row: country (with its flag), dish tags (with their icons), then servings or yield and cooking methods
   const amount = r.servings ? `${r.servings} Servings` : r.yield;
@@ -292,7 +305,9 @@ function renderRecipe(r) {
       if (steps.length) h += `<ol class="steps">${steps.map(i => `<li>${inline(i.t)}</li>`).join('')}</ol>`;
       const text = ps.map(p => `<p>${inline(p.t)}</p>`).join('');
       if (s.name !== 'Picture') h += text;
-      if (imgs.length) h += `<div class="pics">${imgs.map(i => `<img loading="lazy" src="images/${esc(i.t)}" alt="${esc(r.title)}">`).join('')}</div>`;
+      if (imgs.length && s.name === 'Cooking Process') h += `<div class="tiles">${photoRows(imgs).map(row => `<div>${row.map(i =>
+        `<img loading="lazy" src="images/${esc(i.t)}" alt="${esc(r.title)}" style="--r:${+i.r || 1}">`).join('')}</div>`).join('')}</div>`;
+      else if (imgs.length) h += `<div class="pics">${imgs.map(i => `<img loading="lazy" src="images/${esc(i.t)}" alt="${esc(r.title)}">`).join('')}</div>`;
       if (s.name === 'Picture') h += text.replaceAll('<p>', '<p class="credit">');  // photo credits go under the photos
       return h;
     }).join('');

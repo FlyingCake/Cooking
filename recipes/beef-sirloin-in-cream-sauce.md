@@ -95,6 +95,10 @@ status: active
 22. Slice the beef and serve with the sauce and bread dumplings.
 23. Top each plate with a lemon slice, whipped cream and cranberry jam.
 
+## Notes
+
+- The sugar amount can (and should be) lowered.
+
 ## Sources
 
 - [Svíčková na smetaně (Cook Like Czechs)](https://www.cooklikeczechs.com/svickova-na-smetane/)

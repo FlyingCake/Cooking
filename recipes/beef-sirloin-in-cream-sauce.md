@@ -1,6 +1,7 @@
 ---
 title: Beef Sirloin In Cream Sauce
 native: Svíčková Na Smetaně
+variant: Original
 description: Larded Beef Simmered With Root Vegetables In A Sweet-Sour Cream Sauce
 servings: 6–8
 region: European
@@ -93,6 +94,10 @@ status: active
 21. Season with lemon juice and salt to taste.
 22. Slice the beef and serve with the sauce and bread dumplings.
 23. Top each plate with a lemon slice, whipped cream and cranberry jam.
+
+## Notes
+
+- The sugar amount can (and should be) lowered.
 
 ## Sources
 

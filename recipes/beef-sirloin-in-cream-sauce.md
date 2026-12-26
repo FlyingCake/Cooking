@@ -1,6 +1,7 @@
 ---
 title: Beef Sirloin In Cream Sauce
 native: Svíčková Na Smetaně
+variant: Original
 description: Larded Beef Simmered With Root Vegetables In A Sweet-Sour Cream Sauce
 servings: 6–8
 region: European

@@ -64,7 +64,7 @@ format: legacy
 - [protein] Cooked Chicken
 - [carb] Naan Bread
 - [produce] Red Onion
-- [produce] Green Onions (Slightly Cooked?)
+- [produce] Green Onions (Slightly Cooked)
 - Cheese (Mozzarella)
 - Ranch (¼ Cup)
 - Buffalo Wing Sauce (½ Cup)
@@ -92,6 +92,18 @@ format: legacy
 - BBQ Sauce
 - Pizza Sauce (Optional)
 
+### Korean Bulgogi Pizza
+
+- [protein] Bulgogi
+- [carb] Naan Bread
+- [produce] Red Onion
+- [produce] Green Onions
+- Cheese
+- Sesame Seeds (Garnish)
+- Sesame Oil (Light Coat)
+- BBQ Sauce (Optional)
+- Pizza Sauce (Optional)
+
 ## Instructions
 
 1. Cook at 425°F (220°C) for 15–20 minutes.
@@ -101,5 +113,4 @@ format: legacy
 ## Picture
 
 ![](images/pepperoni-pizza-1.jpg)
-
 Photo by [Thriving Vegetarian](https://commons.wikimedia.org/wiki/File:Vegan_Pepperoni_Naan_Pizza.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.

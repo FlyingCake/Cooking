@@ -98,6 +98,7 @@ status: active
 ## Notes
 
 - The sugar amount can (and should be) lowered.
+- Made a soup with the extra sauce, carrots, celeriac, carrots, onions, garlic and bay leaves.
 
 ## Sources
 
